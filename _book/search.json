@@ -12,31 +12,11 @@
   {
     "objectID": "intro.html",
     "href": "intro.html",
-    "title": "1  Introduction",
+    "title": "Introduction",
     "section": "",
     "text": "This is a book created from markdown and executable code.\nSee Knuth (1984) for additional discussion of literate programming.\n\n1 + 1\n\n[1] 2\n\n\n\n\n\n\nKnuth, Donald E. 1984. “Literate Programming.” Comput. J. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
     "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
-    ]
-  },
-  {
-    "objectID": "summary.html",
-    "href": "summary.html",
-    "title": "3  Summary",
-    "section": "",
-    "text": "In summary, this book has no content whatsoever.\n\n1 + 1\n\n[1] 2",
-    "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Summary</span>"
-    ]
-  },
-  {
-    "objectID": "references.html",
-    "href": "references.html",
-    "title": "References",
-    "section": "",
-    "text": "Knuth, Donald E. 1984. “Literate Programming.” Comput.\nJ. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
-    "crumbs": [
-      "References"
+      "Introduction"
     ]
   },
   {
@@ -44,19 +24,19 @@
     "href": "MacroPerspective.html",
     "title": "1  The Macroeconomic Perspective",
     "section": "",
-    "text": "1.1 Reading\nYou work hard, develop useful skills, and make careful financial decisions.  What important things about your economic future are still outside your individual control? The opportunities to earn may be abundant or scarce. Your earnings may be able to buy all you need or leave you short. The economy might just not have that much to offer, or it might be plentiful.\nWhat are the conditions that shape those opportunities? How do our decisions collectively help create those conditions?\nIMF / Finance & Development, “Gross Domestic Product: An Economy’s All.” What is one reason to care about GDP growth, and one reason GDP cannot tell us everything we want to know?\nVermann, Katarina (2012) Wait, Is Saving Good or Bad? The Paradox of Thrift\nMicroeconomics is about individual decisions. Macroeconomics is about how those individual decisions lead to outcomes for all of us. Micro individual decisions are made with constraints and in response to incentives. Macro context is about how those constraints come about and how those incentives interact.\nThe Macro perspective is about feedback and interaction, which means that it is about the big picture. Your spending is my income. If we all make the same (perfectly rational) individual decision, the result might be bad for all of us.\nIn Macroeconomics, we focus on five core questions: What determines how well people can live and why do living standards rise? Why do some economies grow faster than others? Why is it so hard (or easy) for millions of people to find work? What drives changes in the purchasing power of my money? Can society, through its government, come up with policies to manage the economy?\nThese are really important questions. What opportunities are available to me? What opportunities will be available to my children? How much of my job outlook depends on where and when I am looking? Will next year’s raise actually let me buy more? Why does the economic situation change, and can we do something about it?",
+    "text": "1.1 Reading\nYou work hard, develop useful skills, and make careful financial decisions.  What important things about your economic future are still outside your individual control? The opportunities to earn may be abundant or scarce. Your earnings may be able to buy all you need or leave you short. The economy might just not have that much to offer, or it might be plentiful.\nWhat are the conditions that shape those opportunities? How do our decisions collectively help create those conditions?\nRead these three short pieces before coming to class:\nMicroeconomics is about individual decisions. Macroeconomics is about how those individual decisions lead to outcomes for all of us. Micro individual decisions are made with constraints and in response to incentives. Macro context is about how those constraints come about and how those incentives interact.\nThe Macro perspective is about feedback and interaction, which means that it is about the big picture. Your spending is my income. If we all make the same (perfectly rational) individual decision, the result might be bad for all of us.\nIn Macroeconomics, we focus on five core questions: What determines how well people can live and why do living standards rise? Why do some economies grow faster than others? Why is it so hard (or easy) for millions of people to find work? What drives changes in the purchasing power of my money? Can society, through its government, come up with policies to manage the economy?\nThese are really important questions. I want to know what opportunities are available to me. You want to know what opportunities will be available to your children. How much of my job outlook depends on where and when I am looking! Will next year’s raise actually let me buy more? Why does the economic situation change, and can we do something about it?",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>The Macroeconomic Perspective</span>"
     ]
   },
   {
-    "objectID": "MacroPerspective.html#an-outline",
-    "href": "MacroPerspective.html#an-outline",
-    "title": "2  The Macroeconomic Perspective",
+    "objectID": "MacroPerspective.html#reading",
+    "href": "MacroPerspective.html#reading",
+    "title": "1  The Macroeconomic Perspective",
     "section": "",
-    "text": "Opportunities to earn\nWhat earnings can buy\nWhat the economy can provide over time.",
+    "text": "IMF / Finance & Development, “Gross Domestic Product: An Economy’s All.” What is one reason to care about GDP growth, and one reason GDP cannot tell us everything we want to know?\nVermann, Katarina (2012) “Wait, Is Saving Good or Bad? The Paradox of Thrift.” How could cutting spending help one household but create difficulties if many households do it simultaneously? (Careful: this is about the short-run effect, not about the long-run impact of saving.)\nFederal Reserve Bank of St. Louis (2025) “The Differences between Prices and Inflation Explained.” Can inflation fall while the cost of living continues to rise? Explain without using a formula.",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>The Macroeconomic Perspective</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>The Macroeconomic Perspective</span>"
     ]
   },
   {
@@ -100,13 +80,23 @@
     ]
   },
   {
-    "objectID": "MacroPerspective.html#reading",
-    "href": "MacroPerspective.html#reading",
-    "title": "1  The Macroeconomic Perspective",
+    "objectID": "summary.html",
+    "href": "summary.html",
+    "title": "2  Summary",
     "section": "",
-    "text": "IMF / Finance & Development, “Gross Domestic Product: An Economy’s All.” What is one reason to care about GDP growth, and one reason GDP cannot tell us everything we want to know?\nVermann, Katarina (2012) “Wait, Is Saving Good or Bad? The Paradox of Thrift.” How could cutting spending help one household but create difficulties if many households do it simultaneously? (Careful: this is about the short-run effect, not about the long-run impact of saving.)\nFederal Reserve Bank of St. Louis (2025) “The Differences between Prices and Inflation Explained.” Can inflation fall while the cost of living continues to rise? Explain without using a formula.",
+    "text": "In summary, this book has no content whatsoever.\n\n1 + 1\n\n[1] 2",
     "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>The Macroeconomic Perspective</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Summary</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Knuth, Donald E. 1984. “Literate Programming.” Comput.\nJ. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
+    "crumbs": [
+      "References"
     ]
   }
 ]
