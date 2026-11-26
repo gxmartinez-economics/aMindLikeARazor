@@ -9,6 +9,7 @@ book:
     - index.qmd
     - intro.qmd
     - MacroPerspective.qmd
+    - LivingStandards.qmd
     - summary.qmd
     - references.qmd
 

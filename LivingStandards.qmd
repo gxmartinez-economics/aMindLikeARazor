@@ -1,0 +1,231 @@
+---
+title: "Living Standards and Productivity"
+format: html
+engine: markdown
+---
+
+Imagine living in your hometown, today, with only \$10-\$20/week to pay for rent, groceries, gas, food, education, clothing, medical care, and fun. That was the situation of the vast majority of humanity since the dawn of human history until relatively recently. In other words, everyone was not only poor, but miserably poor. Even the kings and queens didn't have electricity, toilets, or the internet. Millions died from diseases that today we cure with soap and water.
+
+This might be one of the most amazing graphs ever. For millennia, living standards barely changed. Then, somethings switched, and living standards have grown exponentially, for 200 years, in practically every country in the world.
+
+::: {#fig-hockeystick}
+```{=html}
+<iframe src="https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database?tab=line&time=1252..latest&country=GBR~MADDISON_WO~MADDISON_WE~MADDISON_EA~MADDISON_LA~MADDISON_EE~MADDISON_MENA" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
+```
+:::
+
+@fig-hockeystick shows GDP per capita, the average value of goods and services available to a person in the country (rather than GDP, the total size of the economy). *Per capita* is what we actually care about, because it determines our material living standards. Here's [a great comparison](https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database?tab=line&yScale=log&country=CHN~GBR~USA) between the UK, the USA, and China.
+
+England's income per person grew at an average of 0.05 percent per year between 1250 and 1650, implying that GDP per capita would double every 1400 years. From 1650 to 1820, the average annual growth rate rose to 0.41 percent, reducing doubling time to only (!) 170 years. China's growth rate between 1150 and 1968 was a *negative* 0.00031 percent, essentially flat for 800 years.
+
+Starting in the early 1820s, something happened. @tbl-regional-rates Western offshoots like the United States were growing faster than everyone else, at triple that "higher" English rate of the previous period, and sustained it. All other regions matched that growth rate after World War I, and especially after 1950. By 1980, you were disappointed if your country wasn't growing at 2 percent. The world-average growth rate today is triple the nineteenth-century average. Instead of taking a lifetime for incomes to double, it only takes a generation. China's real GDP per capita today is just a little over \$19,000.
+
+::: {#tbl-regional-rates}
+| Region | 1820 to 1870 | 1870 to 1920 | 1920 to 1950 | 1950 to 1980 | 1980 to 2022 |
+|:-----------|-----------:|-----------:|-----------:|-----------:|-----------:|
+| East Asia | 0.17% | 0.40% | -0.30% | 4.53% | 4.00% |
+| Eastern Europe | 0.75% | -0.20% | 3.74% | 2.91% | 1.80% |
+| Latin America | 0.60% | 1.19% | 1.53% | 2.88% | 1.17% |
+| Middle East and North Africa | 0.41% | 0.78% | 1.20% | 3.66% | 2.61% |
+| South and South East Asia | -0.16% | 0.55% | -0.15% | 1.93% | 3.60% |
+| Sub Saharan Africa | 0.16% | 0.55% | -0.80% | 1.44% | 1.25% |
+| Western Europe | 0.83% | 0.79% | 1.33% | 3.59% | 1.64% |
+| Western offshoots | 1.24% | 1.49% | 1.40% | 2.25% | 1.62% |
+| World | 0.63% | 0.96% | 1.00% | 2.59% | 2.01% |
+
+Regional rates by period.
+:::
+
+What is the explanation for these extraordinary patterns? How does an economy grow over time?
+
+## How does economic growth work?
+
+You are the ruler of your kingdom. The typical person enjoys approximately \$1000/year (about \$2.75/day) of goods and services. GDP per capita grows at about 0.1 percent a year, which means that it will double in approximately 693 years. Then, it starts growing at 1 percent a year, and now it doubles in 70 years.
+
+You are the president of your country, where GDP per capita is \$20,000. You are going to implement a policy that will increase the growth rate of real GDP per person from 2 to 4 percent. Compare the value of real GDP per person twenty years from now under each policy. (For context, between 1978 and 2011, US living standards grew at an annual average of 1.81 percent; Chinese living standards grew at an annual average of 8.8 percent.)
+
+In the animation below, change the starting real GDP per capita and the average annual growth rate.
+
+```{ojs}
+//| echo: false
+
+viewof startingGDP = Inputs.range([100, 150000], {
+  value: 1000,
+  step: 100,
+  label: "Starting real GDP per capita ($)"
+})
+
+viewof growthPercent = Inputs.range([0, 15], {
+  value: 0.1,
+  step: 0.1,
+  label: "Annual growth rate (%)"
+})
+```
+
+```{ojs}
+//| echo: false
+//| output: false
+
+startingYear = new Date().getFullYear()
+
+growthRate = growthPercent / 100
+
+yearsToDouble = growthRate > 0
+  ? Math.log(2) / Math.log1p(growthRate)
+  : null
+
+projectionLength = yearsToDouble === null
+  ? 50
+  : Math.max(50, yearsToDouble)
+
+dollarFormat = new Intl.NumberFormat("en-US", {
+  style: "currency",
+  currency: "USD",
+  maximumFractionDigits: 0
+})
+
+doublingMessage = yearsToDouble === null
+  ? "At 0% growth, GDP per capita stays constant."
+  : "Real GDP per capita first reaches at least twice current value in "
+    + Math.ceil((startingYear + yearsToDouble))
+    + ", after " + yearsToDouble
+    + " years."
+
+projection = Array.from(
+  {length: projectionLength + 1},
+  (_, t) => ({
+    year: startingYear + t,
+    elapsed: t,
+    gdp: startingGDP * Math.pow(1 + growthRate, t)
+  })
+)
+```
+
+```{ojs}
+//| echo: false
+
+doublingMessage
+
+Inputs.table(projection, {
+  columns: ["year", "elapsed", "gdp"],
+  header: {
+    year: "Year",
+    elapsed: "Years elapsed",
+    gdp: "Real GDP per capita"
+  },
+  format: {
+    year: d => String(d),
+    elapsed: d => String(d),
+    gdp: d => dollarFormat.format(d)
+  },
+  rows: 15
+})
+```
+
+How do we calculate the number of years for real GDP per capita to double? Suppose $y$ starts at $y_0$: for example, let's say that real GDP per capita starts at \$20,000. The value of $y$ after one year, if it's growing at $r$, is $y_1=y_0(1+r)$. After two years, it would be $y_2=y_0(1+r)^2$. The value of $y$ after $t$ years, if it's growing at $r$, it will be $y_t = y_0(1+r)^t$. When will $y_t=2\times y_0$? [A little math will help](https://betterexplained.com/articles/the-rule-of-72/). It turns out doubling time $t$ is approximately $$t=\frac{72}{r\times100}$$so it is called **the Rule of 72**. Try it: how long will it take for your savings to double if they are growing at 6 percent?
+
+## Reading
+
+Read these short pieces before reading the rest of the chapter:
+
+1.  Max Roser (2026) [How is life at different levels of GDP per capita?](https://ourworldindata.org/data-insights/how-is-life-at-different-levels-of-gdp-per-capita) What is one outcome beyond possessions that tends to be better in richer countries?
+
+2.  OECD (2025) “[OECD job markets remain resilient but population ageing will cause significant labour shortages and fiscal pressures.](https://www.oecd.org/en/about/news/press-releases/2025/07/oecd-job-markets-remain-resilient-but-population-ageing-will-cause-significant-labour-shortages-and-fiscal-pressures.html)” How could population aging slow growth in output per person, and which responses work through employment rather than productivity?
+
+3.  Atsushi Iimi (2006) [Botswana: Avoiding the Resource Curse](https://www.elibrary.imf.org/view/journals/023/0035/015/article-A012-en.xml). What besides diamonds helps explain Botswana's success? Identify one limitation the author still acknowledges.
+
+4.  Diana Roy and Amelia Cheatham (2024) “[Venezuela: The Rise and Fall of a Petrostate](https://www.cfr.org/backgrounders/venezuela-crisis)”. How could oil wealth *weaken* a country’s ability to produce other goods and services—and weaken the incentives for accountable government?
+
+Material living standards concern access to goods and services. Is that the same as being happy, holy, or good? No, but sometimes we are interested in something basic like material productive capacity. In this chapter, we are interested in “price-adjusted output” also called "real GDP," which we label with $Y$. As a matter of fact, we care about the amount of goods and services available to people in a country, $Y$, divided by how many people there are in the country, $N$: $$
+\frac{Y}{N}
+$$ which we call **Real GDP per capita**, or real GDP per person.
+
+## Adam Smith's Explanation
+
+In 1776, a professor in Scotland published a book that would change the world. Adam Smith's [Wealth of Nations](https://www.econlib.org/library/Smith/smWN.html?chapter_num=3#book-reader) is not the *only* famous document that came out that year, but it's pretty famous. He opens the book, basically, by giving us the key to the question of this chapter: why do some countries grow richer than others? His answer boils it down to two factors: (1) the effectiveness of labor, by which we mean output per worker, also known as **average labor productivity**, or real GDP divided by the number of people employed, $Y/E$, and (2) the proportion engaged in useful labor, which is the **employment-to-population ratio**, $E$ divided by $N$.
+
+Let's do a little math. Divide both sides of the real-GDP-per-capita fraction by $E$. Because we are dividing both sides by the same number, it is still the old $Y/N$ in new clothes. Then rearrange, which basically means we have "decomposed" real GDP per capita into its constituent parts. $$
+\frac{Y / E}{N / E} = \frac{Y}{E}\times \frac{E}{N}
+$$ Just to keep the notation compact, let's say that $y$ is real GDP per person, $ALP$ is average labor productivity, and $EMR$ is the employment-population ratio. Then we can say $$
+y=ALP \times EPR
+$$ {#eq-livingstds}
+
+### Alternative Explanations: some wrong turns
+
+Smith's was not the first theory of riches-versus-poverty. Often people think that having a lot of **natural resources** is the key to riches. More resources means that you have more with which to produce, so you can make more GDP for each person.
+
+But as the readings suggest, it's not about the resources you have, but about what you do with them. There's such a thing as having *too much* unearned wealth. Resource rents can be captured by kings, war lords, and corporate titans, easy streams of public revenue can be mismanaged, and dependence creates vulnerability.
+
+In @fig-natrents you can see that the countries with the most natural resources rents are not necessarily very rich: in fact, some of the world's richest countries earn only a small fraction of their income out of natural resources. Hover over the following graph to identify each country. The bubble identifies the size of the population; the colors identify continents.
+
+::: {#fig-natrents}
+```{=html}
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$encoding$y$data$concept=gdp_pcap&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&x$data$concept=ny_gdp_totl_rt_zs&source=wdi&space@=geo&=time;;&scale$domain:null&zoomed:null;;&frame$value=2021;;;;;&chart-type=bubbles&url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen></iframe>
+```
+:::
+
+Really? How do resource-poor countries get around their scarcity? They trade. Long ago, countries figured out that they could get access to other country's resources by producing what those countries needed, in exchange for the resources they lacked. For example, country P could by the raw materials from country R, manufacture them into something desirable, and sell it back to country R.
+
+So far, that's true. But then history took a wrong turn by thinking that it was all about trade: specifically, a trade surplus. Mercantilists thought that the wealth of nations is the accumulation of gold and silver, and that to accumulate precious metals you need more exports than imports: **favorable trade balances** became central national objectives; trade deficits were thought to be the source and symptom of national weakness.
+
+To make trade deficits go away, countries used tariffs to make foreign goods more expensive. But you can see in @fig-tariffs that, if anything, richer countries have *lower* average tariffs.
+
+::: {#fig-tariffs}
+```{=html}
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$encoding$y$data$concept=gdp_pcap&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&x$data$concept=tm_tax_mrch_sm_ar_zs&source=wdi&space@=geo&=time;;&scale$domain:null&zoomed:null;;&frame$value=2021;;;;;&chart-type=bubbles&url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen></iframe>
+```
+:::
+
+Tariffs protect domestic producers from foreign competition, and domestic consumers pay the higher price. So mercantilism is an attractive policy to kings, warlords, and corporate titans, but not the key to long term economic growth.
+
+In short: neither abundant natural resources nor high tariffs explain differences in living standards.
+
+### Back to Smith's explanations
+
+Let's go back to Adam Smith's two explanations for economic prosperity: average labor productivity and the employment-to-population ratio. What could cause $EPR$ to rise?
+
+- Fewer people go to school. Rather than going to college, people start to work at four, raising the proportion of workers in the population.
+
+- People retire later, or live shorter lives, so that they spend fewer years in retirement.
+
+- There are more young people working.
+
+It's OK if you think that there must be something wrong with this explanation. Doesn't "high living standards" mean the ability to retire early? Doesn't more education correlate with higher income?
+
+::: {#fig-y-emp}
+```{=html}
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$encoding$y$data$concept=gdp_pcap&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&x$data$concept=aged_15plus_employment_rate_percent&source=sg&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;;;;;&chart-type=bubbles&url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen></iframe>
+```
+:::
+
+Do you see any patterns in @fig-y-emp? The countries with the *highest* $EPR$ are countries that are quite poor. It makes sense: if you are very poor, you can't afford to retire and you can't afford to go to school. But not going to school makes you poor: the *lowest* $EPR$ is in countries that are very poor. In the middle, you have very rich countries and very poor countries: USA and Congo have approximately the same $EPR$. It would seem that $EPR$ is not a very good predictor of $y$. Do you have an alternative theory?
+
+## Average Labor Productivity as the Key Determinant of Living Standards
+
+> *The single most important determinant of long-term living standards is average labor productivity.*
+
+@fig-prod-gdppc shows you the incredibly strong correlation between worker productivity and living standards.
+
+::: {#fig-prod-gdppc}
+```{=html}
+<iframe src="https://ourworldindata.org/grapher/labor-productivity-vs-gdp-per-capita?tab=chart" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
+```
+:::
+
+@fig-prod-countries-time shows you three related, and very important, facts. First, the productivity of labor has been increasing, by a lot, in nearly every country. Second, workers in some countries are much more productive than in others, and their productivity grows at radically different rates. China's average worker produced \$0.50/hour in 1952 and today produces \$17.7/hour; in South Korea, productivity has gone from \$1.70/hour to \$53.6/hour. The [rate of productivity increase](https://ourworldindata.org/grapher/labor-productivity-per-hour-pennworldtable?tab=line&stackMode=relative&time=1950..2023) is nothing short of fantastic for some countries ... but pretty pedestrian for others.
+
+And third, you can see that, although productivity is key, it is not the only explanation: German workers are nearly as productive as American workers, but German real GDP per capita is only 80% of America's: the difference is due to Germany's smaller employment-to-population ratio.
+
+::: {#fig-prod-countries-time}
+```{=html}
+<iframe src="https://ourworldindata.org/grapher/labor-productivity-per-hour-pennworldtable?tab=line&time=1950..2023" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
+```
+:::
+
+This raises the next question. What determines average labor productivity? We will consider three related factors in the next three chapters:
+
+1.  The accumulation of capital
+
+2.  The progress of technology
+
+3.  Institutions and the structure of society

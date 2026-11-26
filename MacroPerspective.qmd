@@ -4,13 +4,13 @@ format: html
 engine: markdown
 ---
 
-You work hard, develop useful skills, and make careful financial decisions.  What important things about your economic future are still outside your individual control? The opportunities to earn may be abundant or scarce. Your earnings may be able to buy all you need or leave you short. The economy might just not have that much to offer, or it might be plentiful.
+You work hard, develop useful skills, and make careful financial decisions. What important things about your economic future are still outside your individual control? The opportunities to earn may be abundant or scarce. Your earnings may be able to buy all you need or leave you short. The economy may offer little, or may have a great deal available.
 
 What are the conditions that shape those opportunities? How do our decisions collectively help create those conditions?
 
 ## Reading
 
-Read these three short pieces before coming to class:
+Read these short pieces before reading the rest of the chapter:
 
 1.  IMF / *Finance & Development*, "[Gross Domestic Product: An Economy’s All](https://www.imf.org/external/pubs/ft/fandd/basics/14_gdp.htm)." What is one reason to care about GDP growth, and one reason GDP cannot tell us everything we want to know?
 
@@ -18,17 +18,33 @@ Read these three short pieces before coming to class:
 
 3.  Federal Reserve Bank of St. Louis (2025) “[The Differences between Prices and Inflation Explained](https://www.stlouisfed.org/open-vault/2025/july/differences-prices-inflation-explained).” Can inflation fall while the cost of living continues to rise? Explain without using a formula.
 
-**Microeconomics** is about individual decisions. **Macroeconomics** is about how those individual decisions lead to outcomes for all of us. **Micro** individual decisions are made with constraints and in response to incentives. **Macro** context is about how those constraints come about and how those incentives interact.
+**Microeconomics** is about individual decisions. **Macroeconomics** is about how those individual decisions lead to outcomes for all of us. Micro individual decisions are made with constraints and in response to incentives. Macro context is about how those constraints come about and how those incentives interact.
 
-The Macro perspective is about feedback and interaction, which means that it is about the big picture. Your spending is my income. If we all make the same (perfectly rational) individual decision, the result might be bad for all of us.
+The macro perspective is about feedback. Once you zoom out of individual decisions, you see that these interactions lead to big-picture thinking.
 
-In Macroeconomics, we focus on five core questions: What determines how well people can live and why do living standards rise? Why do some economies grow faster than others? Why is it so hard (or easy) for millions of people to find work? What drives changes in the purchasing power of my money? Can society, through its government, come up with policies to manage the economy?
+- Often, the individually rational decision depends on everyone else making complementary decisions. For example, a business owner's decision to set up a factory, depends on the availability of workers with the right skills, of suppliers with the right parts and materials, of customers with the purchasing power and need, and on governments with the ability to install and maintain infrastructure.
 
-These are really important questions. I want to know what opportunities are available to me. You want to know what opportunities will be available to your children. How much of my job outlook depends on where and when I am looking! Will next year's raise actually let me buy more? Why does the economic situation change, and can we do something about it?
+- Often, too, a decision that is fine for an individual is a problem if done for everyone else. For example, a government prints \$10,000 new dollars and sends them to you: that's great for you! But if everyone in the country gets \$10,000 of newly-printed money, the result is rising prices and shrinking purchasing power for everyone.
+
+The macro perspective is also about the common good, about what is good for all of us together. Micro decisions are about what is good for us, individually, which can be added up. But macroeconomics is about the institutions, preconditions, and outcomes that are good because they are shared and that can only be enjoyed in common. Prosperity, stability, dynamism, predictability; opportunities and infrastructure; the availability of resources to adapt to change and the willingness to counteract nasty shocks: these topics are the bread and butter of macroeconomics, and they necessarily involve going beyond "each one of us, separately" and ask us to think about "all of us, together."
+
+In Macroeconomics, we focus on questions like:
+
+1.  What determines how well people can live and why do living standards rise?
+
+2.  Why is it so hard (or easy) for millions of people to find work?
+
+3.  Why does the financial system normally work really well? Why does it suddenly crash sometimes?
+
+4.  What drives changes in the purchasing power of my money?
+
+5.  Can society, through its government, come up with policies to manage the economy?
+
+You want to know what opportunities are available to you. Your parents want to know what opportunities will be available to their children. Your job outlook depends on where and when you are looking. Will next year's raise actually let you buy more? Why does the economic situation change, and can we do something about it?
 
 ## Three Graphs
 
-The blue, solid line is the actual size of the economy of the United States since 1947. Notice the periods when the economy shrank, but also notice the long-term pattern of growth around Potential Output, the dashed red line.
+The blue, solid line is the actual size of the economy of the United States since 1947. Notice the periods when the economy shrank, but also notice the long-term pattern of growth around potential output, the dashed red line.
 
 ::: {#fig-realgdp-potgpd}
 ```{=html}
@@ -56,7 +72,7 @@ How quickly are things getting more expensive? That depends on which "things" we
 
 To think like a macroeconomist is to
 
-- **Follow Connections**. If you spend less at the local restaurant, what happens to the restaurant workers' income? Everyone's spending is someone else's income; people save so that others may invest in new capital; pumping money into the economy increases spending but also inflation.
+- **Follow Connections**. If you spend less at the local restaurant, what happens to the restaurant workers' income? Everyone's spending is someone else's income; people save so that others may invest in new capital; pumping money into the economy increases spending but can also lead to inflation.
 
 - **Add It Up**. If *everyone* spends less, what happens to everyone's income? In Micro, one person's spending doesn't change the entire economy. In Macro, we *aggregate*, meaning that we add up: add up spending on all products, add up the incomes of workers and owners, add up the production of farmers, factories, and financial firms, add up everything that can be considered money.
 
@@ -64,9 +80,9 @@ To think like a macroeconomist is to
 
 - **Separate the Long and Short of It**. A country is richer because of a long-term trend, as its economy grew over generations. But its people might have trouble finding work in any particular year due to temporary fluctuations around that trend. The distinction between short-run cycles and the long-run path is crucial to macroeconomics.
 
-- **Cut it some slack.** On any given day, you may be feeling a little low or very energized, operating below your potential or above it – and you always need to have some rest. An economy can operate above its potential, or shot of it. If the economy is producing less than its capacity, you see unemployment. Inflation typically picks up if the economy is operating above capacity.
+- **Cut It Some Slack.** An economy can operate above its potential, or short of it. If the economy is producing less than its capacity, you see unemployment. Inflation typically picks up if the economy is operating above capacity.
 
-- **Look at the forest.** "How is the economy doing?" is not the kind of question you can ask by just looking at one number. You need to look at the whole picture: GDP growth, inflation, and unemployment are the three big statistics, Even an accurate aggregate can conceal differences across households and communities.
+- **Look at the Forest.** "How is the economy doing?" is not the kind of question you can ask by just looking at one number. You need to look at the whole picture: GDP growth, inflation, and unemployment are the three big statistics, but even an accurate aggregate can conceal differences across households and communities.
 
 - **Explain, Test, Repeat.** It's easy to tell a simple, memorable story. But the truth is often more interesting and more complex. Build a real explanation of the world around you, and then test it by asking, "if my explanation is true, then what would I observe?"
 
@@ -74,16 +90,29 @@ To think like a macroeconomist is to
 
 Look back at @fig-realgdp-potgpd. Can output rise over a long time but fall over a shorter period?
 
-Search the internet for this answer: if unemployment is 5%, does that mean that 95% of the population is employed? Look at @fig-unrate-nrou for last month's unemployment rate.
+Search the internet for this answer, and explain it in your own words: if unemployment is 5%, does that mean that 95% of the population is employed? Look at @fig-unrate-nrou for last month's unemployment rate.
 
-@fig-pcepi-pcepilfe shows that between July 2022 and December 2024, inflation fell from more than 7% to 2.5%. Does this mean that prices returned to where they started? Hint: the definition of inflation is "the growth rate of prices."
+@fig-pcepi-pcepilfe shows that between June 2022 and December 2024, inflation fell from more than 9% to 2.6%. Does this mean that prices returned to where they started? Hint: the definition of inflation is "the growth rate of prices."
 
-Macroeconomists love graphs. But not because they really explain anything. Graphs tell us what happened, but it is up to a good theory to explain *why* and *how* it happened. We need a causal mechanism and complementary evidence.
+Macroeconomists love graphs. But not because they explain anything. Graphs tell us what happened, but it is up to a good theory to explain *why* and *how* it happened. We need a causal mechanism and complementary evidence.
 
 We also love variables like "GDP per capita," which is the size of the economy divided by the population. But we know that a single variable can never be a complete answer to complicated questions like "are people better off?" So we want to **measure** economic performance, and we want to **explain** it, but we also want to **evaluate** it. Never confuse "up" with "good."
 
 ## Think About It
 
-Give one example of how an individually sensible decision could have a different effect when many people make it.
+Think about a situation in your life when a decision made sense if you only did it, but it was bad when everyone did it. Or a decision that you needed everyone else to do it for it to make sense for you.
 
-Choose one dashboard measure, like GDP, unemployment, or inflation. What does it tell us, and what does it not tell us?”
+Choose one dashboard measure, like GDP, unemployment, or inflation. What does it tell us, and what does it not tell us?
+
+## Try It Yourself
+
+1.  Go to <https://fred.stlouisfed.org/> and search for "real gdp per person." You should find "Real gross domestic product per capita" pretty quickly. What do you think is the difference between this and what is plotted in @fig-realgdp-potgpd? What happened in 2008 and 2020? We are better off than people were in 1950 ... how much better?
+
+2.  Go to [FRED](https://fred.stlouisfed.org/) and search for PAYEMS. Click to open the graph. Then select only the last 5 Years by clicking on 5Y. And then click on Edit Graph at the top right. Change the Units to "Change, Thousands of Persons." This graph shows you how many jobs are added every month in the United States. What do you think – is the US economy in good shape?\
+    Compare this graph with @fig-unrate-nrou: how is payroll employment related to the unemployment rate?
+
+3.  Go to FRED and search for CPIAUCSL. This is the typical cost of living in an American City, rescaled so that everything is measured as a percentage of 1982-1984. (Don't ask - no one really knows they picked why those years. I guess they just had to pick something.) When do prices go *down* in the United States – what do those gray bars mean? Which are some of the periods in which prices have risen faster?\
+    Pro tip: in Edit Graph \> Format, click on Log Scale Left. Then the slope of the line is the inflation rate. When did the US last experience a *long period* of high inflation?\
+    This CPIAUSCL is different from the economic variable plotted in @fig-pcepi-pcepilfe. What's the difference? You may have to do a little internet research.
+
+Problem 1 is about living standards. Problem 2 is about our ability to find work. Problem 3 is about the purchasing power of our money.
