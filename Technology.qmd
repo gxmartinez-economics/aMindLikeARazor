@@ -1,0 +1,45 @@
+---
+title: "Technology, Ideas, and Sustained Growth"
+author: "Gabriel X. Martinez"
+format: html
+editor: visual
+---
+
+
+# Reading
+
+# What is technology
+
+## How technology beats diminishing returns
+
+# Where technology comes from: people's innovation and knowledge
+
+## A very brief history of technology
+
+## Catching up versus advancing the technological frontier
+
+## Technology and population
+
+### Ester Boserup
+
+### Kremer and Jones
+
+# Encouraging technological progress
+
+## Institutions and culture
+
+## Policies
+
+# Does technology augment or displace labor?
+
+## Artificial Intelligence
+
+### Pro-Worker AI
+
+# Exercises
+
+## Interpret the data
+
+## Think about it
+
+## Try it yourself

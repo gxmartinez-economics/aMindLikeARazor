@@ -7,9 +7,21 @@ book:
   date: "11/21/2026"
   chapters:
     - index.qmd
-    - intro.qmd
-    - MacroPerspective.qmd
-    - LivingStandards.qmd
+    - part: "Introduction"
+        - intro.qmd
+        - MacroPerspective.qmd
+    - part: "Economic Growth"
+      chapters:
+        - LivingStandards.qmd
+        - CapitalDiminishing.qmd
+        - Technology.qmd
+        - Institutions.qmd
+    - part: "Gross Domestic Product, Saving, and Investment"
+    - part: "Exchange Rates and the Financial System"
+    - part: "Money, Banking, and Inflation"
+    - part: "Business Cycles, Unemployment, and Demand"
+    - part: "Stabilization and supply"
+    - part: "Inflation and deficits"
     - summary.qmd
     - references.qmd
 

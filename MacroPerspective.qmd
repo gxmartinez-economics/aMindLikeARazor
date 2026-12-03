@@ -1,5 +1,6 @@
 ---
 title: "The Macroeconomic Perspective"
+author: "Gabriel X. Martinez"
 format: html
 engine: markdown
 ---
@@ -86,7 +87,9 @@ To think like a macroeconomist is to
 
 - **Explain, Test, Repeat.** It's easy to tell a simple, memorable story. But the truth is often more interesting and more complex. Build a real explanation of the world around you, and then test it by asking, "if my explanation is true, then what would I observe?"
 
-## Interpret the Data
+## Exercises
+
+### Interpret the Data
 
 Look back at @fig-realgdp-potgpd. Can output rise over a long time but fall over a shorter period?
 
@@ -98,13 +101,13 @@ Macroeconomists love graphs. But not because they explain anything. Graphs tell 
 
 We also love variables like "GDP per capita," which is the size of the economy divided by the population. But we know that a single variable can never be a complete answer to complicated questions like "are people better off?" So we want to **measure** economic performance, and we want to **explain** it, but we also want to **evaluate** it. Never confuse "up" with "good."
 
-## Think About It
+### Think About It
 
 Think about a situation in your life when a decision made sense if you only did it, but it was bad when everyone did it. Or a decision that you needed everyone else to do it for it to make sense for you.
 
 Choose one dashboard measure, like GDP, unemployment, or inflation. What does it tell us, and what does it not tell us?
 
-## Try It Yourself
+### Try It Yourself
 
 1.  Go to <https://fred.stlouisfed.org/> and search for "real gdp per person." You should find "Real gross domestic product per capita" pretty quickly. What do you think is the difference between this and what is plotted in @fig-realgdp-potgpd? What happened in 2008 and 2020? We are better off than people were in 1950 ... how much better?
 

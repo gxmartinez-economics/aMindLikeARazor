@@ -5,6 +5,7 @@
 /_book/
 /_site/
 .quarto/
+.obsidian/
 **/*.quarto_ipynb
 
 /.quarto/
