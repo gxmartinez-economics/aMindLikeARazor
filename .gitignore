@@ -7,5 +7,6 @@
 .quarto/
 .obsidian/
 **/*.quarto_ipynb
+Publish_to_GitHub.R
 
 /.quarto/

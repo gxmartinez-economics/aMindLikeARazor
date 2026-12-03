@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Gabriel X. Martinez">
+
+<title>3&nbsp; Capital Accumulation and the Steady State – aMindLikeARazor</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./Technology.html" rel="next">
+<link href="./LivingStandards.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-8575377b15774f46c10fa1d7752ca172.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./LivingStandards.html">Economic Growth</a></li><li class="breadcrumb-item"><a href="./CapitalDiminishing.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Capital Accumulation and the Steady State</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">aMindLikeARazor</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Introduction</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./intro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MacroPerspective.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">The Macroeconomic Perspective</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Economic Growth</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./LivingStandards.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Living Standards and Productivity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CapitalDiminishing.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Capital Accumulation and the Steady State</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Technology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Technology, Ideas, and Sustained Growth</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Institutions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Institutions and Culture for Economic Growth</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./summary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Summary</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#readings" id="toc-readings" class="nav-link active" data-scroll-target="#readings"><span class="header-section-number">3.1</span> Readings</a></li>
+  <li><a href="#where-output-comes-from" id="toc-where-output-comes-from" class="nav-link" data-scroll-target="#where-output-comes-from"><span class="header-section-number">3.2</span> Where output comes from</a>
+  <ul class="collapse">
+  <li><a href="#production-function-more-capital-more-output" id="toc-production-function-more-capital-more-output" class="nav-link" data-scroll-target="#production-function-more-capital-more-output"><span class="header-section-number">3.2.1</span> Production function: more capital, more output</a></li>
+  </ul></li>
+  <li><a href="#where-capital-comes-from-capital-expenditure" id="toc-where-capital-comes-from-capital-expenditure" class="nav-link" data-scroll-target="#where-capital-comes-from-capital-expenditure"><span class="header-section-number">3.3</span> Where capital comes from: capital expenditure</a></li>
+  <li><a href="#net-investment-capital-expenditure-minus-maintenance-and-replacement" id="toc-net-investment-capital-expenditure-minus-maintenance-and-replacement" class="nav-link" data-scroll-target="#net-investment-capital-expenditure-minus-maintenance-and-replacement"><span class="header-section-number">3.4</span> Net investment: capital expenditure minus maintenance and replacement</a></li>
+  <li><a href="#why-absent-new-technology-capital-accumulation-must-come-to-a-stop" id="toc-why-absent-new-technology-capital-accumulation-must-come-to-a-stop" class="nav-link" data-scroll-target="#why-absent-new-technology-capital-accumulation-must-come-to-a-stop"><span class="header-section-number">3.5</span> Why, absent new technology, capital accumulation must come to a stop</a>
+  <ul class="collapse">
+  <li><a href="#capital-accumulation-cannot-explain-economic-growth-in-the-very-long-run" id="toc-capital-accumulation-cannot-explain-economic-growth-in-the-very-long-run" class="nav-link" data-scroll-target="#capital-accumulation-cannot-explain-economic-growth-in-the-very-long-run"><span class="header-section-number">3.5.1</span> Capital accumulation cannot explain economic growth in the very long run</a></li>
+  </ul></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">3.6</span> Exercises</a>
+  <ul class="collapse">
+  <li><a href="#interpret-the-data" id="toc-interpret-the-data" class="nav-link" data-scroll-target="#interpret-the-data"><span class="header-section-number">3.6.1</span> Interpret the data</a></li>
+  <li><a href="#think-about-it" id="toc-think-about-it" class="nav-link" data-scroll-target="#think-about-it"><span class="header-section-number">3.6.2</span> Think about it</a></li>
+  <li><a href="#try-it-yourself" id="toc-try-it-yourself" class="nav-link" data-scroll-target="#try-it-yourself"><span class="header-section-number">3.6.3</span> Try it yourself</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./LivingStandards.html">Economic Growth</a></li><li class="breadcrumb-item"><a href="./CapitalDiminishing.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Capital Accumulation and the Steady State</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Capital Accumulation and the Steady State</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Gabriel X. Martinez </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Don Aslett (1935-2024), the “Dean of Clean,” started a cleaning company with an undergrad buddy. By the end of college, he had some 30 fellow students working for him, and by his death in 2024 his empire reached all 50 US states with 4000 employees.</p>
+<p>Suppose you were to start a similar company today, with a broom and a dustpan, a mop and a bucket, and a couple other things totaling $100. Expect this basic kit to last ten weeks before it breaks and has to be replaced: $10 a week worth of equipment. You might borrow your parent’s vacuum cleaner a couple days a week (equivalent value: $5/hour, or $80 a week) and, for tough jobs, rent a carpet shampooer for $40/day once a week. The value of the equipment available to you is $10 + $80 + $40, or if you work 40 hours a week, $130/40 hours = $3.25 per hour worked.</p>
+<p>Your first employee works 40 hours a week, sharing the equipment, meaning that you only have $130/80 = $1.625 per hour worked worth of equipment. When you hire a third person, your capital-per-hour-worked drops to $130/120 hours = $1.08/hour. It gets very hard to spend 120 hours a week cleaning houses with only one broom, one mop, and so on.</p>
+<p>Your business will not grow unless you invest in more equipment, which would allow you to specialize: Abe mops, Bertha sweeps, Cedric vacuums, getting better at it over time. Your equipment has to be replaced on a regular basis: mop heads and broom bristles will fall apart, buckets will break, squeegees will crack.</p>
+<p>As the business grows, you will want to move away from cheap stuff and invest in high-grade equipment that might cost 2-3 times more … but will make cleaning jobs easier and more thorough. To afford it, your business will have to be successful for some time, allowing you to put money aside. Here is the process: start with little capital equipment/hour of work, save out of your income, and acquire more capital to do three things:</p>
+<ol type="1">
+<li><p>replace and maintain broken-down equipment,</p></li>
+<li><p>provide equipment for more workers and more hours worked, and</p></li>
+<li><p>expand your capital stock, so that you can produce more output / hour worked.</p></li>
+</ol>
+<p>As you produce more output / hour, you will have more funds to save and acquire more capital, generating a virtuous cycle of more output –&gt; more capital –&gt; more output –&gt; more capital.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-3113311925.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="355"></p>
+</figure>
+</div>
+<p>There is a snag. Could a single person clean all of the houses in the world in a single hour with a super machine? No, because of diminishing returns.</p>
+<p>Let’s connect this scenario to the macroeconomy. You know growth in productivity is the single most important determinant of long-run improvements in material living standards. Increasing output per hour, therefore, is and ought to be a major policy goal in every country. How can this be done? One idea is to increase the amount of capital (machines, buildings, software) available to workers.</p>
+<p>Capital accumulation, as mentioned in <a href="LivingStandards.html#sec-explanations-prod-growth" class="quarto-xref"><span>Section 2.5.1</span></a>, will increase the amount of output. But there is a cost: maintaining the capital stock and replacing it when it wears down.</p>
+<p>Very briefly: saving and capital accumulation explain why some countries are richer than others. But they cannot explain long-term, sustained positive growth rates. The <a href="https://en.wikipedia.org/wiki/Solow%E2%80%93Swan_model">Solow-Swan Growth Model</a> shows this.</p>
+<section id="readings" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="readings"><span class="header-section-number">3.1</span> Readings</h2>
+<ol type="1">
+<li>Econlib (2020) “<a href="https://www.econlib.org/more-capital-per-worker-makes-workers-more-productive/">More Capital Per Worker Makes Workers More Productive</a>.” Why do workers in countries with more machinery earn higher real wages, even if they work no harder?</li>
+<li>St.&nbsp;Louis Fed (2018) “<a href="https://www.stlouisfed.org/on-the-economy/2018/april/capital-deepening-affects-labor-productivity">How Capital Deepening Affects Labor Productivity</a>.” If a factory doubles its machines but keeps the same workers, what happens to output per worker, and why?</li>
+<li>Federal Reserve Bank of Dallas (n.d) “<a href="https://www.dallasfed.org/educate/everyday/capital">Capital, the Economy and Monetary Policy</a>.” Think of a business you know. What would its first additional computer or tool change, and what would the tenth?</li>
+</ol>
+</section>
+<section id="where-output-comes-from" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="where-output-comes-from"><span class="header-section-number">3.2</span> Where output comes from</h2>
+<p>How do countries produce the output they need? We get goods and services, every day, every year, because people combine the resources they find or discover. The most important of these resources is, of course, people themselves – their inventiveness, their effort, their time. Thousands of little and big improvements that come from human beings applying their intelligence to their work.</p>
+<p>It could be argued that the second most important set of resources is capital, meaning</p>
+<blockquote class="blockquote">
+<p><strong>Capital</strong>: produced durable goods used to produce other goods.</p>
+</blockquote>
+<p>Capital includes <em>structures</em>: buildings, factories, shopping malls, roads, bridges, ports, airports; <em>equipment</em>: machines, tools, furniture, computers; <em>intellectual property</em>: software, architectural plans, operating manuals, policies. Here, too, humans have a key role. It is humans who build those structures, install that equipment, and develop the intellectual property. Humans operate the machinery, work within the factories, and apply the standard operating procedures. So we can write</p>
+<p><span class="math display">\[Output = A\ function\ of\ the\ combination\ of\ capital\ and\ hours\ worked\]</span> If you are interested in math, you might say the above as <span class="math inline">\(Y=F(K,H)\)</span>, or even <span class="math inline">\(Y=AK^\alpha H^{1-\alpha}\)</span>.</p>
+<section id="production-function-more-capital-more-output" class="level3" data-number="3.2.1">
+<h3 data-number="3.2.1" class="anchored" data-anchor-id="production-function-more-capital-more-output"><span class="header-section-number">3.2.1</span> Production function: more capital, more output</h3>
+<p>In the last chapter we said that we are not so much interested in total output, but in living standards. And we said that the key determinant of living standards is output per hour. So let’s rewrite the above as</p>
+<p><span class="math display">\[Output\ per\ hour = A\ function\ of\ capital\ per\ hour\ worked\]</span> More mathematically, <span class="math inline">\(Y/H=F(K/H)\)</span>, or <span class="math inline">\(Y = A \left( \frac{K}{H} \right)^\alpha\)</span>.</p>
+<p><a href="#fig-prodfn" class="quarto-xref">Figure&nbsp;<span>3.1</span></a> is a good graph of that function. More capital per hour worked –&gt; more output per hour worked.</p>
+<div id="fig-prodfn" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-prodfn-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe src="https://www.desmos.com/calculator/zamuzx4w0z?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder="0"></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-prodfn-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.1
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="where-capital-comes-from-capital-expenditure" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="where-capital-comes-from-capital-expenditure"><span class="header-section-number">3.3</span> Where capital comes from: capital expenditure</h2>
+<p>If you are a Chief Financial Officer, you would say that every purchase of machinery, every construction project, every big acquisition of software is a “capital expenditure.” If you are an economist, you would call it <strong>investment spending</strong>. <a href="#fig-I-Y" class="quarto-xref">Figure&nbsp;<span>3.2</span></a> shows the proportion of US GDP that is dedicated to purchasing new capital goods.</p>
+<div id="fig-I-Y" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-I-Y-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=21x5u&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-I-Y-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.2
+</figcaption>
+</figure>
+</div>
+<p>Important: capital expenditure is <em>not</em> spending on current needs.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Investment spending requires some sacrifice: funds that could have gone to “current” spending (for example, fun) are devoted for some long-term purpose.</p>
+<blockquote class="blockquote">
+<p><strong>Investment spending</strong>: purchases of new produced durable goods used to produce other goods.</p>
+</blockquote>
+<p>Where do the funds for investment spending come from?</p>
+<ul>
+<li><p>A corporation can decide to use some of last year’s profits and, instead of distributing them to shareholders or employees, <em>invest</em> it into new capital.</p></li>
+<li><p>Or it can borrow the funds from investors, banks, the bond market, or other lenders. Where did <em>they</em> get the money? These lenders must have saved.</p></li>
+</ul>
+<p>Either way, someone must have sacrificed some current consumption. At a national level, if there is $100 million of business investment spending, saving must be $100 million.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p>Because funds from investment come from saving, and saving is the part of income we do not spend on current consumption, we can draw an “investment spending function” that has the same shape as the production function, but is only a fraction of total income. Still, more capital per hour worked –&gt; more income –&gt; more saving and investment –&gt; more future capital.</p>
+<div id="fig-savingfn" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-savingfn-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe src="https://www.desmos.com/calculator/xzcd8bt4oy?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder="0"></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-savingfn-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.3
+</figcaption>
+</figure>
+</div>
+<p>Since we know saving –&gt; investment –&gt; capital –&gt; output, it should be a matter of national priority to increase savings and to ensure that these funds are devoted to productive capital. Some policies include: a financial system that is trustworthy (to encourage savers) and dynamic (to identify good borrowers); a culture of deferred gratification and avoidance of consumerism; a government that lives within its means and manages debt prudently. We will discuss these factors in greater detail in later chapters.</p>
+</section>
+<section id="net-investment-capital-expenditure-minus-maintenance-and-replacement" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="net-investment-capital-expenditure-minus-maintenance-and-replacement"><span class="header-section-number">3.4</span> Net investment: capital expenditure minus maintenance and replacement</h2>
+<p>Capital (machines, buildings, software) is a good thing. But all good things come to an end on this earth. Machines break, buildings fall apart, software gets outdated. Any family spends a substantial portion of its income maintaining its house, replacing old appliances, fixing old phones, and paying for software licenses. Any corporation sets aside large amounts of money every year in the anticipation of capital that has to be maintained and replaced.</p>
+<p>This expenditure on capital is also “capital expenditure.” But it is not <em>new</em> capital. It is just replacement capital. I have ten machines and one breaks down and replace it, I still have ten machines. Likewise, all of the expense of repairing and maintaining existing capital is definitely expenditure on capital, but it is not new capital. <strong>Depreciation</strong> is the wearing-out capital, which requires spending on repairs, maintenance, and replacement.</p>
+<p>Suppose your cleaning business owns a $1000 carpet cleaner. You might set aside, every year, $80 for repairs and maintenance, and also towards the eventual replacement of the cleaner when it breaks. If you owned two such cleaners, you would reasonably set aside $160. With ten cleaners, it would be $800. The following graph is drawn assuming an 8% depreciation rate.</p>
+<div id="fig-depreciationfn" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-depreciationfn-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe src="https://www.desmos.com/calculator/vfblcoa47w?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder="0"></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-depreciationfn-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.4
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="why-absent-new-technology-capital-accumulation-must-come-to-a-stop" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="why-absent-new-technology-capital-accumulation-must-come-to-a-stop"><span class="header-section-number">3.5</span> Why, absent new technology, capital accumulation must come to a stop</h2>
+<p>With <a href="#fig-savingfn" class="quarto-xref">Figure&nbsp;<span>3.3</span></a>, find capital accumulation at 1 unit of capital per hour worked, at 4, and at 8.</p>
+<blockquote class="blockquote">
+<p><strong>Capital accumulation</strong> is the increase in the capital stock (structures, equipment, intellectual property), equal to total investment spending <u><em>minus</em></u> spending on repairs, maintenance, and replacement of worn-out capital.</p>
+</blockquote>
+<p><span class="math display">\[Capital\ Accumulation=Investment\ spending-depreciation\]</span></p>
+<p>A country with not a lot of capital will accumulate capital fast. A country that already has a lot of capital stock will accumulate capital very slowly, if at all.</p>
+<section id="capital-accumulation-cannot-explain-economic-growth-in-the-very-long-run" class="level3" data-number="3.5.1">
+<h3 data-number="3.5.1" class="anchored" data-anchor-id="capital-accumulation-cannot-explain-economic-growth-in-the-very-long-run"><span class="header-section-number">3.5.1</span> Capital accumulation cannot explain economic growth in the very long run</h3>
+<p>The reason is very simple and very commonsensical. A cleaning guy can clean more carpets with a carpet cleaner than if he doesn’t have one. But two cleaning machines don’t help much: they certainly won’t double his productivity. This is an example of a famous principle,</p>
+<blockquote class="blockquote">
+<p><strong>The principle of diminishing returns</strong> says that, if you keep at least one input fixed, adding more of another input will increase output, but less and less and less.</p>
+</blockquote>
+<p>If the number of workers stays the same, adding more machines, more factories, more manufacturing, more industry, more infrastructure will (a) increase output but (b) less than proportionately.</p>
+<p>Look at <a href="#fig-prodfn" class="quarto-xref">Figure&nbsp;<span>3.1</span></a> again. Starting at 1 unit of capital per hour, increasing the capital stock by one unit, to 2, increases output per hour by 26 percent. But increasing capital per hour to 3 only increases output per hour by an additional 14.5 percent. Increasing it by yet another unit only adds 10 percent. Adding a 20th unit of capital per hour adds less than 2 percent relative to the output of the 19th. More output, but less and less and less.</p>
+<p>Given the math, achieving a 26% increase in output per hour every year would require a 100% increase in capital per hour every year. Pretty quickly, it’s just not worth it.</p>
+<p>The fictional country of Valdorania starts out with 1 unit of capital per hour, produces a unit of output, saves a portion, and reinvests into more capital per hour. Some of this investment goes to replace old worn out capital, so that it begins the second period with 1.27. A couple of years later Valdorania has 2 units of capital, out of which it produces, saves, invests (in new capital and in replacement capital) producing more output in the following period. <a href="#tbl-solow-steady-state" class="quarto-xref">Table&nbsp;<span>3.1</span></a> shows you that</p>
+<blockquote class="blockquote">
+<p><em>as the capital stock grows, output per hour grows, leading to more saving (but less and less and less) and also more depreciation, so that capital accumulation slows down and eventually stops.</em><a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+</blockquote>
+<div id="tbl-solow-steady-state" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-solow-steady-state-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.1: Capital accumulation per hour slows down as capital per hour rises, leading to a steady state with no growth.
+</figcaption>
+<div aria-describedby="tbl-solow-steady-state-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Capital per Hour</th>
+<th style="text-align: right;">Output per Hour</th>
+<th style="text-align: right;">Saving</th>
+<th style="text-align: right;">Depreciation</th>
+<th style="text-align: right;">Capital Accumulation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">8.90</td>
+<td style="text-align: right;">2.072</td>
+<td style="text-align: right;">0.717</td>
+<td style="text-align: right;">0.712</td>
+<td style="text-align: right;">0.0050</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8.97</td>
+<td style="text-align: right;">2.078</td>
+<td style="text-align: right;">0.719</td>
+<td style="text-align: right;">0.718</td>
+<td style="text-align: right;">0.0013</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">8.99</td>
+<td style="text-align: right;">2.079</td>
+<td style="text-align: right;">0.719</td>
+<td style="text-align: right;">0.719</td>
+<td style="text-align: right;">0.0002</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8.9945</td>
+<td style="text-align: right;">2.080</td>
+<td style="text-align: right;">0.720</td>
+<td style="text-align: right;">0.720</td>
+<td style="text-align: right;">0.0000</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Eventually, capital accumulation peters out. Valdorania’s new capital stock produces just enough output to pay for the maintenance and repairs of old capital. There is no capital accumulation in the steady state.</p>
+<blockquote class="blockquote">
+<p><strong>The steady state</strong> is the point in the economy at which the capital stock per hour no longer grows, and therefore there is no growth in output per hour. This is the result of (a) diminishing returns to capital and (b) depreciation.</p>
+</blockquote>
+<p>The fact that capital exhibits diminishing returns and that it has to be maintained means that <em>capital accumulation cannot be the explanation for sustained, decade after decade increases in output per hour</em>.</p>
+<div id="fig-solow" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-solow-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe src="https://www.desmos.com/calculator/zvbk1aiz5c?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder="0"></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-solow-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.5
+</figcaption>
+</figure>
+</div>
+<p>Trick question: what is the growth rate of output per hour in the steady state?</p>
+<p>The implication is that, in an economy like Valdorania’s, focused entirely on increasing manufacturing and machines, can only grow if workers put in more hours a week or if more people go into the labor force. But we already know (<a href="LivingStandards.html#sec-explanations-prod-growth" class="quarto-xref"><span>Section 2.5.1</span></a>) that these are not the explanations for long-term economic growth.</p>
+</section>
+</section>
+<section id="exercises" class="level2" data-number="3.6">
+<h2 data-number="3.6" class="anchored" data-anchor-id="exercises"><span class="header-section-number">3.6</span> Exercises</h2>
+<section id="interpret-the-data" class="level3" data-number="3.6.1">
+<h3 data-number="3.6.1" class="anchored" data-anchor-id="interpret-the-data"><span class="header-section-number">3.6.1</span> Interpret the data</h3>
+<ol type="1">
+<li>Go to <a href="#fig-prodfn" class="quarto-xref">Figure&nbsp;<span>3.1</span></a> and check: with 1 unit of capital per hour worked, how much output is produced per hour? With 2 units of capital per hour? With 4? With 8? Would you say that the relation between output and capital is positive, negative, or something else? Does this graph exhibits diminishing returns? How so?</li>
+<li>Look at <a href="#fig-savingfn" class="quarto-xref">Figure&nbsp;<span>3.3</span></a> and compare the amount of investment at 1 unit of capital per hour worked, at 4, and at 8. What is the relation between output and capital? Does this graph exhibit diminishing returns?</li>
+<li>Why is the depreciation line in <a href="#fig-depreciationfn" class="quarto-xref">Figure&nbsp;<span>3.4</span></a> a straight line, unlike the others? Compare depreciation at 1 unit of capital per hour worked, at 4, and at 8.</li>
+<li>Looking at <a href="#fig-solow" class="quarto-xref">Figure&nbsp;<span>3.5</span></a>, find capital accumulation at 8 units capital per hour, and at 8.5, 8.75, 8.9, and 8.99.</li>
+<li>Change the starting amount of capital to find the steady state. Keep changing it until capital per hour doesn’t change, so that capital accumulation = 0. Hint: given the parameters here, the formula for the stead-state capital stock is k*=(saving rate / 0.08)<sup>2</sup>. At the steady state, does output per hour grow?</li>
+</ol>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="215" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 214;"><span id="cb1-215"><a href="#cb1-215" aria-hidden="true" tabindex="-1"></a>viewof k0 <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">number</span>([<span class="fl">0.01</span><span class="op">,</span> <span class="dv">1000</span>]<span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span> <span class="dt">step</span><span class="op">:</span> <span class="fl">0.0000001</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Starting capital per hour"</span>})</span>
+<span id="cb1-216"><a href="#cb1-216" aria-hidden="true" tabindex="-1"></a>viewof s <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>([<span class="dv">0</span><span class="op">,</span> <span class="dv">1</span>]<span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="fl">0.35</span><span class="op">,</span> <span class="dt">step</span><span class="op">:</span> <span class="fl">0.01</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Saving rate"</span>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="221" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 220;"><span id="cb2-221"><a href="#cb2-221" aria-hidden="true" tabindex="-1"></a>rows <span class="op">=</span> {</span>
+<span id="cb2-222"><a href="#cb2-222" aria-hidden="true" tabindex="-1"></a>  <span class="kw">let</span> k <span class="op">=</span> k0<span class="op">;</span></span>
+<span id="cb2-223"><a href="#cb2-223" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> out <span class="op">=</span> []<span class="op">;</span></span>
+<span id="cb2-224"><a href="#cb2-224" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> (<span class="kw">let</span> t <span class="op">=</span> <span class="dv">1</span><span class="op">;</span> t <span class="op">&lt;=</span> <span class="dv">7</span><span class="op">;</span> t<span class="op">++</span>) {</span>
+<span id="cb2-225"><a href="#cb2-225" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> y   <span class="op">=</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">pow</span>(k<span class="op">,</span> <span class="dv">1</span><span class="op">/</span><span class="dv">2</span>)<span class="op">;</span>   <span class="co">// output per hour</span></span>
+<span id="cb2-226"><a href="#cb2-226" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> sav <span class="op">=</span> s <span class="op">*</span> y<span class="op">;</span>              <span class="co">// saving</span></span>
+<span id="cb2-227"><a href="#cb2-227" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> dep <span class="op">=</span> <span class="fl">0.08</span> <span class="op">*</span> k<span class="op">;</span>           <span class="co">// depreciation</span></span>
+<span id="cb2-228"><a href="#cb2-228" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> dk  <span class="op">=</span> sav <span class="op">-</span> dep<span class="op">;</span>          <span class="co">// capital accumulation</span></span>
+<span id="cb2-229"><a href="#cb2-229" aria-hidden="true" tabindex="-1"></a>    out<span class="op">.</span><span class="fu">push</span>({t<span class="op">,</span> k<span class="op">,</span> y<span class="op">,</span> sav<span class="op">,</span> dep<span class="op">,</span> dk})<span class="op">;</span></span>
+<span id="cb2-230"><a href="#cb2-230" aria-hidden="true" tabindex="-1"></a>    k <span class="op">=</span> k <span class="op">+</span> dk<span class="op">;</span>                     <span class="co">// next period's capital</span></span>
+<span id="cb2-231"><a href="#cb2-231" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb2-232"><a href="#cb2-232" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> out<span class="op">;</span></span>
+<span id="cb2-233"><a href="#cb2-233" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb2-234"><a href="#cb2-234" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-235"><a href="#cb2-235" aria-hidden="true" tabindex="-1"></a>f <span class="op">=</span> x <span class="kw">=&gt;</span> x<span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">3</span>)</span>
+<span id="cb2-236"><a href="#cb2-236" aria-hidden="true" tabindex="-1"></a>f7 <span class="op">=</span> x <span class="kw">=&gt;</span> x<span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">6</span>)</span>
+<span id="cb2-237"><a href="#cb2-237" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-238"><a href="#cb2-238" aria-hidden="true" tabindex="-1"></a><span class="fu">html</span><span class="vs">`&lt;table class="table"&gt;</span></span>
+<span id="cb2-239"><a href="#cb2-239" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;thead&gt;&lt;tr&gt;</span></span>
+<span id="cb2-240"><a href="#cb2-240" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;th&gt;Period&lt;/th&gt;&lt;th&gt;Capital per Hour&lt;/th&gt;&lt;th&gt;Output per Hour&lt;/th&gt;</span></span>
+<span id="cb2-241"><a href="#cb2-241" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;th&gt;Saving&lt;/th&gt;&lt;th&gt;Depreciation&lt;/th&gt;&lt;th&gt;Capital Accumulation&lt;/th&gt;</span></span>
+<span id="cb2-242"><a href="#cb2-242" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;/tr&gt;&lt;/thead&gt;</span></span>
+<span id="cb2-243"><a href="#cb2-243" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;tbody&gt;</span></span>
+<span id="cb2-244"><a href="#cb2-244" aria-hidden="true" tabindex="-1"></a><span class="vs">    </span><span class="sc">${</span>rows<span class="op">.</span><span class="fu">map</span>(r <span class="kw">=&gt;</span> <span class="fu">html</span><span class="vs">`&lt;tr&gt;</span></span>
+<span id="cb2-245"><a href="#cb2-245" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;td&gt;</span><span class="sc">${</span>r<span class="op">.</span><span class="at">t</span><span class="sc">}</span><span class="vs">&lt;/td&gt;&lt;td&gt;</span><span class="sc">${</span><span class="fu">f</span>(r<span class="op">.</span><span class="at">k</span>)<span class="sc">}</span><span class="vs">&lt;/td&gt;&lt;td&gt;</span><span class="sc">${</span><span class="fu">f</span>(r<span class="op">.</span><span class="at">y</span>)<span class="sc">}</span><span class="vs">&lt;/td&gt;</span></span>
+<span id="cb2-246"><a href="#cb2-246" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;td&gt;</span><span class="sc">${</span><span class="fu">f</span>(r<span class="op">.</span><span class="at">sav</span>)<span class="sc">}</span><span class="vs">&lt;/td&gt;&lt;td&gt;</span><span class="sc">${</span><span class="fu">f</span>(r<span class="op">.</span><span class="at">dep</span>)<span class="sc">}</span><span class="vs">&lt;/td&gt;&lt;td&gt;</span><span class="sc">${</span><span class="fu">f7</span>(r<span class="op">.</span><span class="at">dk</span>)<span class="sc">}</span><span class="vs">&lt;/td&gt;</span></span>
+<span id="cb2-247"><a href="#cb2-247" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;/tr&gt;`</span>)<span class="sc">}</span></span>
+<span id="cb2-248"><a href="#cb2-248" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;/tbody&gt;</span></span>
+<span id="cb2-249"><a href="#cb2-249" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;/table&gt;`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-2-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-2-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-2-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-2-4" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+</div>
+<ol start="6" type="1">
+<li>Change the saving rate above and find the new steady state. What does a change in the saving rate do to the steady state? Does saving more change the level of output per hour in the steady state? The growth rate? Both? Neither? (Hint: see the hint in the previous problem.)</li>
+</ol>
+</section>
+<section id="think-about-it" class="level3" data-number="3.6.2">
+<h3 data-number="3.6.2" class="anchored" data-anchor-id="think-about-it"><span class="header-section-number">3.6.2</span> Think about it</h3>
+<ol type="1">
+<li><p><a href="#fig-I-Y" class="quarto-xref">Figure&nbsp;<span>3.2</span></a> gives you the proportion of US income that goes into investment spending (purchases of new capital goods). <a href="https://fred.stlouisfed.org/graph/?g=21xhz">Click here</a> to see the <em>saving rate</em>, the proportion of US income that is not consumed, but saved in the financial system. Are they the same? If in any given year, the US economy saved more funds than it used for investment spending, where did the rest of the funds go? If, on the contrary, more funds were used for investment spending than were saved, where did the funds come from?</p></li>
+<li><p>“Human capital,” that is, education, skills, and talents, is another form of capital. It is a durable, produced good that is used to produce other goods. Does it help increase production? Are richer countries more educated? Is there a limit to how much you can increase your country’s GDP per capita by increasing education?</p></li>
+</ol>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-education-income" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Scatter plot of countries. The horizontal axis is expected years of schooling. The vertical axis is GDP per capita on a log scale. Points are colored by world region.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-education-income-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="CapitalDiminishing_files/figure-html/fig-education-income-1.png" class="img-fluid figure-img" alt="Scatter plot of countries. The horizontal axis is expected years of schooling. The vertical axis is GDP per capita on a log scale. Points are colored by world region." width="768">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-education-income-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.6: Education and GDP per capita, averages 2000 to latest year, all countries.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<ol start="3" type="1">
+<li>Look at this graph. For the <a href="https://en.wikipedia.org/wiki/OECD">countries</a> in the Organization of Economic Co-operation and Development, it shows how poor or rich a country was in 1993 (horizontal axis) against how fast it has grown since then (vertical axis). This kind of graph is supposed to show that the Solow-Swan Growth Model fits reality. What do you think? Would the model predict that poorer countries should grow faster, and that richer countries should grow more slowly?</li>
+</ol>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-oecd-convergence" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Scatter plot of OECD countries. The horizontal axis is GDP per capita in 1960 on a log scale. The vertical axis is average annual growth of GDP per capita since 1960.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-oecd-convergence-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="CapitalDiminishing_files/figure-html/fig-oecd-convergence-1.png" class="img-fluid figure-img" alt="Scatter plot of OECD countries. The horizontal axis is GDP per capita in 1960 on a log scale. The vertical axis is average annual growth of GDP per capita since 1960." width="768">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-oecd-convergence-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.7: Initial GDP per capita (1993) and average annual growth since 1993, OECD countries.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="try-it-yourself" class="level3" data-number="3.6.3">
+<h3 data-number="3.6.3" class="anchored" data-anchor-id="try-it-yourself"><span class="header-section-number">3.6.3</span> Try it yourself</h3>
+<ol type="1">
+<li><p>Go to this version of the <a href="https://www.desmos.com/calculator/4dpotl0vo5">Solow Growth Model</a>. You can raise or lower the big green dot on the Investment spending line. It will change the saving rate. The country of Ostrevia has a steady-state capital stock of k*=2: what is its saving rate? Kazbergia’s steady state capital stock is 7: what proportion of their income do they save?</p></li>
+<li><p>The country of Sundarpal has steady-state income per hour worked equal to 1. Ranvistan has steady-state income per hour worked of 2. Use the <a href="https://www.desmos.com/calculator/4dpotl0vo5">Solow Growth Model</a> graph to find how much each country saves. Ranvistan has twice the output: how much more saving do they need? How does this show the effect of diminishing returns?</p></li>
+</ol>
+
+
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Spending on current needs could include workers’ wages, payments to suppliers of raw materials or vendors of office supplies, or paying the electricity or water bill.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>This is only true, strictly speaking, if the economy doesn’t borrow or lend from other countries.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>In case you are interested, the formula that gives us “steady state” capital per hour is <span class="math inline">\(k^*=(As/d)^(1(1-\alpha))\)</span>, where <span class="math inline">\(A\)</span> is the level of technology, <span class="math inline">\(s\)</span> is the saving rate, <span class="math inline">\(d\)</span> is the depreciation rate, and <span class="math inline">\(\alpha\)</span> is the elasticity of output with respect to capital. Given the parameters in the graph, <span class="math inline">\(k^*=8.9945\)</span>.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InZpZXdvZiBrMCA9IElucHV0cy5udW1iZXIoWzAuMDEsIDEwMDBdLCB7dmFsdWU6IDEsIHN0ZXA6IDAuMDAwMDAwMSwgbGFiZWw6IFwiU3RhcnRpbmcgY2FwaXRhbCBwZXIgaG91clwifSlcbnZpZXdvZiBzID0gSW5wdXRzLnJhbmdlKFswLCAxXSwge3ZhbHVlOiAwLjM1LCBzdGVwOiAwLjAxLCBsYWJlbDogXCJTYXZpbmcgcmF0ZVwifSlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMiIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InJvd3MgPSB7XG4gIGxldCBrID0gazA7XG4gIGNvbnN0IG91dCA9IFtdO1xuICBmb3IgKGxldCB0ID0gMTsgdCA8PSA3OyB0KyspIHtcbiAgICBjb25zdCB5ICAgPSBNYXRoLnBvdyhrLCAxLzIpOyAgIC8vIG91dHB1dCBwZXIgaG91clxuICAgIGNvbnN0IHNhdiA9IHMgKiB5OyAgICAgICAgICAgICAgLy8gc2F2aW5nXG4gICAgY29uc3QgZGVwID0gMC4wOCAqIGs7ICAgICAgICAgICAvLyBkZXByZWNpYXRpb25cbiAgICBjb25zdCBkayAgPSBzYXYgLSBkZXA7ICAgICAgICAgIC8vIGNhcGl0YWwgYWNjdW11bGF0aW9uXG4gICAgb3V0LnB1c2goe3QsIGssIHksIHNhdiwgZGVwLCBka30pO1xuICAgIGsgPSBrICsgZGs7ICAgICAgICAgICAgICAgICAgICAgLy8gbmV4dCBwZXJpb2QncyBjYXBpdGFsXG4gIH1cbiAgcmV0dXJuIG91dDtcbn1cblxuZiA9IHggPT4geC50b0ZpeGVkKDMpXG5mNyA9IHggPT4geC50b0ZpeGVkKDYpXG5cbmh0bWxgPHRhYmxlIGNsYXNzPVwidGFibGVcIj5cbiAgPHRoZWFkPjx0cj5cbiAgICA8dGg+UGVyaW9kPC90aD48dGg+Q2FwaXRhbCBwZXIgSG91cjwvdGg+PHRoPk91dHB1dCBwZXIgSG91cjwvdGg+XG4gICAgPHRoPlNhdmluZzwvdGg+PHRoPkRlcHJlY2lhdGlvbjwvdGg+PHRoPkNhcGl0YWwgQWNjdW11bGF0aW9uPC90aD5cbiAgPC90cj48L3RoZWFkPlxuICA8dGJvZHk+XG4gICAgJHtyb3dzLm1hcChyID0+IGh0bWxgPHRyPlxuICAgICAgPHRkPiR7ci50fTwvdGQ+PHRkPiR7ZihyLmspfTwvdGQ+PHRkPiR7ZihyLnkpfTwvdGQ+XG4gICAgICA8dGQ+JHtmKHIuc2F2KX08L3RkPjx0ZD4ke2Yoci5kZXApfTwvdGQ+PHRkPiR7Zjcoci5kayl9PC90ZD5cbiAgICA8L3RyPmApfVxuICA8L3Rib2R5PlxuPC90YWJsZT5gXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ2swJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ3MnKSJ9XX0=
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../..";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+            // default icon
+            link.classList.add("external");
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./LivingStandards.html" class="pagination-link" aria-label="Living Standards and Productivity">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Living Standards and Productivity</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./Technology.html" class="pagination-link" aria-label="Technology, Ideas, and Sustained Growth">
+        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Technology, Ideas, and Sustained Growth</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
