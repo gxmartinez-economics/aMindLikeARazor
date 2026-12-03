@@ -4,7 +4,17 @@
     "href": "index.html",
     "title": "aMindLikeARazor",
     "section": "",
-    "text": "Preface\nThe CEO of a popular razor-making company is being interviewed by a famous business magazine. “Is it hard to recruit the best minds to work for you?” asks the interviewer. “Well,” says the CEO, “our people could have worked for NASA or Ferrari. But when we tell them that they will be working on the interaction between living biological tissue and the sharpest object known to man, we have no problem getting them to sign up.”\nEconomics is about the interaction between the sharpest known object – your razor-like intelligence, the sharpest logic, the glint of mathematical steel – and the living, breathing, pulsating ordinary business of life. We answer questions like: what makes some countries rich and others poor? Why do we fall into high unemployment, and how do we get out of it? Why do financial crises always seem to catch us by surprise? Why are things so expensive and who’s to blame and who’s in charge? How does our country interact with the rest of the world? What determines prices and why do they change? Why does the free market work so well so much of the time, delivering trillions of dollars of goods and services without a glitch and without a massive coordinating plan? How do monopoly power or information failure mess up that beautiful thing? How do we make it work when what you do affects me? What does economics have to say about seemingly uneconomic subjects, like the family or people’s work?\nThis is an Economics book. This means that you should be ready to work hard, and have fun working hard. It’s written so that introductory students can get all they need – and if they want to learn more, the intermediate and advanced topics are right there. And it is written so that intermediate-level students can easily go back to the topics they (of course) learned and almost remember but just need a refresher for. It’s written for beginning students who remember their Algebra II, for intermediate students who loved their Pre-Calculus, and for more advanced students who think better when they take derivatives and maximize.\nTo learn more about Quarto books visit https://quarto.org/docs/books.\n\n1 + 1\n\n[1] 2",
+    "text": "Preface\nThe CEO of a popular razor-making company is being interviewed by a famous business magazine. “Is it hard to recruit the best minds to work for you?” asks the interviewer. “Well,” says the CEO, “our people could have worked for NASA or Ferrari. But when we tell them that they will be working on the interaction between living biological tissue and the sharpest object known to man, we have no problem getting them to sign up.”1\nEconomics is about the interaction between the sharpest known object – your razor-like intelligence, the sharpest logic, the glint of mathematical steel – and the living, breathing, pulsating ordinary business of life. We answer questions like: what makes some countries rich and others poor? Why do we fall into high unemployment, and how do we get out of it? Why do financial crises always seem to catch us by surprise? Why are things so expensive and who’s to blame and who’s in charge? How does our country interact with the rest of the world? What determines prices and why do they change? Why does the free market work so well so much of the time, delivering trillions of dollars of goods and services without a glitch and without a massive coordinating plan? How do monopoly power or information failure mess up that beautiful thing? How do we make it work when what you do affects me? What does economics have to say about seemingly uneconomic subjects, like the family or people’s work?\nThis is an Economics book. This means that you should be ready to work hard, and have fun working hard. It’s written so that introductory students can get all they need – and if they want to learn more, the intermediate and advanced topics are right there. And it is written so that intermediate-level students can easily go back to the topics they (of course) learned and almost remember but just need a refresher for. It’s written for beginning students who remember their Algebra II, for intermediate students who loved their Pre-Calculus, and for more advanced students who think better when they take derivatives and maximize.\nTo learn more about Quarto books visit https://quarto.org/docs/books.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#footnotes",
+    "href": "index.html#footnotes",
+    "title": "aMindLikeARazor",
+    "section": "",
+    "text": "I believe the source is Grant, Linda, “Gillette Knows Shaving—and How to Turn out Hot New Products,” Fortune, October 14, 1996, pp. 207-208, 210.↩︎",
     "crumbs": [
       "Preface"
     ]
@@ -16,6 +26,7 @@
     "section": "",
     "text": "This is a book created from markdown and executable code.\nSee Knuth (1984) for additional discussion of literate programming.\n\n1 + 1\n\n[1] 2\n\n\n\n\n\n\nKnuth, Donald E. 1984. “Literate Programming.” Comput. J. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
     "crumbs": [
+      "Introduction",
       "Introduction"
     ]
   },
@@ -24,8 +35,9 @@
     "href": "MacroPerspective.html",
     "title": "1  The Macroeconomic Perspective",
     "section": "",
-    "text": "1.1 Reading\nYou work hard, develop useful skills, and make careful financial decisions.  What important things about your economic future are still outside your individual control? The opportunities to earn may be abundant or scarce. Your earnings may be able to buy all you need or leave you short. The economy might just not have that much to offer, or it might be plentiful.\nWhat are the conditions that shape those opportunities? How do our decisions collectively help create those conditions?\nRead these three short pieces before coming to class:\nMicroeconomics is about individual decisions. Macroeconomics is about how those individual decisions lead to outcomes for all of us. Micro individual decisions are made with constraints and in response to incentives. Macro context is about how those constraints come about and how those incentives interact.\nThe Macro perspective is about feedback and interaction, which means that it is about the big picture. Your spending is my income. If we all make the same (perfectly rational) individual decision, the result might be bad for all of us.\nIn Macroeconomics, we focus on five core questions: What determines how well people can live and why do living standards rise? Why do some economies grow faster than others? Why is it so hard (or easy) for millions of people to find work? What drives changes in the purchasing power of my money? Can society, through its government, come up with policies to manage the economy?\nThese are really important questions. I want to know what opportunities are available to me. You want to know what opportunities will be available to your children. How much of my job outlook depends on where and when I am looking! Will next year’s raise actually let me buy more? Why does the economic situation change, and can we do something about it?",
+    "text": "1.1 Reading\nYou work hard, develop useful skills, and make careful financial decisions. What important things about your economic future are still outside your individual control? The opportunities to earn may be abundant or scarce. Your earnings may be able to buy all you need or leave you short. The economy may offer little, or may have a great deal available.\nWhat are the conditions that shape those opportunities? How do our decisions collectively help create those conditions?\nRead these short pieces before reading the rest of the chapter:\nMicroeconomics is about individual decisions. Macroeconomics is about how those individual decisions lead to outcomes for all of us. Micro individual decisions are made with constraints and in response to incentives. Macro context is about how those constraints come about and how those incentives interact.\nThe macro perspective is about feedback. Once you zoom out of individual decisions, you see that these interactions lead to big-picture thinking.\nThe macro perspective is also about the common good, about what is good for all of us together. Micro decisions are about what is good for us, individually, which can be added up. But macroeconomics is about the institutions, preconditions, and outcomes that are good because they are shared and that can only be enjoyed in common. Prosperity, stability, dynamism, predictability; opportunities and infrastructure; the availability of resources to adapt to change and the willingness to counteract nasty shocks: these topics are the bread and butter of macroeconomics, and they necessarily involve going beyond “each one of us, separately” and ask us to think about “all of us, together.”\nIn Macroeconomics, we focus on questions like:\nYou want to know what opportunities are available to you. Your parents want to know what opportunities will be available to their children. Your job outlook depends on where and when you are looking. Will next year’s raise actually let you buy more? Why does the economic situation change, and can we do something about it?",
     "crumbs": [
+      "Introduction",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>The Macroeconomic Perspective</span>"
     ]
   },
@@ -34,8 +46,9 @@
     "href": "MacroPerspective.html#reading",
     "title": "1  The Macroeconomic Perspective",
     "section": "",
-    "text": "IMF / Finance & Development, “Gross Domestic Product: An Economy’s All.” What is one reason to care about GDP growth, and one reason GDP cannot tell us everything we want to know?\nVermann, Katarina (2012) “Wait, Is Saving Good or Bad? The Paradox of Thrift.” How could cutting spending help one household but create difficulties if many households do it simultaneously? (Careful: this is about the short-run effect, not about the long-run impact of saving.)\nFederal Reserve Bank of St. Louis (2025) “The Differences between Prices and Inflation Explained.” Can inflation fall while the cost of living continues to rise? Explain without using a formula.",
+    "text": "IMF / Finance & Development, “Gross Domestic Product: An Economy’s All.” What is one reason to care about GDP growth, and one reason GDP cannot tell us everything we want to know?\nVermann, Katarina (2012) “Wait, Is Saving Good or Bad? The Paradox of Thrift.” How could cutting spending help one household but create difficulties if many households do it simultaneously? (Careful: this is about the short-run effect, not about the long-run impact of saving.)\nFederal Reserve Bank of St. Louis (2025) “The Differences between Prices and Inflation Explained.” Can inflation fall while the cost of living continues to rise? Explain without using a formula.\n\n\n\n\nOften, the individually rational decision depends on everyone else making complementary decisions. For example, a business owner’s decision to set up a factory, depends on the availability of workers with the right skills, of suppliers with the right parts and materials, of customers with the purchasing power and need, and on governments with the ability to install and maintain infrastructure.\nOften, too, a decision that is fine for an individual is a problem if done for everyone else. For example, a government prints $10,000 new dollars and sends them to you: that’s great for you! But if everyone in the country gets $10,000 of newly-printed money, the result is rising prices and shrinking purchasing power for everyone.\n\n\n\n\nWhat determines how well people can live and why do living standards rise?\nWhy is it so hard (or easy) for millions of people to find work?\nWhy does the financial system normally work really well? Why does it suddenly crash sometimes?\nWhat drives changes in the purchasing power of my money?\nCan society, through its government, come up with policies to manage the economy?",
     "crumbs": [
+      "Introduction",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>The Macroeconomic Perspective</span>"
     ]
   },
@@ -44,8 +57,9 @@
     "href": "MacroPerspective.html#three-graphs",
     "title": "1  The Macroeconomic Perspective",
     "section": "1.2 Three Graphs",
-    "text": "1.2 Three Graphs\nThe blue, solid line is the actual size of the economy of the United States since 1947. Notice the periods when the economy shrank, but also notice the long-term pattern of growth around Potential Output, the dashed red line.\n\n\n\n\n\n\nFigure 1.1\n\n\n\nHow hard is it to find work? If you are looking for work, and can’t find it, you are considered “unemployed.” There are many reasons for unemployment, some of which depend on the state of the economy (which explains the difference between the blue solid line and the red dashed line).\n\n\n\n\n\n\nFigure 1.2\n\n\n\nHow quickly are things getting more expensive? That depends on which “things” we are talking about. The blue solid line shows you the growth rate of the prices of everything consumers buy. The red dashed line is also a growth rate of prices, but excluding shocks that are quickly reversed.\n\n\n\n\n\n\nFigure 1.3",
+    "text": "1.2 Three Graphs\nThe blue, solid line is the actual size of the economy of the United States since 1947. Notice the periods when the economy shrank, but also notice the long-term pattern of growth around potential output, the dashed red line.\n\n\n\n\n\n\nFigure 1.1\n\n\n\nHow hard is it to find work? If you are looking for work, and can’t find it, you are considered “unemployed.” There are many reasons for unemployment, some of which depend on the state of the economy (which explains the difference between the blue solid line and the red dashed line).\n\n\n\n\n\n\nFigure 1.2\n\n\n\nHow quickly are things getting more expensive? That depends on which “things” we are talking about. The blue solid line shows you the growth rate of the prices of everything consumers buy. The red dashed line is also a growth rate of prices, but excluding shocks that are quickly reversed.\n\n\n\n\n\n\nFigure 1.3",
     "crumbs": [
+      "Introduction",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>The Macroeconomic Perspective</span>"
     ]
   },
@@ -54,39 +68,394 @@
     "href": "MacroPerspective.html#the-habits-of-the-macroeconomist",
     "title": "1  The Macroeconomic Perspective",
     "section": "1.3 The Habits of the Macroeconomist",
-    "text": "1.3 The Habits of the Macroeconomist\nTo think like a macroeconomist is to\n\nFollow Connections. If you spend less at the local restaurant, what happens to the restaurant workers’ income? Everyone’s spending is someone else’s income; people save so that others may invest in new capital; pumping money into the economy increases spending but also inflation.\nAdd It Up. If everyone spends less, what happens to everyone’s income? In Micro, one person’s spending doesn’t change the entire economy. In Macro, we aggregate, meaning that we add up: add up spending on all products, add up the incomes of workers and owners, add up the production of farmers, factories, and financial firms, add up everything that can be considered money.\nKeep It Real. It’s not about the dollars you get paid – it’s about how much they can buy. It’s about how living standards change, how your material welfare changes. If your wages rise by 10% but prices rise by 11%, you are no richer. If a country produces 20 times more than another country but has 30 times more people, it’s not more prosperous.\nSeparate the Long and Short of It. A country is richer because of a long-term trend, as its economy grew over generations. But its people might have trouble finding work in any particular year due to temporary fluctuations around that trend. The distinction between short-run cycles and the long-run path is crucial to macroeconomics.\nCut it some slack. On any given day, you may be feeling a little low or very energized, operating below your potential or above it – and you always need to have some rest. An economy can operate above its potential, or shot of it. If the economy is producing less than its capacity, you see unemployment. Inflation typically picks up if the economy is operating above capacity.\nLook at the forest. “How is the economy doing?” is not the kind of question you can ask by just looking at one number. You need to look at the whole picture: GDP growth, inflation, and unemployment are the three big statistics, Even an accurate aggregate can conceal differences across households and communities.\nExplain, Test, Repeat. It’s easy to tell a simple, memorable story. But the truth is often more interesting and more complex. Build a real explanation of the world around you, and then test it by asking, “if my explanation is true, then what would I observe?”",
+    "text": "1.3 The Habits of the Macroeconomist\nTo think like a macroeconomist is to\n\nFollow Connections. If you spend less at the local restaurant, what happens to the restaurant workers’ income? Everyone’s spending is someone else’s income; people save so that others may invest in new capital; pumping money into the economy increases spending but can also lead to inflation.\nAdd It Up. If everyone spends less, what happens to everyone’s income? In Micro, one person’s spending doesn’t change the entire economy. In Macro, we aggregate, meaning that we add up: add up spending on all products, add up the incomes of workers and owners, add up the production of farmers, factories, and financial firms, add up everything that can be considered money.\nKeep It Real. It’s not about the dollars you get paid – it’s about how much they can buy. It’s about how living standards change, how your material welfare changes. If your wages rise by 10% but prices rise by 11%, you are no richer. If a country produces 20 times more than another country but has 30 times more people, it’s not more prosperous.\nSeparate the Long and Short of It. A country is richer because of a long-term trend, as its economy grew over generations. But its people might have trouble finding work in any particular year due to temporary fluctuations around that trend. The distinction between short-run cycles and the long-run path is crucial to macroeconomics.\nCut It Some Slack. An economy can operate above its potential, or short of it. If the economy is producing less than its capacity, you see unemployment. Inflation typically picks up if the economy is operating above capacity.\nLook at the Forest. “How is the economy doing?” is not the kind of question you can ask by just looking at one number. You need to look at the whole picture: GDP growth, inflation, and unemployment are the three big statistics, but even an accurate aggregate can conceal differences across households and communities.\nExplain, Test, Repeat. It’s easy to tell a simple, memorable story. But the truth is often more interesting and more complex. Build a real explanation of the world around you, and then test it by asking, “if my explanation is true, then what would I observe?”",
     "crumbs": [
+      "Introduction",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>The Macroeconomic Perspective</span>"
     ]
   },
   {
-    "objectID": "MacroPerspective.html#interpret-the-data",
-    "href": "MacroPerspective.html#interpret-the-data",
+    "objectID": "MacroPerspective.html#exercises",
+    "href": "MacroPerspective.html#exercises",
     "title": "1  The Macroeconomic Perspective",
-    "section": "1.4 Interpret the Data",
-    "text": "1.4 Interpret the Data\nLook back at Figure 1.1. Can output rise over a long time but fall over a shorter period?\nSearch the internet for this answer: if unemployment is 5%, does that mean that 95% of the population is employed? Look at Figure 1.2 for last month’s unemployment rate.\nFigure 1.3 shows that between July 2022 and December 2024, inflation fell from more than 7% to 2.5%. Does this mean that prices returned to where they started? Hint: the definition of inflation is “the growth rate of prices.”\nMacroeconomists love graphs. But not because they really explain anything. Graphs tell us what happened, but it is up to a good theory to explain why and how it happened. We need a causal mechanism and complementary evidence.\nWe also love variables like “GDP per capita,” which is the size of the economy divided by the population. But we know that a single variable can never be a complete answer to complicated questions like “are people better off?” So we want to measure economic performance, and we want to explain it, but we also want to evaluate it. Never confuse “up” with “good.”",
+    "section": "1.4 Exercises",
+    "text": "1.4 Exercises\n\n1.4.1 Interpret the Data\nLook back at Figure 1.1. Can output rise over a long time but fall over a shorter period?\nSearch the internet for this answer, and explain it in your own words: if unemployment is 5%, does that mean that 95% of the population is employed? Look at Figure 1.2 for last month’s unemployment rate.\nFigure 1.3 shows that between June 2022 and December 2024, inflation fell from more than 9% to 2.6%. Does this mean that prices returned to where they started? Hint: the definition of inflation is “the growth rate of prices.”\nMacroeconomists love graphs. But not because they explain anything. Graphs tell us what happened, but it is up to a good theory to explain why and how it happened. We need a causal mechanism and complementary evidence.\nWe also love variables like “GDP per capita,” which is the size of the economy divided by the population. But we know that a single variable can never be a complete answer to complicated questions like “are people better off?” So we want to measure economic performance, and we want to explain it, but we also want to evaluate it. Never confuse “up” with “good.”\n\n\n1.4.2 Think About It\nThink about a situation in your life when a decision made sense if you only did it, but it was bad when everyone did it. Or a decision that you needed everyone else to do it for it to make sense for you.\nChoose one dashboard measure, like GDP, unemployment, or inflation. What does it tell us, and what does it not tell us?\n\n\n1.4.3 Try It Yourself\n\nGo to https://fred.stlouisfed.org/ and search for “real gdp per person.” You should find “Real gross domestic product per capita” pretty quickly. What do you think is the difference between this and what is plotted in Figure 1.1? What happened in 2008 and 2020? We are better off than people were in 1950 … how much better?\nGo to FRED and search for PAYEMS. Click to open the graph. Then select only the last 5 Years by clicking on 5Y. And then click on Edit Graph at the top right. Change the Units to “Change, Thousands of Persons.” This graph shows you how many jobs are added every month in the United States. What do you think – is the US economy in good shape?\nCompare this graph with Figure 1.2: how is payroll employment related to the unemployment rate?\nGo to FRED and search for CPIAUCSL. This is the typical cost of living in an American City, rescaled so that everything is measured as a percentage of 1982-1984. (Don’t ask - no one really knows they picked why those years. I guess they just had to pick something.) When do prices go down in the United States – what do those gray bars mean? Which are some of the periods in which prices have risen faster?\nPro tip: in Edit Graph &gt; Format, click on Log Scale Left. Then the slope of the line is the inflation rate. When did the US last experience a long period of high inflation?\nThis CPIAUSCL is different from the economic variable plotted in Figure 1.3. What’s the difference? You may have to do a little internet research.\n\nProblem 1 is about living standards. Problem 2 is about our ability to find work. Problem 3 is about the purchasing power of our money.",
     "crumbs": [
+      "Introduction",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>The Macroeconomic Perspective</span>"
     ]
   },
   {
-    "objectID": "MacroPerspective.html#think-about-it",
-    "href": "MacroPerspective.html#think-about-it",
-    "title": "1  The Macroeconomic Perspective",
-    "section": "1.5 Think About It",
-    "text": "1.5 Think About It\nGive one example of how an individually sensible decision could have a different effect when many people make it.\nChoose one dashboard measure, like GDP, unemployment, or inflation. What does it tell us, and what does it not tell us?”",
+    "objectID": "LivingStandards.html",
+    "href": "LivingStandards.html",
+    "title": "2  Living Standards and Productivity",
+    "section": "",
+    "text": "2.1 Reading\nImagine living in your hometown, today, with only $15/week to pay for rent, groceries, gas, education, clothing, medical care, and fun. Adjusting for changes in prices, that was the situation of the vast majority of humanity since the dawn of human history until relatively recently. In other words, everyone was not only poor, but miserably poor. Even the kings and queens didn’t have electricity, toilets, or the internet. Millions died from diseases that today we prevent with soap and water.\nFor that reason, Figure 2.1 might be one of the most meaningful graphs, ever, because of what it says about human well-being. For millennia, living standards barely changed. Then, something switched, and living standards have grown exponentially, for 200 years, in practically every country in the world.\nMaterial living standards concern access to goods and services. Is that the same as being happy, holy, or good? No. Authentic development is not merely economic growth, but it must foster the development of each person and of the whole person. Yet access to goods and services is a useful metric of material well-being. We care about the amount of goods and services available to people in a country, \\(Y\\), divided by how many people there are in the country, \\(N\\):\n\\[y=\\frac{Y}{N}\\]\nWe call \\(y\\) real GDP per capita, or real GDP per person (think of “real” as “price-adjusted”). Figure 2.1 shows GDP per capita, the average value of goods and services available to a person in the country (rather than GDP, the total size of the economy). Per capita is what we actually care about, because it determines our material living standards.\nRead these short pieces before reading the rest of the chapter:",
     "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>The Macroeconomic Perspective</span>"
+      "Economic Growth",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Living Standards and Productivity</span>"
+    ]
+  },
+  {
+    "objectID": "LivingStandards.html#reading",
+    "href": "LivingStandards.html#reading",
+    "title": "2  Living Standards and Productivity",
+    "section": "",
+    "text": "Roser, Max (2026) How is life at different levels of GDP per capita? What is one outcome beyond possessions that tends to be better in richer countries?\nOECD (2025) “OECD job markets remain resilient but population ageing will cause significant labour shortages and fiscal pressures.” How could population aging slow growth in output per person, and which responses work through employment rather than productivity?\nIimi, Atsushi (2006) Botswana: Avoiding the Resource Curse. What besides diamonds helps explain Botswana’s success?\nRoy, Diana and Amelia Cheatham (2024) “Venezuela: The Rise and Fall of a Petrostate.” How could oil wealth weaken a country’s ability to produce other goods and services—and weaken the incentives for accountable government?",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Living Standards and Productivity</span>"
+    ]
+  },
+  {
+    "objectID": "LivingStandards.html#a-quick-look-at-history",
+    "href": "LivingStandards.html#a-quick-look-at-history",
+    "title": "2  Living Standards and Productivity",
+    "section": "2.2 A quick look at history",
+    "text": "2.2 A quick look at history\nLet’s take a quick look at the history, using numbers to guide us. What happened? Whatever it was, it was a worldwide phenomenon. Table 2.1 shows that starting in the early 1820s, countries like the United States were growing at historically unprecedented rates. Growth sped up, albeit unevenly, across the world after World War I, and especially after 1950. By 1980, you were disappointed if your country wasn’t growing at 2 percent. The world-average growth rate today is triple the nineteenth-century average.\n\n\n\nTable 2.1: Regional rates by period.\n\n\n\n\n\n\n\n\n\n\n\n\n\nRegion\n1820 to 1870\n1870 to 1920\n1920 to 1950\n1950 to 1980\n1980 to 2022\n\n\n\n\nEast Asia\n0.17%\n0.40%\n-0.30%\n4.53%\n4.00%\n\n\nEastern Europe\n0.75%\n-0.20%\n3.74%\n2.91%\n1.80%\n\n\nLatin America\n0.60%\n1.19%\n1.53%\n2.88%\n1.17%\n\n\nMiddle East and North Africa\n0.41%\n0.78%\n1.20%\n3.66%\n2.61%\n\n\nSouth and Southeast Asia\n-0.16%\n0.55%\n-0.15%\n1.93%\n3.60%\n\n\nSub-Saharan Africa\n0.16%\n0.55%\n-0.80%\n1.44%\n1.25%\n\n\nWestern Europe\n0.83%\n0.79%\n1.33%\n3.59%\n1.64%\n\n\nUSA, Canada, Australia, NZ\n1.24%\n1.49%\n1.40%\n2.25%\n1.62%\n\n\nWorld\n0.63%\n0.96%\n1.00%\n2.59%\n2.01%\n\n\n\n\n\n\nWhat is the explanation for these extraordinary patterns? How does an economy grow over time?",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Living Standards and Productivity</span>"
+    ]
+  },
+  {
+    "objectID": "LivingStandards.html#the-simple-math-of-growth-rates",
+    "href": "LivingStandards.html#the-simple-math-of-growth-rates",
+    "title": "2  Living Standards and Productivity",
+    "section": "2.3 The simple math of growth rates",
+    "text": "2.3 The simple math of growth rates\nYou are the ruler of your kingdom. Every year, the typical person enjoys goods and services worth approximately $1000 (about $2.75/day). Real GDP per capita grows, at about 0.1 percent a year, so that the founder of your dynasty, ten generations ago, ruled over a very similar kingdom. With some sacrifice, you can make your country’s living standards grow at 1 percent a year. Is it worth it? By giving up much of your power, you can encourage enough economic dynamism to produce 2 percent growth, but your dynasty would stop being rulers. Would you do it?\nIn the animation below, change the starting real GDP per capita and the average annual growth rate.\n\nviewof startingGDP = Inputs.range([100, 150000], {\n  value: 1000,\n  step: 100,\n  label: \"Starting real GDP per capita ($)\"\n})\n\nviewof growthPercent = Inputs.range([0, 15], {\n  value: 0.1,\n  step: 0.1,\n  label: \"Annual growth rate (%)\"\n})\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nstartingYear = new Date().getFullYear()\n\ngrowthRate = growthPercent / 100\n\nyearsToDouble = growthRate &gt; 0\n  ? Math.log(2) / Math.log1p(growthRate)\n  : null\n\nprojectionLength = yearsToDouble === null\n  ? 50\n  : Math.max(50, yearsToDouble)\n\ndollarFormat = new Intl.NumberFormat(\"en-US\", {\n  style: \"currency\",\n  currency: \"USD\",\n  maximumFractionDigits: 0\n})\n\ndoublingMessage = yearsToDouble === null\n  ? \"At 0% growth, GDP per capita stays constant.\"\n  : \"Real GDP per capita first reaches at least twice current value in \"\n    + Math.ceil((startingYear + yearsToDouble))\n    + \", after \" + yearsToDouble\n    + \" years.\"\n\nprojection = Array.from(\n  {length: projectionLength + 1},\n  (_, t) =&gt; ({\n    year: startingYear + t,\n    elapsed: t,\n    gdp: startingGDP * Math.pow(1 + growthRate, t)\n  })\n)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ndoublingMessage\n\n\n\n\n\n\n\nInputs.table(projection, {\n  columns: [\"year\", \"elapsed\", \"gdp\"],\n  header: {\n    year: \"Year\",\n    elapsed: \"Years elapsed\",\n    gdp: \"Real GDP per capita\"\n  },\n  format: {\n    year: d =&gt; String(d),\n    elapsed: d =&gt; String(d),\n    gdp: d =&gt; dollarFormat.format(d)\n  },\n  rows: 15\n})\n\n\n\n\n\n\n\n\nIt turns out doubling time \\(t\\) is approximately \\[t=\\frac{72}{r\\times100} \\tag{2.1}\\] it is called the Rule of 72. Try it: how long will it take for your savings to double if they are growing at 6 percent?1",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Living Standards and Productivity</span>"
+    ]
+  },
+  {
+    "objectID": "LivingStandards.html#adam-smiths-explanation",
+    "href": "LivingStandards.html#adam-smiths-explanation",
+    "title": "2  Living Standards and Productivity",
+    "section": "2.4 Adam Smith’s explanation",
+    "text": "2.4 Adam Smith’s explanation\nIn 1776, a former professor in Scotland published a book that would change the world. Adam Smith’s Wealth of Nations is not the only famous document that came out that year (the United States Declaration of Independence was published four months later), but it is famous. Smith opens the book by giving us the key to the question of this chapter: why do some countries grow richer than others? His answer boils it down to two factors, the effectiveness of labor and the proportion engaged in useful labor.\nWe can improve on Smith’s answer, distinguishing three factors:\n\nProductivity, or output per hour worked\nAverage hours worked per employed person\nThe proportion of the population who is employed, known as the employment-to-population ratio.\n\nWe can see the relation between the factors with a little math.\n\\[\\frac{Output}{Population} = \\frac{Output}{Hours}\\times \\frac{Hours}{Workers}\\times \\frac{Workers}{Population}\\]\nSmith points out that the first of these factors (output per hour) is likely to be more strongly related to living standards than the others. Yes, if people work longer hours, or if more people work, other things equal there should be more goods and services available. Between two equally productive people, the one who works longer will make more money.\nBut other things might not be equal. Being more productive means that you can keep the same standard of living with a shorter working week and an earlier retirement. Moreover, higher living standards require more schooling (and more rest to stay healthy). In an extremely poor country, we would not be surprised to find people working from dawn to dusk, from cradle to grave, just to survive.\nDo you have an alternative theory?",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Living Standards and Productivity</span>"
+    ]
+  },
+  {
+    "objectID": "LivingStandards.html#productivity-as-the-key-determinant-of-living-standards",
+    "href": "LivingStandards.html#productivity-as-the-key-determinant-of-living-standards",
+    "title": "2  Living Standards and Productivity",
+    "section": "2.5 Productivity as the key determinant of living standards",
+    "text": "2.5 Productivity as the key determinant of living standards\nFigure 2.2 shows you the remarkably strong correlation between worker productivity and living standards.\n\nThe single most important determinant of long-term living standards is productivity, or output per hour worked.\n\n\n\n\n\n\n\nFigure 2.2\n\n\n\nProductivity means “output for a given set of inputs” or, concretely, output per hour of work. Higher productivity producers are more likely to survive and prosper, so this is an important question. Even within countries, there are massive differences in productivity: a top-productivity producer in the United States is twice as effective as a bottom-productivity producer. In China or India, the gap is five to one.\nLet’s take an easy, concrete example, a pizza shop. Last year, 4 workers made 80 pizzas in a 4-hour shift:\n\\[output\\ per\\ hour=\\frac{real\\ output}{hours\\ worked}\\]\n80 pizzas divided by 16 worker-hours, so productivity is 5 pizzas per hour. Notice that we are not interested in price changes (if the pizza place charges more, that doesn’t count as more output), because real output per hour is tied to worker’s wages, free time, and the benefit consumers receive.\nThis year, a better oven and a faster order system help the shop produce 120 pizzas with the same workers and hours. That is 7.5 pizzas per hour. This 50 percent productivity improvement doesn’t come from people working harder or longer. The same hour of work produced more.\nAn interesting question (but not one that will detain us here) is, what could the owner do with the gain? Will the shop make more pizzas, or schedule shorter shifts? Will it offer higher pay to the now-more-productive workers, or will it lower prices? Gains in output per hour can be shared in different ways.\nThe wealth of industrialized nations rests more on know-how, technology and skill than on natural resources. The ability to foresee others’ needs and organize production is the main source of wealth today. Figure 2.3 shows that the productivity of labor has been increasing in nearly every country but, still, workers in some countries are much more productive than in others.\n\n\n\n\n\n\nFigure 2.3\n\n\n\n\n2.5.1 Explanations for productivity growth\nSince productivity growth is the most important determinant of the growth of living standards, this raises the next question: what determines productivity? What makes workers more productive? Is it more (or better) tools, or more experience and education, or some combination of both? We will consider three related factors in the next three chapters:\n\nThe accumulation of capital\nThe progress of technology\nInstitutions and the structure of society\n\nWe do know that some explanations don’t work, and one of the Exercises asks you to explore them. Largely, when they are not counterproductive, strategies other than increasing productivity growth lead to a one-time boost in income at best, but cannot sustain long-term positive growth rates.",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Living Standards and Productivity</span>"
+    ]
+  },
+  {
+    "objectID": "LivingStandards.html#exercises",
+    "href": "LivingStandards.html#exercises",
+    "title": "2  Living Standards and Productivity",
+    "section": "2.6 Exercises",
+    "text": "2.6 Exercises\n\n2.6.1 Interpret the data\n\nClick on “select countries and regions” on Figure 2.1. Pick three countries that you are interested in. Compare their current real GDP per capita with what it was around the time your grandparents were born. Then subtract 100 years and find real GDP per capita then.\nYou are the president of your country, where GDP per capita is $20,000. You are going to implement a policy that will increase the growth rate of real GDP per person from 2 to 9 percent. (For context, between 1978 and 2011, US living standards grew at an annual average of 1.8 percent; Chinese living standards grew at an annual average of 8.8 percent.) Using the animation above, compare the value of real GDP per person twenty years from now with and without the policy.\nCompare the productivity levels of the average Mexican worker, the average Bolivian worker, and the average worker from the Netherlands (use the “select countries and regions” to find the countries). What do you expect this means for the average hourly wage of these workers?\nIn Figure 2.3, you can see that German workers are nearly as productive as American workers. Why, then, is German real GDP per capita only 80% of America’s?\nIn the same figure, compare Korea and the US in 1950 versus now: has Korea been catching up or falling behind? Compare the UK and the US in 2000 and now. The path of German productivity changed markedly at one point: when?\n\n\n\n2.6.2 Think about it\n\nPrices were lower in 1775. Would someone with $78 a year have been rich back then? If a time traveler visiting 1775 had earned an amount equivalent to $78 a year in colonial currency, she would have had the same purchasing power as someone who had $3460 a year today. What does that mean, “the same purchasing power”?\nHow do we calculate the number of years for real GDP per capita to double? Suppose \\(y\\) starts at \\(y_0\\): for example, let’s say that real GDP per capita starts at $20,000. The value of \\(y\\) after one year, if it’s growing at \\(r\\), is \\(y_1=y_0(1+r)\\). After two years, \\(y_2=y_0(1+r)^2\\). The value of \\(y\\) after \\(t\\) years, \\(y_t = y_0(1+r)^t\\). When will \\(y_t=2\\times y_0\\)? A little math will help.\nThere have been many theories of why some countries are rich and others are poor. What we are trying to explain is how a country like the United States multiplied its real GDP per capita 65 times since 1650: how do countries manage to sustain positive growth rates, year after year, decade after decade, century after century? The strategies below can produce a one-time increase in income, rather than a sustained upward trend.\n\n“Steal other countries’ wealth.” Can a country keep getting richer by continually exploiting poor neighbors?\n“Get large amounts of natural resources.”2 How do resource-poor countries get around their scarcity?\n“Protect local manufacturing with import tariffs.” How did this work out in Latin America? Who benefits when local producers are protected? Is anyone hurt domestically?\n“Increase the proportion of workers out of the population.” Can you keep increasing this number forever?\n“Increase the number of working hours per year.” Can this be increased without limit?\n“Reduce the number of young people who drain resources.” What is the effect of today’s falling birth rates on savings and investment, the supply of skilled workers, and the pool of talent?\n\nWhat do you think is the future of US productivity? Do you agree with this article?\n\n\n\n2.6.3 Try it yourself\n\nHere’s a great real GDP per capita comparison between the UK, the USA, and China (using a logarithmic scale to make the fluctuations easier to see). What was the level of the UK’s \\(y\\) in 1000? In 1650? In 1820? In 1950? What was the level of China’s \\(y\\) in 1000? In 1661? In 1820? In 1950? What was the level of the United States’ \\(y\\) in 1650? In 1820? In 1950?\n“Real” means these are price-adjusted figures: they already take into account changes in the cost of living. In 1308, the average Briton lived on $1200 a year, price adjusted: think of the goods and services you could buy today, in your hometown, with $1200 a year.\nWhat was the average growth rate in the UK between 1000 and 1650? Between 1650 and 1820? Between 1820 and 1943? You can calculate the growth rate in two ways. In Excel, type =RRI( number of periods , original \\(y\\) , ending \\(y\\) ). For example, if I wanted to calculate the average growth rate of a value that grew from 1000 to 2500 over 36 years, I would type\n=RRI(36, 1000, 2500)\nOr you could calculate it this formula (\\(n\\) is the number of years elapsed \\[g=\\left(\\frac{y_{new}}{y_{old}}\\right)^{1/n}-1\\]\nDo the same for the United States and for China.\nProductivity grows at radically different rates. What has been the growth rate of productivity in Russia since 1950? In the United States? In South Korea? What do you think can explain these differences?\nLook at the data. Does more natural-resource wealth produce higher living standards?\nLook at the data. Are higher tariffs associated with higher living standards?\nLook at the data. Would you say that the relation between real GDP per capita and the employment-to-population ratio is a strong one?\nWhat about hours worked? Working more hours should make you richer, right? Look at the data. In the United States, the average worker puts in 1,789 hours a year, about the same as in Kyrgyzstan and Congo, with very different living standards.\nWilliam Nordhaus estimates that 1,000 lumen-hours of light took about 5.4 hours of labor to buy in 1800, about 0.22 hours in 1900, and about 0.00008 hours today. Convert both figures to a share of an 8-hour workday. Then, find how many times cheaper light got in work-time terms. Why is the work-time measure better than prices?\nA shop’s 10 workers each work 40 hours a week and produce 20 units an hour, so weekly output is \\(10\\times 40\\times 20=8,000\\) units. A new machine raises output per hour by 25%, to 25 units. If hours stay at 40, what is weekly output? If the shop keeps output at 8,000, how many hours does each worker need? Name two other ways the owner could share the gain.\nA country has output per hour of $0.5, hours per employed person of 1,800 per year, and 50 percent of its population employed. Over 20 years, aging reduces the employment share to 45%, with hours per worker unchanged. Calculate output per person now and after aging (with no productivity growth). What output per hour is needed to restore the original output per person? What annual growth in output per hour over 20 years does that require?\nThe country in the previous problem would like to raise its real output per person to $1800. Three policies are proposed: one changes output per hour, another changes hours per employed person, and the third changes the percent of the population employed. Find what would each of these numbers have to be, if you change one at a time?",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Living Standards and Productivity</span>"
+    ]
+  },
+  {
+    "objectID": "LivingStandards.html#footnotes",
+    "href": "LivingStandards.html#footnotes",
+    "title": "2  Living Standards and Productivity",
+    "section": "",
+    "text": "Is it the Rule of 72 or the Rule of 70? The math involves a logarithmic approximation. If you were dealing with extremely small growth rates, such as 0.01 percent, 69.3 would be the correct number. For slightly larger rates, 70 would work better. At about 8 percent, 72 is nearly exact. We use 72 because it can be divided by 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, and 72.↩︎\nThere are dozens of easy examples of this dynamic. Here’s a famous one: guano. Guano is accumulated seabird droppings, which were the basis of a huge export boom for Peru between 1840 and 1870, providing 60% of government revenue at the peak and the basis for heavy borrowing. Eventually, guano deposits were exhausted, leading Peru to default on its debts in 1876. A similar story befell Chile’s nitrate industry a couple decades later, which was overtaken by the invention of synthetic fertilizers.↩︎",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Living Standards and Productivity</span>"
+    ]
+  },
+  {
+    "objectID": "CapitalDiminishing.html",
+    "href": "CapitalDiminishing.html",
+    "title": "3  Capital Accumulation and the Steady State",
+    "section": "",
+    "text": "3.1 Readings\nDon Aslett (1935-2024), the “Dean of Clean,” started a cleaning company with an undergrad buddy. By the end of college, he had some 30 fellow students working for him, and by his death in 2024 his empire reached all 50 US states with 4000 employees.\nSuppose you were to start a similar company today, with a broom and a dustpan, a mop and a bucket, and a couple other things totaling $100. Expect this basic kit to last ten weeks before it breaks and has to be replaced: $10 a week worth of equipment. You might borrow your parent’s vacuum cleaner a couple days a week (equivalent value: $5/hour, or $80 a week) and, for tough jobs, rent a carpet shampooer for $40/day once a week. The value of the equipment available to you is $10 + $80 + $40, or if you work 40 hours a week, $130/40 hours = $3.25 per hour worked.\nYour first employee works 40 hours a week, sharing the equipment, meaning that you only have $130/80 = $1.625 per hour worked worth of equipment. When you hire a third person, your capital-per-hour-worked drops to $130/120 hours = $1.08/hour. It gets very hard to spend 120 hours a week cleaning houses with only one broom, one mop, and so on.\nYour business will not grow unless you invest in more equipment, which would allow you to specialize: Abe mops, Bertha sweeps, Cedric vacuums, getting better at it over time. Your equipment has to be replaced on a regular basis: mop heads and broom bristles will fall apart, buckets will break, squeegees will crack.\nAs the business grows, you will want to move away from cheap stuff and invest in high-grade equipment that might cost 2-3 times more … but will make cleaning jobs easier and more thorough. To afford it, your business will have to be successful for some time, allowing you to put money aside. Here is the process: start with little capital equipment/hour of work, save out of your income, and acquire more capital to do three things:\nAs you produce more output / hour, you will have more funds to save and acquire more capital, generating a virtuous cycle of more output –&gt; more capital –&gt; more output –&gt; more capital.\nThere is a snag. Could a single person clean all of the houses in the world in a single hour with a super machine? No, because of diminishing returns.\nLet’s connect this scenario to the macroeconomy. You know growth in productivity is the single most important determinant of long-run improvements in material living standards. Increasing output per hour, therefore, is and ought to be a major policy goal in every country. How can this be done? One idea is to increase the amount of capital (machines, buildings, software) available to workers.\nCapital accumulation, as mentioned in Section 2.5.1, will increase the amount of output. But there is a cost: maintaining the capital stock and replacing it when it wears down.\nVery briefly: saving and capital accumulation explain why some countries are richer than others. But they cannot explain long-term, sustained positive growth rates. The Solow-Swan Growth Model shows this.",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capital Accumulation and the Steady State</span>"
+    ]
+  },
+  {
+    "objectID": "CapitalDiminishing.html#readings",
+    "href": "CapitalDiminishing.html#readings",
+    "title": "3  Capital Accumulation and the Steady State",
+    "section": "",
+    "text": "Econlib (2020) “More Capital Per Worker Makes Workers More Productive.” Why do workers in countries with more machinery earn higher real wages, even if they work no harder?\nSt. Louis Fed (2018) “How Capital Deepening Affects Labor Productivity.” If a factory doubles its machines but keeps the same workers, what happens to output per worker, and why?\nFederal Reserve Bank of Dallas (n.d) “Capital, the Economy and Monetary Policy.” Think of a business you know. What would its first additional computer or tool change, and what would the tenth?",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capital Accumulation and the Steady State</span>"
+    ]
+  },
+  {
+    "objectID": "CapitalDiminishing.html#where-output-comes-from",
+    "href": "CapitalDiminishing.html#where-output-comes-from",
+    "title": "3  Capital Accumulation and the Steady State",
+    "section": "3.2 Where output comes from",
+    "text": "3.2 Where output comes from\nHow do countries produce the output they need? We get goods and services, every day, every year, because people combine the resources they find or discover. The most important of these resources is, of course, people themselves – their inventiveness, their effort, their time. Thousands of little and big improvements that come from human beings applying their intelligence to their work.\nIt could be argued that the second most important set of resources is capital, meaning\n\nCapital: produced durable goods used to produce other goods.\n\nCapital includes structures: buildings, factories, shopping malls, roads, bridges, ports, airports; equipment: machines, tools, furniture, computers; intellectual property: software, architectural plans, operating manuals, policies. Here, too, humans have a key role. It is humans who build those structures, install that equipment, and develop the intellectual property. Humans operate the machinery, work within the factories, and apply the standard operating procedures. So we can write\n\\[Output = A\\ function\\ of\\ the\\ combination\\ of\\ capital\\ and\\ hours\\ worked\\] If you are interested in math, you might say the above as \\(Y=F(K,H)\\), or even \\(Y=AK^\\alpha H^{1-\\alpha}\\).\n\n3.2.1 Production function: more capital, more output\nIn the last chapter we said that we are not so much interested in total output, but in living standards. And we said that the key determinant of living standards is output per hour. So let’s rewrite the above as\n\\[Output\\ per\\ hour = A\\ function\\ of\\ capital\\ per\\ hour\\ worked\\] More mathematically, \\(Y/H=F(K/H)\\), or \\(Y = A \\left( \\frac{K}{H} \\right)^\\alpha\\).\nFigure 3.1 is a good graph of that function. More capital per hour worked –&gt; more output per hour worked.\n\n\n\n\n\n\nFigure 3.1",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capital Accumulation and the Steady State</span>"
+    ]
+  },
+  {
+    "objectID": "CapitalDiminishing.html#where-capital-comes-from-capital-expenditure",
+    "href": "CapitalDiminishing.html#where-capital-comes-from-capital-expenditure",
+    "title": "3  Capital Accumulation and the Steady State",
+    "section": "3.3 Where capital comes from: capital expenditure",
+    "text": "3.3 Where capital comes from: capital expenditure\nIf you are a Chief Financial Officer, you would say that every purchase of machinery, every construction project, every big acquisition of software is a “capital expenditure.” If you are an economist, you would call it investment spending. Figure 3.2 shows the proportion of US GDP that is dedicated to purchasing new capital goods.\n\n\n\n\n\n\nFigure 3.2\n\n\n\nImportant: capital expenditure is not spending on current needs.1 Investment spending requires some sacrifice: funds that could have gone to “current” spending (for example, fun) are devoted for some long-term purpose.\n\nInvestment spending: purchases of new produced durable goods used to produce other goods.\n\nWhere do the funds for investment spending come from?\n\nA corporation can decide to use some of last year’s profits and, instead of distributing them to shareholders or employees, invest it into new capital.\nOr it can borrow the funds from investors, banks, the bond market, or other lenders. Where did they get the money? These lenders must have saved.\n\nEither way, someone must have sacrificed some current consumption. At a national level, if there is $100 million of business investment spending, saving must be $100 million.2\nBecause funds from investment come from saving, and saving is the part of income we do not spend on current consumption, we can draw an “investment spending function” that has the same shape as the production function, but is only a fraction of total income. Still, more capital per hour worked –&gt; more income –&gt; more saving and investment –&gt; more future capital.\n\n\n\n\n\n\nFigure 3.3\n\n\n\nSince we know saving –&gt; investment –&gt; capital –&gt; output, it should be a matter of national priority to increase savings and to ensure that these funds are devoted to productive capital. Some policies include: a financial system that is trustworthy (to encourage savers) and dynamic (to identify good borrowers); a culture of deferred gratification and avoidance of consumerism; a government that lives within its means and manages debt prudently. We will discuss these factors in greater detail in later chapters.",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capital Accumulation and the Steady State</span>"
+    ]
+  },
+  {
+    "objectID": "CapitalDiminishing.html#net-investment-capital-expenditure-minus-maintenance-and-replacement",
+    "href": "CapitalDiminishing.html#net-investment-capital-expenditure-minus-maintenance-and-replacement",
+    "title": "3  Capital Accumulation and the Steady State",
+    "section": "3.4 Net investment: capital expenditure minus maintenance and replacement",
+    "text": "3.4 Net investment: capital expenditure minus maintenance and replacement\nCapital (machines, buildings, software) is a good thing. But all good things come to an end on this earth. Machines break, buildings fall apart, software gets outdated. Any family spends a substantial portion of its income maintaining its house, replacing old appliances, fixing old phones, and paying for software licenses. Any corporation sets aside large amounts of money every year in the anticipation of capital that has to be maintained and replaced.\nThis expenditure on capital is also “capital expenditure.” But it is not new capital. It is just replacement capital. I have ten machines and one breaks down and replace it, I still have ten machines. Likewise, all of the expense of repairing and maintaining existing capital is definitely expenditure on capital, but it is not new capital. Depreciation is the wearing-out capital, which requires spending on repairs, maintenance, and replacement.\nSuppose your cleaning business owns a $1000 carpet cleaner. You might set aside, every year, $80 for repairs and maintenance, and also towards the eventual replacement of the cleaner when it breaks. If you owned two such cleaners, you would reasonably set aside $160. With ten cleaners, it would be $800. The following graph is drawn assuming an 8% depreciation rate.\n\n\n\n\n\n\nFigure 3.4",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capital Accumulation and the Steady State</span>"
+    ]
+  },
+  {
+    "objectID": "CapitalDiminishing.html#why-absent-new-technology-capital-accumulation-must-come-to-a-stop",
+    "href": "CapitalDiminishing.html#why-absent-new-technology-capital-accumulation-must-come-to-a-stop",
+    "title": "3  Capital Accumulation and the Steady State",
+    "section": "3.5 Why, absent new technology, capital accumulation must come to a stop",
+    "text": "3.5 Why, absent new technology, capital accumulation must come to a stop\nWith Figure 3.3, find capital accumulation at 1 unit of capital per hour worked, at 4, and at 8.\n\nCapital accumulation is the increase in the capital stock (structures, equipment, intellectual property), equal to total investment spending minus spending on repairs, maintenance, and replacement of worn-out capital.\n\n\\[Capital\\ Accumulation=Investment\\ spending-depreciation\\]\nA country with not a lot of capital will accumulate capital fast. A country that already has a lot of capital stock will accumulate capital very slowly, if at all.\n\n3.5.1 Capital accumulation cannot explain economic growth in the very long run\nThe reason is very simple and very commonsensical. A cleaning guy can clean more carpets with a carpet cleaner than if he doesn’t have one. But two cleaning machines don’t help much: they certainly won’t double his productivity. This is an example of a famous principle,\n\nThe principle of diminishing returns says that, if you keep at least one input fixed, adding more of another input will increase output, but less and less and less.\n\nIf the number of workers stays the same, adding more machines, more factories, more manufacturing, more industry, more infrastructure will (a) increase output but (b) less than proportionately.\nLook at Figure 3.1 again. Starting at 1 unit of capital per hour, increasing the capital stock by one unit, to 2, increases output per hour by 26 percent. But increasing capital per hour to 3 only increases output per hour by an additional 14.5 percent. Increasing it by yet another unit only adds 10 percent. Adding a 20th unit of capital per hour adds less than 2 percent relative to the output of the 19th. More output, but less and less and less.\nGiven the math, achieving a 26% increase in output per hour every year would require a 100% increase in capital per hour every year. Pretty quickly, it’s just not worth it.\nThe fictional country of Valdorania starts out with 1 unit of capital per hour, produces a unit of output, saves a portion, and reinvests into more capital per hour. Some of this investment goes to replace old worn out capital, so that it begins the second period with 1.27. A couple of years later Valdorania has 2 units of capital, out of which it produces, saves, invests (in new capital and in replacement capital) producing more output in the following period. Table 3.1 shows you that\n\nas the capital stock grows, output per hour grows, leading to more saving (but less and less and less) and also more depreciation, so that capital accumulation slows down and eventually stops.3\n\n\n\n\nTable 3.1: Capital accumulation per hour slows down as capital per hour rises, leading to a steady state with no growth.\n\n\n\n\n\n\n\n\n\n\n\n\nCapital per Hour\nOutput per Hour\nSaving\nDepreciation\nCapital Accumulation\n\n\n\n\n8.90\n2.072\n0.717\n0.712\n0.0050\n\n\n8.97\n2.078\n0.719\n0.718\n0.0013\n\n\n8.99\n2.079\n0.719\n0.719\n0.0002\n\n\n8.9945\n2.080\n0.720\n0.720\n0.0000\n\n\n\n\n\n\nEventually, capital accumulation peters out. Valdorania’s new capital stock produces just enough output to pay for the maintenance and repairs of old capital. There is no capital accumulation in the steady state.\n\nThe steady state is the point in the economy at which the capital stock per hour no longer grows, and therefore there is no growth in output per hour. This is the result of (a) diminishing returns to capital and (b) depreciation.\n\nThe fact that capital exhibits diminishing returns and that it has to be maintained means that capital accumulation cannot be the explanation for sustained, decade after decade increases in output per hour.\n\n\n\n\n\n\nFigure 3.5\n\n\n\nTrick question: what is the growth rate of output per hour in the steady state?\nThe implication is that, in an economy like Valdorania’s, focused entirely on increasing manufacturing and machines, can only grow if workers put in more hours a week or if more people go into the labor force. But we already know (Section 2.5.1) that these are not the explanations for long-term economic growth.",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capital Accumulation and the Steady State</span>"
+    ]
+  },
+  {
+    "objectID": "CapitalDiminishing.html#exercises",
+    "href": "CapitalDiminishing.html#exercises",
+    "title": "3  Capital Accumulation and the Steady State",
+    "section": "3.6 Exercises",
+    "text": "3.6 Exercises\n\n3.6.1 Interpret the data\n\nGo to Figure 3.1 and check: with 1 unit of capital per hour worked, how much output is produced per hour? With 2 units of capital per hour? With 4? With 8? Would you say that the relation between output and capital is positive, negative, or something else? Does this graph exhibits diminishing returns? How so?\nLook at Figure 3.3 and compare the amount of investment at 1 unit of capital per hour worked, at 4, and at 8. What is the relation between output and capital? Does this graph exhibit diminishing returns?\nWhy is the depreciation line in Figure 3.4 a straight line, unlike the others? Compare depreciation at 1 unit of capital per hour worked, at 4, and at 8.\nLooking at Figure 3.5, find capital accumulation at 8 units capital per hour, and at 8.5, 8.75, 8.9, and 8.99.\nChange the starting amount of capital to find the steady state. Keep changing it until capital per hour doesn’t change, so that capital accumulation = 0. Hint: given the parameters here, the formula for the stead-state capital stock is k*=(saving rate / 0.08)2. At the steady state, does output per hour grow?\n\n\nviewof k0 = Inputs.number([0.01, 1000], {value: 1, step: 0.0000001, label: \"Starting capital per hour\"})\nviewof s = Inputs.range([0, 1], {value: 0.35, step: 0.01, label: \"Saving rate\"})\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nrows = {\n  let k = k0;\n  const out = [];\n  for (let t = 1; t &lt;= 7; t++) {\n    const y   = Math.pow(k, 1/2);   // output per hour\n    const sav = s * y;              // saving\n    const dep = 0.08 * k;           // depreciation\n    const dk  = sav - dep;          // capital accumulation\n    out.push({t, k, y, sav, dep, dk});\n    k = k + dk;                     // next period's capital\n  }\n  return out;\n}\n\nf = x =&gt; x.toFixed(3)\nf7 = x =&gt; x.toFixed(6)\n\nhtml`&lt;table class=\"table\"&gt;\n  &lt;thead&gt;&lt;tr&gt;\n    &lt;th&gt;Period&lt;/th&gt;&lt;th&gt;Capital per Hour&lt;/th&gt;&lt;th&gt;Output per Hour&lt;/th&gt;\n    &lt;th&gt;Saving&lt;/th&gt;&lt;th&gt;Depreciation&lt;/th&gt;&lt;th&gt;Capital Accumulation&lt;/th&gt;\n  &lt;/tr&gt;&lt;/thead&gt;\n  &lt;tbody&gt;\n    ${rows.map(r =&gt; html`&lt;tr&gt;\n      &lt;td&gt;${r.t}&lt;/td&gt;&lt;td&gt;${f(r.k)}&lt;/td&gt;&lt;td&gt;${f(r.y)}&lt;/td&gt;\n      &lt;td&gt;${f(r.sav)}&lt;/td&gt;&lt;td&gt;${f(r.dep)}&lt;/td&gt;&lt;td&gt;${f7(r.dk)}&lt;/td&gt;\n    &lt;/tr&gt;`)}\n  &lt;/tbody&gt;\n&lt;/table&gt;`\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChange the saving rate above and find the new steady state. What does a change in the saving rate do to the steady state? Does saving more change the level of output per hour in the steady state? The growth rate? Both? Neither? (Hint: see the hint in the previous problem.)\n\n\n\n3.6.2 Think about it\n\nFigure 3.2 gives you the proportion of US income that goes into investment spending (purchases of new capital goods). Click here to see the saving rate, the proportion of US income that is not consumed, but saved in the financial system. Are they the same? If in any given year, the US economy saved more funds than it used for investment spending, where did the rest of the funds go? If, on the contrary, more funds were used for investment spending than were saved, where did the funds come from?\n“Human capital,” that is, education, skills, and talents, is another form of capital. It is a durable, produced good that is used to produce other goods. Does it help increase production? Are richer countries more educated? Is there a limit to how much you can increase your country’s GDP per capita by increasing education?\n\n\n\n\n\n\n\n\n\nFigure 3.6: Education and GDP per capita, averages 2000 to latest year, all countries.\n\n\n\n\n\n\nLook at this graph. For the countries in the Organization of Economic Co-operation and Development, it shows how poor or rich a country was in 1993 (horizontal axis) against how fast it has grown since then (vertical axis). This kind of graph is supposed to show that the Solow-Swan Growth Model fits reality. What do you think? Would the model predict that poorer countries should grow faster, and that richer countries should grow more slowly?\n\n\n\n\n\n\n\n\n\nFigure 3.7: Initial GDP per capita (1993) and average annual growth since 1993, OECD countries.\n\n\n\n\n\n\n\n3.6.3 Try it yourself\n\nGo to this version of the Solow Growth Model. You can raise or lower the big green dot on the Investment spending line. It will change the saving rate. The country of Ostrevia has a steady-state capital stock of k*=2: what is its saving rate? Kazbergia’s steady state capital stock is 7: what proportion of their income do they save?\nThe country of Sundarpal has steady-state income per hour worked equal to 1. Ranvistan has steady-state income per hour worked of 2. Use the Solow Growth Model graph to find how much each country saves. Ranvistan has twice the output: how much more saving do they need? How does this show the effect of diminishing returns?",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capital Accumulation and the Steady State</span>"
+    ]
+  },
+  {
+    "objectID": "CapitalDiminishing.html#footnotes",
+    "href": "CapitalDiminishing.html#footnotes",
+    "title": "3  Capital Accumulation and the Steady State",
+    "section": "",
+    "text": "Spending on current needs could include workers’ wages, payments to suppliers of raw materials or vendors of office supplies, or paying the electricity or water bill.↩︎\nThis is only true, strictly speaking, if the economy doesn’t borrow or lend from other countries.↩︎\nIn case you are interested, the formula that gives us “steady state” capital per hour is \\(k^*=(As/d)^(1(1-\\alpha))\\), where \\(A\\) is the level of technology, \\(s\\) is the saving rate, \\(d\\) is the depreciation rate, and \\(\\alpha\\) is the elasticity of output with respect to capital. Given the parameters in the graph, \\(k^*=8.9945\\).↩︎",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Capital Accumulation and the Steady State</span>"
+    ]
+  },
+  {
+    "objectID": "Technology.html",
+    "href": "Technology.html",
+    "title": "4  Technology, Ideas, and Sustained Growth",
+    "section": "",
+    "text": "5 Reading",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Technology, Ideas, and Sustained Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Technology.html#how-technology-beats-diminishing-returns",
+    "href": "Technology.html#how-technology-beats-diminishing-returns",
+    "title": "4  Technology, Ideas, and Sustained Growth",
+    "section": "6.1 How technology beats diminishing returns",
+    "text": "6.1 How technology beats diminishing returns",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Technology, Ideas, and Sustained Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Technology.html#a-very-brief-history-of-technology",
+    "href": "Technology.html#a-very-brief-history-of-technology",
+    "title": "4  Technology, Ideas, and Sustained Growth",
+    "section": "7.1 A very brief history of technology",
+    "text": "7.1 A very brief history of technology",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Technology, Ideas, and Sustained Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Technology.html#catching-up-versus-advancing-the-technological-frontier",
+    "href": "Technology.html#catching-up-versus-advancing-the-technological-frontier",
+    "title": "4  Technology, Ideas, and Sustained Growth",
+    "section": "7.2 Catching up versus advancing the technological frontier",
+    "text": "7.2 Catching up versus advancing the technological frontier",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Technology, Ideas, and Sustained Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Technology.html#technology-and-population",
+    "href": "Technology.html#technology-and-population",
+    "title": "4  Technology, Ideas, and Sustained Growth",
+    "section": "7.3 Technology and population",
+    "text": "7.3 Technology and population\n\n7.3.1 Ester Boserup\n\n\n7.3.2 Kremer and Jones",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Technology, Ideas, and Sustained Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Technology.html#institutions-and-culture",
+    "href": "Technology.html#institutions-and-culture",
+    "title": "4  Technology, Ideas, and Sustained Growth",
+    "section": "8.1 Institutions and culture",
+    "text": "8.1 Institutions and culture",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Technology, Ideas, and Sustained Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Technology.html#policies",
+    "href": "Technology.html#policies",
+    "title": "4  Technology, Ideas, and Sustained Growth",
+    "section": "8.2 Policies",
+    "text": "8.2 Policies",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Technology, Ideas, and Sustained Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Technology.html#artificial-intelligence",
+    "href": "Technology.html#artificial-intelligence",
+    "title": "4  Technology, Ideas, and Sustained Growth",
+    "section": "9.1 Artificial Intelligence",
+    "text": "9.1 Artificial Intelligence\n\n9.1.1 Pro-Worker AI",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Technology, Ideas, and Sustained Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Technology.html#interpret-the-data",
+    "href": "Technology.html#interpret-the-data",
+    "title": "4  Technology, Ideas, and Sustained Growth",
+    "section": "10.1 Interpret the data",
+    "text": "10.1 Interpret the data",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Technology, Ideas, and Sustained Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Technology.html#think-about-it",
+    "href": "Technology.html#think-about-it",
+    "title": "4  Technology, Ideas, and Sustained Growth",
+    "section": "10.2 Think about it",
+    "text": "10.2 Think about it",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Technology, Ideas, and Sustained Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Technology.html#try-it-yourself",
+    "href": "Technology.html#try-it-yourself",
+    "title": "4  Technology, Ideas, and Sustained Growth",
+    "section": "10.3 Try it yourself",
+    "text": "10.3 Try it yourself",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Technology, Ideas, and Sustained Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Institutions.html",
+    "href": "Institutions.html",
+    "title": "5  Institutions and Culture for Economic Growth",
+    "section": "",
+    "text": "6 What are institutions?\nHow better institutions contribute to capital accumulation and technological progress\nRules, enforcement, and norms; lower transaction costs;\nLaws, courts, constitutions, regulations. Customs, habits, codes of conduct\nWho writes the rules? Extractive and inclusive institutions",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Institutions and Culture for Economic Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Institutions.html#channels-from-culture-to-growth",
+    "href": "Institutions.html#channels-from-culture-to-growth",
+    "title": "5  Institutions and Culture for Economic Growth",
+    "section": "12.1 Channels from culture to growth",
+    "text": "12.1 Channels from culture to growth\nTrust and cooperation Work, thrift, and patience Attitudes toward education and science Honesty and respect for law Family and group norms Immigration as a cultural and economic channel: complementary skills, habits, and knowledge; language and civics education, assimilation\nTrust, trade, and investment; historical and immigrant-based studies; the interaction between culture and institutions",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Institutions and Culture for Economic Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Institutions.html#how-institutions-and-culture-interact",
+    "href": "Institutions.html#how-institutions-and-culture-interact",
+    "title": "5  Institutions and Culture for Economic Growth",
+    "section": "12.2 How institutions and culture interact",
+    "text": "12.2 How institutions and culture interact\nComplements and substitutes; laws work only if people comply; institutions shape culture over time.\nPersistence and traps: Low-trust, high-corruption equilibria, good-enough institutions and reform\nCulture and stability; legitimacy of rules and government; social cohesion and resilience in crises Link to financial stability (preview of the financial crises chapter)",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Institutions and Culture for Economic Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Institutions.html#interpret-the-data",
+    "href": "Institutions.html#interpret-the-data",
+    "title": "5  Institutions and Culture for Economic Growth",
+    "section": "15.1 Interpret the data",
+    "text": "15.1 Interpret the data\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Institutions and Culture for Economic Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Institutions.html#think-about-it",
+    "href": "Institutions.html#think-about-it",
+    "title": "5  Institutions and Culture for Economic Growth",
+    "section": "15.2 Think about it",
+    "text": "15.2 Think about it",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Institutions and Culture for Economic Growth</span>"
+    ]
+  },
+  {
+    "objectID": "Institutions.html#try-it-yourself",
+    "href": "Institutions.html#try-it-yourself",
+    "title": "5  Institutions and Culture for Economic Growth",
+    "section": "15.3 Try it yourself",
+    "text": "15.3 Try it yourself",
+    "crumbs": [
+      "Economic Growth",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Institutions and Culture for Economic Growth</span>"
     ]
   },
   {
     "objectID": "summary.html",
     "href": "summary.html",
-    "title": "2  Summary",
+    "title": "6  Summary",
     "section": "",
     "text": "In summary, this book has no content whatsoever.\n\n1 + 1\n\n[1] 2",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Summary</span>"
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Summary</span>"
     ]
   },
   {
