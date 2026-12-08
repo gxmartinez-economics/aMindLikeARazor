@@ -12,7 +12,7 @@ book:
     - index.qmd
     - part: "Introduction"
       chapters:
-        - intro.qmd
+        - 00-Preface.qmd
         - 01-MacroPerspective.qmd
     - part: "Economic Growth"
       chapters:
