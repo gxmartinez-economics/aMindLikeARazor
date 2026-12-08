@@ -48,7 +48,7 @@ book:
 #        - 23-MeasuringUnemployment.qmd
 #        - 24-ExplainingUnemployment.qmd
 #        - 25-AggregateDemand.qmd
-        - 26-DemandShocks.qmd
+#        - 26-DemandShocks.qmd
     - part: "Stabilization and supply"
 #      chapters:
 #        - 27-FiscalStabilization.qmd
