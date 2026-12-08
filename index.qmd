@@ -4,8 +4,70 @@ The CEO of a popular razor-making company is being interviewed by a famous busin
 
 [^index-1]: I believe the source is Grant, Linda, “Gillette Knows Shaving—and How to Turn out Hot New Products,” *Fortune,* October 14, 1996, pp. 207-208, 210.
 
-Economics is about the interaction between the sharpest known object – your razor-like intelligence, the sharpest logic, the glint of mathematical steel – and the living, breathing, pulsating ordinary business of life. We answer questions like: what makes some countries rich and others poor? Why do we fall into high unemployment, and how do we get out of it? Why do financial crises always seem to catch us by surprise? Why are things so expensive and who's to blame and who's in charge? How does our country interact with the rest of the world? What determines prices and why do they change? Why does the free market work so well so much of the time, delivering trillions of dollars of goods and services without a glitch and without a massive coordinating plan? How do monopoly power or information failure mess up that beautiful thing? How do we make it work when what you do affects me? What does economics have to say about seemingly uneconomic subjects, like the family or people's work?
+Economics is about the interaction between the sharpest known object – your razor-like intelligence, the sharpest logic, the glint of mathematical steel – and the living, breathing, pulsating ordinary business of life. We answer questions like: what makes some countries rich and others poor? Why do we fall into high unemployment, and how do we get out of it? Why do financial crises always seem to catch us by surprise? Why are things so expensive and who's to blame and who's in charge? How does our country interact with the rest of the world? <!--# What determines prices and why do they change? Why does the free market work so well so much of the time, delivering trillions of dollars of goods and services without a glitch and without a massive coordinating plan? How do monopoly power or information failure mess up that beautiful thing? How do we make it work when what you do affects me? What does economics have to say about seemingly uneconomic subjects, like the family or people's work? -->
 
-This is an Economics book. This means that you should be ready to work hard, and have fun working hard. It's written so that introductory students can get all they need – and if they want to learn more, the intermediate and advanced topics are right there. And it is written so that intermediate-level students can easily go back to the topics they (of course) learned and almost remember but just need a refresher for. It's written for beginning students who remember their Algebra II, for intermediate students who loved their Pre-Calculus, and for more advanced students who think better when they take derivatives and maximize.
+This is an Economics book. This means that you should be ready to work hard, and have fun working hard. You are probably taking interesting courses in other disciplines: courses in philosophy or science, in history or politics, in math or theology. In those courses, they challenged you to think and understand. In this book, too, you will be challenged to think and understand: think about the world that surrounds you and understand why it is the way that it is.
 
-To learn more about Quarto books visit <https://quarto.org/docs/books>.
+<!--# It's written so that introductory students can get all they need – and if they want to learn more, the intermediate and advanced topics are right there. And it is written so that intermediate-level students can easily go back to the topics they (of course) learned and almost remember but just need a refresher for. It's written for beginning students who remember their Algebra II, for intermediate students who loved their Pre-Calculus, and for more advanced students who think better when they take derivatives and maximize. -->
+
+As a principles of macroeconomics book, this one is somewhat unusual.
+
+- I give much more space to economic growth than you will find in most of the standard textbooks. The long-term growth in living standards is both the most exciting macroeconomic story (and perhaps one of the top most exciting stories, period, of our lives) and the one with the most impact on people's lives. I think principles of macroeconomics students can handle an introduction to the Solow growth model, and that they deserve being exposed to it, both for its intellectual fruits and for what it teaches about what works and what doesn't.
+
+- I also give more space to finance: any practicing macroeconomic analyst constantly thinks about financial variables; any financial investor has to be aware of macroeconomic variables. And yet most books do not cover the interaction between macroeconomics and finance, or only superficially.
+
+- I integrate the open economy throughout: gone are the days when "a closed economy" was a useful construct.
+
+- Economics has become a data-driven science. Accordingly, every time that a point was better made with a graph from FRED or Our World in Data or elsewhere, I used it. A thinking economics student should want to see proof, and the data are a big part of the proof.
+
+- Economics has always used analytical diagrams. I take advantage of this being a web-book to make those graphs interactive (using Desmos) so that students can use graphs immediately.
+
+- The coverage of topics attempts to reflect current challenges. For example, the chapter on fiscal policy emphasizes rising debt levels; the chapter on technology emphasizes the interaction between technological progress and population growth.
+
+- Most textbooks start with measurement. I find that, for purposes of motivation and excitement, that discussion is better left for a little later, once the purpose of the variable has been established. For example, why should a student care about "GDP"? Living standards, that's why. Therefore, the book follows this order: first motivation, then technical detail.
+
+- I take sides and take stands. Often textbooks want to avoid controversy and offer too many nuances: I am a firm believer that, in many areas, we do know the truth and what works and what has not worked. Even if you disagree with me, it is quite frankly more interesting to read a (slightly) opinionated chapter than a bloodless one. Feel free to argue back. Therefore, this book takes a generally pro-freedom stance, while at the same time not being shy to point out the important role of government and culture. If I either position offends you, let's talk.
+
+- Likewise, I am a Catholic: I believe that the social doctrine of the Church is based on truth and not mere opinion, and that the conclusions about human nature and the organization of society that are drawn from the Catholic faith are therefore true and helpful to people and the communities the live in. That said, people of good will and clear mind, of any faith and of no faith, would find much to agree with in the social doctrine of the Church: that is no surprise, since this doctrine is based on reflection on the truth and on close observation of human experience. So, for example, when I say that respect for human dignity is essential to long term economic growth, I may be quoting a Pope, but I hope no one will reasonably disagree. But *not* mentioning this (I hope) obvious fact often leads economists and policy makers to forget it, and imagine that the economy is about technical terms, mathematical models, and econometric estimates. No, the economy is about people.
+
+But, in many ways, this is a standard macroeconomics textbook. It covers GDP, inflation, and unemployment, economic growth, money and banking, aggregate demand and aggregate supply, short run and long run, shocks and stabilization. It uses comparatively simple math, but quite a bit of it. It relies on the ideas of people like Solow, Acemoglu, Keynes, Lucas, Friedman, Dornbusch, Kindleberger, and Bernanke. I hopes to encourage you to think and understand the world around you.
+
+## A note about math in this book
+
+A student who got a good grade in Algebra II (and remembers it well) should do fine with the math in this book. To be more concrete, I hope you
+
+- can read a graph
+
+- are comfortable with an $(x,y)$ Cartesian plane and remember how axes and lines and curves work, and what it means for $x$ and $y$ for two lines to cross each other
+
+- remember how to work fractions
+
+- can solve for $x$
+
+- can deal with very small and simple systems of equations.
+
+In general, if you are not scared of math, you will do fine. I also hope that you are OK with using a spreadsheet program, and that you look at data with curiosity and looking for answers.
+
+Would you do better if you good a good grade in pre-calculus, or if you are currently taking calculus? You bet. More brain exercise is always better. We won't use any advanced math, but if you like math, you will find many concepts much easier.
+
+## A note about AI use
+
+I have written these pages using AI extensively, as one would a research assistant or an editor. Just like human assistants and editors contribute greatly, but are not the authors, I am fully the author of these pages. I have not used any agentic AI.
+
+By way of illustration, to make sure my idiosyncrasies did not stray too far from what is expected, I started by asking Perplexity to identify the thirteen best selling macroeconomics books, extract their tables of contents, and identify overlapping and unique material.
+
+From that raw material, I then selected the topics I wanted to cover and wrote the table of contents. Within each chapter, I started by providing Perplexity with a short list of topics I want covered, and then asked it to prepare a fuller outline. After reorganizing it, adding and deleting, I then wrote the text. I used Perplexity to look up references or provide the details for illustrations and examples: except for the Key Terms, I never took words right out of generative AI.
+
+I used Perplexity for proofreading in multiple rounds, asking it to identify typos, unevenness in tone, inconsistency in presentation, lack of clarity in the explanations, and checking calculations. It would have been hard for a human to provide comments in such detail, so quickly, at a reasonable cost. I found that these editorial suggestions were often, but not always, on the mark. Perplexity generated the Key Terms lists by identifying them from the chapter and producing definitions using words from the main text.
+
+This book was written in Quarto, created from markdown and executable code. To learn more about Quarto books visit <https://quarto.org/docs/books>. Because so much of this book depends on using Quarto in clever ways (including but not limited to embedding images from the internet and labeling them; programming animations; using R to download data and create a graph; write in math in Latex; insert bibliographic references and make cross-references to chapters, sections, figures, and tables), I used Perplexity constantly to assist me with computer programming.
+
+## Acknowledgments
+
+<!--# My immense thanks to my colleagues in the Economics Department at Ave Maria University, Drs. Zachary Bartsch and Rodrigo Morales, for their feedback and suggestions. It is a pleasure and an honor to work with such scholars.  Indeed, I am very grateful to Ave Maria University as a whole: a community of passionate and thoughtful people with whom it is a pleasure to teach. Thank you to Mr. Thomas Monaghan for his heart, vision, and tenacity. I am especially grateful to my students, for their smarts, their good humor, and their promise: they give me the motivation to try explain economics in a clearer, more exciting way every year.  -->
+
+<!--# My children, Joaquín, Miguel, Marisabel, José Carlos, Xavier, and Enrique, must have wondered what extra-terrestrial being kidnapped their father. They bore the process of writing this book (both my screen-fixated absences and my excitement at the last cool thing I put together) with equanimity and good humor. I am grateful for the privilege of being their father. -->
+
+<!--# I could not put in words my thankfulness to the light of my life, Theresa Carder, whose patience and encouragement have been extraordinary. -->
+
+*Gratias tibi, Deus, gratias tibi.*
