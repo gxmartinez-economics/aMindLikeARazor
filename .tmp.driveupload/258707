@@ -1,0 +1,83 @@
+project:
+  type: book
+  
+lang: en
+
+book:
+  site-url: https://gxmartinez-economics.github.io/aMindLikeARazor/
+  title: "aMindLikeARazor"
+  author: "Gabriel X. Martinez"
+  date: "11/21/2026"
+  chapters:
+    - index.qmd
+    - part: "Introduction"
+      chapters:
+        - intro.qmd
+        - 01-MacroPerspective.qmd
+    - part: "Economic Growth"
+      chapters:
+        - 02-LivingStandards.qmd
+        - 03-SteadyState.qmd
+        - 04-Technology.qmd
+        - 05-Institutions.qmd
+    - part: "Gross Domestic Product, Saving, and Investment"
+      chapters:
+#        - 06-MeasuringGDP.qmd
+#        - 07-AggregateExpenditure.qmd
+#        - 08-GDPWellbeing.qmd
+        - 09-CapitalFlows.qmd
+        - 10-SavingInvestment.qmd
+    - part: "Exchange Rates and the Financial System"
+      chapters:
+        - 11-SavingCredit.qmd
+        - 12-FinancialSystem.qmd
+        - 13-AssetPrices.qmd
+        - 14-ExchangeRates.qmd
+        - 15-FinancialCrises.qmd
+    - part: "Money, Banking, and Inflation"
+#      chapters:
+#        - 16-MoneyBanking.qmd
+#        - 17-CentralBank.qmd
+#        - 18-MoneyAndInflation.qmd
+#        - 19-MeasuringInflation.qmd
+#        - 20-PurchasingPower.qmd
+    - part: "Business Cycles, Unemployment, and Demand"
+      chapters:
+#        - 21-BusinessCycles.qmd
+#        - 22-Shocks.qmd
+#        - 23-MeasuringUnemployment.qmd
+#        - 24-ExplainingUnemployment.qmd
+#        - 25-AggregateDemand.qmd
+        - 26-DemandShocks.qmd
+    - part: "Stabilization and supply"
+#      chapters:
+#        - 27-FiscalStabilization.qmd
+#        - 28-MonetaryStabilization.qmd
+#        - 29-SRASLRAS.qmd
+#        - 30-SupplyShocks.qmd
+#        - 31-StabilizationConstraints.qmd
+    - part: "Inflation and deficits"
+#      chapters:
+#        - 32-MonetaryPolicy.qmd
+#        - 33-ExpectationsDisinflation.qmd
+#        - 34-DeficitsDebt.qmd
+#        - 35-DebtSustainability.qmd
+    - part: "Summing Up"
+#      chapters:
+#        - 36-MacroeconomicChallenge.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - custom.scss
+      - brand
+    link-external-icon: true
+    link-external-newwindow: true
+
+editor: source
+engine: markdown
+

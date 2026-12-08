@@ -1,3 +1,8 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
 # Preface {.unnumbered}
 
 The CEO of a popular razor-making company is being interviewed by a famous business magazine. "Is it hard to recruit the best minds to work for you?" asks the interviewer. "Well," says the CEO, "our people could have worked for NASA or Ferrari. But when we tell them that they will be working on the interaction between living biological tissue and the sharpest object known to man, we have no problem getting them to sign up."[^index-1]
