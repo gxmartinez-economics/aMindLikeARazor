@@ -1,15 +1,15 @@
 ---
-title: Institutions and Culture for Economic Growth
-author: Gabriel X. Martinez
+author: "Gabriel X. Martinez"
 format: html
-editor: visual
 ---
+
+# Institutions and Culture for Economic Growth {#sec-institutions}
 
 How better institutions contribute to capital accumulation and technological progress
 
 # What are institutions?
 
-Rules, enforcement, and norms; lower transaction costs; 
+Rules, enforcement, and norms; lower transaction costs;
 
 Laws, courts, constitutions, regulations. Customs, habits, codes of conduct
 
@@ -29,17 +29,17 @@ Measuring institutional quality; Worldwide Governance Indicators; business-frien
 
 # Institutions and capital accumulation
 
-Secure returns encourage investment; the financial system: Banks, stock markets, credit bureaus, deposit insurance; bankruptcy and credit rules  
+Secure returns encourage investment; the financial system: Banks, stock markets, credit bureaus, deposit insurance; bankruptcy and credit rules
 
-Human capital, public and private education, why we pay for others' education  
+Human capital, public and private education, why we pay for others' education
 
 # Institutions and Technological Progress
 
-Rewards to innovation, patents and copyright, trade-off between incentives and diffusion  
+Rewards to innovation, patents and copyright, trade-off between incentives and diffusion
 
 Research infrastructure: universities and public research funding, complementary inventions, infrastructure, and educated workers.
 
-Entrepreneurship, starting a business: cost, procedures, time; making it easier to try, fail, and start again  
+Entrepreneurship, starting a business: cost, procedures, time; making it easier to try, fail, and start again
 
 Competition and creative destruction, entry barriers and protected incumbents; openness to change
 
@@ -53,12 +53,7 @@ Persistent, inherited beliefs and values. How culture is transmitted (family, sc
 
 ## Channels from culture to growth
 
-Trust and cooperation
-Work, thrift, and patience
-Attitudes toward education and science
-Honesty and respect for law
-Family and group norms
-Immigration as a cultural and economic channel: complementary skills, habits, and knowledge; language and civics education, assimilation
+Trust and cooperation Work, thrift, and patience Attitudes toward education and science Honesty and respect for law Family and group norms Immigration as a cultural and economic channel: complementary skills, habits, and knowledge; language and civics education, assimilation
 
 Trust, trade, and investment; historical and immigrant-based studies; the interaction between culture and institutions
 
@@ -68,19 +63,20 @@ Complements and substitutes; laws work only if people comply; institutions shape
 
 Persistence and traps: Low-trust, high-corruption equilibria, good-enough institutions and reform
 
-Culture and stability; legitimacy of rules and government; social cohesion and resilience in crises
-Link to financial stability (preview of the financial crises chapter)
+Culture and stability; legitimacy of rules and government; social cohesion and resilience in crises Link to financial stability (preview of the financial crises chapter)
 
 # Benefits and Dangers of Growth
+
 Benefits: Living standards, health, and longevity; resources for public goods, expanded opportunity
 
 Costs: environmental costs and intergenerational justice; disruption and displacement; inequality and exclusion
 
-Growth and/versus well-being; easterlin paradox, positional goods, and the treadmill; 
+Growth and/versus well-being; easterlin paradox, positional goods, and the treadmill;
 
 "Superdevelopment" in CST: excess goods alongside underdevelopment; consumerism, waste, and dissatisfaction; integral human development as the alternative measure
 
 # Building institutions and cultures that support growth
+
 Legal and political reform; Representation, accountability, and transparency; Control of corruption
 
 Business environment reform; Starting businesses, resolving disputes, obtaining credit
@@ -88,7 +84,6 @@ Business environment reform; Starting businesses, resolving disputes, obtaining 
 Shaping culture; Schools, churches, families, and civil society; Laws that are clear, participatory, and credible
 
 Limits of reform and the problem of transplanting institutions
-
 
 # Exercises
 

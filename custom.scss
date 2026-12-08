@@ -1,0 +1,69 @@
+/*-- scss:defaults --*/
+
+// Palette (change these to restyle the whole book)
+$razor-navy:  #1F3A5F;
+$razor-teal:  #2A9D8F;
+$razor-sand:  #FAF6EE;
+$razor-gold:  #E9C46A;
+$razor-coral: #E76F51;
+
+$body-bg:        #FFFFFF;
+$body-color:     #222222;
+$link-color:     $razor-teal;
+$headings-color: $razor-navy;
+
+/*-- scss:rules --*/
+
+// Boxes for supporting material. Use in a chapter as:
+//   ::: {.activity}
+//   text
+//   :::
+main p,
+main li {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+.activity,
+.keyidea,
+.example,
+.deeper {
+  border-radius: 6px;
+  padding: 1em 1.2em;
+  margin: 1.5em 0;
+}
+
+.activity {
+  background-color: #E8F4F2;
+  border-left: 8px solid $razor-teal;
+}
+
+.keyidea {
+  background-color: $razor-sand;
+  border-left: 8px solid $razor-gold;
+}
+
+.example {
+  background-color: #EAF0F8;
+  border-left: 8px solid $razor-navy;
+}
+
+.deeper {
+  background-color: #FCEDE8;
+  border-left: 8px solid $razor-coral;
+}
+
+.activity > :first-child,
+.keyidea > :first-child,
+.example > :first-child,
+.deeper > :first-child {
+  margin-top: 0;
+}
+
+.activity > :last-child,
+.keyidea > :last-child,
+.example > :last-child,
+.deeper > :last-child {
+  margin-bottom: 0;
+}

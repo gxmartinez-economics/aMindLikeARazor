@@ -1,45 +1,57 @@
 ---
-title: "Living Standards and Productivity"
 author: "Gabriel X. Martinez"
 format: html
-engine: markdown
 ---
 
-Imagine living in your hometown, today, with only \$15/week to pay for rent, groceries, gas, education, clothing, medical care, and fun. Adjusting for changes in prices, that was the situation of the vast majority of humanity since the dawn of human history until relatively recently. In other words, everyone was not only poor, but miserably poor. Even the kings and queens didn't have electricity, toilets, or the internet. Millions died from diseases that today we prevent with soap and water.
+# Living Standards and Productivity {#sec-LivingStandards}
 
-For that reason, @fig-hockeystick might be one of the most meaningful graphs, ever, because of what it says about human well-being. For millennia, living standards barely changed. Then, something switched, and living standards have grown exponentially, for 200 years, in practically every country in the world.
+Imagine living in your hometown, today, with only \$25/week, in today's prices, to pay for rent, groceries, gas, education, clothing, medical care, and fun. Adjusting for changes in prices, this is how the vast majority of humanity lived since the dawn of history until relatively recently. In other words, everyone was not only poor, but miserably poor. Even kings and queens didn't have electricity, toilets, or the internet. Millions died from diseases that today we prevent with soap and water.
+
+Today, a typical American family makes roughly \$2,000 a week. You probably grew up with four times as much space in your house as your great-grandfather had. You expect varied, well-balanced meals, with whatever protein, carb, and vegetable you might choose, from a well-stocked supermarket or a huge array of dine-out options. None of this would have been possible for great-grandma (even if she was quite wealthy). Rather than a packed closet, your great-grandparents might have had one change for work and another for Sundays. More than likely, quite a few of their siblings or cousins died in infancy. Their grandfathers were likely too ill to be playing golf on Saturdays.
+
+Today, when we want light at home (or cooling or heating), we just flip a switch: no trudging to the forest for firewood. Today, practically everyone can read or write. Back in 1870, 20% of Americans couldn't. Nearly everyone graduates high school today: it was rare in 1900 (90 versus 6 percent). Going to college is normal today; college was restricted to the very rich in 1900 (38 versus 1.8 percent).
+
+Information and entertainment, travel and leisure, retirement and vacations. Long-distance communication and transportation by land or air. Personal security and protection from violence. The quality of the legal system, of roads, of water and air. As much as we romanticize the idyllic past, and without denying much charm and community (for the fortunate), there is hardly a material measure in which you are not immensely better off than your great-grandparents.
+
+For that reason, @fig-hockeystick might be one of the most meaningful graphs you will see. Living standards barely changed for a long time. Then, there was a break. Living standards have risen roughly exponentially, for 200 years, in practically every country in the world.[^livingstandards-1]
+
+[^livingstandards-1]: This graph uses "2011 prices," which means a dollar with the purchasing power it would have had in 2011. In other graphs in this chapter, the base year is different.
+
+To take one example, the typical inhabitant of Greece in the year 1 A.D. enjoyed the equivalent of \$1,275 a year, or \$24.5 a week, in today's prices. After eighteen centuries of 0.01% annual growth, his descendant would have enjoyed \$1,537 a year in 1833, or \$29.5 a week. Then, things changed, and in 2007, right before the financial crisis, Greek real GDP per capita was \$28,823 a year, or \$554 a week. Nothing for millennia, nearly a twentyfold increase in the last two hundred years.
 
 ::: {#fig-hockeystick}
 ```{=html}
-<iframe src="https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database?tab=line&time=1252..latest&country=GBR~MADDISON_WO~MADDISON_WE~MADDISON_EA~MADDISON_LA~MADDISON_EE~MADDISON_MENA" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
+<iframe src="https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database?tab=line&time=1..latest&country=GBR~MADDISON_WO~MADDISON_WE~MADDISON_EA~MADDISON_LA~MADDISON_EE~MADDISON_MENA~CHN~FRA~ESP~ITA~GRC" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
 ```
 :::
 
-Material living standards concern access to goods and services. Is that the same as being happy, holy, or good? No. Authentic development [is not merely economic growth](https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_26031967_populorum.html#:~:text=14.%20The%20development,a%20whole.%27%27%20(15)), but it must foster the development of each person and of the whole person. Yet access to goods and services is a useful metric of material well-being. We care about the amount of goods and services available to people in a country, $Y$, divided by how many people there are in the country, $N$:
+Material living standards concern access to goods and services. Is that the same as being happy, holy, or good? No. Authentic development is not merely economic growth. Really human development fosters the growth of each person and of the whole person [cf. @paulvi1967]. Yet access to goods and services is a useful metric of material well-being. We care about the amount of goods and services available to people in a country, real GDP, $Y$, divided by how many people there are in the country, $N$:
 
-$$y=\frac{Y}{N}$$
+$$\frac{Y}{N}$$
 
-We call $y$ **real GDP per capita**, or real GDP per person (think of "real" as "price-adjusted"). @fig-hockeystick shows GDP per capita, the average value of goods and services available to a person in the country (rather than GDP, the total size of the economy). *Per capita* is what we actually care about, because it determines our material living standards.
+We call it **real GDP per capita**, or real GDP per person (think of "real" as "price-adjusted"). @fig-hockeystick shows how it changed over time and across many countries. Why not GDP, the total size of the economy? Because *per capita* output is what we actually care about: is our best single summary of our material living standards. (It is not a complete summary. It does not necessarily take into account unpaid work, nonmarket values, changes in the quality of goods and services, or for that matter inequality in the distribution of income.)
+
+In this chapter, we are going to explore the simple arithmetic of growth rates: why we care so much about seemingly small differences in growth rates. Then we will try to understand what determines the growth rate in living standards, first, by decomposing the formula into three parts, and then by exploring a few explanations of the differences in growth rates. The conclusion will be that productivity matters most. You will learn to compute growth rates and doubling times, decompose living standards into three factors, learn how to discard wrong explanations for growth, and explain why productivity is the best explanation.
 
 ## Reading
 
 Read these short pieces before reading the rest of the chapter:
 
-1.  Roser, Max (2026) [How is life at different levels of GDP per capita?](https://ourworldindata.org/data-insights/how-is-life-at-different-levels-of-gdp-per-capita) What is one outcome beyond possessions that tends to be better in richer countries?
+1.  Roser, Max (2026) "[How is life at different levels of GDP per capita?](https://ourworldindata.org/data-insights/how-is-life-at-different-levels-of-gdp-per-capita)" Beyond possessions, what tends to be better in richer countries? In other words, why do we care about "living standards"?
 
-2.  OECD (2025) “[OECD job markets remain resilient but population ageing will cause significant labour shortages and fiscal pressures.](https://www.oecd.org/en/about/news/press-releases/2025/07/oecd-job-markets-remain-resilient-but-population-ageing-will-cause-significant-labour-shortages-and-fiscal-pressures.html)” How could population aging slow growth in output per person, and which responses work through employment rather than productivity?
+2.  OECD (2025) “[OECD job markets remain resilient but population ageing will cause significant labour shortages and fiscal pressures.](https://www.oecd.org/en/about/news/press-releases/2025/07/oecd-job-markets-remain-resilient-but-population-ageing-will-cause-significant-labour-shortages-and-fiscal-pressures.html)” Could population aging slow growth in output per person? This will help you see the importance of @eq-ch2-GDPpopDecomposition.
 
-3.  Iimi, Atsushi (2006) [Botswana: Avoiding the Resource Curse](https://www.elibrary.imf.org/view/journals/023/0035/015/article-A012-en.xml). What besides diamonds helps explain Botswana's success?
+3.  Iimi, Atsushi (2006) "[Botswana: Avoiding the Resource Curse](https://www.elibrary.imf.org/view/journals/023/0035/015/article-A012-en.xml)." What besides diamonds helps explain Botswana's success? We will explore this, and other explanations, in @sec-ch2-alternativeExplanations.
 
 4.  Roy, Diana and Amelia Cheatham (2024) “[Venezuela: The Rise and Fall of a Petrostate](https://www.cfr.org/backgrounders/venezuela-crisis).” How could oil wealth *weaken* a country’s ability to produce other goods and services—and weaken the incentives for accountable government?
 
-## A quick look at history
+## A quick look at history {#sec-ch2-quicklookathistory}
 
-Let's take a quick look at the history, using numbers to guide us. What happened? Whatever it was, it was a worldwide phenomenon. @tbl-regional-rates shows that starting in the early 1820s, countries like the United States were growing at historically unprecedented rates. Growth sped up, albeit unevenly, across the world after World War I, and especially after 1950. By 1980, you were disappointed if your country wasn't growing at 2 percent. The world-average growth rate today is triple the nineteenth-century average.
+@tbl-regional-rates shows where and when growth took off. The break in the trend of the growth of living standards was a worldwide phenomenon. Starting in the early 1820s, countries like the United States were growing at historically unprecedented rates. Growth sped up in some regions after 1920 and almost everywhere after 1950. By 1980, sustained growth rates that would have previously been impossible were normal. The world-average growth rate today is about triple the 1820-1870 rate.
 
 ::: {#tbl-regional-rates}
 | Region | 1820 to 1870 | 1870 to 1920 | 1920 to 1950 | 1950 to 1980 | 1980 to 2022 |
-|:---|---:|---:|---:|---:|---:|
+|:-----------|-----------:|-----------:|-----------:|-----------:|-----------:|
 | East Asia | 0.17% | 0.40% | -0.30% | 4.53% | 4.00% |
 | Eastern Europe | 0.75% | -0.20% | 3.74% | 2.91% | 1.80% |
 | Latin America | 0.60% | 1.19% | 1.53% | 2.88% | 1.17% |
@@ -49,17 +61,30 @@ Let's take a quick look at the history, using numbers to guide us. What happened
 | Western Europe | 0.83% | 0.79% | 1.33% | 3.59% | 1.64% |
 | USA, Canada, Australia, NZ | 1.24% | 1.49% | 1.40% | 2.25% | 1.62% |
 | World | 0.63% | 0.96% | 1.00% | 2.59% | 2.01% |
+| Approx. doubling time | 110 years | 73 years | 70 years | 27 years | 35 years |
 
-Regional rates by period.
+Average real GDP growth rates per region, in percent.
 :::
-
-What is the explanation for these extraordinary patterns? How does an economy grow over time?
 
 ## The simple math of growth rates
 
-You are the ruler of your kingdom. Every year, the typical person enjoys goods and services worth approximately \$1000 (about \$2.75/day). Real GDP per capita grows, at about 0.1 percent a year, so that the founder of your dynasty, ten generations ago, ruled over a very similar kingdom. With some sacrifice, you can make your country's living standards grow at 1 percent a year. Is it worth it? By giving up much of your power, you can encourage enough economic dynamism to produce 2 percent growth, but your dynasty would stop being rulers. Would you do it?
+How does economic growth work, numerically? To understand it, we need to do a little simple math.
 
-In the animation below, change the starting real GDP per capita and the average annual growth rate.
+::: example
+Why can we say that a country doubles its real GDP per capita every 9 years if it grows at 8 percent per year?
+
+$$
+\text{years to doubling}=\frac{\ln2}{\ln(1+0.08)}\approx\frac{72}{8}=9
+$$
+:::
+
+You are a leader in your community in Greece, around 1 A.D. Every year, the typical person enjoys \$1,275 worth of goods and services. Living standards have grown, and will continue to grow, at about 0.01 percent a year. In other words, the founder of your polis, twenty-five generations ago, ruled over a very similar city.
+
+The city is debating whether to implement a policy. In exchange for political and economic changes, the growth rate of real GDP per capita will increase to 1 percent a year? Is it worth it? The powerful people, whose position would be threatened, argue that a 1 percentage point difference is not very much. Incumbents win, and 70 generations later, around 1800, living standards have barely budged.
+
+Some people claim that, if the city were able to encourage enough economic dynamism and political change, it might be able to produce 2 percent annual growth. No one listens. Would you do it?
+
+In the animation below, change the starting real GDP per capita and the average annual growth rate. Change the starting value to \$1,275, and then see what happens to real GDP per capita when the growth rate goes from 0.01 to 1 to 2 percent.
 
 ```{ojs}
 //| echo: false
@@ -71,8 +96,8 @@ viewof startingGDP = Inputs.range([100, 150000], {
 })
 
 viewof growthPercent = Inputs.range([0, 15], {
-  value: 0.1,
-  step: 0.1,
+  value: 0.00,
+  step: 0.01,
   label: "Annual growth rate (%)"
 })
 ```
@@ -81,7 +106,8 @@ viewof growthPercent = Inputs.range([0, 15], {
 //| echo: false
 //| output: false
 
-startingYear = new Date().getFullYear()
+startingYear = 1
+// new Date().getFullYear()
 
 growthRate = growthPercent / 100
 
@@ -101,7 +127,7 @@ dollarFormat = new Intl.NumberFormat("en-US", {
 
 doublingMessage = yearsToDouble === null
   ? "At 0% growth, GDP per capita stays constant."
-  : "Real GDP per capita first reaches at least twice current value in "
+  : "Real GDP per capita first reaches at least twice its current value in "
     + Math.ceil((startingYear + yearsToDouble))
     + ", after " + yearsToDouble
     + " years."
@@ -137,15 +163,91 @@ Inputs.table(projection, {
 })
 ```
 
-It turns out doubling time $t$ is approximately $$t=\frac{72}{r\times100}$$ {#eq-rule72} it is called **the Rule of 72**. Try it: how long will it take for your savings to double if they are growing at 6 percent?[^livingstandards-1]
+The basic tool at work is this:
 
-[^livingstandards-1]: Is it the Rule of 72 or the Rule of 70? The math involves a logarithmic approximation. If you were dealing with extremely small growth rates, such as 0.01 percent, 69.3 would be the correct number. For slightly larger rates, 70 would work better. At about 8 percent, 72 is nearly exact. We use 72 because it can be divided by 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, and 72.
+$$
+\text{Next year's value} = \text{This year's value}  \times (1 + growth\ rate)
+$$
 
-## Adam Smith's explanation
+For example, if real GDP per person is \$10,000 today and it is growing at 2 percent, it will be $10000 \times (1+0.02) = 10,200$ at the end of the first year. If instead of one year, the comparison is over many years, the formula changes: we raise the last parenthesis to the power of however many years have elapsed. Suppose it is $t$ years:
 
-In 1776, a former professor in Scotland published a book that would change the world. Adam Smith's [Wealth of Nations](https://www.econlib.org/library/Smith/smWN.html?chapter_num=3#book-reader) is not the *only* famous document that came out that year (the United States Declaration of Independence was published four months later), but it is famous. Smith opens the book by giving us the key to the question of this chapter: why do some countries grow richer than others? His answer boils it down to two factors, the effectiveness of labor and the proportion engaged in useful labor.
+$$
+Final\ value = starting\ value \times (1 + growth\ rate)^t
+$$ {#eq-compoundGrowth}
 
-We can improve on Smith's answer, distinguishing three factors:
+Real GDP per person will be $10000 \times (1+0.02)^2 = 10,404$ at the end of the second year. If you solve @eq-compoundGrowth for the growth rate,[^livingstandards-2] you get the average growth rate between any two periods: $$ 
+\text{average growth rate} = \left(\frac{final\ value}{starting\ value}\right)^\frac{1}{t} - 1
+$$
+
+[^livingstandards-2]: Raise both sides to the power of $1/t$, then divide both sides by $(\text{starting value})^\frac{1}{t}$, and finally subtract $1$ from both sides.
+
+::: example
+The fictional country of Karimanta's real GDP per person was \$10,000 in year 0 and \$22,000 in year 20. What was Karimanta's average growth rate over those twenty years?
+
+$$
+\begin{aligned}
+\text{average growth rate} &= \left(\frac{22000}{10000}\right)^\frac{1}{20} - 1\\
+&= \left(2.2\right)^\frac{1}{20} - 1\\
+&=1.04021 -1\\
+&=0.04021
+\end{aligned}
+$$
+
+The average growth rate for Karimanta was 4.02 percent over those years.
+:::
+
+It turns out doubling time $t$ is approximately $$t=\frac{72}{r\times100}$$ {#eq-rule72} This is called **the Rule of 72**. How long will it take for your savings to double if they are growing at 6 percent?
+
+$$
+t=\frac{72}{0.06\times 100}=\frac{72}{6}=12
+$$
+
+::: deeper
+Is it the Rule of 72 or the Rule of 70? If you are starting from $X_0$, doubling means getting to $2X_0$ in $t$ years. Using the previous formula, we are saying that $X_0 \times (1+r)^t=2X_0$. What we want is $t$. To get it, divide by $X_0$ to get $(1+r)^t=2$. Then take natural logs of both sides to get $t\ln(1+r)=\ln(2)$. Then solve for $t$. The result will be
+
+$$t=\frac{\ln(2)}{\ln(1+r)}$$ {#eq-ExactDoubling}
+
+It is not hard to punch a formula like this into a spreadsheet: just type
+
+=ln(2) / ln(1 + growthrate)
+
+and replace "growthrate" with the right value, say, 0.02. The animation uses this exact formula. But what if you want a quick-and-dirty answer without a spreadsheet? (The question is, why would you?) Then you should make two approximations.
+
+- First, $\ln2 = 0.69314718056$, so round it to $\ln2 \approx 0.69$.
+
+- Second, if $r$ is very small, $ln(1+r) \approx r$.
+
+If you were dealing with extremely small growth rates, such as 0.01 percent, 69.3 is the correct numerator. With larger $r$ rates, the inaccuracy in the denominator has to be compensated for. For rates like 5 percent, 70 works better. At about 8 percent, 72 is nearly exact. We use 72 because you can divide it by lots of numbers easily, including 1, 2, 3, 4, 6, 8, and 9. This will give you @eq-rule72.
+:::
+
+::: activity
+Let's look at some specific comparisons.
+
+- Between the year 1000 and the year 1963, China's real GDP per capita grew from \$1225 to \$1253. At that pace, how long would it have taken for living standards to double? (Answer: 2,000 years.) Since 1963, Chinese real GDP per capita grew to \$19,238 in 2020. What was the average growth rate? At that pace, how often did living standards double?
+
+- Botswana, in southern Africa, had \$612 real GDP per capita, less than half the income of China in 1963. By 2020, it had grown to \$16,352. Indeed, between the mid-1970s and the mid-2010s, real GDP per capita was higher in Botswana than in China. What was Botswana's average growth rate, and how often did it double?
+
+- At \$7208, Chile was almost six times richer than China in 1963. Its real GDP per capita grew to \$22,740 by 2020, still beating China, but the gap is only a few thousand dollars. The reason is a lower average growth rate, which means longer doubling times. What were Chile's average growth rate and doubling time?
+
+- 1963 real GDP per capita in the United States, \$21,390, after adjusting for inflation, was some 17 times bigger than China's at the time. Living standards in the US have also been growing, to \$58,487 in 2020. Since China has been growing faster, now US living standards are only three times larger. What are the average US growth rate and doubling time?
+
+Here are the answers:
+
+|     | average growth rate | years to doubling |
+|:----|--------------------:|------------------:|
+| CHN |               4.91% |             14.46 |
+| BWA |               5.93% |             12.02 |
+| CHL |               2.04% |             34.38 |
+| USA |               1.78% |             39.27 |
+:::
+
+## Adam Smith's explanation {#sec-ch2-ASmithExplanation}
+
+In 1776, a former professor in Scotland published a book that would change the world.[^livingstandards-3] Adam Smith's [Wealth of Nations](https://www.econlib.org/library/Smith/smWN.html?chapter_num=3#book-reader) opens with the key to the question of this chapter: why do some countries grow richer than others? His answer boils it down to two factors, the effectiveness of labor and the proportion engaged in useful labor.
+
+[^livingstandards-3]: Granted, it is not the *only* famous document that came out that year: the United States Declaration of Independence was published four months later.
+
+We can improve on Smith's answer, splitting his second factor into two:
 
 1.  Productivity, or output per hour worked
 
@@ -155,19 +257,96 @@ We can improve on Smith's answer, distinguishing three factors:
 
 We can see the relation between the factors with a little math.
 
-$$\frac{Output}{Population} = \frac{Output}{Hours}\times \frac{Hours}{Workers}\times \frac{Workers}{Population}$$
+$$\begin{aligned}
+\frac{Output}{Population} &= \frac{Output}{Hours}\times \frac{Hours}{Workers}\times \frac{Workers}{Population}\\
+&=\frac{Y}{h}\times \frac{h}{L}\times \frac{L}{N}\\
+&=\text{productivity}\times\text{average hours per worker}\times\text{proportion employed}
+\end{aligned}$$ {#eq-ch2-GDPpopDecomposition}
 
-Smith points out that the first of these factors (output per hour) is likely to be more strongly related to living standards than the others. Yes, if people work longer hours, or if more people work, *other things equal* there should be more goods and services available. Between two equally productive people, the one who works longer will make more money.
+Smith points out that the effectiveness of labor is likely to be more strongly related to living standards than the others. Yes, *other things equal*, if people work longer hours, or if more people work, there should be more goods and services available. Between two equally productive people, the one who works longer will produce more.
 
-But other things might not be equal. Being more productive means that you can keep the same standard of living with a shorter working week and an earlier retirement. Moreover, higher living standards require more schooling (and more rest to stay healthy). In an extremely poor country, we would not be surprised to find people working from dawn to dusk, from cradle to grave, just to survive.
+But other things might not be equal. Being more productive means that you can keep the same standard of living with a shorter working week and an earlier retirement. Moreover, higher living standards both allow *and* require more schooling (and more rest to stay healthy). In an extremely poor country, we would not be surprised to find people working from dawn to dusk, from cradle to grave, just to survive.
 
-Do you have an alternative theory?
+::: example
+Calculate real GDP per capita for each of these countries:
+
+| Country | Output per hour (\$) | Average hours per worker | Employment-to-population ratio | Real GDP per capita (\$) |
+|:--------------|--------------:|--------------:|--------------:|--------------:|
+| A | 40 | 1,800 | 50% |  |
+| B | 40 | 1,800 | 60% |  |
+| C | 40 | 2,000 | 50% |  |
+| D | 60 | 1,800 | 50% |  |
+
+: Four hypothetical countries. Fill in the last column using @eq-ch2-GDPpopDecomposition.
+:::
+
+## Alternative explanations for the wealth of nations: short-cuts that became dead ends {#sec-ch2-alternativeExplanations}
+
+Before we accept Smith's ideas, let us explore other possibilities for why some nations are richer than others. Do you have your own theory?
+
+### Expropriation
+
+The most obvious and historically popular way for a country to become richer than its neighbors is to invade them and steal their wealth. **The shortcut:** Military conquest followed by looting and wholesale expropriation (for example, [2 Kings 24: 10-16](https://www.biblegateway.com/passage/?search=2%20Kings%2024&version=NABRE)) enriches one party. **Why it fails**: since the victor has not learned how to create new wealth, the stolen assets eventually break down. Moreover, the threat of theft discourages productive activity by everyone else, including by the citizens in the victor's own country. The excessive strength of the state produces a short-lived boost and long-term decline. **Could it work?** The ill-gotten proceeds could be used to finance innovation. This would require forgoing violence, typically through social change in which the military leaders are replaced by merchants. This political change is hard. So is changing the easy-gains-and-glory mindset to one of protecting private property and prioritizing steady and widely shared improvements. In other words, the powerful must decide that development is in their best interests – or people who think so must take power. The United Kingdom and the United States made this change over many centuries, with 1688 and 1776 as key moments.
+
+### Natural Resources
+
+A country could discover vast amounts of natural resources (or take them from someone else): the most obvious example is the Spanish conquest of the Americas. **The shortcut**: find a resource whose value is much greater than the effort spent in extracting it. Gold, diamonds and oil come to mind.[^livingstandards-4] Live easy from the proceeds. **Why it fails**: easy access encourages corruption and "rent-seeking" behavior. Entrepreneurs focus their energy on political access and capturing privilege. Institutions are weakened, discouraging other productive activity. When resources run out, the country ends up poorer than it started. **Could it work?** The country could develop institutions to generate incentives for the reinvestment of wealth into productive activity, exploiting the resource with moderation and self-control: the US, Botswana, and Norway are good examples; Venezuela and the Democratic Republic of Congo are counterexamples.
+
+[^livingstandards-4]: There are dozens of easy examples of this dynamic. Here's a famous one: guano. Guano is accumulated seabird droppings, which were the basis of a huge export boom for Peru between 1840 and 1870, providing 60% of government revenue at the peak and the basis for heavy borrowing. Eventually, guano deposits were exhausted, leading Peru to default on its debts in 1876. A similar story befell Chile's nitrate industry a couple decades later, which was overtaken by the invention of synthetic fertilizers.
+
+### More workers
+
+Acquire more workers, for example, through the slave trade (or, quite differently, through immigration). **The shortcut**: rather than expensive investments in machinery or risky bets on innovation, taking advantage of vulnerable workers seems a good way to extract surplus. **Why it fails**: especially if the workers are exploited or prevented from participating as humans, they do not contribute to innovation. And, analogously to the previous scenario, an overabundance of easy and cheap labor short-circuits the incentive to innovate and invest. **Could it work?** Depending on the country's institutions and culture (or maybe after a radical change in these institutions through revolution or civil war), workers are given freedom and access, and are allowed and encouraged to be entrepreneurial and innovative. In the best of cases, the workers are acquired precisely because of their drive, entrepreneurial spirit, and innovative capacity. The American Civil War and the end of slavery (and the immigration of refugee scientists into the US before World War II) provide successful cases.
+
+### Imitation
+
+Copy others' success. **The shortcut**: replicate the richer country's institutions, technology, procedures, and culture. **Why it fails**: the "recipes" that worked in a rich country may well depend on a vast array of cultural and historical factors that are hard to copy-and-paste. The copyist may fail to adapt successful strategies to its own circumstances; or may simply not have acquired the habits, culture, institutions, and infrastructure for its own innovation and technological development. Most importantly, a culture of copying discourages the protection of intellectual property and reduces the incentives to innovate. Copying without developing one's own research capacity, schools, and institutions for innovation hits a wall when easy gains are exhausted. **Could it work?** The copyist could make it a priority to develop its own research and entrepreneurial abilities, protecting private property, and shielding innovators from political pressure and jealousy. China is a complicated example of both sides of this coin: state will need to limit its own power and allow decentralized innovation.
+
+### Capital accumulation
+
+Factories and manufacturing. This explanation is so important historically, so enormously influential, that we will devote @sec-CapitalDiminishing to it. The strategy was much in vogue in the Soviet Union between 1950 and 1987 and in Latin America in the 1960s ("import-substituting industrialization") and its logic is to accumulate massive amounts of manufacturing capacity, often through central planning and tariff protection against trade. Central planners typically prefer massive, tangible investments in concrete and steel that can remain under their control, rather than intangible and uncertain investments in creativity that are controlled by others. **The shortcut**: for a while, the country grows fast as it builds more factories and infrastructure, generating a sense that the country is winning the manufacturing race. This works especially well if the country starts out with large amounts of surplus labor from an unproductive agricultural sector, and it is favored by decision-making from the top echelons of government in order to unify the country behind a goal. **Why it fails**: capital accumulation without technological progress eventually leads to stagnation due to diminishing returns (as we will see in @sec-CapitalDiminishing). In addition, heavy state-administered investment boosts growth in the short run but prevents the innovation needed to sustain long-term progress. **Could it work?** If the industrialization is led by decentralized innovators, with the state playing an important but supporting role, technology advances alongside capital accumulation. Western Europe, the U.S., Canada, Australia, and New Zealand have followed this pattern.
+
+### Reducing the number of young dependents
+
+Reducing the number of young dependents, sometimes through national campaigns of forced sterilization and birth reduction. **The shortcut**: by reducing the number of mouths to feed that are not yet productive, real GDP *per capita* increases. **Why it fails**: across the rich world, societies are facing a collapse of future young workers and are struggling to reverse fertility. The reason is that insofar as families do not take into account the *positive* externalities their fertility produces for the rest of society, the result is family sizes that are seen as too small:
+
+- Eventually workers age and become old dependents and the birth dearth becomes a scarcity of workers to support the elderly.
+
+- The young, who are disproportionately the source of innovation and technological progress, become scarce.
+
+- A shortage of consumers reduces the incentive to produce and develop new ideas.
+
+Unlike other strategies considered here, involving militaries, factories, or oil fields, the state struggles to reverse it. Crucially, it leads to cultural changes that, so far, appear impossible to reverse: most rich countries today are trying to increase fertility, with nearly no success. **Could it work?** In theory, families could internalize the negative and positive externalities and, with generosity and prudence, make decisions without prioritizing individual convenience. The blunt tools of state action would have to be more restrained; medical technologies that aid natural family planning, encouraging openness and communication within marriage, would have to become popular, and culture would have to prioritize sacrifice more than consumption.
+
+### Money and credit creation
+
+Popular with politicians who want quick results (and who cannot accept that economics can be true), a country can try to increase the amount of money in the economy without *first* increasing productive capacity. **The shortcut**: thanks to money creation, or a bank lending boom, or borrowing from abroad, there is a rapid increase in spending on consumer goods by families and individuals. Prosperity and indeed euphoria take over society. **Why it fails**: producing more money to buy goods and services without increasing the capacity to produce those services leads to "too much money chasing too few goods" and to very high inflation. When this is paired with borrowing (domestically or from abroad), the accumulation of debts that cannot be repaid leads to a financial crisis. **Could it work?** This strategy gets the cart before the horse, but the idea has a grain of truth: a society cannot prosper without sufficient money and credit. The institutions of monetary policy would have to develop systems that ensure that credit and money supply grow just right to support increases in productive activity.
+
+### Manipulation of prices or exchange rates
+
+Price or exchange rate manipulation are sometimes used together with some of the above strategies. **The shortcut**: one of the shortcuts above produces distortions in the economy. Rather than remove that distortion, the government attempts to compensate for it with another distortion, such as price controls or a multiplicity of exchange rates. This creates the impression of action and produces gains for some sectors of society. **Why it fails**: manipulation in the market opens policy making to corruption and rent-seeking from groups that want to be among the winners from the policy. Interfering with price signals creates excess demands or supplies, generating dead-weight loss and distorting incentives. **Could it work?** If there is some distortion in the economy (for example, a single employer who acts like a monopsony), the welfare loss can be reduced with a government policy (for example, a minimum wage). In practice, it is very difficult to get it right and avoid rent-seeking and distorted incentives.
+
+### Misrepresentation of economic data
+
+Lying. From Potemkin villages in Tsarist Russia to Greece's falsifying national accounts to enter the European Union to firing the heads of statistical offices that bring unwelcome news, this is a popular policy when all else fails. **The shortcut**: "fake it until you make it": if a country appears to have achieved a desirable level of prosperity, it might gain access to clubs or beneficial alliances. **Why it fails**: since chicanery does not increase productive capacity, it does not increase the nation's long-term wealth, but rather encourages more cheating. **Could it work?** No. Fake prosperity does not create real capacity.
+
+It should be clear that some of the strategies could very well work *if at the same time innovation becomes self-sustaining* (see @sec-Technology). The crucial distinction is between a one-time increase in real GDP per capita and a sustained, multi-generation increase. To take an example: suppose a policy increases real GDP per capita by 20 percent in one year. This is equivalent to 2 percent over nine years, which is nice, but is nowhere near the long-term growth documented in @sec-ch2-quicklookathistory .
+
+As Pippin says in Tolkien's [-@tolkien1954] *The Lord of the Rings*, "short cuts make long delays."
 
 ## Productivity as the key determinant of living standards
 
-@fig-prod-gdppc shows you the remarkably strong correlation between worker productivity and living standards.
+**Productivity**, as used here, means *output per hour of work*, $$
+productivity=\frac{real\ output}{hours\ worked}
+$$
 
-> *The single most important determinant of long-term living standards is productivity, or output per hour worked.*
+What does @fig-prod-gdppc tell you? Look at these three countries: the United States, China, and India, real GDP per capita of approximately \$73,000, \$22,000, and \$9,000 respectively. The average American worker produces \$83.5 per hour worked. The average Chinese worker produces \$17.7 per hour. The average Indian worker produces \$8.1 per hour. Countries with high incomes tend to have high productivity; middle-income countries have middle productivity; low-income countries have low productivity.[^livingstandards-5]
+
+[^livingstandards-5]: This graph exhibits a *log scale* in the vertical axis. This kind of scale spaces numbers on a graph, not by how much they add, but by how many times they multiply. The gap between 10 and 100 is as large as the gap between 1,000 and 10,000, because both are an increase by a factor of ten.
+
+::: keyidea
+The single most important determinant of long-term living standards is productivity, or output per hour worked.
+:::
 
 ::: {#fig-prod-gdppc}
 ```{=html}
@@ -175,19 +354,17 @@ Do you have an alternative theory?
 ```
 :::
 
-**Productivity** means "output for a given set of inputs" or, concretely, output per hour of work. Higher productivity producers are more likely to survive and prosper, so this is an important question. Even within countries, there are [massive differences in productivity](https://www.nber.org/system/files/working_papers/w15712/w15712.pdf): a top-productivity producer in the United States is twice as effective as a bottom-productivity producer. In China or India, the gap is five to one.
+Evidently, the correlation between output per hour and output per capita shown in @fig-prod-gdppc is not perfect. France and Belgium are more productive than Kuwait, but they have similar real GDP per capita. Iraq and Russia have similar productivity but different living standards. And yet, there is a remarkably strong correlation between worker productivity and living standards.
 
-Let's take an easy, concrete example, a pizza shop. Last year, 4 workers made 80 pizzas in a 4-hour shift:
+::: example
+Let's take an easy, concrete example, a pizza shop. Last year, 4 workers made 80 pizzas in a typical 4-hour shift. 80 pizzas divided by 16 worker-hours = productivity is *5 pizzas per worker-hour*. Notice that we are not interested in price changes (if the pizza place charges more, that doesn't count as more output), because real output per hour is tied to workers' wages, free time, and the benefit consumers receive.
 
-$$output\ per\ hour=\frac{real\ output}{hours\ worked}$$
+This year, a better oven and a faster order system have been installed. These help the shop produce 120 pizzas with the same workers and hours. Now the shop has increased its productivity from 5 to 7.5 pizzas per worker-hour. This 50 percent productivity improvement doesn't come from people working harder or longer. The same hour of work produced more.
+:::
 
-80 pizzas divided by 16 worker-hours, so productivity is *5 pizzas per hour*. Notice that we are not interested in price changes (if the pizza place charges more, that doesn't count as more output), because real output per hour is tied to worker's wages, free time, and the benefit consumers receive.
+@fig-prod-countries-time shows the time path of productivity for ten representative countries. For every country, there have been massive productivity improvements. Some countries started from a higher base; some countries' productivity has grown much faster than others'.
 
-This year, a better oven and a faster order system help the shop produce 120 pizzas with the same workers and hours. That is 7.5 pizzas per hour. This 50 percent productivity improvement doesn't come from people working harder or longer. The same hour of work produced more.
-
-An interesting question (but not one that will detain us here) is, *what could the owner do with the gain?* Will the shop make more pizzas, or schedule shorter shifts? Will it offer higher pay to the now-more-productive workers, or will it lower prices? Gains in output per hour can be shared in different ways.
-
-[The wealth of industrialized nations](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html#:~:text=32.%20In%20our%20time%2C%20in%20particular%2C%20there%20exists%20another%20form%20of%20ownership%20which%20is%20becoming%20no%20less%20important%20than%20land%3A%20the%20possession%20of%20know%2Dhow%2C%20technology%20and%20skill.%20The%20wealth%20of%20the%20industrialized%20nations%20is%20based%20much%20more%20on%20this%20kind%20of%20ownership%20than%20on%20natural%20resources.) rests more on know-how, technology and skill than on natural resources. The ability to foresee others' needs and organize production is the main source of wealth today. @fig-prod-countries-time shows that the productivity of labor has been increasing in nearly every country but, still, workers in some countries are much more productive than in others.
+For example, in Germany, a worker produces roughly \$82.5/hour, compared to \$4.5 in Ethiopia. South Korea used to be 7 percent as productive as the United States; the gap has been narrowing and today a Korean worker is about two-thirds as productive as an American one. Brazil's productivity has increased by 650 percent since 1950; China's has increased by 3400 percent. These patterns go a long way in explaining both the *level* of real GDP per capita and its *growth rate*.
 
 ::: {#fig-prod-countries-time}
 ```{=html}
@@ -195,77 +372,203 @@ An interesting question (but not one that will detain us here) is, *what could t
 ```
 :::
 
-### Explanations for productivity growth {#sec-explanations-prod-growth}
+**The basic idea**: Resources are limited. There are only so many hours in the day, so many days in the year (moreover, workers need to rest, acquire education, and engage in leisure). The only way that the same worker can enjoy more goods and services is if each of their hours worked produces more goods and services. (If this sounds obvious to you, good! It is not obvious to everyone, as the "shortcuts" above prove.) Likewise, natural resources are not infinite; their continued extraction yields less and less as the years go by (see @sec-diminishingReturns).
 
-Since productivity growth is the most important determinant of the growth of living standards, this raises the next question: what determines productivity? What makes workers more productive? Is it more (or better) tools, or more experience and education, or some combination of both? We will consider three related factors in the next three chapters:
+If the same hours of work produce more goods and services, competition between producers (and bargaining with consumers) delivers the extra output to buyers and workers as lower prices, higher pay, or more leisure.
 
-1.  The accumulation of capital
+**The mechanism**: Suppose there is an increase in output per hour. More output means an increase in supply, pushing prices down: falling prices increase quantity demanded; rising quality often leads to an increase in demand.
 
-2.  The progress of technology
+- The demand for labor may rise: employers can afford to attract more workers with higher wages, increasing the workers' living standards. Real wages may also rise if the improvement in productivity is widespread enough across the economy, so that inflation slows down.
 
-3.  Institutions and the structure of society
+- If the productivity improvement is focused in one industry, and if the demand for labor in that industry falls, workers who move to other industries (whose productivity has not improved) increase the labor available there, yielding higher output (although this structural change may well not lead to higher output per person in the other industries).[^livingstandards-6]
 
-We do know that some explanations don't work, and one of the Exercises asks you to explore them. Largely, when they are not counterproductive, strategies other than increasing productivity growth lead to a one-time boost in income at best, but cannot sustain long-term positive growth rates.
+[^livingstandards-6]: This is part of the reason for why the costs of education and health care rise: productivity in this sectors rises much more slowly than in sectors where similar workers could have worked.
+
+The cotton textile industry between 1800 and 1900 is an example of the first pattern: at the start of the century there was essentially no employment in mills working on cotton textiles – anyone making a cotton dress was doing it with a hand loom at home. Power looms automated 98 percent of the labor needed to weave a yard of cloth over the nineteenth century [@bessen2015] . What do you think happened to employment in the textile industry, as output per hour grew thirtyfold? Employment grew to over 450,000 jobs in 1920. Why? Because of a hundredfold increase in the demand for cotton cloth, now cheaper and of better quality. Weavers' wages doubled (although only after 1860) and the wages for complementary skills, such as management and coordination, became more valuable.[^livingstandards-7]
+
+[^livingstandards-7]: If you want to read a paper on rapid productivity change and jobs, [AI and Jobs: The Role of Demand](https://www.nber.org/system/files/working_papers/w24235/w24235.pdf) describes what happened in the textile, steel, and automotive industry. @bessen2015 has more details.
+
+Agriculture (and cotton textiles since 1940) are an example of the second pattern: across the world, as agricultural productivity has increased dramatically over the last century. As a case in point, @fig-cerealprod shows the cereal yield per hectare. At the same time, the share of the world's workers in agriculture fell from two-thirds in 1960 to a quarter in 2025 (for rich countries, less than 5 percent of the population work in agriculture). For example, in the United States the share of workers in agriculture [is less than 2 percent](https://ourworldindata.org/grapher/gdp-vs-agriculture-employment) today, but was around 75 percent in 1800. Where did all those workers go? To manufacturing first, and then to services such as management, education, and health care.
+
+::: {#fig-cerealprod}
+```{=html}
+<iframe src="https://ourworldindata.org/grapher/index-of-cereal-production-yield-and-land-use?tab=line" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
+```
+:::
+
+**Why it might not work**: a number of preconditions and co-requirements must be met:
+
+- Human capital: workers with enough skills, talents, and education must be available to operate the new machinery, understand the new technology, and prepare the next productivity improvement.
+
+- Saving and investment: often, the productivity improvement requires new (or more) equipment, structures, and intellectual property, which must be funded by sacrificing consumption.
+
+- Institutions: markets, property rights, a trustworthy legal system, and stable and abundant money provide the incentives and tools to specialize and trade.
+
+- Competitive labor markets: the rise in wages can attract workers only if workers are able to relocate to growing industries.
+
+- Support for research and training: culture and government have to be aligned with innovation and the possibility of mistakes.
+
+- Respect for human dignity: underlying all the above is an understanding that workers and inventors are people who deserve respect, access, and a moral framework [cf. @johnpaulii1991, par. 24].
+
+### Sources of productivity growth {#sec-ch2-sourcesProdgrowth}
+
+Productivity growth is the most important determinant of the growth of living standards. This raises the next question: how and why does productivity increase? What makes workers more productive? Is it more (or better) tools, or more experience and education, or some combination of both? We will consider three related factors in the next three chapters:
+
+1.  The accumulation of capital, both human (education and so on) and physical (machines, etc.), which we will explore in @sec-CapitalDiminishing.
+
+2.  The progress of technology (discussed in @sec-Technology).
+
+3.  Institutions and the structure of society (studied in @sec-institutions).
+
+## Summary
+
+In this chapter, we have attempted to answer one of the biggest and oldest questions in economics: why are some nations rich and others poor? What is the nature and origin of the wealth of nations? The lesson of the "math of growth" is that it is not enough to be ahead at one point. Long-term living standards depend on the ability to sustain growth over a long period of time.
+
+We have argued that Adam Smith’s ideas can be very helpful, especially his focus on productivity growth, which is consistent with the data. Countries are richer when their workers produce more output per hour. Many other strategies for increasing a nation’s wealth fall short, mostly because (a) they produce only a temporary increase in output, rather than sustained productivity improvements or (b) they are counterproductive and destroy incentives to innovate and invest.
+
+It is tempting to look for shortcuts, especially when they benefit some groups in society at the expense of others. Sometimes led by good intentions, governments can distort incentives and indeed encourage corruption and activities that focus on political access and not on productivity.
+
+The challenge, therefore, is not just looking for ways to extract more work out of the same person (more working hours) or to get more people to work (a larger employment-population ratio), even though both of these factors can contribute. The challenge is to look for incentives and institutions to get workers’ work to be more effective and fruitful. Insofar as this involves creativity and personal participation, it is hard to design and plan for. Governments play a role in supporting inventiveness and protecting its fruits, but ultimately, the wealth of industrialized nations rests more on know-how, technology and skill than on natural resources. As Pope John Paul II said,
+
+> *people work with each other,* sharing in a "community of work" which embraces ever widening circles. A person who produces something other than for his own use generally does so in order that others may use it after they have paid a just price, mutually agreed upon through free bargaining. It is precisely the ability to foresee both the needs of others and the combinations of productive factors most adapted to satisfying those needs that constitutes another important source of wealth in modern society. Besides, many goods cannot be adequately produced through the work of an isolated individual; they require the cooperation of many people in working towards a common goal. Organizing such a productive effort, planning its duration in time, making sure that it corresponds in a positive way to the demands which it must satisfy, and taking the necessary risks — all this too is a source of wealth in today's society. In this way, the *role* of disciplined and creative *human work* and, as an essential part of that work, *initiative and entrepreneurial ability* becomes increasingly evident and decisive. [@johnpaulii1991, Centesimus Annus, emphasis in the original]
 
 ## Exercises
 
 ### Interpret the data
 
-1.  Click on "select countries and regions" on @fig-hockeystick. Pick three countries that you are interested in. Compare their current real GDP per capita with what it was around the time your grandparents were born. Then subtract 100 years and find real GDP per capita then.
+1.  Click on "edit countries and regions" on @fig-hockeystick. Pick three countries that you are interested in. Compare their real GDP per capita for three years: today, the approximate year your grandparents were born, 100 years earlier. Find the average growth rate.
 2.  You are the president of your country, where GDP per capita is \$20,000. You are going to implement a policy that will increase the growth rate of real GDP per person from 2 to 9 percent. (For context, between 1978 and 2011, US living standards grew at an annual average of 1.8 percent; Chinese living standards grew at an annual average of 8.8 percent.) Using the animation above, compare the value of real GDP per person twenty years from now with and without the policy.
 3.  Compare the productivity levels of the average Mexican worker, the average Bolivian worker, and the average worker from the Netherlands (use the "select countries and regions" to find the countries). What do you expect this means for the average hourly wage of these workers?
-4.  In @fig-prod-countries-time, you can see that German workers are nearly as productive as American workers. Why, then, is German real GDP per capita only 80% of America's?
-5.  In the same figure, compare Korea and the US in 1950 versus now: has Korea been catching up or falling behind? Compare the UK and the US in 2000 and now. The path of German productivity changed markedly at one point: when?
+4.  In @fig-prod-countries-time, you can see that German workers are nearly as productive as American workers. Why, then, is German real GDP per capita only 80% of America's? Use @eq-ch2-GDPpopDecomposition to make an educated guess.
+5.  In the same figure, compare Korea and the US in 1950 versus now: has Korea been catching up or falling behind? Compare the UK and the US in the year 2000 and now. The path of German productivity changed markedly at one point: when?
 
 ### Think about it
 
 1.  Prices were lower in 1775. Would someone with \$78 a year have been rich back then? If a time traveler visiting 1775 had earned an amount equivalent to \$78 a year in colonial currency, she would have had the same purchasing power as someone who had \$3460 a year today. What does that mean, "the same purchasing power"?
 
-2.  How do we calculate the number of years for real GDP per capita to double? Suppose $y$ starts at $y_0$: for example, let's say that real GDP per capita starts at \$20,000. The value of $y$ after one year, if it's growing at $r$, is $y_1=y_0(1+r)$. After two years, $y_2=y_0(1+r)^2$. The value of $y$ after $t$ years, $y_t = y_0(1+r)^t$. When will $y_t=2\times y_0$? [A little math will help](https://betterexplained.com/articles/the-rule-of-72/).
+2.  Compare @eq-ExactDoubling with @eq-rule72 at 1, 4, 8 and 20 percent. Does it matter whether you start at \$2,000 or \$20,000 for the number of years to doubling?
 
-3.  There have been many theories of why some countries are rich and others are poor. What we are trying to explain is how a country like the United States multiplied its real GDP per capita 65 times since 1650: how do countries manage to sustain positive growth rates, year after year, decade after decade, century after century? The strategies below can produce a one-time increase in income, rather than a sustained upward trend.
+3.  There have been many theories of why some countries are rich and others are poor, some of which we explored in @sec-ch2-alternativeExplanations. What we are trying to explain is how a country like the United States multiplied its real GDP per capita 65 times since 1650: how do countries manage to sustain positive growth rates, year after year, decade after decade, century after century? The strategies below can produce a one-time increase in income, rather than a sustained upward trend.
 
-    a.  "Steal other countries' wealth." Can a country keep getting richer by continually exploiting poor neighbors?
+    a.  "Protect local manufacturing with import tariffs." How did this work out in [Latin America](https://www.nber.org/system/files/working_papers/w27919/w27919.pdf)? Who benefits when local producers are protected? Is anyone hurt domestically?
 
-    b.  "Get large amounts of natural resources."[^livingstandards-2] How do resource-poor countries get around their scarcity?
+    b.  "Increase the proportion of workers out of the population."
 
-    c.  "Protect local manufacturing with import tariffs." How did this work out in [Latin America](https://www.nber.org/system/files/working_papers/w27919/w27919.pdf)? Who benefits when local producers are protected? Is anyone hurt domestically?
-
-    d.  "Increase the proportion of workers out of the population." Can you keep increasing this number forever?
-
-    e.  "Increase the number of working hours per year." Can this be increased without limit?
-
-    f.  "Reduce the number of young people who drain resources." What is the effect of [today's falling birth rates](https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html#:~:text=To%20consider%20population,their%20birth%20rate.) on savings and investment, the supply of skilled workers, and the pool of talent?
+    c.  "Increase the number of working hours per year."
 
 4.  What do you think is the future of US productivity? Do you agree with [this article](https://www.kansascityfed.org/research/economic-review/the-future-of-us-productivity-cautious-optimism-amid-uncertainty/)?
 
-[^livingstandards-2]: There are dozens of easy examples of this dynamic. Here's a famous one: guano. Guano is accumulated seabird droppings, which were the basis of a huge export boom for Peru between 1840 and 1870, providing 60% of government revenue at the peak and the basis for heavy borrowing. Eventually, guano deposits were exhausted, leading Peru to default on its debts in 1876. A similar story befell Chile's nitrate industry a couple decades later, which was overtaken by the invention of synthetic fertilizers.
-
 ### Try it yourself
 
-1.  Here's [a great real GDP per capita comparison](https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database?tab=line&yScale=log&country=CHN~GBR~USA) between the UK, the USA, and China (using a logarithmic scale to make the fluctuations easier to see). What was the level of the UK's $y$ in 1000? In 1650? In 1820? In 1950? What was the level of China's $y$ in 1000? In 1661? In 1820? In 1950? What was the level of the United States' $y$ in 1650? In 1820? In 1950?\
+1.  Here's [a great real GDP per capita comparison](https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database?tab=line&yScale=log&country=CHN~GBR~USA) between the UK, the USA, and China (using a logarithmic scale to make the fluctuations easier to see). What was the level of the UK's real GDP per capita in 1000? In 1650? In 1820? In 1950? What was the level of China's real GDP per capita in 1000? In 1661 (the closest year to 1650 for which data are available)? In 1820? In 1950? What was the level of the United States' real GDP per capita in 1650? In 1820? In 1950?\
     "Real" means these are price-adjusted figures: they already take into account changes in the cost of living. In 1308, the average Briton lived on \$1200 a year, price adjusted: think of the goods and services you could buy today, in your hometown, with \$1200 a year.
 
 2.  What was the average growth rate in the UK between 1000 and 1650? Between 1650 and 1820? Between 1820 and 1943? You can calculate the growth rate in two ways. In Excel, type =RRI( number of periods , original $y$ , ending $y$ ). For example, if I wanted to calculate the average growth rate of a value that grew from 1000 to 2500 over 36 years, I would type\
     =RRI(36, 1000, 2500)\
-    Or you could calculate it this formula ($n$ is the number of years elapsed $$g=\left(\frac{y_{new}}{y_{old}}\right)^{1/n}-1$$
+    Or you could calculate it this formula (where $n$ is the number of years elapsed): $$\text{average growth rate}=\left(\frac{y_{new}}{y_{old}}\right)^{1/n}-1$$
 
     Do the same for the United States and for China.
 
-3.  [Productivity grows at radically different rates](https://ourworldindata.org/grapher/labor-productivity-per-hour-pennworldtable?tab=line&stackMode=relative). What has been the growth rate of productivity in Russia since 1950? In the United States? In South Korea? What do you think can explain these differences?
+3.  [Productivity grows at radically different rates](https://ourworldindata.org/grapher/labor-productivity-per-hour-pennworldtable?tab=line&stackMode=relative). What has been the growth rate of productivity in Russia over the available years? In the United States? In South Korea? What do you think can explain these differences?
 
-4.  [Look at the data](https://www.gapminder.org/tools/#$model$markers$bubble$encoding$y$data$concept=gdp_pcap&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&x$data$concept=ny_gdp_totl_rt_zs&source=wdi&space@=geo&=time;;&scale$domain:null&zoomed:null;;&frame$value=2021;;;;;&chart-type=bubbles&url=v2). Does more natural-resource wealth produce higher living standards?
+4.  [Here is the relation](https://www.gapminder.org/tools/#$model$markers$bubble$encoding$y$data$concept=gdp_pcap&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&x$data$concept=ny_gdp_totl_rt_zs&source=wdi&space@=geo&=time;;&scale$domain:null&zoomed:null;;&frame$value=2021;;;;;&chart-type=bubbles&url=v2) between the percentage of GDP that comes from natural resources and the level of real GDP per capita. Is more natural-resource wealth associated with higher living standards?
 
-5.  [Look at the data](https://www.gapminder.org/tools/#$model$markers$bubble$encoding$y$data$concept=gdp_pcap&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&x$data$concept=tm_tax_mrch_sm_ar_zs&source=wdi&space@=geo&=time;;&scale$domain:null&zoomed:null;;&frame$value=2022;;;;;&chart-type=bubbles&url=v2). Are higher tariffs associated with higher living standards?
+5.  [Here is the relation](https://www.gapminder.org/tools/#$model$markers$bubble$encoding$y$data$concept=gdp_pcap&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&x$data$concept=tm_tax_mrch_sm_ar_zs&source=wdi&space@=geo&=time;;&scale$domain:null&zoomed:null;;&frame$value=2022;;;;;&chart-type=bubbles&url=v2) between the tax rate on imports (the tariff rate) and real GDP per capita. Are higher tariffs associated with higher living standards?
 
-6.  [Look at the data](https://www.gapminder.org/tools/#$model$markers$bubble$encoding$y$data$concept=gdp_pcap&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&x$data$concept=aged_15plus_employment_rate_percent&source=sg&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;;;;;&chart-type=bubbles&url=v2). Would you say that the relation between real GDP per capita and the employment-to-population ratio is a strong one?
+6.  Would you say that [the relation](https://www.gapminder.org/tools/#$model$markers$bubble$encoding$y$data$concept=gdp_pcap&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&x$data$concept=aged_15plus_employment_rate_percent&source=sg&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;;;;;&chart-type=bubbles&url=v2) between real GDP per capita and the employment-to-population ratio is a strong one?
 
-7.  What about hours worked? Working more hours should make you richer, right? [Look at the data](https://ourworldindata.org/grapher/annual-working-hours-vs-gdp-per-capita-pwt). In the United States, the average worker puts in 1,789 hours a year, about the same as in Kyrgyzstan and Congo, with very different living standards.
+7.  What about hours worked? Working [more hours should make you richer](https://ourworldindata.org/grapher/annual-working-hours-vs-gdp-per-capita-pwt), right? In the United States, the average worker puts in about the same number of hours per year as in Kyrgyzstan and Congo, with very different living standards.
 
-8.  [William Nordhaus](https://humanprogress.org/trends/lighting-costs-near-nothing-now/) estimates that 1,000 lumen-hours of light took about 5.4 hours of labor to buy in 1800, about 0.22 hours in 1900, and about 0.00008 hours today. Convert both figures to a share of an 8-hour workday. Then, find how many times cheaper light got in work-time terms. Why is the work-time measure better than prices?
+8.  [William Nordhaus](https://humanprogress.org/trends/lighting-costs-near-nothing-now/) estimates that 1,000 lumen-hours of light took about 5.4 hours of labor to buy in 1800, about 0.22 hours in 1900, and about 0.00008 hours today. Divide by eight and multiply by 100 percent to convert the three figures to a share of an 8-hour workday. Then, find how many times cheaper light got in work-time terms. Why is work-time a better measure than the number of dollars it took?
 
-9.  A shop's 10 workers each work 40 hours a week and produce 20 units an hour, so weekly output is $10\times 40\times 20=8,000$ units. A new machine raises output per hour by 25%, to 25 units. If hours stay at 40, what is weekly output? If the shop keeps output at 8,000, how many hours does each worker need? Name two other ways the owner could share the gain.
+9.  A pizza shop's 10 workers each work 40 hours a week and produce 20 units per worker-hour, so weekly output is $10\times 40\times 20=8,000$ units. A new machine raises output per hour by 25%, to 25 units. If hours stay at 40, what is weekly output? If the shop keeps output at 8,000, how many hours does each worker need? Name two other ways the owner could share the gain.
 
 10. A country has output per hour of \$0.5, hours per employed person of 1,800 per year, and 50 percent of its population employed. Over 20 years, aging reduces the employment share to 45%, with hours per worker unchanged. Calculate output per person now and after aging (with no productivity growth). What output per hour is needed to restore the original output per person? What annual growth in output per hour over 20 years does that require?
 
-11. The country in the previous problem would like to raise its real output per person to \$1800. Three policies are proposed: one changes output per hour, another changes hours per employed person, and the third changes the percent of the population employed. Find what would each of these numbers have to be, if you change one at a time?
+11. The country in the previous problem, starting with output per hour at \$0.5, hours per employed person of 1,800 per year, and 50 percent of its population employed, would like to raise its real output per person to \$1800. Three policies are proposed: one changes output per hour, another changes hours per employed person, and the third changes the percent of the population employed. Find what would each of these numbers have to be, if you change one at a time? Which policy lever delivers growth sustainably and credibly?
+
+## Key Terms
+
+### Measuring living standards 
+
+Material living standards: access to goods and services.
+
+Real: adjusted for changes in prices ("price-adjusted"), so a dollar buys the same amount in every year compared.
+
+GDP (gross domestic product), Y: the total value of the goods and services an economy produces in a year.
+
+Population, N: the number of people in the country.
+
+Real GDP per capita, y = Y/N: real GDP divided by population, the best single summary of material living standards. It leaves out unpaid work, nonmarket values, changes in quality and inequality.
+
+International dollar (at 2011 prices): a dollar with the purchasing power a US dollar had in 2011.  Other base years are used, depending on data availability.
+
+Growth rate: the percentage change in a variable from one year to the next.
+
+Growth taking off: the break from near-zero growth to sustained growth, which started in the early 1800s.
+
+### Growth arithmetic
+
+Compounding: growth applied to a base that has itself grown. $Final\ value = starting\ value × (1 + growth\ rate)^t$.
+
+Average growth rate: $(final\ value ÷ starting\ value)^{(1/t)} − 1$. It is the constant annual rate that gets from the starting to the final value in t years.
+
+Doubling time: the number of years a variable takes to double at a given growth rate. The exact formula is $t = \ln 2\ ÷ \ln(1 + r)$.
+
+Rule of 72: a shortcut for doubling time. Divide 72 by the growth rate in percent. It is nearly exact at about 8%, and 70 or 69 works better at lower rates.
+
+Natural logarithm ($\ln$): the inverse of the exponential function. A change in $\ln Y$ is the percent change in $Y$.
+
+### Smith's explanation
+
+Productivity (output per hour worked): real output divided by hours worked. It measures how much each hour of work produces.
+
+Average hours worked per employed person: total hours divided by the number of people employed.
+
+Employment-to-population ratio: the share of the population that is employed, same as the "proportion employed".
+
+Decomposition (three-factor identity): output per person = output per hour × hours per worker × employment-to-population ratio.
+
+### Shortcuts that became dead ends
+
+Expropriation: the forced taking of assets, such as looting after conquest.
+
+Natural resource rents: income from selling a resource for much more than the cost of extracting it.
+
+Rent-seeking: spending effort to capture privilege or political access, instead of producing something new.
+
+Resource curse: the pattern in which easy resource income weakens institutions and other productive activity.
+
+Import-substituting industrialization: building domestic industry behind tariffs and central planning so that imports are replaced by local production.
+
+Tariff: a tax on imports.
+
+Diminishing returns: adding more of one input, with other inputs fixed, raises output by less each time.
+
+Externality: a cost or benefit that falls on others and that decision-makers ignore.
+
+Money supply and credit: the amount of money and lending in the economy. Creating them without more output risks "too much money chasing too few goods".
+
+Inflation: a sustained rise in the general price level.
+
+Deadweight loss: value lost when distorted prices stop beneficial trades from happening.
+
+Price controls and multiple exchange rates: distortions that governments add to control the market mechanism.
+
+Level versus growth: a one-time boost raises the level of income once. Sustained growth raises it year after year.
+
+### Productivity and its determinants
+
+Real output per hour: output measured at constant prices, divided by hours worked. Price increases do not count as more output.
+
+Structural change: workers moving from industries whose productivity has risen sharply to other industries.
+
+Log scale: an axis that spaces numbers by how many times they multiply, not by how much they add. A distance on the axis stands for a ratio, and a straight line means a constant growth rate.
+
+Human capital: workers' skills, talents and education.
+
+Physical capital: machines, structures and intellectual property.
+
+Institutions: markets, property rights, a trustworthy legal system and stable money. They give people incentives to specialize and trade.
+
+Technology (know-how): the knowledge that lets the same inputs produce more.

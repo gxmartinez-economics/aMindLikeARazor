@@ -1,105 +1,185 @@
 ---
-title: "The Macroeconomic Perspective"
 author: "Gabriel X. Martinez"
 format: html
-engine: markdown
 ---
 
-You work hard, develop useful skills, and make careful financial decisions. What important things about your economic future are still outside your individual control? The opportunities to earn may be abundant or scarce. Your earnings may be able to buy all you need or leave you short. The economy may offer little, or may have a great deal available.
+# The Macroeconomic Perspective {#sec-MacroPerspective}
 
-What are the conditions that shape those opportunities? How do our decisions collectively help create those conditions?
+Tony has worked very hard and has grown into an excellent professional. Through education, feedback, and coaching, Tony has acquired skills and learned to make good financial decisions. Tony joined a strong economy, landed a good position right away, and is building a successful career.
+
+Taylor also worked very hard, studied hard, acquired skills, and makes good decisions. But Taylor graduated in the middle of a deep recession. Taylor's career, which started with a long spell of unemployment and temporary gigs, has been much more challenging.
+
+Between January 2015 and March 2020, the prices of meat and eggs barely changed, and then rose by 35 percent in the following six years. A person who in 2012 started a job with a regular 2 percent annual increase saw his purchasing power rise every year through 2021 and, then, shrink every year.
+
+Business failures are much more common during recessions and much rarer during economic expansions. Yes, at any given point in a recession, a restaurant owner might tell you that he is doing fine (due to special circumstances in his locality) and there are businesses that fail during the best of times. But those are exceptions. For the most part, it is easier to raise prices when every other price is rising fast. It is easier to find a job when unemployment is low.
+
+This class is about what shapes people's opportunities and environment, and what decisions can be made, as a nation, to bring about widely-shared prosperity. This chapter will discuss the most important macroeconomic variables and the habits of thought of the people who study them, distinguishing between microeconomic decisions and the macroeconomic context.
 
 ## Reading
 
 Read these short pieces before reading the rest of the chapter:
 
-1.  IMF / *Finance & Development*, "[Gross Domestic Product: An Economy’s All](https://www.imf.org/external/pubs/ft/fandd/basics/14_gdp.htm)." What is one reason to care about GDP growth, and one reason GDP cannot tell us everything we want to know?
+1.  IMF (n.d.) "[Gross Domestic Product: An Economy’s All](https://www.imf.org/external/pubs/ft/fandd/basics/14_gdp.htm)." What is one reason to care about GDP growth, and one reason GDP cannot tell us everything we want to know? It will help you understand @fig-ch1-realgdp-potgpd.
 
-2.  Vermann, Katarina (2012) "[Wait, Is Saving Good or Bad? The Paradox of Thrift](https://www.stlouisfed.org/publications/page-one-economics/2012/05/01/wait-is-saving-good-or-bad-the-paradox-of-thrift)." How could cutting spending help one household but create difficulties if many households do it simultaneously? (Careful: this is about the short-run effect, not about the long-run impact of saving.)
+2.  Vermann, Katarina (2012) "[Wait, Is Saving Good or Bad? The Paradox of Thrift](https://www.stlouisfed.org/publications/page-one-economics/2012/05/01/wait-is-saving-good-or-bad-the-paradox-of-thrift)." How could cutting spending help one household but create difficulties if many households do it simultaneously? (Caveat: this is about the short-run effect, not about the long-run impact of saving.) This will help motivate one of the key habits of the macroeconomist.
 
-3.  Federal Reserve Bank of St. Louis (2025) “[The Differences between Prices and Inflation Explained](https://www.stlouisfed.org/open-vault/2025/july/differences-prices-inflation-explained).” Can inflation fall while the cost of living continues to rise? Explain without using a formula.
+3.  Federal Reserve Bank of St. Louis (2025) “[The Differences between Prices and Inflation Explained](https://www.stlouisfed.org/open-vault/2025/july/differences-prices-inflation-explained).” Can inflation fall while the cost of living continues to rise? Explain without using a formula, as it will help make sense of @fig-ch1-pcepi-pcepilfe
 
-**Microeconomics** is about individual decisions. **Macroeconomics** is about how those individual decisions lead to outcomes for all of us. Micro individual decisions are made with constraints and in response to incentives. Macro context is about how those constraints come about and how those incentives interact.
+It will pay off to revisit your answers when you finish the chapter.
 
-The macro perspective is about feedback. Once you zoom out of individual decisions, you see that these interactions lead to big-picture thinking.
+**Microeconomics** is about individual decisions, made with constraints and in response to individual incentives. For example, a local restaurant may choose to hire more workers or raise its prices to take advantage of weak competition. A patron of that restaurant may choose to eat at home this month. **Macroeconomics** is about how those individual decisions add up, leading to outcomes that affect everyone. If every restaurant increases hiring or raises prices, or if every restaurant customer stays home, the result will impact millions of people's incomes and opportunities. Macro is the context, it is the source of many constraints and the result of incentives interacting. The macro perspective is about feedback. It is about how everyone's actions, when added up, change the parameters within which every person acts, leading to further changes in people's action. Let us consider two examples.
 
-- Often, the individually rational decision depends on everyone else making complementary decisions. For example, a business owner's decision to set up a factory, depends on the availability of workers with the right skills, of suppliers with the right parts and materials, of customers with the purchasing power and need, and on governments with the ability to install and maintain infrastructure.
+- **Complementarity**. In many situations, the individually rational decision depends on everyone else making complementary decisions. For example, a restaurant owner's decision to open a new location depends on the availability of workers with the right skills, on the existence of suppliers with the right parts and materials, on the purchasing power and need of customers, and on government's ability to install and maintain infrastructure.
 
-- Often, too, a decision that is fine for an individual is a problem if done for everyone else. For example, a government prints \$10,000 new dollars and sends them to you: that's great for you! But if everyone in the country gets \$10,000 of newly-printed money, the result is rising prices and shrinking purchasing power for everyone.
+- **The fallacy of composition**. A decision that is fine for an individual is often a problem if done by everyone. For example, a government prints \$10,000 dollars and sends them to one of the restaurant's customers, increasing her spending on the restaurant. But if everyone in the country gets \$10,000 of newly printed money, prices may well rise and purchasing power could shrink for all.
 
-The macro perspective is also about the common good, about what is good for all of us together. Micro decisions are about what is good for us, individually, which can be added up. But macroeconomics is about the institutions, preconditions, and outcomes that are good because they are shared and that can only be enjoyed in common. Prosperity, stability, dynamism, predictability; opportunities and infrastructure; the availability of resources to adapt to change and the willingness to counteract nasty shocks: these topics are the bread and butter of macroeconomics, and they necessarily involve going beyond "each one of us, separately" and ask us to think about "all of us, together."
+The macro perspective is also about the **common good**, about what is good for all of us together. Micro decisions are about what is good for us, individually. But macroeconomics is about the institutions, preconditions, and outcomes that are good because they are shared and that can only be enjoyed in common, such as a stable currency, economic prosperity, and rising living standards.
 
-In Macroeconomics, we focus on questions like:
+What do macroeconomists study? Prosperity, stability, dynamism, predictability. Opportunities and infrastructure. The availability of resources to adapt to change; the willingness to counteract adverse shocks. These topics are at the center of macroeconomics because they necessarily involve going beyond "each one of us, separately" and ask us to think about "all of us, together."
 
-1.  What determines how well people can live and why do living standards rise?
+In Macroeconomics, we focus on questions such as:
 
-2.  Why is it so hard (or easy) for millions of people to find work?
+1.  What determines how well people can live and why do living standards rise? (discussed in Part 1 of this book and illustrated by @fig-ch1-realgdp-potgpd)
 
-3.  Why does the financial system normally work really well? Why does it suddenly crash sometimes?
+2.  How does the rest of the world affect our country? (discussed in Part 2 and illustrated by @fig-ch1-exportsImports)
 
-4.  What drives changes in the purchasing power of my money?
+3.  Why does the financial system normally work and why does it suddenly crash? (discussed in Part 3 and illustrated by @fig-ch1-financialStress)
 
-5.  Can society, through its government, come up with policies to manage the economy?
+4.  What drives changes in the purchasing power of our money? (discussed in Part 4 and illustrated by @fig-ch1-pcepi-pcepilfe)
 
-You want to know what opportunities are available to you. Your parents want to know what opportunities will be available to their children. Your job outlook depends on where and when you are looking. Will next year's raise actually let you buy more? Why does the economic situation change, and can we do something about it?
+5.  Why is it so hard (or easy) for millions of people to find work? (discussed in Part 5 and illustrated by @fig-ch1-unrate-nrou)
 
-## Three Graphs
+6.  Can society, through its government, design and implement policies to manage the economy? (discussed in Parts 6 and 7 and illustrated by @fig-ch1-interestrates and @fig-ch1-Debt)
 
-The blue, solid line is the actual size of the economy of the United States since 1947. Notice the periods when the economy shrank, but also notice the long-term pattern of growth around potential output, the dashed red line.
+You want to know what opportunities are available to you. Your parents want to know what opportunities your generation will have. Your job outlook depends on where and when you are looking. Will next year's raise actually let you buy more? Why does the economic situation change, and can we do something about it? To answer questions like this, macroeconomists start with data.
 
-::: {#fig-realgdp-potgpd}
+## The Key Macroeconomic Variables
+
+These three graphs show the performance of the economy of the United States over the last few decades. They help us see beyond the small details, the trees of an individual's job or cost of living, to the entire country's performance, which determines opportunities and challenges for everyone.
+
+If you had started a restaurant in 2008, you would have faced significant difficulties. Spending on and production of goods and services collapsed and would not recover for many years. But if you had started it in 2017, your restaurant would have been buoyed by a strong economy. In @fig-ch1-realgdp-potgpd, you can see **Real Gross Domestic Product**, the sum of all production in the country, the actual size of the economy of the United States since 1947, in the blue, solid line. Notice the periods when the economy shrank (such as 2008 and 2020, marked with gray bars) and the periods when it grew.
+
+Also notice **Potential GDP**, drawn as a dashed red line, which is our estimate for long-term productive capacity. The actual economy tends to fluctuate around capacity, shown by how the blue line fluctuates around the red.
+
+::: {#fig-ch1-realgdp-potgpd}
 ```{=html}
 <div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=21amZ&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
 ```
 :::
 
-How hard is it to find work? If you are looking for work, and can't find it, you are considered "unemployed." There are many reasons for unemployment, some of which depend on the state of the economy (which explains the difference between the blue solid line and the red dashed line).
+How hard is it to find work? If you had lost your job in 2009, you might not have found another one for five years. But if you lost it in 2017, chances are good that you would have found a better one fairly quickly.
 
-::: {#fig-unrate-nrou}
+If you are looking for work and cannot find it, you are considered "unemployed." In @fig-ch1-unrate-nrou, the blue line is the **rate of unemployment**, the percentage of the unemployed among people who are looking for work. The red dashed line is the **non-cyclical unemployment rate**, which is our estimate of the unemployment rate outside of recessions or economic booms.There are many reasons for unemployment, some of which depend on the state of the economy, illustrated as the difference between the two lines. Remember these definitions in Exercise 2.
+
+::: {#fig-ch1-unrate-nrou}
 ```{=html}
 <div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=21anb&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
 ```
 :::
 
-How quickly are things getting more expensive? That depends on which "things" we are talking about. The blue solid line shows you the *growth rate* of the prices of everything consumers buy. The red dashed line is also a growth rate of prices, but excluding shocks that are quickly reversed.
+How quickly are things getting more expensive? Rapidly rising inflation allows a restaurant owner to raise prices without fearing a loss of customers, while the purchasing power of the workers' wages is eroded away. In times of low inflation, wages and other fixed payments hold their value; in times of high inflation, large amounts of effort must be devoted to protecting purchasing power.
 
-::: {#fig-pcepi-pcepilfe}
+The rate of growth of prices is called inflation. The blue line in this graph shows the percent change in prices of all goods and services consumers buy from one year to the next. The red dashed line excludes food and energy, whose prices swing the most, in order to focus on underlying trends. Because of how inflation is defined, as long as it is positive, prices rise. A fall in inflation means that prices rise more slowly. The official target for inflation in the United States is 2 percent per year. When was the last time the US hit that target consistently?
+
+::: {#fig-ch1-pcepi-pcepilfe}
 ```{=html}
 <div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=21amM&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
 ```
 :::
 
+Let us read the three graphs together. In 2020, as a consequence of the COVID-19 Pandemic and the associated lockdowns, 20 million jobs disappeared. @fig-ch1-unrate-nrou shows that unemployment increased rapidly, from 3.8 in the first three months of the year to 13 percent. With fewer people working, real output fell by nearly 2 trillion dollars. The growth rate of prices fell from about 1.7 percent to less than 1 percent as consumers pared back their purchases.
+
+But as the US economy recovered from the Pandemic, the economy grew by nearly 3 trillion dollars through the end of 2021. Unemployment fell significantly below 4 percent and inflation (as measured by the Personal Consumption Expenditures index), boosted by large government stimulus packages and rapid growth of the money supply, surpassed 7 percent.
+
+It pays off to look at the three graphs together, because a single graph will give you an incomplete picture. In 2020, unemployment rose (which was undesirable) but inflation fell (which helped); the reason they did is connected to the fall in real GDP and the reasons for this fall. To do this, macroeconomists rely on graphs, but not because they have any intrinsic explanatory power. Graphs tell us what happened: it is up to a good theory to explain *why* and *how* it happened. We need a causal mechanism and complementary evidence.
+
+Put differently, we give a great deal of importance to variables like **real GDP per capita**, the size of the economy divided by the population. But we know that a single variable can never be a complete answer to complicated questions like "are people better off?" So we want to *measure* economic performance, and we want to *explain* it, but we also want to *evaluate* it. Never confuse "up" with "good."
+
+### Interest rates, financial stress, government debt, trade imbalances, exchange rates
+
+A macroeconomic conversation will often involve other important variables. An **interest rate** is a percentage amount that a borrower pays to a lender. Interest rates are typically higher for loans that take longer to pay off. Borrowers with a higher risk of non-payment carry a higher interest rate. In @fig-ch1-interestrates you see three interest rates:
+
+- The blue line is the rate that financial institutions pay to each other on one-day loans. These loans are (nearly) risk free because the borrower offers very good security to the lender. We will discuss how this works in @sec-AssetPrices.
+
+- The red dashed line is the average rate on a 30-year mortgage. A mortgage is typically secured by a home, meaning that if a borrower does not pay back the mortgage, the bank can take the house and sell it. A mortgage loan is not at all risk free: even during good times, borrowers are behind on payments on about 2 percent of mortgages in the United States. The delinquency rate topped 11 percent during the 2008 financial crisis.
+
+- The dotted green line is the interest rate on credit cards. Options for recovery of loans on credit cards are more limited, expensive, and time-consuming. Credit-card lenders charge a higher interest rate at least partly to compensate for the probability of loss.
+
+::: {#fig-ch1-interestrates}
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=21HWM&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+:::
+
+In @sec-FinancialCrises we will discuss the reasons and the mechanisms for instances in which the financial system does not work, often measured in terms of increased perceptions of risk, rising volatility, and falling asset prices. The Federal Reserved Bank of St. Louis builds a Financial Stress Index using 18 indicators. You can see the severity of the 2008 financial crisis by the duration and intensity of measured stress; in contrast, the financial stress brought about by the 2020 lockdowns was quickly brought under control by intervention from the Federal Reserve.
+
+::: {#fig-ch1-financialStress}
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=21I9H&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+:::
+
+The government can try to fight recessions by buying goods when no one else wants to; or by lowering taxes and increasing consumers' disposable income. The price for **deficit spending** is the accumulation of **government debt**, financial obligations that the federal government incurs toward its creditors. @fig-ch1-Debt shows that federal debt typically rises during recessions (the gray bars). Whether it falls to the previous level depends on the government's will to cut spending and raise taxes during expansions.
+
+::: {#fig-ch1-Debt}
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=20in1&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+:::
+
+Any country's economy depends on other countries' economies. In the same way that families buy what they need from stores and sell what they have, **exports** are sales of goods or services to another country; **imports** are purchases from other countries. The **balance of trade** was approximately zero until the early eighties, when a persistent **trade deficit** opened. The trade deficit has continued to widen in the twentieth century
+
+::: {#fig-ch1-exportsImports}
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=21IAN&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+:::
+
+To buy our exports, foreigners need our currency. To buy imports, we need foreign currency. How many units of domestic currency do we have to give in order to buy a unit of foreign currency? In other words, how much is our currency worth, in terms of a different currency? There are hundreds of currencies, but 75% of US trade is done with merely 10 countries, with Mexico, Canada, and China taking the top three spots and 36 percent of US trade. Here is the number of Mexican Pesos it takes to buy one US dollar. As this number goes up, the value of the US dollar rises and the value of the Mexican peso falls.
+
+::: {#fig-ch1-USDMXN}
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=21IEv&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+:::
+
+There are many more macroeconomic variables, many of them very important, and throughout this book you will learn some of them. More importantly, you will learn how to think like an economist.
+
 ## The Habits of the Macroeconomist
 
-To think like a macroeconomist is to
+- **Follow Connections**. Everyone's spending is someone else's income: if you spend less at the local restaurant, what happens to the restaurant workers' income? Business owners who want to buy new capital rely on someone else's saving. For example, if a tech hyperscaler wants to spend a billion dollars on data centers, they will tap into people's saving through the financial system. Pumping money into the economy (as was done during 2020-2021) increases spending but can lead to inflation.
 
-- **Follow Connections**. If you spend less at the local restaurant, what happens to the restaurant workers' income? Everyone's spending is someone else's income; people save so that others may invest in new capital; pumping money into the economy increases spending but can also lead to inflation.
+- **Add It Up**. If everyone spends less, what happens to everyone's income? In microeconomics, one person's spending does not change the entire economy. In macroeconomics, we *aggregate*, meaning that we add up: add up spending on all products (aggregate expenditure), add up the incomes of workers and owners (national income), add up the production of farmers, factories, and financial firms and everyone else (gross domestic product), add up every asset that is generally accepted goods and services (money supply), or add up everyone who is looking for a job (unemployed).
 
-- **Add It Up**. If *everyone* spends less, what happens to everyone's income? In Micro, one person's spending doesn't change the entire economy. In Macro, we *aggregate*, meaning that we add up: add up spending on all products, add up the incomes of workers and owners, add up the production of farmers, factories, and financial firms, add up everything that can be considered money.
+- **Keep It Real**. It's not about the dollars you get paid – it's about how much they can buy. It's about how living standards change, how your material welfare changes. If your wages rise by 10 percent but prices rise by 11 percent, you are no richer: your **nominal** wages may have risen but your **real** wages have shrunk by 1 percent. The growth rate in prices is show in @fig-ch1-pcepi-pcepilfe.
 
-- **Keep It Real**. It's not about the dollars you get paid – it's about how much they can buy. It's about how living standards change, how your material welfare changes. If your wages rise by 10% but prices rise by 11%, you are no richer. If a country produces 20 times more than another country but has 30 times more people, it's not more prosperous.
+- **Separate the Long and Short of It**. A country is richer because of a long-term trend, as its economy grew over generations. But its people might have trouble finding work in any particular year due to temporary fluctuations around that trend, known as business cycles. When real GDP (the blue line in @fig-ch1-realgdp-potgpd) shrinks, the economy is in recession; when it grows, the economy experiences an expansion. The distinction between short-run cycles and the long-run path is crucial to macroeconomics.
 
-- **Separate the Long and Short of It**. A country is richer because of a long-term trend, as its economy grew over generations. But its people might have trouble finding work in any particular year due to temporary fluctuations around that trend. The distinction between short-run cycles and the long-run path is crucial to macroeconomics.
+- **Cut It Some Slack.** An economy can operate above its potential, or short of it, meaning that real GDP can be above or below potential GDP. Potential output, the country's productive capacity (estimated by the dashed red line in @fig-ch1-realgdp-potgpd), is the maximum output that can be sustained given our current resources and technology. If the economy is producing less than its capacity, you see unemployment. Inflation typically picks up if the economy is operating above capacity.
 
-- **Cut It Some Slack.** An economy can operate above its potential, or short of it. If the economy is producing less than its capacity, you see unemployment. Inflation typically picks up if the economy is operating above capacity.
+- **Look at the Forest.** "How is the economy doing?" cannot be answered from one number. You need to look at the whole picture. GDP growth, inflation, and unemployment are the main macroeconomic variables, and many others are important (such as interest rates or the exchange rate). An accurate aggregate can conceal differences across households and communities (a particular family or city can fall behind while the average rises) but our focus is on that average, on the context within which everyone lives and works.
 
-- **Look at the Forest.** "How is the economy doing?" is not the kind of question you can ask by just looking at one number. You need to look at the whole picture: GDP growth, inflation, and unemployment are the three big statistics, but even an accurate aggregate can conceal differences across households and communities.
+- **Explain, Test, Repeat.** It's easy to tell a simple, memorable story. But the truth is often more interesting and more complex. Build a real explanation of the world around you, and then test it by asking, "if my explanation is true, then what would I observe?" For example, suppose you theorize (as we will do in this book) that higher interest rates reduce inflation: then you should see businesses borrow and produce less when interest rates rise. Moreover, be careful not to confuse correlation (two variables moving together) with causation (one variable making the other one happen).
 
-- **Explain, Test, Repeat.** It's easy to tell a simple, memorable story. But the truth is often more interesting and more complex. Build a real explanation of the world around you, and then test it by asking, "if my explanation is true, then what would I observe?"
+## Summary
+
+A macroeconomist looks at the big picture of the economy. This is interesting for at least three reasons. First, it is the context in which individuals make their decisions. People move, take a job, or marry; families have children, buy houses, or go on vacations; businesses expand or cut back; voters pick a candidate for president; governments fight challenging environments, and societies achieve their goals: all work, succeed, or struggle, within the macroeconomic environment.
+
+Second, because the intellectual challenge is exhilarating. It is hard enough to understand a single market or a single decision. But understanding hundreds of millions of workers, billions of economic transactions, trillions of dollars of production, all interacting with each other, and doing it rigorously and consistently, is a truly great adventure.
+
+Third, because of the immense consequences of a good macroeconomic environment for people’s well-being, for the success or failure of governments and political regimes, and for the stability and prosperity of societies. As Nobel Laureate Robert Lucas said,
+
+> Is there some action a government of India could take that would lead the Indian economy to grow like Indonesia’s or Egypt’s? If so, *what,* exactly? If not, what is it about the “nature of India” that makes it so? The consequences for human welfare involved in questions like these are simply staggering: Once one starts to think about them, it is hard to think about anything else. [@lucas1988]
 
 ## Exercises
 
 ### Interpret the Data
 
-Look back at @fig-realgdp-potgpd. Can output rise over a long time but fall over a shorter period?
+Look back at @fig-ch1-realgdp-potgpd. Can output rise over a long time but fall over a shorter period?
 
-Search the internet for this answer, and explain it in your own words: if unemployment is 5%, does that mean that 95% of the population is employed? Look at @fig-unrate-nrou for last month's unemployment rate.
+Search the internet for this answer, and explain it in your own words: if unemployment is 5%, does that mean that 95% of the population is employed? Look at @fig-ch1-unrate-nrou for last month's unemployment rate.
 
-@fig-pcepi-pcepilfe shows that between June 2022 and December 2024, inflation fell from more than 9% to 2.6%. Does this mean that prices returned to where they started? Hint: the definition of inflation is "the growth rate of prices."
-
-Macroeconomists love graphs. But not because they explain anything. Graphs tell us what happened, but it is up to a good theory to explain *why* and *how* it happened. We need a causal mechanism and complementary evidence.
-
-We also love variables like "GDP per capita," which is the size of the economy divided by the population. But we know that a single variable can never be a complete answer to complicated questions like "are people better off?" So we want to **measure** economic performance, and we want to **explain** it, but we also want to **evaluate** it. Never confuse "up" with "good."
+@fig-ch1-pcepi-pcepilfe shows that between June 2022 and December 2024, inflation fell from more than 9% to 2.6%. Does this mean that prices returned to where they started? Hint: the definition of inflation is "the growth rate of prices."
 
 ### Think About It
 
@@ -109,13 +189,13 @@ Choose one dashboard measure, like GDP, unemployment, or inflation. What does it
 
 ### Try It Yourself
 
-1.  Go to <https://fred.stlouisfed.org/> and search for "real gdp per person." You should find "Real gross domestic product per capita" pretty quickly. What do you think is the difference between this and what is plotted in @fig-realgdp-potgpd? What happened in 2008 and 2020? We are better off than people were in 1950 ... how much better?
+1.  Go to <https://fred.stlouisfed.org/> and search for "real gdp per person." You should find "Real gross domestic product per capita" pretty quickly. What do you think is the difference between this and what is plotted in @fig-ch1-realgdp-potgpd? What happened in 2008 and 2020? We are better off than people were in 1950 ... how much better?
 
 2.  Go to [FRED](https://fred.stlouisfed.org/) and search for PAYEMS. Click to open the graph. Then select only the last 5 Years by clicking on 5Y. And then click on Edit Graph at the top right. Change the Units to "Change, Thousands of Persons." This graph shows you how many jobs are added every month in the United States. What do you think – is the US economy in good shape?\
-    Compare this graph with @fig-unrate-nrou: how is payroll employment related to the unemployment rate?
+    Compare this graph with @fig-ch1-unrate-nrou: how is payroll employment related to the unemployment rate?
 
 3.  Go to FRED and search for CPIAUCSL. This is the typical cost of living in an American City, rescaled so that everything is measured as a percentage of 1982-1984. (Don't ask - no one really knows they picked why those years. I guess they just had to pick something.) When do prices go *down* in the United States – what do those gray bars mean? Which are some of the periods in which prices have risen faster?\
     Pro tip: in Edit Graph \> Format, click on Log Scale Left. Then the slope of the line is the inflation rate. When did the US last experience a *long period* of high inflation?\
-    This CPIAUSCL is different from the economic variable plotted in @fig-pcepi-pcepilfe. What's the difference? You may have to do a little internet research.
+    This CPIAUSCL is different from the economic variable plotted in @fig-ch1-pcepi-pcepilfe. What's the difference? You may have to do a little internet research.
 
 Problem 1 is about living standards. Problem 2 is about our ability to find work. Problem 3 is about the purchasing power of our money.

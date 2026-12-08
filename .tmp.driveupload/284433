@@ -1,0 +1,1575 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Gabriel X. Martinez">
+
+<title>2&nbsp; Living Standards and Productivity – aMindLikeARazor</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./CapitalDiminishing.html" rel="next">
+<link href="./MacroPerspective.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-b154b0d4ec1a6df114faa5bfa54b9690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./LivingStandards.html">Economic Growth</a></li><li class="breadcrumb-item"><a href="./LivingStandards.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Living Standards and Productivity</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">aMindLikeARazor</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Introduction</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./intro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MacroPerspective.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">The Macroeconomic Perspective</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Economic Growth</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./LivingStandards.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Living Standards and Productivity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CapitalDiminishing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Capital Accumulation and the Steady State</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Technology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Technology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Institutions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Institutions and Culture for Economic Growth</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Gross Domestic Product, Saving, and Investment</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CapitalFlows.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./SavingInvestment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Exchange Rates and the Financial System</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./SavingCredit.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Saving and Credit Markets</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./FinancialSystem.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./AssetPrices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ExchangeRates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./FinancialCrises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./summary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Summary</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#reading" id="toc-reading" class="nav-link active" data-scroll-target="#reading"><span class="header-section-number">2.1</span> Reading</a></li>
+  <li><a href="#sec-ch2-quicklookathistory" id="toc-sec-ch2-quicklookathistory" class="nav-link" data-scroll-target="#sec-ch2-quicklookathistory"><span class="header-section-number">2.2</span> A quick look at history</a></li>
+  <li><a href="#the-simple-math-of-growth-rates" id="toc-the-simple-math-of-growth-rates" class="nav-link" data-scroll-target="#the-simple-math-of-growth-rates"><span class="header-section-number">2.3</span> The simple math of growth rates</a></li>
+  <li><a href="#sec-ch2-ASmithExplanation" id="toc-sec-ch2-ASmithExplanation" class="nav-link" data-scroll-target="#sec-ch2-ASmithExplanation"><span class="header-section-number">2.4</span> Adam Smith’s explanation</a></li>
+  <li><a href="#sec-ch2-alternativeExplanations" id="toc-sec-ch2-alternativeExplanations" class="nav-link" data-scroll-target="#sec-ch2-alternativeExplanations"><span class="header-section-number">2.5</span> Alternative explanations for the wealth of nations: short-cuts that became dead ends</a>
+  <ul class="collapse">
+  <li><a href="#expropriation" id="toc-expropriation" class="nav-link" data-scroll-target="#expropriation"><span class="header-section-number">2.5.1</span> Expropriation</a></li>
+  <li><a href="#natural-resources" id="toc-natural-resources" class="nav-link" data-scroll-target="#natural-resources"><span class="header-section-number">2.5.2</span> Natural Resources</a></li>
+  <li><a href="#more-workers" id="toc-more-workers" class="nav-link" data-scroll-target="#more-workers"><span class="header-section-number">2.5.3</span> More workers</a></li>
+  <li><a href="#imitation" id="toc-imitation" class="nav-link" data-scroll-target="#imitation"><span class="header-section-number">2.5.4</span> Imitation</a></li>
+  <li><a href="#capital-accumulation" id="toc-capital-accumulation" class="nav-link" data-scroll-target="#capital-accumulation"><span class="header-section-number">2.5.5</span> Capital accumulation</a></li>
+  <li><a href="#reducing-the-number-of-young-dependents" id="toc-reducing-the-number-of-young-dependents" class="nav-link" data-scroll-target="#reducing-the-number-of-young-dependents"><span class="header-section-number">2.5.6</span> Reducing the number of young dependents</a></li>
+  <li><a href="#money-and-credit-creation" id="toc-money-and-credit-creation" class="nav-link" data-scroll-target="#money-and-credit-creation"><span class="header-section-number">2.5.7</span> Money and credit creation</a></li>
+  <li><a href="#manipulation-of-prices-or-exchange-rates" id="toc-manipulation-of-prices-or-exchange-rates" class="nav-link" data-scroll-target="#manipulation-of-prices-or-exchange-rates"><span class="header-section-number">2.5.8</span> Manipulation of prices or exchange rates</a></li>
+  <li><a href="#misrepresentation-of-economic-data" id="toc-misrepresentation-of-economic-data" class="nav-link" data-scroll-target="#misrepresentation-of-economic-data"><span class="header-section-number">2.5.9</span> Misrepresentation of economic data</a></li>
+  </ul></li>
+  <li><a href="#productivity-as-the-key-determinant-of-living-standards" id="toc-productivity-as-the-key-determinant-of-living-standards" class="nav-link" data-scroll-target="#productivity-as-the-key-determinant-of-living-standards"><span class="header-section-number">2.6</span> Productivity as the key determinant of living standards</a>
+  <ul class="collapse">
+  <li><a href="#sources-of-productivity-growth" id="toc-sources-of-productivity-growth" class="nav-link" data-scroll-target="#sources-of-productivity-growth"><span class="header-section-number">2.6.1</span> Sources of productivity growth</a></li>
+  </ul></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">2.7</span> Summary</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">2.8</span> Exercises</a>
+  <ul class="collapse">
+  <li><a href="#interpret-the-data" id="toc-interpret-the-data" class="nav-link" data-scroll-target="#interpret-the-data"><span class="header-section-number">2.8.1</span> Interpret the data</a></li>
+  <li><a href="#think-about-it" id="toc-think-about-it" class="nav-link" data-scroll-target="#think-about-it"><span class="header-section-number">2.8.2</span> Think about it</a></li>
+  <li><a href="#try-it-yourself" id="toc-try-it-yourself" class="nav-link" data-scroll-target="#try-it-yourself"><span class="header-section-number">2.8.3</span> Try it yourself</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./LivingStandards.html">Economic Growth</a></li><li class="breadcrumb-item"><a href="./LivingStandards.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Living Standards and Productivity</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-LivingStandards" class="quarto-section-identifier"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Living Standards and Productivity</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Gabriel X. Martinez </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Imagine living in your hometown, today, with only $25/week, in today’s prices, to pay for rent, groceries, gas, education, clothing, medical care, and fun. Adjusting for changes in prices, this is how the vast majority of humanity lived since the dawn of history until relatively recently. In other words, everyone was not only poor, but miserably poor. Even kings and queens didn’t have electricity, toilets, or the internet. Millions died from diseases that today we prevent with soap and water.</p>
+<p>Today, a typical American family makes roughly $2,000 a week. You probably grew up with four times as much space in your house as your great-grandfather had. You expect varied, well-balanced meals, with whatever protein, carb, and vegetable you might choose, from a well-stocked supermarket or a huge array of dine-out options. None of this would have been possible for great-grandma (even if she was quite wealthy). Rather than a packed closet, your great-grandparents might have had one change for work and another for Sundays. More than likely, quite a few of their siblings or cousins died in infancy. Their grandfathers were likely too ill to be playing golf on Saturdays.</p>
+<p>Today, when we want light at home (or cooling or heating), we just flip a switch: no trudging to the forest for firewood. Today, practically everyone can read or write. Back in 1870, 20% of Americans couldn’t. Nearly everyone graduates high school today: it was rare in 1900 (90 versus 6 percent). Going to college is normal today; college was restricted to the very rich in 1900 (38 versus 1.8 percent).</p>
+<p>Information and entertainment, travel and leisure, retirement and vacations. Long-distance communication and transportation by land or air. Personal security and protection from violence. The quality of the legal system, of roads, of water and air. As much as we romanticize the idyllic past, and without denying much charm and community (for the fortunate), there is hardly a material measure in which you are not immensely better off than your great-grandparents.</p>
+<p>For that reason, <a href="#fig-hockeystick" class="quarto-xref">Figure&nbsp;<span>2.1</span></a> might be one of the most meaningful graphs you will see. Living standards barely changed for a long time. Then, there was a break. Living standards have risen roughly exponentially, for 200 years, in practically every country in the world.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p>To take one example, the typical inhabitant of Greece in the year 1 A.D. enjoyed the equivalent of $1,275 a year, or $24.5 a week, in today’s prices. After eighteen centuries of 0.01% annual growth, his descendant would have enjoyed $1,537 a year in 1833, or $29.5 a week. Then, things changed, and in 2007, right before the financial crisis, Greek real GDP per capita was $28,823 a year, or $554 a week. Nothing for millennia, nearly a twentyfold increase in the last two hundred years.</p>
+<div id="fig-hockeystick" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-hockeystick-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe src="https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database?tab=line&amp;time=1..latest&amp;country=GBR~MADDISON_WO~MADDISON_WE~MADDISON_EA~MADDISON_LA~MADDISON_EE~MADDISON_MENA~CHN~FRA~ESP~ITA~GRC" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-hockeystick-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2.1
+</figcaption>
+</figure>
+</div>
+<p>Material living standards concern access to goods and services. Is that the same as being happy, holy, or good? No.&nbsp;Authentic development is not merely economic growth. Really human development fosters the growth of each person and of the whole person, taught <span class="citation" data-cites="paulvi1967">Paul VI (<a href="references.html#ref-paulvi1967" role="doc-biblioref">1967</a>)</span>. Yet access to goods and services is a useful metric of material well-being. We care about the amount of goods and services available to people in a country, real GDP, <span class="math inline">\(Y\)</span>, divided by how many people there are in the country, <span class="math inline">\(N\)</span>:</p>
+<p><span class="math display">\[\frac{Y}{N}\]</span></p>
+<p>We call it <strong>real GDP per capita</strong>, or real GDP per person (think of “real” as “price-adjusted”). <a href="#fig-hockeystick" class="quarto-xref">Figure&nbsp;<span>2.1</span></a> shows how it changed over time and across many countries. Why not GDP, the total size of the economy? Because <em>per capita</em> output is what we actually care about: is our best single summary of our material living standards. (It is not a complete summary. It does not necessarily take into account unpaid work, nonmarket values, changes in the quality of goods and services, or for that matter inequality in the distribution of income.)</p>
+<p>In this chapter, we are going to explore the simple arithmetic of growth rates: why we care so much about seemingly small differences in growth rates. Then we will try to understand what determines the growth rate in living standards, first, by decomposing the formula into three parts, and then by exploring a few explanations of the differences in growth rates. The conclusion will be that productivity matters most. You will learn to compute growth rates and doubling times, decompose living standards into three factors, learn how to discard wrong explanations for growth, and explain why productivity is the best explanation.</p>
+<section id="reading" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="reading"><span class="header-section-number">2.1</span> Reading</h2>
+<p>Read these short pieces before reading the rest of the chapter:</p>
+<ol type="1">
+<li><p>Roser, Max (2026) “<a href="https://ourworldindata.org/data-insights/how-is-life-at-different-levels-of-gdp-per-capita">How is life at different levels of GDP per capita?</a>” Beyond possessions, what tends to be better in richer countries? In other words, why do we care about “living standards”?</p></li>
+<li><p>OECD (2025) “<a href="https://www.oecd.org/en/about/news/press-releases/2025/07/oecd-job-markets-remain-resilient-but-population-ageing-will-cause-significant-labour-shortages-and-fiscal-pressures.html">OECD job markets remain resilient but population ageing will cause significant labour shortages and fiscal pressures.</a>” Could population aging slow growth in output per person? This will help you see the importance of <a href="#eq-ch2-GDPpopDecomposition" class="quarto-xref">Equation&nbsp;<span>2.4</span></a>.</p></li>
+<li><p>Iimi, Atsushi (2006) “<a href="https://www.elibrary.imf.org/view/journals/023/0035/015/article-A012-en.xml">Botswana: Avoiding the Resource Curse</a>.” What besides diamonds helps explain Botswana’s success? We will explore this, and other explanations, in <a href="#sec-ch2-alternativeExplanations" class="quarto-xref"><span>Section 2.5</span></a>.</p></li>
+<li><p>Roy, Diana and Amelia Cheatham (2024) “<a href="https://www.cfr.org/backgrounders/venezuela-crisis">Venezuela: The Rise and Fall of a Petrostate</a>.” How could oil wealth <em>weaken</em> a country’s ability to produce other goods and services—and weaken the incentives for accountable government?</p></li>
+</ol>
+</section>
+<section id="sec-ch2-quicklookathistory" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="sec-ch2-quicklookathistory"><span class="header-section-number">2.2</span> A quick look at history</h2>
+<p><a href="#tbl-regional-rates" class="quarto-xref">Table&nbsp;<span>2.1</span></a> shows where and when growth took off. The break in the trend of the growth of living standards was a worldwide phenomenon. Starting in the early 1820s, countries like the United States were growing at historically unprecedented rates. Growth sped up in some regions after 1920 and almost everywhere after 1950. By 1980, sustained growth rates that would have previously been impossible were normal. The world-average growth rate today is about triple the 1820-1870 rate.</p>
+<div id="tbl-regional-rates" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-regional-rates-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2.1: Average real GDP growth rates per region, in percent.
+</figcaption>
+<div aria-describedby="tbl-regional-rates-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Region</th>
+<th style="text-align: right;">1820 to 1870</th>
+<th style="text-align: right;">1870 to 1920</th>
+<th style="text-align: right;">1920 to 1950</th>
+<th style="text-align: right;">1950 to 1980</th>
+<th style="text-align: right;">1980 to 2022</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">East Asia</td>
+<td style="text-align: right;">0.17%</td>
+<td style="text-align: right;">0.40%</td>
+<td style="text-align: right;">-0.30%</td>
+<td style="text-align: right;">4.53%</td>
+<td style="text-align: right;">4.00%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Eastern Europe</td>
+<td style="text-align: right;">0.75%</td>
+<td style="text-align: right;">-0.20%</td>
+<td style="text-align: right;">3.74%</td>
+<td style="text-align: right;">2.91%</td>
+<td style="text-align: right;">1.80%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Latin America</td>
+<td style="text-align: right;">0.60%</td>
+<td style="text-align: right;">1.19%</td>
+<td style="text-align: right;">1.53%</td>
+<td style="text-align: right;">2.88%</td>
+<td style="text-align: right;">1.17%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Middle East and North Africa</td>
+<td style="text-align: right;">0.41%</td>
+<td style="text-align: right;">0.78%</td>
+<td style="text-align: right;">1.20%</td>
+<td style="text-align: right;">3.66%</td>
+<td style="text-align: right;">2.61%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">South and Southeast Asia</td>
+<td style="text-align: right;">-0.16%</td>
+<td style="text-align: right;">0.55%</td>
+<td style="text-align: right;">-0.15%</td>
+<td style="text-align: right;">1.93%</td>
+<td style="text-align: right;">3.60%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sub-Saharan Africa</td>
+<td style="text-align: right;">0.16%</td>
+<td style="text-align: right;">0.55%</td>
+<td style="text-align: right;">-0.80%</td>
+<td style="text-align: right;">1.44%</td>
+<td style="text-align: right;">1.25%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Western Europe</td>
+<td style="text-align: right;">0.83%</td>
+<td style="text-align: right;">0.79%</td>
+<td style="text-align: right;">1.33%</td>
+<td style="text-align: right;">3.59%</td>
+<td style="text-align: right;">1.64%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">USA, Canada, Australia, NZ</td>
+<td style="text-align: right;">1.24%</td>
+<td style="text-align: right;">1.49%</td>
+<td style="text-align: right;">1.40%</td>
+<td style="text-align: right;">2.25%</td>
+<td style="text-align: right;">1.62%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">World</td>
+<td style="text-align: right;">0.63%</td>
+<td style="text-align: right;">0.96%</td>
+<td style="text-align: right;">1.00%</td>
+<td style="text-align: right;">2.59%</td>
+<td style="text-align: right;">2.01%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Approx. doubling time</td>
+<td style="text-align: right;">110 years</td>
+<td style="text-align: right;">73 years</td>
+<td style="text-align: right;">70 years</td>
+<td style="text-align: right;">27 years</td>
+<td style="text-align: right;">35 years</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="the-simple-math-of-growth-rates" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="the-simple-math-of-growth-rates"><span class="header-section-number">2.3</span> The simple math of growth rates</h2>
+<p>How does economic growth work, numerically? To understand it, we need to do a little simple math.</p>
+<div class="example">
+<p>Why can we say that a country doubles its real GDP per capita every 9 years if it grows at 8 percent per year?</p>
+<p><span class="math display">\[
+\text{years to doubling}=\frac{\ln2}{\ln(1+0.08)}\approx\frac{72}{8}=9
+\]</span></p>
+</div>
+<p>You are a leader in your community in Greece, around 1 A.D. Every year, the typical person enjoys $1,275 worth of goods and services. Living standards have grown, and will continue to grow, at about 0.01 percent a year. In other words, the founder of your polis, twenty-five generations ago, ruled over a very similar city.</p>
+<p>The city is debating whether to implement a policy. In exchange for political and economic changes, the growth rate of real GDP per capita will increase to 1 percent a year? Is it worth it? The powerful people, whose position would be threatened, argue that a 1 percentage point difference is not very much. Incumbents win, and 70 generations later, around 1800, living standards have barely budged.</p>
+<p>Some people claim that, if the city were able to encourage enough economic dynamism and political change, it might be able to produce 2 percent annual growth. No one listens. Would you do it?</p>
+<p>In the animation below, change the starting real GDP per capita and the average annual growth rate. Change the starting value to $1,275, and then see what happens to real GDP per capita when the growth rate goes from 0.01 to 1 to 2 percent.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="92" data-source-offset="-2"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 91;"><span id="cb1-92"><a href="#cb1-92" aria-hidden="true" tabindex="-1"></a>viewof startingGDP <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>([<span class="dv">100</span><span class="op">,</span> <span class="dv">150000</span>]<span class="op">,</span> {</span>
+<span id="cb1-93"><a href="#cb1-93" aria-hidden="true" tabindex="-1"></a>  <span class="dt">value</span><span class="op">:</span> <span class="dv">1000</span><span class="op">,</span></span>
+<span id="cb1-94"><a href="#cb1-94" aria-hidden="true" tabindex="-1"></a>  <span class="dt">step</span><span class="op">:</span> <span class="dv">100</span><span class="op">,</span></span>
+<span id="cb1-95"><a href="#cb1-95" aria-hidden="true" tabindex="-1"></a>  <span class="dt">label</span><span class="op">:</span> <span class="st">"Starting real GDP per capita ($)"</span></span>
+<span id="cb1-96"><a href="#cb1-96" aria-hidden="true" tabindex="-1"></a>})</span>
+<span id="cb1-97"><a href="#cb1-97" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-98"><a href="#cb1-98" aria-hidden="true" tabindex="-1"></a>viewof growthPercent <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>([<span class="dv">0</span><span class="op">,</span> <span class="dv">15</span>]<span class="op">,</span> {</span>
+<span id="cb1-99"><a href="#cb1-99" aria-hidden="true" tabindex="-1"></a>  <span class="dt">value</span><span class="op">:</span> <span class="fl">0.00</span><span class="op">,</span></span>
+<span id="cb1-100"><a href="#cb1-100" aria-hidden="true" tabindex="-1"></a>  <span class="dt">step</span><span class="op">:</span> <span class="fl">0.01</span><span class="op">,</span></span>
+<span id="cb1-101"><a href="#cb1-101" aria-hidden="true" tabindex="-1"></a>  <span class="dt">label</span><span class="op">:</span> <span class="st">"Annual growth rate (%)"</span></span>
+<span id="cb1-102"><a href="#cb1-102" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell hidden">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="109" data-source-offset="-2"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 108;"><span id="cb2-109"><a href="#cb2-109" aria-hidden="true" tabindex="-1"></a>startingYear <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb2-110"><a href="#cb2-110" aria-hidden="true" tabindex="-1"></a><span class="co">// new Date().getFullYear()</span></span>
+<span id="cb2-111"><a href="#cb2-111" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-112"><a href="#cb2-112" aria-hidden="true" tabindex="-1"></a>growthRate <span class="op">=</span> growthPercent <span class="op">/</span> <span class="dv">100</span></span>
+<span id="cb2-113"><a href="#cb2-113" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-114"><a href="#cb2-114" aria-hidden="true" tabindex="-1"></a>yearsToDouble <span class="op">=</span> growthRate <span class="op">&gt;</span> <span class="dv">0</span></span>
+<span id="cb2-115"><a href="#cb2-115" aria-hidden="true" tabindex="-1"></a>  <span class="op">?</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">log</span>(<span class="dv">2</span>) <span class="op">/</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">log1p</span>(growthRate)</span>
+<span id="cb2-116"><a href="#cb2-116" aria-hidden="true" tabindex="-1"></a>  <span class="op">:</span> <span class="kw">null</span></span>
+<span id="cb2-117"><a href="#cb2-117" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-118"><a href="#cb2-118" aria-hidden="true" tabindex="-1"></a>projectionLength <span class="op">=</span> yearsToDouble <span class="op">===</span> <span class="kw">null</span></span>
+<span id="cb2-119"><a href="#cb2-119" aria-hidden="true" tabindex="-1"></a>  <span class="op">?</span> <span class="dv">50</span></span>
+<span id="cb2-120"><a href="#cb2-120" aria-hidden="true" tabindex="-1"></a>  <span class="op">:</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">max</span>(<span class="dv">50</span><span class="op">,</span> yearsToDouble)</span>
+<span id="cb2-121"><a href="#cb2-121" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-122"><a href="#cb2-122" aria-hidden="true" tabindex="-1"></a>dollarFormat <span class="op">=</span> <span class="kw">new</span> <span class="bu">Intl</span><span class="op">.</span><span class="fu">NumberFormat</span>(<span class="st">"en-US"</span><span class="op">,</span> {</span>
+<span id="cb2-123"><a href="#cb2-123" aria-hidden="true" tabindex="-1"></a>  <span class="dt">style</span><span class="op">:</span> <span class="st">"currency"</span><span class="op">,</span></span>
+<span id="cb2-124"><a href="#cb2-124" aria-hidden="true" tabindex="-1"></a>  <span class="dt">currency</span><span class="op">:</span> <span class="st">"USD"</span><span class="op">,</span></span>
+<span id="cb2-125"><a href="#cb2-125" aria-hidden="true" tabindex="-1"></a>  <span class="dt">maximumFractionDigits</span><span class="op">:</span> <span class="dv">0</span></span>
+<span id="cb2-126"><a href="#cb2-126" aria-hidden="true" tabindex="-1"></a>})</span>
+<span id="cb2-127"><a href="#cb2-127" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-128"><a href="#cb2-128" aria-hidden="true" tabindex="-1"></a>doublingMessage <span class="op">=</span> yearsToDouble <span class="op">===</span> <span class="kw">null</span></span>
+<span id="cb2-129"><a href="#cb2-129" aria-hidden="true" tabindex="-1"></a>  <span class="op">?</span> <span class="st">"At 0% growth, GDP per capita stays constant."</span></span>
+<span id="cb2-130"><a href="#cb2-130" aria-hidden="true" tabindex="-1"></a>  <span class="op">:</span> <span class="st">"Real GDP per capita first reaches at least twice its current value in "</span></span>
+<span id="cb2-131"><a href="#cb2-131" aria-hidden="true" tabindex="-1"></a>    <span class="op">+</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">ceil</span>((startingYear <span class="op">+</span> yearsToDouble))</span>
+<span id="cb2-132"><a href="#cb2-132" aria-hidden="true" tabindex="-1"></a>    <span class="op">+</span> <span class="st">", after "</span> <span class="op">+</span> yearsToDouble</span>
+<span id="cb2-133"><a href="#cb2-133" aria-hidden="true" tabindex="-1"></a>    <span class="op">+</span> <span class="st">" years."</span></span>
+<span id="cb2-134"><a href="#cb2-134" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-135"><a href="#cb2-135" aria-hidden="true" tabindex="-1"></a>projection <span class="op">=</span> <span class="bu">Array</span><span class="op">.</span><span class="fu">from</span>(</span>
+<span id="cb2-136"><a href="#cb2-136" aria-hidden="true" tabindex="-1"></a>  {<span class="dt">length</span><span class="op">:</span> projectionLength <span class="op">+</span> <span class="dv">1</span>}<span class="op">,</span></span>
+<span id="cb2-137"><a href="#cb2-137" aria-hidden="true" tabindex="-1"></a>  (_<span class="op">,</span> t) <span class="kw">=&gt;</span> ({</span>
+<span id="cb2-138"><a href="#cb2-138" aria-hidden="true" tabindex="-1"></a>    <span class="dt">year</span><span class="op">:</span> startingYear <span class="op">+</span> t<span class="op">,</span></span>
+<span id="cb2-139"><a href="#cb2-139" aria-hidden="true" tabindex="-1"></a>    <span class="dt">elapsed</span><span class="op">:</span> t<span class="op">,</span></span>
+<span id="cb2-140"><a href="#cb2-140" aria-hidden="true" tabindex="-1"></a>    <span class="dt">gdp</span><span class="op">:</span> startingGDP <span class="op">*</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">pow</span>(<span class="dv">1</span> <span class="op">+</span> growthRate<span class="op">,</span> t)</span>
+<span id="cb2-141"><a href="#cb2-141" aria-hidden="true" tabindex="-1"></a>  })</span>
+<span id="cb2-142"><a href="#cb2-142" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-2-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-2-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-2-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-2-4" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-2-5" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-2-6" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-2-7" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb3" data-startfrom="148" data-source-offset="-2"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 147;"><span id="cb3-148"><a href="#cb3-148" aria-hidden="true" tabindex="-1"></a>doublingMessage</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-3-1" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb4" data-startfrom="150" data-source-offset="-21"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 149;"><span id="cb4-150"><a href="#cb4-150" aria-hidden="true" tabindex="-1"></a>Inputs<span class="op">.</span><span class="fu">table</span>(projection<span class="op">,</span> {</span>
+<span id="cb4-151"><a href="#cb4-151" aria-hidden="true" tabindex="-1"></a>  <span class="dt">columns</span><span class="op">:</span> [<span class="st">"year"</span><span class="op">,</span> <span class="st">"elapsed"</span><span class="op">,</span> <span class="st">"gdp"</span>]<span class="op">,</span></span>
+<span id="cb4-152"><a href="#cb4-152" aria-hidden="true" tabindex="-1"></a>  <span class="dt">header</span><span class="op">:</span> {</span>
+<span id="cb4-153"><a href="#cb4-153" aria-hidden="true" tabindex="-1"></a>    <span class="dt">year</span><span class="op">:</span> <span class="st">"Year"</span><span class="op">,</span></span>
+<span id="cb4-154"><a href="#cb4-154" aria-hidden="true" tabindex="-1"></a>    <span class="dt">elapsed</span><span class="op">:</span> <span class="st">"Years elapsed"</span><span class="op">,</span></span>
+<span id="cb4-155"><a href="#cb4-155" aria-hidden="true" tabindex="-1"></a>    <span class="dt">gdp</span><span class="op">:</span> <span class="st">"Real GDP per capita"</span></span>
+<span id="cb4-156"><a href="#cb4-156" aria-hidden="true" tabindex="-1"></a>  }<span class="op">,</span></span>
+<span id="cb4-157"><a href="#cb4-157" aria-hidden="true" tabindex="-1"></a>  <span class="dt">format</span><span class="op">:</span> {</span>
+<span id="cb4-158"><a href="#cb4-158" aria-hidden="true" tabindex="-1"></a>    <span class="dt">year</span><span class="op">:</span> d <span class="kw">=&gt;</span> <span class="bu">String</span>(d)<span class="op">,</span></span>
+<span id="cb4-159"><a href="#cb4-159" aria-hidden="true" tabindex="-1"></a>    <span class="dt">elapsed</span><span class="op">:</span> d <span class="kw">=&gt;</span> <span class="bu">String</span>(d)<span class="op">,</span></span>
+<span id="cb4-160"><a href="#cb4-160" aria-hidden="true" tabindex="-1"></a>    <span class="dt">gdp</span><span class="op">:</span> d <span class="kw">=&gt;</span> dollarFormat<span class="op">.</span><span class="fu">format</span>(d)</span>
+<span id="cb4-161"><a href="#cb4-161" aria-hidden="true" tabindex="-1"></a>  }<span class="op">,</span></span>
+<span id="cb4-162"><a href="#cb4-162" aria-hidden="true" tabindex="-1"></a>  <span class="dt">rows</span><span class="op">:</span> <span class="dv">15</span></span>
+<span id="cb4-163"><a href="#cb4-163" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-3-2" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+</div>
+<p>The basic tool at work is this:</p>
+<p><span class="math display">\[
+\text{Next year's value} = \text{This year's value}  \times (1 + growth\ rate)
+\]</span></p>
+<p>For example, if real GDP per person is $10,000 today and it is growing at 2 percent, it will be <span class="math inline">\(10000 \times (1+0.02) = 10,200\)</span> at the end of the first year. If instead of one year, the comparison is over many years, the formula changes: we raise the last parenthesis to the power of however many years have elapsed. Suppose it is <span class="math inline">\(t\)</span> years:</p>
+<p><span id="eq-compoundGrowth"><span class="math display">\[
+Final\ value = starting\ value \times (1 + growth\ rate)^t
+\tag{2.1}\]</span></span></p>
+<p>Real GDP per person will be <span class="math inline">\(10000 \times (1+0.02)^2 = 10,404\)</span> at the end of the second year. If you solve <a href="#eq-compoundGrowth" class="quarto-xref">Equation&nbsp;<span>2.1</span></a> for the growth rate,<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> you get the average growth rate between any two periods: <span class="math display">\[
+\text{average&nbsp;growth&nbsp;rate} = \left(\frac{final\ value}{starting\ value}\right)^\frac{1}{t} - 1
+\]</span></p>
+<div class="example">
+<p>The fictional country of Karimanta’s real GDP per person was $10,000 in year 0 and $22,000 in year 20. What was Karimanta’s average growth rate over those twenty years?</p>
+<p><span class="math display">\[
+\begin{aligned}
+\text{average&nbsp;growth&nbsp;rate} &amp;= \left(\frac{22000}{10000}\right)^\frac{1}{20} - 1\\
+&amp;= \left(2.2\right)^\frac{1}{20} - 1\\
+&amp;=1.04021 -1\\
+&amp;=0.04021
+\end{aligned}
+\]</span></p>
+<p>The average growth rate for Karimanta was 4.02 percent over those years.</p>
+</div>
+<p>It turns out doubling time <span class="math inline">\(t\)</span> is approximately <span id="eq-rule72"><span class="math display">\[t=\frac{72}{r\times100} \tag{2.2}\]</span></span> This is called <strong>the Rule of 72</strong>. How long will it take for your savings to double if they are growing at 6 percent?</p>
+<p><span class="math display">\[
+t=\frac{72}{0.06\times 100}=\frac{72}{6}=12
+\]</span></p>
+<div class="deeper">
+<p>Is it the Rule of 72 or the Rule of 70? If you are starting from <span class="math inline">\(X_0\)</span>, doubling means getting to <span class="math inline">\(2X_0\)</span> in <span class="math inline">\(t\)</span> years. Using the previous formula, we are saying that <span class="math inline">\(X_0 \times (1+r)^t=2X_0\)</span>. What we want is <span class="math inline">\(t\)</span>. To get it, divide by <span class="math inline">\(X_0\)</span> to get <span class="math inline">\((1+r)^t=2\)</span>. Then take natural logs of both sides to get <span class="math inline">\(t\ln(1+r)=\ln(2)\)</span>. Then solve for <span class="math inline">\(t\)</span>. The result will be</p>
+<p><span id="eq-ExactDoubling"><span class="math display">\[t=\frac{\ln(2)}{\ln(1+r)} \tag{2.3}\]</span></span></p>
+<p>It is not hard to punch a formula like this into a spreadsheet: just type</p>
+<p>=ln(2) / ln(1 + growthrate)</p>
+<p>and replace “growthrate” with the right value, say, 0.02. The animation uses this exact formula. But what if you want a quick-and-dirty answer without a spreadsheet? (The question is, why would you?) Then you should make two approximations.</p>
+<ul>
+<li><p>First, <span class="math inline">\(\ln2 = 0.69314718056\)</span>, so round it to <span class="math inline">\(\ln2 \approx 0.69\)</span>.</p></li>
+<li><p>Second, if <span class="math inline">\(r\)</span> is very small, <span class="math inline">\(ln(1+r) \approx r\)</span>.</p></li>
+</ul>
+<p>If you were dealing with extremely small growth rates, such as 0.01 percent, 69.3 is the correct numerator. With larger <span class="math inline">\(r\)</span> rates, the inaccuracy in the denominator has to be compensated for. For rates like 5 percent, 70 works better. At about 8 percent, 72 is nearly exact. We use 72 because you can divide it by lots of numbers easily, including 1, 2, 3, 4, 6, 8, and 9. This will give you <a href="#eq-rule72" class="quarto-xref">Equation&nbsp;<span>2.2</span></a>.</p>
+</div>
+<div class="activity">
+<p>Let’s look at some specific comparisons.</p>
+<ul>
+<li><p>Between the year 1000 and the year 1963, China’s real GDP per capita grew from $1225 to $1253. At that pace, how long would it have taken for living standards to double? (Answer: 2,000 years.) Since 1963, Chinese real GDP per capita grew to $19,238 in 2020. What was the average growth rate? At that pace, how often did living standards double?</p></li>
+<li><p>Botswana, in southern Africa, had $612 real GDP per capita, less than half the income of China in 1963. By 2020, it had grown to $16,352. Indeed, between the mid-1970s and the mid-2010s, real GDP per capita was higher in Botswana than in China. What was Botswana’s average growth rate, and how often did it double?</p></li>
+<li><p>At $7208, Chile was almost six times richer than China in 1963. Its real GDP per capita grew to $22,740 by 2020, still beating China, but the gap is only a few thousand dollars. The reason is a lower average growth rate, which means longer doubling times. What were Chile’s average growth rate and doubling time?</p></li>
+<li><p>1963 real GDP per capita in the United States, $21,390, after adjusting for inflation, was some 17 times bigger than China’s at the time. Living standards in the US have also been growing, to $58,487 in 2020. Since China has been growing faster, now US living standards are only three times larger. What are the average US growth rate and doubling time?</p></li>
+</ul>
+<p>Here are the answers:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: right;">average growth rate</th>
+<th style="text-align: right;">years to doubling</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">CHN</td>
+<td style="text-align: right;">4.91%</td>
+<td style="text-align: right;">14.46</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">BWA</td>
+<td style="text-align: right;">5.93%</td>
+<td style="text-align: right;">12.02</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">CHL</td>
+<td style="text-align: right;">2.04%</td>
+<td style="text-align: right;">34.38</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">USA</td>
+<td style="text-align: right;">1.78%</td>
+<td style="text-align: right;">39.27</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="sec-ch2-ASmithExplanation" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="sec-ch2-ASmithExplanation"><span class="header-section-number">2.4</span> Adam Smith’s explanation</h2>
+<p>In 1776, a former professor in Scotland published a book that would change the world.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> Adam Smith’s <a href="https://www.econlib.org/library/Smith/smWN.html?chapter_num=3#book-reader">Wealth of Nations</a> opens with the key to the question of this chapter: why do some countries grow richer than others? His answer boils it down to two factors, the effectiveness of labor and the proportion engaged in useful labor.</p>
+<p>We can improve on Smith’s answer, splitting his second factor into two:</p>
+<ol type="1">
+<li><p>Productivity, or output per hour worked</p></li>
+<li><p>Average hours worked per employed person</p></li>
+<li><p>The proportion of the population who is employed, known as the employment-to-population ratio.</p></li>
+</ol>
+<p>We can see the relation between the factors with a little math.</p>
+<p><span id="eq-ch2-GDPpopDecomposition"><span class="math display">\[\begin{aligned}
+\frac{Output}{Population} &amp;= \frac{Output}{Hours}\times \frac{Hours}{Workers}\times \frac{Workers}{Population}\\
+&amp;=\frac{Y}{h}\times \frac{h}{L}\times \frac{L}{N}\\
+&amp;=\text{productivity}\times\text{average hours per worker}\times\text{proportion employed}
+\end{aligned} \tag{2.4}\]</span></span></p>
+<p>Smith points out that the effectiveness of labor is likely to be more strongly related to living standards than the others. Yes, <em>other things equal</em>, if people work longer hours, or if more people work, there should be more goods and services available. Between two equally productive people, the one who works longer will produce more.</p>
+<p>But other things might not be equal. Being more productive means that you can keep the same standard of living with a shorter working week and an earlier retirement. Moreover, higher living standards both allow <em>and</em> require more schooling (and more rest to stay healthy). In an extremely poor country, we would not be surprised to find people working from dawn to dusk, from cradle to grave, just to survive.</p>
+<div class="example">
+<p>Calculate real GDP per capita for each of these countries:</p>
+<table class="caption-top table">
+<caption>Four hypothetical countries. Fill in the last column using <a href="#eq-ch2-GDPpopDecomposition" class="quarto-xref">Equation&nbsp;<span>2.4</span></a>.</caption>
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Country</th>
+<th style="text-align: right;">Output per hour ($)</th>
+<th style="text-align: right;">Average hours per worker</th>
+<th style="text-align: right;">Employment-to-population ratio</th>
+<th style="text-align: right;">Real GDP per capita ($)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">1,800</td>
+<td style="text-align: right;">50%</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">1,800</td>
+<td style="text-align: right;">60%</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">C</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">2,000</td>
+<td style="text-align: right;">50%</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">D</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">1,800</td>
+<td style="text-align: right;">50%</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="sec-ch2-alternativeExplanations" class="level2" data-number="2.5">
+<h2 data-number="2.5" class="anchored" data-anchor-id="sec-ch2-alternativeExplanations"><span class="header-section-number">2.5</span> Alternative explanations for the wealth of nations: short-cuts that became dead ends</h2>
+<p>Before we accept Smith’s ideas, let us explore other possibilities for why some nations are richer than others. Do you have your own theory?</p>
+<section id="expropriation" class="level3" data-number="2.5.1">
+<h3 data-number="2.5.1" class="anchored" data-anchor-id="expropriation"><span class="header-section-number">2.5.1</span> Expropriation</h3>
+<p>The most obvious and historically popular way for a country to become richer than its neighbors is to invade them and steal their wealth. <strong>The shortcut:</strong> Military conquest followed by looting and wholesale expropriation (for example, <a href="https://www.biblegateway.com/passage/?search=2%20Kings%2024&amp;version=NABRE">2 Kings 24: 10-16</a>) enriches one party. <strong>Why it fails</strong>: since the victor has not learned how to create new wealth, the stolen assets eventually break down. Moreover, the threat of theft discourages productive activity by everyone else, including by the citizens in the victor’s own country. The excessive strength of the state produces a short-lived boost and long-term decline. <strong>Could it work?</strong> The ill-gotten proceeds could be used to finance innovation. This would require forgoing violence, typically through social change in which the military leaders are replaced by merchants. This political change is hard. So is changing the easy-gains-and-glory mindset to one of protecting private property and prioritizing steady and widely shared improvements. In other words, the powerful must decide that development is in their best interests – or people who think so must take power. The United Kingdom and the United States made this change over many centuries, with 1688 and 1776 as key moments.</p>
+</section>
+<section id="natural-resources" class="level3" data-number="2.5.2">
+<h3 data-number="2.5.2" class="anchored" data-anchor-id="natural-resources"><span class="header-section-number">2.5.2</span> Natural Resources</h3>
+<p>A country could discover vast amounts of natural resources (or take them from someone else): the most obvious example is the Spanish conquest of the Americas. <strong>The shortcut</strong>: find a resource whose value is much greater than the effort spent in extracting it. Gold, diamonds and oil come to mind.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> Live easy from the proceeds. <strong>Why it fails</strong>: easy access encourages corruption and “rent-seeking” behavior. Entrepreneurs focus their energy on political access and capturing privilege. Institutions are weakened, discouraging other productive activity. When resources run out, the country ends up poorer than it started. <strong>Could it work?</strong> The country could develop institutions to generate incentives for the reinvestment of wealth into productive activity, exploiting the resource with moderation and self-control: the US, Botswana, and Norway are good examples; Venezuela and the Democratic Republic of Congo are counterexamples.</p>
+</section>
+<section id="more-workers" class="level3" data-number="2.5.3">
+<h3 data-number="2.5.3" class="anchored" data-anchor-id="more-workers"><span class="header-section-number">2.5.3</span> More workers</h3>
+<p>Acquire more workers, for example, through the slave trade (or, quite differently, through immigration). <strong>The shortcut</strong>: rather than expensive investments in machinery or risky bets on innovation, taking advantage of vulnerable workers seems a good way to extract surplus. <strong>Why it fails</strong>: especially if the workers are exploited or prevented from participating as humans, they do not contribute to innovation. And, analogously to the previous scenario, an overabundance of easy and cheap labor short-circuits the incentive to innovate and invest. <strong>Could it work?</strong> Depending on the country’s institutions and culture (or maybe after a radical change in these institutions through revolution or civil war), workers are given freedom and access, and are allowed and encouraged to be entrepreneurial and innovative. In the best of cases, the workers are acquired precisely because of their drive, entrepreneurial spirit, and innovative capacity. The American Civil War and the end of slavery (and the immigration of refugee scientists into the US before World War II) provide successful cases.</p>
+</section>
+<section id="imitation" class="level3" data-number="2.5.4">
+<h3 data-number="2.5.4" class="anchored" data-anchor-id="imitation"><span class="header-section-number">2.5.4</span> Imitation</h3>
+<p>Copy others’ success. <strong>The shortcut</strong>: replicate the richer country’s institutions, technology, procedures, and culture. <strong>Why it fails</strong>: the “recipes” that worked in a rich country may well depend on a vast array of cultural and historical factors that are hard to copy-and-paste. The copyist may fail to adapt successful strategies to its own circumstances; or may simply not have acquired the habits, culture, institutions, and infrastructure for its own innovation and technological development. Most importantly, a culture of copying discourages the protection of intellectual property and reduces the incentives to innovate. Copying without developing one’s own research capacity, schools, and institutions for innovation hits a wall when easy gains are exhausted. <strong>Could it work?</strong> The copyist could make it a priority to develop its own research and entrepreneurial abilities, protecting private property, and shielding innovators from political pressure and jealousy. China is a complicated example of both sides of this coin: state will need to limit its own power and allow decentralized innovation.</p>
+</section>
+<section id="capital-accumulation" class="level3" data-number="2.5.5">
+<h3 data-number="2.5.5" class="anchored" data-anchor-id="capital-accumulation"><span class="header-section-number">2.5.5</span> Capital accumulation</h3>
+<p>Factories and manufacturing. This explanation is so important historically, so enormously influential, that we will devote <a href="CapitalDiminishing.html" class="quarto-xref"><span>Chapter 3</span></a> to it. The strategy was much in vogue in the Soviet Union between 1950 and 1987 and in Latin America in the 1960s (“import-substituting industrialization”) and its logic is to accumulate massive amounts of manufacturing capacity, often through central planning and tariff protection against trade. Central planners typically prefer massive, tangible investments in concrete and steel that can remain under their control, rather than intangible and uncertain investments in creativity that are controlled by others. <strong>The shortcut</strong>: for a while, the country grows fast as it builds more factories and infrastructure, generating a sense that the country is winning the manufacturing race. This works especially well if the country starts out with large amounts of surplus labor from an unproductive agricultural sector, and it is favored by decision-making from the top echelons of government in order to unify the country behind a goal. <strong>Why it fails</strong>: capital accumulation without technological progress eventually leads to stagnation due to diminishing returns (as we will see in <a href="CapitalDiminishing.html" class="quarto-xref"><span>Chapter 3</span></a>). In addition, heavy state-administered investment boosts growth in the short run but prevents the innovation needed to sustain long-term progress. <strong>Could it work?</strong> If the industrialization is led by decentralized innovators, with the state playing an important but supporting role, technology advances alongside capital accumulation. Western Europe, the U.S., Canada, Australia, and New Zealand have followed this pattern.</p>
+</section>
+<section id="reducing-the-number-of-young-dependents" class="level3" data-number="2.5.6">
+<h3 data-number="2.5.6" class="anchored" data-anchor-id="reducing-the-number-of-young-dependents"><span class="header-section-number">2.5.6</span> Reducing the number of young dependents</h3>
+<p>Reducing the number of young dependents, sometimes through national campaigns of forced sterilization and birth reduction. <strong>The shortcut</strong>: by reducing the number of mouths to feed that are not yet productive, real GDP <em>per capita</em> increases. <strong>Why it fails</strong>: across the rich world, societies are facing a collapse of future young workers and are struggling to reverse fertility. The reason is that insofar as families do not take into account the <em>positive</em> externalities their fertility produces for the rest of society, the result is family sizes that are seen as too small:</p>
+<ul>
+<li><p>Eventually workers age and become old dependents and the birth dearth becomes a scarcity of workers to support the elderly.</p></li>
+<li><p>The young, who are disproportionately the source of innovation and technological progress, become scarce.</p></li>
+<li><p>A shortage of consumers reduces the incentive to produce and develop new ideas.</p></li>
+</ul>
+<p>Unlike other strategies considered here, involving militaries, factories, or oil fields, the state struggles to reverse it. Crucially, it leads to cultural changes that, so far, appear impossible to reverse: most rich countries today are trying to increase fertility, with nearly no success. <strong>Could it work?</strong> In theory, families could internalize the negative and positive externalities and, with generosity and prudence, make decisions without prioritizing individual convenience. The blunt tools of state action would have to be more restrained; medical technologies that aid natural family planning, encouraging openness and communication within marriage, would have to become popular, and culture would have to prioritize sacrifice more than consumption.</p>
+</section>
+<section id="money-and-credit-creation" class="level3" data-number="2.5.7">
+<h3 data-number="2.5.7" class="anchored" data-anchor-id="money-and-credit-creation"><span class="header-section-number">2.5.7</span> Money and credit creation</h3>
+<p>Popular with politicians who want quick results (and who cannot accept that economics can be true), a country can try to increase the amount of money in the economy without <em>first</em> increasing productive capacity. <strong>The shortcut</strong>: thanks to money creation, or a bank lending boom, or borrowing from abroad, there is a rapid increase in spending on consumer goods by families and individuals. Prosperity and indeed euphoria take over society. <strong>Why it fails</strong>: producing more money to buy goods and services without increasing the capacity to produce those services leads to “too much money chasing too few goods” and to very high inflation. When this is paired with borrowing (domestically or from abroad), the accumulation of debts that cannot be repaid leads to a financial crisis. <strong>Could it work?</strong> This strategy gets the cart before the horse, but the idea has a grain of truth: a society cannot prosper without sufficient money and credit. The institutions of monetary policy would have to develop systems that ensure that credit and money supply grow just right to support increases in productive activity.</p>
+</section>
+<section id="manipulation-of-prices-or-exchange-rates" class="level3" data-number="2.5.8">
+<h3 data-number="2.5.8" class="anchored" data-anchor-id="manipulation-of-prices-or-exchange-rates"><span class="header-section-number">2.5.8</span> Manipulation of prices or exchange rates</h3>
+<p>Price or exchange rate manipulation are sometimes used together with some of the above strategies. <strong>The shortcut</strong>: one of the shortcuts above produces distortions in the economy. Rather than remove that distortion, the government attempts to compensate for it with another distortion, such as price controls or a multiplicity of exchange rates. This creates the impression of action and produces gains for some sectors of society. <strong>Why it fails</strong>: manipulation in the market opens policy making to corruption and rent-seeking from groups that want to be among the winners from the policy. Interfering with price signals creates excess demands or supplies, generating dead-weight loss and distorting incentives. <strong>Could it work?</strong> If there is some distortion in the economy (for example, a single employer who acts like a monopsony), the welfare loss can be reduced with a government policy (for example, a minimum wage). In practice, it is very difficult to get it right and avoid rent-seeking and distorted incentives.</p>
+</section>
+<section id="misrepresentation-of-economic-data" class="level3" data-number="2.5.9">
+<h3 data-number="2.5.9" class="anchored" data-anchor-id="misrepresentation-of-economic-data"><span class="header-section-number">2.5.9</span> Misrepresentation of economic data</h3>
+<p>Lying. From Potemkin villages in Tsarist Russia to Greece’s falsifying national accounts to enter the European Union to firing the heads of statistical offices that bring unwelcome news, this is a popular policy when all else fails. <strong>The shortcut</strong>: “fake it until you make it”: if a country appears to have achieved a desirable level of prosperity, it might gain access to clubs or beneficial alliances. <strong>Why it fails</strong>: since chicanery does not increase productive capacity, it does not increase the nation’s long-term wealth, but rather encourages more cheating. <strong>Could it work?</strong> No.&nbsp;Fake prosperity does not create real capacity.</p>
+<p>It should be clear that some of the strategies could very well work <em>if at the same time innovation becomes self-sustaining</em> (see <a href="Technology.html" class="quarto-xref"><span>Chapter 4</span></a>). The crucial distinction is between a one-time increase in real GDP per capita and a sustained, multi-generation increase. To take an example: suppose a policy increases real GDP per capita by 20 percent in one year. This is equivalent to 2 percent over nine years, which is nice, but is nowhere near the long-term growth documented in <span class="quarto-unresolved-ref">?sec-ch</span> .</p>
+<p>As Pippin says in <em>The Lord of the Rings</em>, “short cuts make long delays.”</p>
+</section>
+</section>
+<section id="productivity-as-the-key-determinant-of-living-standards" class="level2" data-number="2.6">
+<h2 data-number="2.6" class="anchored" data-anchor-id="productivity-as-the-key-determinant-of-living-standards"><span class="header-section-number">2.6</span> Productivity as the key determinant of living standards</h2>
+<p>What does <a href="#fig-prod-gdppc" class="quarto-xref">Figure&nbsp;<span>2.2</span></a> tell you? Look at these three countries: the United States, China, and India, real GDP per capita of approximately $73,000, $22,000, and $9,000 respectively. The average American worker gets $83.5 out of every hour worked. The average Chinese worker produces $17.7 per hour. The average Indian worker produces $8.1 per hour. Countries with high incomes tend to have high productivity; middle-income countries have middle productivity; low-income countries have low productivity.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
+<div class="keyidea">
+<p>The single most important determinant of long-term living standards is productivity, or output per hour worked.</p>
+</div>
+<div id="fig-prod-gdppc" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-prod-gdppc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe src="https://ourworldindata.org/grapher/labor-productivity-vs-gdp-per-capita?tab=chart" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-prod-gdppc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2.2
+</figcaption>
+</figure>
+</div>
+<p>Evidently, the correlation is not perfect. France and Belgium are more productive than Kuwait, but they have similar real GDP per capita. Iraq and Russia have similar productivity but different living standards. And yet, there is a remarkably strong correlation between worker productivity and living standards.</p>
+<p><strong>Productivity</strong>, as used here, means <em>output per hour of work</em>, <span class="math inline">\(output\ per\ hour=\frac{real\ output}{hours\ worked}\)</span>. Higher productivity producers are more likely to survive and prosper, so this is an important question.</p>
+<div class="example">
+<p>Let’s take an easy, concrete example, a pizza shop. Last year, 4 workers made 80 pizzas in a typical 4-hour shift. 80 pizzas divided by 16 worker-hours = productivity is <em>5 pizzas per worker-hour</em>. Notice that we are not interested in price changes (if the pizza place charges more, that doesn’t count as more output), because real output per hour is tied to workers’ wages, free time, and the benefit consumers receive.</p>
+<p>This year, a better oven and a faster order system have been installed. These help the shop produce 120 pizzas with the same workers and hours. Now the shop has increased its productivity from 5 to 7.5 pizzas per worker-hour. This 50 percent productivity improvement doesn’t come from people working harder or longer. The same hour of work produced more.</p>
+<p>An interesting question (but not one that will detain us here) is, <em>what could the owner do with the gain?</em> Will the shop make more pizzas, or schedule shorter shifts? Will it offer higher pay to the now-more-productive workers, or will it lower prices? Gains in output per hour can be shared in different ways.</p>
+</div>
+<p><a href="#fig-prod-countries-time" class="quarto-xref">Figure&nbsp;<span>2.3</span></a> shows that the productivity of labor has been increasing in nearly every country but, still, workers in some countries are much more productive than in others. For example, in Germany, a worker produces roughly $82.5/hour, compared to $4.5 in Ethiopia. South Korea used to be 7 percent as productive as the United States; the gap has been narrowing and today a Korean worker is about two-thirds as productive as an American one. Brazil’s productivity has increased by 650 percent since 1950; China’s has increased by 3400 percent. These patterns go a long way in explaining both the <em>level</em> of real GDP per capita and its <em>growth rate</em>.</p>
+<div id="fig-prod-countries-time" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-prod-countries-time-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe src="https://ourworldindata.org/grapher/labor-productivity-per-hour-pennworldtable?tab=line&amp;time=1950..2023" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-prod-countries-time-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2.3
+</figcaption>
+</figure>
+</div>
+<p><strong>The basic idea</strong>: Resources are limited. There are only so many hours in the day, so many days in the year (moreover, workers need to rest, acquire education, and engage in leisure). The only way that the same worker can enjoy more goods and services is if each of their hours worked produces more goods and services. (If this sounds obvious to you, good! It is not obvious to everyone, as the “shortcuts” above prove.) Likewise, natural resources are not infinite; their continued extraction hits diminishing returns.</p>
+<p>If the same hours of work produce more goods and services, competition between producers (and bargaining with consumers) delivers the extra output to buyers and workers as lower prices, higher pay, or more leisure.</p>
+<p><strong>The mechanism</strong>: Suppose there is an increase in output per hour. More output means an increase in supply, pushing prices down: falling prices increase quantity demanded; rising quality often leads to an increase in demand.</p>
+<ul>
+<li><p>The demand for labor may rise: employers can afford to attract more workers with higher wages, increasing the workers’ living standards. If the improvement in productivity is widespread enough across the economy, so that inflation slows down, real wages will rise, improving overall living standards.</p></li>
+<li><p>If the productivity improvement is focused in one industry, and if the demand for labor in that industry falls, workers who move to other industries (whose productivity has not improved) increase the labor available there, yielding higher output.</p></li>
+</ul>
+<p>The cotton textile industry between 1800 and 1900 is an example of the first pattern: at the start of the century there was essentially no employment in mills working on cotton textiles – anyone making a cotton dress was doing it with a hand mill at home. Power looms automated 98 percent of the labor needed to weave a yard of cloth over the nineteenth century. What do you think happened to employment in the textile industry, as output per hour grew thirtyfold? Employment grew to over 450,000 jobs in 1920. Why? Because of a hundredfold increase in the demand for cotton cloth, now cheaper and of better quality. Weavers’ wages doubled (although only after 1860) and the wages for complementary skills, such as management and coordination, became more valuable.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
+<p>Agriculture (and cotton textiles since 1940) are an example of the second pattern: across the world, as agricultural productivity has increased dramatically over the last century (as a case in point, the graph shows the cereal yield per hectare). At the same time, the share of the world’s workers in agriculture fell from two-thirds to a quarter (for rich countries, it is less than 5 percent). For example, in the United States the share of workers in agriculture <a href="https://ourworldindata.org/grapher/gdp-vs-agriculture-employment">is less than 2 percent</a> today, but was around 75 percent in 1800. Where did all those workers go? To manufacturing first, and then to services such as management, education, and health care.</p>
+<iframe src="https://ourworldindata.org/grapher/index-of-cereal-production-yield-and-land-use?tab=line" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
+<p><strong>Why it might not work</strong>: a number of preconditions and co-requirements must be met:</p>
+<ul>
+<li><p>Human capital: workers with enough skills, talents, and education must be available to operate the new machinery, understand the new technology, and prepare the next productivity improvement.</p></li>
+<li><p>Saving and investment: often, the productivity improvement requires new (or more) equipment, structures, and intellectual property, which must be funded by sacrificing consumption.</p></li>
+<li><p>Institutions: markets, property rights, a trustworthy legal system, and stable and abundant money provide the incentives and tools to specialize and trade.</p></li>
+<li><p>Competitive labor markets: the rise in wages can attract workers only if workers are able to relocate to growing industries.</p></li>
+<li><p>Support for research and training: culture and government have to be aligned with innovation and the possibility of mistakes.</p></li>
+<li><p>Human dignity: underlying all the above is an understanding that workers and inventors are people who deserve respect, access, and a moral framework.</p></li>
+</ul>
+<section id="sources-of-productivity-growth" class="level3" data-number="2.6.1">
+<h3 data-number="2.6.1" class="anchored" data-anchor-id="sources-of-productivity-growth"><span class="header-section-number">2.6.1</span> Sources of productivity growth</h3>
+<p>Since productivity growth is the most important determinant of the growth of living standards (and the level of productivity the best determinant of the level of living standards), this raises the next question: how and why does productivity increase? What makes workers more productive? Is it more (or better) tools, or more experience and education, or some combination of both? We will consider three related factors in the next three chapters:</p>
+<ol type="1">
+<li><p>The accumulation of capital, both human (education and so on) and physical (machines, etc.) which we will explore in <a href="CapitalDiminishing.html" class="quarto-xref"><span>Chapter 3</span></a>).</p></li>
+<li><p>The progress of technology (discussed in <a href="Technology.html" class="quarto-xref"><span>Chapter 4</span></a>).</p></li>
+<li><p>Institutions and the structure of society (studied in <a href="Institutions.html" class="quarto-xref"><span>Chapter 5</span></a>).</p></li>
+</ol>
+</section>
+</section>
+<section id="summary" class="level2" data-number="2.7">
+<h2 data-number="2.7" class="anchored" data-anchor-id="summary"><span class="header-section-number">2.7</span> Summary</h2>
+<p>In this chapter, we have attempted to answer one of the biggest and oldest questions in economics: why are some nations rich and others poor? What is the nature and origin of the wealth of nations? The lesson of the “math of growth” is the same as that of the tortoise and the hare: it is not enough to be ahead at one point. Long-term living standards depend on the ability to sustain growth over a long period of time.</p>
+<p>We have hinted that Adam Smith’s ideas can be very helpful, especially his focus on productivity growth, which is strongly supported by the data. Countries are richer when their workers produce more output per hour. Many other strategies for increasing a nation’s wealth fall short, mostly because (a) they produce only a temporary increase in output, rather than sustained productivity improvements or (b) they are counterproductive and destroy incentives to innovate and invest.</p>
+<p>It is tempting to look for shortcuts, especially when they benefit some groups in society at the expense of others. Sometimes led by good intentions, governments can distort incentives and indeed encourage corruption and activities that focus on political access and not on productivity.</p>
+<p>The challenge, therefore, is not just looking for ways to extract more work out of the same person (more working hours) or to get more people to work (a larger employment-population ratio), even though both of these factors can contribute. The challenge is to look for incentives and institutions to get workers’ work to be more effective and fruitful. Insofar as this involves creativity and personal participation, it is hard to design and plan for. Governments play a role in supporting inventiveness and protecting its fruits, but ultimately, the wealth of industrialized nations rests more on know-how, technology and skill than on natural resources. As Pope John Paul II said,</p>
+<blockquote class="blockquote">
+<p><em>people work with each other,</em> sharing in a “community of work” which embraces ever widening circles. A person who produces something other than for his own use generally does so in order that others may use it after they have paid a just price, mutually agreed upon through free bargaining. It is precisely the ability to foresee both the needs of others and the combinations of productive factors most adapted to satisfying those needs that constitutes another important source of wealth in modern society. Besides, many goods cannot be adequately produced through the work of an isolated individual; they require the cooperation of many people in working towards a common goal. Organizing such a productive effort, planning its duration in time, making sure that it corresponds in a positive way to the demands which it must satisfy, and taking the necessary risks — all this too is a source of wealth in today’s society. In this way, the <em>role</em> of disciplined and creative <em>human work</em> and, as an essential part of that work, <em>initiative and entrepreneurial ability</em> becomes increasingly evident and decisive. (<span class="citation" data-cites="johnpaulii1991">John Paul II (<a href="references.html#ref-johnpaulii1991" role="doc-biblioref">1991</a>)</span>, emphasis in the original)</p>
+</blockquote>
+</section>
+<section id="exercises" class="level2" data-number="2.8">
+<h2 data-number="2.8" class="anchored" data-anchor-id="exercises"><span class="header-section-number">2.8</span> Exercises</h2>
+<section id="interpret-the-data" class="level3" data-number="2.8.1">
+<h3 data-number="2.8.1" class="anchored" data-anchor-id="interpret-the-data"><span class="header-section-number">2.8.1</span> Interpret the data</h3>
+<ol type="1">
+<li>Click on “edit countries and regions” on <a href="#fig-hockeystick" class="quarto-xref">Figure&nbsp;<span>2.1</span></a>. Pick three countries that you are interested in. Compare their real GDP per capita for three years: today, the approximate year your grandparents were born, 100 years earlier. Find the average growth rate.</li>
+<li>You are the president of your country, where GDP per capita is $20,000. You are going to implement a policy that will increase the growth rate of real GDP per person from 2 to 9 percent. (For context, between 1978 and 2011, US living standards grew at an annual average of 1.8 percent; Chinese living standards grew at an annual average of 8.8 percent.) Using the animation above, compare the value of real GDP per person twenty years from now with and without the policy.</li>
+<li>Compare the productivity levels of the average Mexican worker, the average Bolivian worker, and the average worker from the Netherlands (use the “select countries and regions” to find the countries). What do you expect this means for the average hourly wage of these workers?</li>
+<li>In <a href="#fig-prod-countries-time" class="quarto-xref">Figure&nbsp;<span>2.3</span></a>, you can see that German workers are nearly as productive as American workers. Why, then, is German real GDP per capita only 80% of America’s? Use <a href="#eq-ch2-GDPpopDecomposition" class="quarto-xref">Equation&nbsp;<span>2.4</span></a> to make an educated guess.</li>
+<li>In the same figure, compare Korea and the US in 1950 versus now: has Korea been catching up or falling behind? Compare the UK and the US in the year 2000 and now. The path of German productivity changed markedly at one point: when?</li>
+</ol>
+</section>
+<section id="think-about-it" class="level3" data-number="2.8.2">
+<h3 data-number="2.8.2" class="anchored" data-anchor-id="think-about-it"><span class="header-section-number">2.8.2</span> Think about it</h3>
+<ol type="1">
+<li><p>Prices were lower in 1775. Would someone with $78 a year have been rich back then? If a time traveler visiting 1775 had earned an amount equivalent to $78 a year in colonial currency, she would have had the same purchasing power as someone who had $3460 a year today. What does that mean, “the same purchasing power”?</p></li>
+<li><p>Compare <a href="#eq-ExactDoubling" class="quarto-xref">Equation&nbsp;<span>2.3</span></a> with <a href="#eq-rule72" class="quarto-xref">Equation&nbsp;<span>2.2</span></a> at 1, 4, 8 and 20 percent. Does it matter whether you start at $2,000 or $20,000 for the number of years to doubling?</p></li>
+<li><p>There have been many theories of why some countries are rich and others are poor, some of which we explored in <a href="#sec-ch2-alternativeExplanations" class="quarto-xref"><span>Section 2.5</span></a>. What we are trying to explain is how a country like the United States multiplied its real GDP per capita 65 times since 1650: how do countries manage to sustain positive growth rates, year after year, decade after decade, century after century? The strategies below can produce a one-time increase in income, rather than a sustained upward trend.</p>
+<ol type="a">
+<li><p>“Protect local manufacturing with import tariffs.” How did this work out in <a href="https://www.nber.org/system/files/working_papers/w27919/w27919.pdf">Latin America</a>? Who benefits when local producers are protected? Is anyone hurt domestically?</p></li>
+<li><p>“Increase the proportion of workers out of the population.”</p></li>
+<li><p>“Increase the number of working hours per year.”</p></li>
+</ol></li>
+<li><p>What do you think is the future of US productivity? Do you agree with <a href="https://www.kansascityfed.org/research/economic-review/the-future-of-us-productivity-cautious-optimism-amid-uncertainty/">this article</a>?</p></li>
+</ol>
+</section>
+<section id="try-it-yourself" class="level3" data-number="2.8.3">
+<h3 data-number="2.8.3" class="anchored" data-anchor-id="try-it-yourself"><span class="header-section-number">2.8.3</span> Try it yourself</h3>
+<ol type="1">
+<li><p>Here’s <a href="https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database?tab=line&amp;yScale=log&amp;country=CHN~GBR~USA">a great real GDP per capita comparison</a> between the UK, the USA, and China (using a logarithmic scale to make the fluctuations easier to see). What was the level of the UK’s real GDP per capita in 1000? In 1650? In 1820? In 1950? What was the level of China’s real GDP per capita in 1000? In 1661 (the closest year to 1650 for which data are available)? In 1820? In 1950? What was the level of the United States’ real GDP per capita in 1650? In 1820? In 1950?<br>
+“Real” means these are price-adjusted figures: they already take into account changes in the cost of living. In 1308, the average Briton lived on $1200 a year, price adjusted: think of the goods and services you could buy today, in your hometown, with $1200 a year.</p></li>
+<li><p>What was the average growth rate in the UK between 1000 and 1650? Between 1650 and 1820? Between 1820 and 1943? You can calculate the growth rate in two ways. In Excel, type =RRI( number of periods , original <span class="math inline">\(y\)</span> , ending <span class="math inline">\(y\)</span> ). For example, if I wanted to calculate the average growth rate of a value that grew from 1000 to 2500 over 36 years, I would type<br>
+=RRI(36, 1000, 2500)<br>
+Or you could calculate it this formula (where <span class="math inline">\(n\)</span> is the number of years elapsed): <span class="math display">\[\text{average&nbsp;growth&nbsp;rate}=\left(\frac{y_{new}}{y_{old}}\right)^{1/n}-1\]</span></p>
+<p>Do the same for the United States and for China.</p></li>
+<li><p><a href="https://ourworldindata.org/grapher/labor-productivity-per-hour-pennworldtable?tab=line&amp;stackMode=relative">Productivity grows at radically different rates</a>. What has been the growth rate of productivity in Russia over the available years? In the United States? In South Korea? What do you think can explain these differences?</p></li>
+<li><p><a href="https://www.gapminder.org/tools/#$model$markers$bubble$encoding$y$data$concept=gdp_pcap&amp;space@=geo&amp;=time;;&amp;scale$domain:null&amp;zoomed:null&amp;type:null;;&amp;x$data$concept=ny_gdp_totl_rt_zs&amp;source=wdi&amp;space@=geo&amp;=time;;&amp;scale$domain:null&amp;zoomed:null;;&amp;frame$value=2021;;;;;&amp;chart-type=bubbles&amp;url=v2">Here is the relation</a> between the percentage of GDP that comes from natural resources and the level of real GDP per capita. Is more natural-resource wealth associated with higher living standards?</p></li>
+<li><p><a href="https://www.gapminder.org/tools/#$model$markers$bubble$encoding$y$data$concept=gdp_pcap&amp;space@=geo&amp;=time;;&amp;scale$domain:null&amp;zoomed:null&amp;type:null;;&amp;x$data$concept=tm_tax_mrch_sm_ar_zs&amp;source=wdi&amp;space@=geo&amp;=time;;&amp;scale$domain:null&amp;zoomed:null;;&amp;frame$value=2022;;;;;&amp;chart-type=bubbles&amp;url=v2">Here is the relation</a> between the tax rate on imports (the tariff rate) and real GDP per capita. Are higher tariffs associated with higher living standards?</p></li>
+<li><p>Would you say that <a href="https://www.gapminder.org/tools/#$model$markers$bubble$encoding$y$data$concept=gdp_pcap&amp;space@=geo&amp;=time;;&amp;scale$domain:null&amp;zoomed:null&amp;type:null;;&amp;x$data$concept=aged_15plus_employment_rate_percent&amp;source=sg&amp;space@=geo&amp;=time;;&amp;scale$domain:null&amp;zoomed:null&amp;type:null;;;;;;&amp;chart-type=bubbles&amp;url=v2">the relation</a> between real GDP per capita and the employment-to-population ratio is a strong one?</p></li>
+<li><p>What about hours worked? Working <a href="https://ourworldindata.org/grapher/annual-working-hours-vs-gdp-per-capita-pwt">more hours should make you richer</a>, right? In the United States, the average worker puts in 1,789 hours a year, about the same as in Kyrgyzstan and Congo, with very different living standards.</p></li>
+<li><p><a href="https://humanprogress.org/trends/lighting-costs-near-nothing-now/">William Nordhaus</a> estimates that 1,000 lumen-hours of light took about 5.4 hours of labor to buy in 1800, about 0.22 hours in 1900, and about 0.00008 hours today. Divide by eight to and multiply by 100 percent to convert the three figures to a share of an 8-hour workday. Then, find how many times cheaper light got in work-time terms. Why is work-time a better measure than the number of dollars it took?</p></li>
+<li><p>A pizza shop’s 10 workers each work 40 hours a week and produce 20 units per worker-hour, so weekly output is <span class="math inline">\(10\times 40\times 20=8,000\)</span> units. A new machine raises output per hour by 25%, to 25 units. If hours stay at 40, what is weekly output? If the shop keeps output at 8,000, how many hours does each worker need? Name two other ways the owner could share the gain.</p></li>
+<li><p>A country has output per hour of $0.5, hours per employed person of 1,800 per year, and 50 percent of its population employed. Over 20 years, aging reduces the employment share to 45%, with hours per worker unchanged. Calculate output per person now and after aging (with no productivity growth). What output per hour is needed to restore the original output per person? What annual growth in output per hour over 20 years does that require?</p></li>
+<li><p>The country in the previous problem, starting with output per hour at $0.5, hours per employed person of 1,800 per year, and 50 percent of its population employed, would like to raise its real output per person to $1800. Three policies are proposed: one changes output per hour, another changes hours per employed person, and the third changes the percent of the population employed. Find what would each of these numbers have to be, if you change one at a time? Which policy lever delivers growth sustainably and credibly?</p></li>
+</ol>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-bessen2015" class="csl-entry" role="listitem">
+Bessen, James. 2015. <em>Learning by Doing: The Real Connection Between Innovation, Wages, and Wealth</em>. Yale University Press.
+</div>
+<div id="ref-johnpaulii1991" class="csl-entry" role="listitem">
+John Paul II. 1991. <span>“Centesimus Annus.”</span> <em>Roma: Libreria Editrice Vaticana</em>. <a href="https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html">https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html</a>.
+</div>
+<div id="ref-paulvi1967" class="csl-entry" role="listitem">
+Paul VI. 1967. <em>Populorum Progressio on the Development of Peoples</em>. <a href="https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_26031967_populorum.html">https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_26031967_populorum.html</a>.
+</div>
+</div>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>This graph uses “2011 prices,” which means a dollar with the purchasing power it would have had in 2011. In other graphs in this chapter, the base year is different.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Raise both sides to the power of <span class="math inline">\(1/t\)</span>, then divide both sides by <span class="math inline">\((\text{starting value})^\frac{1}{t}\)</span>, and finally subtract <span class="math inline">\(1\)</span> from both sides.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Granted, it is not the <em>only</em> famous document that came out that year: the United States Declaration of Independence was published four months later.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>There are dozens of easy examples of this dynamic. Here’s a famous one: guano. Guano is accumulated seabird droppings, which were the basis of a huge export boom for Peru between 1840 and 1870, providing 60% of government revenue at the peak and the basis for heavy borrowing. Eventually, guano deposits were exhausted, leading Peru to default on its debts in 1876. A similar story befell Chile’s nitrate industry a couple decades later, which was overtaken by the invention of synthetic fertilizers.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>This graph exhibits a <em>log scale</em> in the vertical axis. This kind of scale spaces numbers on a graph, not by how much they add, but by how many times they multiply. The gap between 10 and 100 is as large as the gap between 1,000 and 10,000, because both are an increase by a factor of ten.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>If you want to read a paper on rapid productivity change and jobs, Bessen, James (2018) <a href="https://www.nber.org/system/files/working_papers/w24235/w24235.pdf">AI and Jobs: The Role of Demand</a> describes what happened in the textile, steel, and automotive industry. <span class="citation" data-cites="bessen2015">(<a href="references.html#ref-bessen2015" role="doc-biblioref">Bessen 2015</a>)</span> has more details.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6IlxyXG52aWV3b2Ygc3RhcnRpbmdHRFAgPSBJbnB1dHMucmFuZ2UoWzEwMCwgMTUwMDAwXSwge1xyXG4gIHZhbHVlOiAxMDAwLFxyXG4gIHN0ZXA6IDEwMCxcclxuICBsYWJlbDogXCJTdGFydGluZyByZWFsIEdEUCBwZXIgY2FwaXRhICgkKVwiXHJcbn0pXHJcblxyXG52aWV3b2YgZ3Jvd3RoUGVyY2VudCA9IElucHV0cy5yYW5nZShbMCwgMTVdLCB7XHJcbiAgdmFsdWU6IDAuMDAsXHJcbiAgc3RlcDogMC4wMSxcclxuICBsYWJlbDogXCJBbm51YWwgZ3Jvd3RoIHJhdGUgKCUpXCJcclxufSlcclxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0yIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiXHJcbnN0YXJ0aW5nWWVhciA9IDFcclxuLy8gbmV3IERhdGUoKS5nZXRGdWxsWWVhcigpXHJcblxyXG5ncm93dGhSYXRlID0gZ3Jvd3RoUGVyY2VudCAvIDEwMFxyXG5cclxueWVhcnNUb0RvdWJsZSA9IGdyb3d0aFJhdGUgPiAwXHJcbiAgPyBNYXRoLmxvZygyKSAvIE1hdGgubG9nMXAoZ3Jvd3RoUmF0ZSlcclxuICA6IG51bGxcclxuXHJcbnByb2plY3Rpb25MZW5ndGggPSB5ZWFyc1RvRG91YmxlID09PSBudWxsXHJcbiAgPyA1MFxyXG4gIDogTWF0aC5tYXgoNTAsIHllYXJzVG9Eb3VibGUpXHJcblxyXG5kb2xsYXJGb3JtYXQgPSBuZXcgSW50bC5OdW1iZXJGb3JtYXQoXCJlbi1VU1wiLCB7XHJcbiAgc3R5bGU6IFwiY3VycmVuY3lcIixcclxuICBjdXJyZW5jeTogXCJVU0RcIixcclxuICBtYXhpbXVtRnJhY3Rpb25EaWdpdHM6IDBcclxufSlcclxuXHJcbmRvdWJsaW5nTWVzc2FnZSA9IHllYXJzVG9Eb3VibGUgPT09IG51bGxcclxuICA/IFwiQXQgMCUgZ3Jvd3RoLCBHRFAgcGVyIGNhcGl0YSBzdGF5cyBjb25zdGFudC5cIlxyXG4gIDogXCJSZWFsIEdEUCBwZXIgY2FwaXRhIGZpcnN0IHJlYWNoZXMgYXQgbGVhc3QgdHdpY2UgaXRzIGN1cnJlbnQgdmFsdWUgaW4gXCJcclxuICAgICsgTWF0aC5jZWlsKChzdGFydGluZ1llYXIgKyB5ZWFyc1RvRG91YmxlKSlcclxuICAgICsgXCIsIGFmdGVyIFwiICsgeWVhcnNUb0RvdWJsZVxyXG4gICAgKyBcIiB5ZWFycy5cIlxyXG5cclxucHJvamVjdGlvbiA9IEFycmF5LmZyb20oXHJcbiAge2xlbmd0aDogcHJvamVjdGlvbkxlbmd0aCArIDF9LFxyXG4gIChfLCB0KSA9PiAoe1xyXG4gICAgeWVhcjogc3RhcnRpbmdZZWFyICsgdCxcclxuICAgIGVsYXBzZWQ6IHQsXHJcbiAgICBnZHA6IHN0YXJ0aW5nR0RQICogTWF0aC5wb3coMSArIGdyb3d0aFJhdGUsIHQpXHJcbiAgfSlcclxuKVxyXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTMiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJcclxuZG91YmxpbmdNZXNzYWdlXHJcblxyXG5JbnB1dHMudGFibGUocHJvamVjdGlvbiwge1xyXG4gIGNvbHVtbnM6IFtcInllYXJcIiwgXCJlbGFwc2VkXCIsIFwiZ2RwXCJdLFxyXG4gIGhlYWRlcjoge1xyXG4gICAgeWVhcjogXCJZZWFyXCIsXHJcbiAgICBlbGFwc2VkOiBcIlllYXJzIGVsYXBzZWRcIixcclxuICAgIGdkcDogXCJSZWFsIEdEUCBwZXIgY2FwaXRhXCJcclxuICB9LFxyXG4gIGZvcm1hdDoge1xyXG4gICAgeWVhcjogZCA9PiBTdHJpbmcoZCksXHJcbiAgICBlbGFwc2VkOiBkID0+IFN0cmluZyhkKSxcclxuICAgIGdkcDogZCA9PiBkb2xsYXJGb3JtYXQuZm9ybWF0KGQpXHJcbiAgfSxcclxuICByb3dzOiAxNVxyXG59KVxyXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ3N0YXJ0aW5nR0RQJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ2dyb3d0aFBlcmNlbnQnKSJ9XX0=
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../..";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/gxmartinez-economics\.github\.io\/aMindLikeARazor\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+            // default icon
+            link.classList.add("external");
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./MacroPerspective.html" class="pagination-link" aria-label="The Macroeconomic Perspective">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">The Macroeconomic Perspective</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./CapitalDiminishing.html" class="pagination-link" aria-label="Capital Accumulation and the Steady State">
+        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Capital Accumulation and the Steady State</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -1,15 +1,18 @@
 ---
-title: "Capital Accumulation and the Steady State"
 author: "Gabriel X. Martinez"
 format: html
-editor: visual
+engine: knitr
 ---
 
-Don Aslett (1935-2024), the "Dean of Clean," started a cleaning company with an undergrad buddy. By the end of college, he had some 30 fellow students working for him, and by his death in 2024 his empire reached all 50 US states with 4000 employees.
+# Capital Accumulation and the Steady State {#sec-CapitalDiminishing}
 
-Suppose you were to start a similar company today, with a broom and a dustpan, a mop and a bucket, and a couple other things totaling \$100. Expect this basic kit to last ten weeks before it breaks and has to be replaced: \$10 a week worth of equipment. You might borrow your parent's vacuum cleaner a couple days a week (equivalent value: \$5/hour, or \$80 a week) and, for tough jobs, rent a carpet shampooer for \$40/day once a week. The value of the equipment available to you is \$10 + \$80 + \$40, or if you work 40 hours a week, \$130/40 hours = \$3.25 per hour worked.
+Don Aslett (1935-2024), the "Dean of Clean," started a cleaning company with a college friend. By the end of college, he had some 30 fellow students working for him, and by his death in 2024 his empire reached all 50 US states with 4,000 employees. Could tools alone explain his success?
 
-Your first employee works 40 hours a week, sharing the equipment, meaning that you only have \$130/80 = \$1.625 per hour worked worth of equipment. When you hire a third person, your capital-per-hour-worked drops to \$130/120 hours = \$1.08/hour. It gets very hard to spend 120 hours a week cleaning houses with only one broom, one mop, and so on.
+Suppose you were to start a similar company today, with a broom and a dustpan, a mop and a bucket, and a couple of other things totaling \$100. Expect this basic kit to last ten weeks before it breaks and has to be replaced: \$10/week of equipment. You might borrow your parents' vacuum cleaner for 16 hours a week (equivalent value: \$5/hour, or \$80 a week) and, for tough jobs, rent a carpet shampooer for \$40/day once a week. The value of the equipment available to you, which we call "capital per hour," or $K/h$, is \$10 + \$80 + \$40. If you work 40 hours a week, \$130/40 hours = \$3.25 per hour worked.[^capitaldiminishing-1]
+
+[^capitaldiminishing-1]: This example uses the value of equipment services, which come out to \$130. To keep it simple, the rest of the chapter will focus on the capital stock instead.
+
+Your first employee works 40 hours a week, sharing the equipment, meaning that you only have \$130/80 = \$1.625 per hour worked worth of equipment. When you hire a third person, your capital-per-hour-worked drops to \$130/120 hours = \$1.083/hour. It gets very hard to spend 120 hours a week cleaning houses with only one broom, one mop, and so on.
 
 ```{undefined}
 #| eval: false
@@ -43,61 +46,82 @@ Your first employee works 40 hours a week, sharing the equipment, meaning that y
 
 Your business will not grow unless you invest in more equipment, which would allow you to specialize: Abe mops, Bertha sweeps, Cedric vacuums, getting better at it over time. Your equipment has to be replaced on a regular basis: mop heads and broom bristles will fall apart, buckets will break, squeegees will crack.
 
-As the business grows, you will want to move away from cheap stuff and invest in high-grade equipment that might cost 2-3 times more ... but will make cleaning jobs easier and more thorough. To afford it, your business will have to be successful for some time, allowing you to put money aside. Here is the process: start with little capital equipment/hour of work, save out of your income, and acquire more capital to do three things:
+As the business grows, you will want to move away from cheap stuff and invest in high-grade equipment that might cost two or three times more ... but will make cleaning jobs easier and more thorough. To afford it, your business will have to be successful for some time, allowing you to put money aside. Here is the process: start with little capital equipment per hour of work, save out of your income, and acquire more capital. Your capital investment will do three things:
 
-1.  replace and maintain broken-down equipment,
+1.  replace and maintain broken-down equipment (called "capital replacement"),
 
-2.  provide equipment for more workers and more hours worked, and
+2.  provide equipment for more workers and more hours worked ("capital widening"), and
 
-3.  expand your capital stock, so that you can produce more output / hour worked.
+3.  expand your capital stock with the same hours worked, so that you can produce more output / hour worked ("capital deepening").
 
-As you produce more output / hour, you will have more funds to save and acquire more capital, generating a virtuous cycle of more output –\> more capital –\> more output –\> more capital.
+As you produce more output / hour, you will have more funds to save and acquire more capital, generating a virtuous cycle of more output ⟶ more capital ⟶ more output ⟶ more capital.
 
-![](images/clipboard-3113311925.png){fig-align="center" width="355"}
+![](images/KaccumVirtuousCycle.png){fig-alt="a virtuous but diminishing cycle connecting output, saving, and capital accumulation" fig-align="center" width="355"}
 
-There is a snag. Could a single person clean all of the houses in the world in a single hour with a super machine? No, because of diminishing returns.
+There is a snag. Could a single person clean all of the houses in the world if she had a billion ordinary vacuum cleaners? No, because of diminishing returns. A single person can't operate a billion vacuum cleaners. Now, what if she had a million robotic vacuum cleaners controlled centrally by an AI? Maybe. But notice that the big change is not an increase in the number of machines, but in the technology involved. More on that in @sec-Technology.
 
-Let's connect this scenario to the macroeconomy. You know growth in productivity is the single most important determinant of long-run improvements in material living standards. Increasing output per hour, therefore, is and ought to be a major policy goal in every country. How can this be done? One idea is to increase the amount of capital (machines, buildings, software) available to workers.
+Let's connect this scenario to the macroeconomy. You know growth in productivity is the single most important determinant of long-run improvements in material living standards. How can a society increase output per hour worked? Historically, an important answer to this question has been **capital deepening**, increasing the amount of capital (machines, buildings, software) available to workers.
 
-Capital accumulation, as mentioned in @sec-explanations-prod-growth, will increase the amount of output. But there is a cost: maintaining the capital stock and replacing it when it wears down.
+Capital accumulation, as mentioned in @sec-ch2-sourcesProdgrowth , will increase the amount of output. But there is a cost: maintaining the capital stock and replacing it when it wears down. It turns out to be like one of the "shortcuts" from @sec-ch2-alternativeExplanations, in that it produces a one-time increase in the level of output, but not sustained growth.
 
-Very briefly: saving and capital accumulation explain why some countries are richer than others. But they cannot explain long-term, sustained positive growth rates. The [Solow-Swan Growth Model](https://en.wikipedia.org/wiki/Solow%E2%80%93Swan_model) shows this.
+Through this chapter, you will learn to build a production function and an investment function. You will see how they interact with a depreciation function to produce a steady state. And you will learn that, while saving and capital accumulation help explain why some countries are richer than others, they cannot explain long-term, sustained positive growth rates.
+
+The [Solow-Swan Growth Model](https://en.wikipedia.org/wiki/Solow%E2%80%93Swan_model) (developed by @solow1956 and @swan1956) shows this. In this chapter we will build an introductory version of this model. First, we will sketch the mathematics of production, of saving and investment, of capital accumulation, and of capital depreciation. Then, we will see how an economy without technological progress reaches a point with zero capital accumulation and zero productivity growth. The conclusion will be that different saving rates help explain the *level* of living standards, but not their growth rate.
 
 ## Readings
 
-1.  Econlib (2020) "[More Capital Per Worker Makes Workers More Productive](https://www.econlib.org/more-capital-per-worker-makes-workers-more-productive/)." Why do workers in countries with more machinery earn higher real wages, even if they work no harder?
-2.  St. Louis Fed (2018) "[How Capital Deepening Affects Labor Productivity](https://www.stlouisfed.org/on-the-economy/2018/april/capital-deepening-affects-labor-productivity)." If a factory doubles its machines but keeps the same workers, what happens to output per worker, and why?
-3.  Federal Reserve Bank of Dallas (n.d) "[Capital, the Economy and Monetary Policy](https://www.dallasfed.org/educate/everyday/capital)." Think of a business you know. What would its first additional computer or tool change, and what would the tenth?
+1.  Robert Solow won the 1987 Nobel Prize in Economics for his contributions to the theory of economic growth (Trevor Swan died in 1989 without the recognition). [Here is the press release of Solow's Nobel citation](https://www.nobelprize.org/prizes/economic-sciences/1987/press-release/). Do you think it helps understand our current economic challenges?
+2.  Econlib (2020) "[More Capital Per Worker Makes Workers More Productive](https://www.econlib.org/more-capital-per-worker-makes-workers-more-productive/)." Why do workers in countries with more machinery earn higher real wages, even if they work no harder? This connects with @sec-ch3-prodfn and capital deepening.
+3.  St. Louis Fed (2018) "[How Capital Deepening Affects Labor Productivity](https://www.stlouisfed.org/on-the-economy/2018/april/capital-deepening-affects-labor-productivity)." If a factory doubles its machines but keeps the same workers, what happens to output per worker, and why? Another look at capital deepening.
+4.  Federal Reserve Bank of Dallas (n.d.) "[Capital, the Economy and Monetary Policy](https://www.dallasfed.org/educate/everyday/capital)." Think of a business you know. What would its first additional computer or tool change, and what would the tenth? This connects with @sec-ch3-steadystate.
 
-## Where output comes from
+## Where output comes from: combining capital and labor {#sec-whereOuptut}
 
-How do countries produce the output they need? We get goods and services, every day, every year, because people combine the resources they find or discover. The most important of these resources is, of course, people themselves – their inventiveness, their effort, their time. Thousands of little and big improvements that come from human beings applying their intelligence to their work.
+How do countries produce the output they need? We get goods and services, every day, every year, because people combine the resources they find or discover. The most important of these resources is, of course, people themselves – their inventiveness, their effort, their time. The thousands of little and large improvements that make a dynamic economy come from human beings applying their intelligence to their work.
 
-It could be argued that the second most important set of resources is capital, meaning
+Capital is not the most important resource (people are), but it is a key resource.
 
 > **Capital**: produced durable goods used to produce other goods.
 
-Capital includes *structures*: buildings, factories, shopping malls, roads, bridges, ports, airports; *equipment*: machines, tools, furniture, computers; *intellectual property*: software, architectural plans, operating manuals, policies. Here, too, humans have a key role. It is humans who build those structures, install that equipment, and develop the intellectual property. Humans operate the machinery, work within the factories, and apply the standard operating procedures. So we can write
+Capital includes *structures*: buildings, factories, shopping malls, roads, bridges, ports, airports; *equipment*: machines, tools, furniture, computers; *intellectual property*: software, architectural plans, operating manuals, corporate policies. Here, too, humans have a key role. It is humans who build those structures, install that equipment, and develop the intellectual property. Humans operate the machinery, work within the factories, and apply the standard operating procedures. So we can write
 
-$$Output = A\ function\ of\ the\ combination\ of\ capital\ and\ hours\ worked$$ If you are interested in math, you might say the above as $Y=F(K,H)$, or even $Y=AK^\alpha H^{1-\alpha}$.
+$$Output = \text{A function of the combination of capital and hours worked}$$ If you are interested in math, you might say the above as $Y=F(K,h)$, or even $Y=AK^\alpha h^{1-\alpha}$. In these equations, $Y$ is output produced, $A$ is the level of technology, $K$ stands for the capital stock, $h$ stands for hours worked, and $\alpha$ is the share of output attributable to capital.[^capitaldiminishing-2] The data indicate that a good estimate for $\alpha$ is $1/3$. In other words, a 3 percent increase in the capital stock, holding hours fixed, only increases output by 1 percent.
 
-### Production function: more capital, more output
+[^capitaldiminishing-2]: Many textbooks use Labor, $L$, instead of hours worked, $h$. I use $h$ to keep the focus on output per hour.
+
+::: {.callout-note appearance="simple" icon="false"}
+| Symbol    | Meaning                               |
+|:----------|:--------------------------------------|
+| $Y$       | Real output (total)                   |
+| $K$       | Capital stock                         |
+| $h$       | Total hours worked                    |
+| $A$       | Level of technology                   |
+| $\alpha$  | Capital's share of output             |
+| $s$       | Saving rate                           |
+| $d$       | Depreciation rate                     |
+| $k = K/h$ | Capital per hour worked               |
+| $Y/h$     | Output per hour worked (productivity) |
+:::
+
+### The production function: more capital, more output {#sec-ch3-prodfn}
 
 In the last chapter we said that we are not so much interested in total output, but in living standards. And we said that the key determinant of living standards is output per hour. So let's rewrite the above as
 
-$$Output\ per\ hour = A\ function\ of\ capital\ per\ hour\ worked$$ More mathematically, $Y/H=F(K/H)$, or $Y = A \left( \frac{K}{H} \right)^\alpha$.
+$$Output\ per\ hour = \text{A function of capital per hour worked}$$ More mathematically, $\frac{Y}{h}=F(\frac{K}{h})$, or $\frac{Y}{h} = A \left( \frac{K}{h} \right)^\alpha$. An increase in $\frac{K}{h}$ is capital deepening. The dashed red line in @fig-prodfn shows the relation between output per hour and capital deepening. In this chapter, we will hold $A$ fixed at $1$.
 
-@fig-prodfn is a good graph of that function. More capital per hour worked –\> more output per hour worked.
+::: keyidea
+More capital per hour worked means more output per hour worked, but as capital deepens, it adds less to output.
+:::
 
 ::: {#fig-prodfn}
 ```{=html}
-<iframe src="https://www.desmos.com/calculator/zamuzx4w0z?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+<iframe src="https://www.desmos.com/calculator/zg3c9gu6vh?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
 ```
 :::
 
 ## Where capital comes from: capital expenditure
 
-If you are a Chief Financial Officer, you would say that every purchase of machinery, every construction project, every big acquisition of software is a "capital expenditure." If you are an economist, you would call it **investment spending**. @fig-I-Y shows the proportion of US GDP that is dedicated to purchasing new capital goods.
+A Chief Financial Officer would say that every purchase of machinery, every construction project, every big acquisition of software is a "capital expenditure." An economist would call it **investment spending**. @fig-I-Y shows the proportion of US GDP that is dedicated to purchasing new capital goods.
 
 ::: {#fig-I-Y}
 ```{=html}
@@ -105,73 +129,86 @@ If you are a Chief Financial Officer, you would say that every purchase of machi
 ```
 :::
 
-Important: capital expenditure is *not* spending on current needs.[^capitaldiminishing-1] Investment spending requires some sacrifice: funds that could have gone to "current" spending (for example, fun) are devoted for some long-term purpose.
+Capital expenditure is *not* spending on current needs.[^capitaldiminishing-3] Investment spending requires some sacrifice: funds that could have gone to "current" spending (for example, fun) are devoted to some long-term purpose.
 
-[^capitaldiminishing-1]: Spending on current needs could include workers' wages, payments to suppliers of raw materials or vendors of office supplies, or paying the electricity or water bill.
+[^capitaldiminishing-3]: Spending on current needs could include workers' wages, payments to suppliers of raw materials or vendors of office supplies, or paying the electricity or water bill.
 
 > **Investment spending**: purchases of new produced durable goods used to produce other goods.
 
 Where do the funds for investment spending come from?
 
-- A corporation can decide to use some of last year's profits and, instead of distributing them to shareholders or employees, *invest* it into new capital.
+- A corporation can decide to use some of last year's profits and, instead of distributing them to shareholders or employees, *invest* them in new capital.
 
 - Or it can borrow the funds from investors, banks, the bond market, or other lenders. Where did *they* get the money? These lenders must have saved.
 
-Either way, someone must have sacrificed some current consumption. At a national level, if there is \$100 million of business investment spending, saving must be \$100 million.[^capitaldiminishing-2]
+Either way, someone must have sacrificed some current consumption. At a national level, if there is \$100 million of business investment spending, saving must be \$100 million.[^capitaldiminishing-4]
 
-[^capitaldiminishing-2]: This is only true, strictly speaking, if the economy doesn't borrow or lend from other countries.
+[^capitaldiminishing-4]: This is only true, strictly speaking, if the economy doesn't borrow or lend from other countries. Explore this more in Think About It #1.
 
-Because funds from investment come from saving, and saving is the part of income we do not spend on current consumption, we can draw an "investment spending function" that has the same shape as the production function, but is only a fraction of total income. Still, more capital per hour worked –\> more income –\> more saving and investment –\> more future capital.
+::: keyidea
+If a country devotes a constant share of output to investment, more capital per hour worked means more investment. But as capital deepens, investment slows down.
+:::
+
+### The investment function: more capital, more investment
+
+We can draw an "investment spending function." The solid green in @fig-savingfn has the same shape as the production function (because saving and investment depend on income) but is always below the production function (because saving and investment are a fraction of income). Notice that investment increases with more capital deepening, but decreasingly so.
 
 ::: {#fig-savingfn}
 ```{=html}
-<iframe src="https://www.desmos.com/calculator/xzcd8bt4oy?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+<iframe src="https://www.desmos.com/calculator/ylnj5ocvww?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
 ```
 :::
 
-Since we know saving –\> investment –\> capital –\> output, it should be a matter of national priority to increase savings and to ensure that these funds are devoted to productive capital. Some policies include: a financial system that is trustworthy (to encourage savers) and dynamic (to identify good borrowers); a culture of deferred gratification and avoidance of consumerism; a government that lives within its means and manages debt prudently. We will discuss these factors in greater detail in later chapters.
+Insofar as capital contributes to production, encouraging saving and creating institutions that allocate funds wisely should be major national priorities. Some policies include: a financial system that is trustworthy and dynamic; and a culture of deferred gratification and sound public finances. We will discuss these factors in greater detail in Parts 3 and 7. (There is a bit of a contradiction between the emphasis on saving here and the warning in @sec-MacroPerspective that, if everyone cuts consumption, output will fall. The discrepancy comes from this chapters' very long-run perspective and the warning's short-run focus.)
 
 ## Net investment: capital expenditure minus maintenance and replacement
 
-Capital (machines, buildings, software) is a good thing. But all good things come to an end on this earth. Machines break, buildings fall apart, software gets outdated. Any family spends a substantial portion of its income maintaining its house, replacing old appliances, fixing old phones, and paying for software licenses. Any corporation sets aside large amounts of money every year in the anticipation of capital that has to be maintained and replaced.
+Capital (machines, buildings, software) is a good thing. But all good things come to an end on this earth. Capital wears out. Machines break, buildings fall apart, software gets outdated. Any family spends a substantial portion of its income maintaining its house, replacing old appliances, fixing old phones, and paying for software licenses. Any corporation sets aside large amounts of money every year in the anticipation of capital that will have to be maintained and replaced.
 
-This expenditure on capital is also "capital expenditure." But it is not *new* capital. It is just replacement capital. I have ten machines and one breaks down and replace it, I still have ten machines. Likewise, all of the expense of repairing and maintaining existing capital is definitely expenditure on capital, but it is not new capital. **Depreciation** is the wearing-out capital, which requires spending on repairs, maintenance, and replacement.
+This expenditure on capital is also "capital expenditure." But it is not *new* capital. It is just replacement capital. If you have ten machines and one breaks down and replace it, you still have ten machines. Likewise, all of the expense of repairing and maintaining existing capital can reasonably thought of as expenditure on capital,[^capitaldiminishing-5] but it is not new capital.
 
-Suppose your cleaning business owns a \$1000 carpet cleaner. You might set aside, every year, \$80 for repairs and maintenance, and also towards the eventual replacement of the cleaner when it breaks. If you owned two such cleaners, you would reasonably set aside \$160. With ten cleaners, it would be \$800. The following graph is drawn assuming an 8% depreciation rate.
+[^capitaldiminishing-5]: In accounting, repairs and maintenance are typically categorized as current expenditures, along with raw materials and office supplies. But from an economic perspective, it makes more sense to think of them as capital expenditures: they represent spending on a long-term asset.
+
+### Depreciation
+
+**Depreciation** is the wearing-out of capital. To repair, maitain, and replace it, a business must spend part of its available funds. If a business owns $K$ units of capital and $d$ percent depreciates every year, the business must spend $dK$ every year to prevent the capital stock from shrinking.
+
+::: example
+A cleaning business owns a \$500 carpet cleaner, expected to last 10 years. During that time it will need regular maintenance of \$15 a year. The business also sets aside, every year, \$25 toward the eventual replacement of the cleaner when it breaks, \$40 in total, or 8 percent of the value of the cleaner. If the business owns two such cleaners, it would reasonably set aside \$80. With ten cleaners, it would be \$400, or 8 percent of the total value. The following graph is drawn assuming an 8 percent depreciation rate.
+:::
 
 ::: {#fig-depreciationfn}
 ```{=html}
-<iframe src="https://www.desmos.com/calculator/vfblcoa47w?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+<iframe src="https://www.desmos.com/calculator/jjbucafitv?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
 ```
 :::
 
-## Why, absent new technology, capital accumulation must come to a stop
+## Capital accumulation: dynamics and stopping point {#sec-ch3-steadystate}
 
-With @fig-savingfn, find capital accumulation at 1 unit of capital per hour worked, at 4, and at 8.
+In @fig-depreciationfn, pay especial attention to the vertical distance between the solid green Investment Spending line and the dotted blue Depreciation line, because it tells you how much capital stock is being accumulated. When the Investment Spending line is above than the Depreciation line, the capital stock grows; when it is below, the capital stock shrinks.
 
 > **Capital accumulation** is the increase in the capital stock (structures, equipment, intellectual property), equal to total investment spending [*minus*]{.underline} spending on repairs, maintenance, and replacement of worn-out capital.
 
 $$Capital\ Accumulation=Investment\ spending-depreciation$$
 
-A country with not a lot of capital will accumulate capital fast. A country that already has a lot of capital stock will accumulate capital very slowly, if at all.
+A country with not a lot of capital will accumulate capital fast. A country that already has a lot of capital stock will accumulate capital very slowly, if at all. Capital accumulation will become negative if the country has "too much" capital. Therefore, as capital grows, accumulation slows.
 
-### Capital accumulation cannot explain economic growth in the very long run
+### Diminishing returns and the steady state {#sec-diminishingReturns}
 
-The reason is very simple and very commonsensical. A cleaning guy can clean more carpets with a carpet cleaner than if he doesn't have one. But two cleaning machines don't help much: they certainly won't double his productivity. This is an example of a famous principle,
+The reason is very simple and it makes a great deal of sense. A cleaner who acquires a carpet cleaner can clean more carpets. But two cleaning machines won't double his productivity unless he hires an extra worker. This is an example of a famous principle,
 
-> **The principle of diminishing returns** says that, if you keep at least one input fixed, adding more of another input will increase output, but less and less and less.
+> **The principle of diminishing returns** says that, if you keep at least one input fixed, adding more of another input will increase output, but less each time.
 
 If the number of workers stays the same, adding more machines, more factories, more manufacturing, more industry, more infrastructure will (a) increase output but (b) less than proportionately.
 
-Look at @fig-prodfn again. Starting at 1 unit of capital per hour, increasing the capital stock by one unit, to 2, increases output per hour by 26 percent. But increasing capital per hour to 3 only increases output per hour by an additional 14.5 percent. Increasing it by yet another unit only adds 10 percent. Adding a 20th unit of capital per hour adds less than 2 percent relative to the output of the 19th. More output, but less and less and less.
+Look at @fig-prodfn again. Start at 1 unit of capital per hour. Then, deepen capital by one unit, to 2 units per hour, a 100 percent increase in capital. This increases output per hour by 26 percent. Given the parameters of the figure, a country that wanted to increase its output by 26 percent every year for 10 years would need a thousand times as much capital by the end.
 
-Given the math, achieving a 26% increase in output per hour every year would require a 100% increase in capital per hour every year. Pretty quickly, it's just not worth it.
+The reason is that deepening capital to 3 units per hour only increases output per hour by an additional 14.5 percent. Increasing it to 4 units only adds 10 percent. Adding a 20th unit of capital per hour adds less than 2 percent relative to the output of the 19th. More output, but less and less and less.
 
-The fictional country of Valdorania starts out with 1 unit of capital per hour, produces a unit of output, saves a portion, and reinvests into more capital per hour. Some of this investment goes to replace old worn out capital, so that it begins the second period with 1.27. A couple of years later Valdorania has 2 units of capital, out of which it produces, saves, invests (in new capital and in replacement capital) producing more output in the following period. @tbl-solow-steady-state shows you that
+:::: example
+The fictional country of Valdorania currently has 8.90 units of capital per hour. They use it to produce output (with a technology parameter $A=1$ and capital elasticity of output $\alpha=1/3$), saves a 34.6 percent, and reinvests into capital deepening. Some of this investment goes to replace the 8 percent of capital that wore out, but Valdorania begins the second period with a larger capital stock per hour. The process repeats itself and @tbl-solow-steady-state shows you that
 
-> *as the capital stock grows, output per hour grows, leading to more saving (but less and less and less) and also more depreciation, so that capital accumulation slows down and eventually stops.*[^capitaldiminishing-3]
-
-[^capitaldiminishing-3]: In case you are interested, the formula that gives us "steady state" capital per hour is $k^*=(As/d)^(1(1-\alpha))$, where $A$ is the level of technology, $s$ is the saving rate, $d$ is the depreciation rate, and $\alpha$ is the elasticity of output with respect to capital. Given the parameters in the graph, $k^*=8.9945$.
+> *as the capital stock grows, output per hour grows, leading to more saving (but decreasingly so) and also more depreciation, so that capital accumulation slows down and eventually stops.*[^capitaldiminishing-6]
 
 ::: {#tbl-solow-steady-state}
 | Capital per Hour | Output per Hour | Saving | Depreciation | Capital Accumulation |
@@ -185,81 +222,50 @@ Capital accumulation per hour slows down as capital per hour rises, leading to a
 :::
 
 Eventually, capital accumulation peters out. Valdorania's new capital stock produces just enough output to pay for the maintenance and repairs of old capital. There is no capital accumulation in the steady state.
+::::
 
-> **The steady state** is the point in the economy at which the capital stock per hour no longer grows, and therefore there is no growth in output per hour. This is the result of (a) diminishing returns to capital and (b) depreciation.
+[^capitaldiminishing-6]: The formula for "steady state" capital per hour is $k^*=\left(\frac{As}{d}\right)^{\frac{1}{1-\alpha}}$
 
-The fact that capital exhibits diminishing returns and that it has to be maintained means that *capital accumulation cannot be the explanation for sustained, decade after decade increases in output per hour*.
+> **The steady state** is the point in the economy at which the capital stock per hour no longer grows, and therefore there is no growth in output per hour. This is the result of (a) diminishing returns to capital, which means that more capital adds to saving and investment by decreasing amounts and (b) depreciation.
+
+The particular calculation of the level of steady-state capital (8.9945 for Valdorania) uses a given saving rate. If the fictional country of Costaleña has a high saving rate, it will reach a steady state at a higher level of capital per hour than its low-saving neighbor San Marcelo de la Sierra. We will discuss the determinants of saving in @sec-SavingInvestment. This also uses a given population, employment-population ratio, and working hours per week. Most importantly, if the level of technology is different in two countries, they will have different steady-state capital/hour levels. We will discuss technology in @sec-Technology.
+
+The fact that capital exhibits diminishing returns and that it has to be maintained means that *capital accumulation cannot be the explanation for sustained, increases in output per hour decade after decade*.
 
 ::: {#fig-solow}
 ```{=html}
-<iframe src="https://www.desmos.com/calculator/zvbk1aiz5c?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+<iframe src="https://www.desmos.com/calculator/ljpe88gacg?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
 ```
 :::
 
-Trick question: what is the growth rate of output per hour in the steady state?
+#### Capital accumulation and long-run economic growth
 
-The implication is that, in an economy like Valdorania's, focused entirely on increasing manufacturing and machines, can only grow if workers put in more hours a week or if more people go into the labor force. But we already know (@sec-explanations-prod-growth) that these are not the explanations for long-term economic growth.
+What is the growth rate of output per hour in the steady state? With no technological progress and constant saving, in the steady state, output per hour does not grow.
 
-## Exercises
+What this means is that an economy like Valdorania's, focused entirely on increasing manufacturing and machines, cannot deliver long-term growth. It could try to raise its living standards by saving more every year, working more hours a week or sending more people into the labor force. But since the saving rate and the employment-to-population ratio cannot exceed 100 percent and hours worked cannot exceed 168 per week, these cannot be explanations for long-run growth. They can raise the *level* once but not growth forever.[^capitaldiminishing-7]
 
-### Interpret the data
+[^capitaldiminishing-7]: Empirically, perpetually increasing the saving rate, hours worked, or employment are not explanations: saving rates are rarely more than 40 percent; hours worked rarely average more than 40 a week; employment is between 45 and 65 percent for most rich countries. Moreover, if giving up ever-increasing proportions of income, vacations, school, and retirement were the price for economic growth, would it be worth it?
 
-1.  Go to @fig-prodfn and check: with 1 unit of capital per hour worked, how much output is produced per hour? With 2 units of capital per hour? With 4? With 8? Would you say that the relation between output and capital is positive, negative, or something else? Does this graph exhibits diminishing returns? How so?
-2.  Look at @fig-savingfn and compare the amount of investment at 1 unit of capital per hour worked, at 4, and at 8. What is the relation between output and capital? Does this graph exhibit diminishing returns?
-3.  Why is the depreciation line in @fig-depreciationfn a straight line, unlike the others? Compare depreciation at 1 unit of capital per hour worked, at 4, and at 8.
-4.  Looking at @fig-solow, find capital accumulation at 8 units capital per hour, and at 8.5, 8.75, 8.9, and 8.99.
-5.  Change the starting amount of capital to find the steady state. Keep changing it until capital per hour doesn't change, so that capital accumulation = 0. Hint: given the parameters here, the formula for the stead-state capital stock is k\*=(saving rate / 0.08)^2^. At the steady state, does output per hour grow?
+::: deeper
+A controversial analysis of East Asia's extraordinary growth suggests that real GDP per person in Singapore, South Korea, Taiwan and Hong Kong grew at an average of 6 percent over 1966-1990 mostly by accumulating capital, increasing education, and enrolling more people into the labor force: that is, by accumulating factors of production, not by becoming more efficient [@young1995]. Their productivity growth was on par with Latin America's but the Asian Tigers' investment rate increased by a factor of 2 to 4. This finding led other economists to suggest that East Asian growth had to slow down eventually [@krugman1994]. Indeed, only 3 years later the region was engulfed in a major financial crisis: diminishing returns are surely part of the explanation. Growth four these four countries has averaged about 2.9% since 1995.
+:::
 
-```{ojs}
-//| echo: false
-viewof k0 = Inputs.number([0.01, 1000], {value: 1, step: 0.0000001, label: "Starting capital per hour"})
-viewof s = Inputs.range([0, 1], {value: 0.35, step: 0.01, label: "Saving rate"})
-```
+Here we have a paradox. On the one hand, we know that long-term economic growth is real: the world's output has grown enormously since 1800. On the other hand, we know that capital accumulation, a very promising explanation favored by politicians, statesmen, and even many economists at international financial organizations, is not able to explain long-term economic growth. Then, what does?
 
-```{ojs}
-//| echo: false
-rows = {
-  let k = k0;
-  const out = [];
-  for (let t = 1; t <= 7; t++) {
-    const y   = Math.pow(k, 1/2);   // output per hour
-    const sav = s * y;              // saving
-    const dep = 0.08 * k;           // depreciation
-    const dk  = sav - dep;          // capital accumulation
-    out.push({t, k, y, sav, dep, dk});
-    k = k + dk;                     // next period's capital
-  }
-  return out;
-}
+## Another form of capital: human capital {#sec-human-capital}
 
-f = x => x.toFixed(3)
-f7 = x => x.toFixed(6)
+Education might be the solution of the paradox: what is what @fig-humancapital seems to suggest. Remember that capital goods are durable, produced goods used to produce other goods. Human capital: the knowledge, skills, virtues, habits, and talents of the workforce are another form of capital:
 
-html`<table class="table">
-  <thead><tr>
-    <th>Period</th><th>Capital per Hour</th><th>Output per Hour</th>
-    <th>Saving</th><th>Depreciation</th><th>Capital Accumulation</th>
-  </tr></thead>
-  <tbody>
-    ${rows.map(r => html`<tr>
-      <td>${r.t}</td><td>${f(r.k)}</td><td>${f(r.y)}</td>
-      <td>${f(r.sav)}</td><td>${f(r.dep)}</td><td>${f7(r.dk)}</td>
-    </tr>`)}
-  </tbody>
-</table>`
-```
+- durable, because what workers learn today serves them for years;
 
-6.  Change the saving rate above and find the new steady state. What does a change in the saving rate do to the steady state? Does saving more change the level of output per hour in the steady state? The growth rate? Both? Neither? (Hint: see the hint in the previous problem.)
+- produced, because learning and habit-acquisition take effort and time;
 
-### Think about it
+- used to produce other goods, because a worker with more talents, knowledge, and better habits is a more productive worker.
 
-1.  @fig-I-Y gives you the proportion of US income that goes into investment spending (purchases of new capital goods). [Click here](https://fred.stlouisfed.org/graph/?g=21xhz) to see the *saving rate*, the proportion of US income that is not consumed, but saved in the financial system. Are they the same? If in any given year, the US economy saved more funds than it used for investment spending, where did the rest of the funds go? If, on the contrary, more funds were used for investment spending than were saved, where did the funds come from?
-
-2.  "Human capital," that is, education, skills, and talents, is another form of capital. It is a durable, produced good that is used to produce other goods. Does it help increase production? Are richer countries more educated? Is there a limit to how much you can increase your country's GDP per capita by increasing education?
-
+::: {#fig-humancapital}
 ```{r}
 #| label: fig-education-income
-#| fig-cap: "Education and GDP per capita, averages 2000 to latest year, all countries."
+#| fig-cap: "Education and GDP per capita, averages 2000 to latest year, all countries. Source: WDI, author's calculations."
 #| fig-alt: "Scatter plot of countries. The horizontal axis is expected years of schooling. The vertical axis is GDP per capita on a log scale. Points are colored by world region."
 #| fig-width: 8
 #| fig-height: 6
@@ -291,7 +297,7 @@ d <- raw |>
             .groups = "drop") |>
   filter(is.finite(edu), is.finite(gdppc))
 
-ggplot(d, aes(x = edu, y = gdppc, color = region)) +
+p <- ggplot(d, aes(x = edu, y = gdppc, color = region)) +
   geom_point(size = 2, alpha = 0.8) +
   geom_text_repel(aes(label = iso3c), size = 2.5, max.overlaps = 8,
                   show.legend = FALSE) +
@@ -301,14 +307,123 @@ ggplot(d, aes(x = edu, y = gdppc, color = region)) +
        color = NULL) +
   theme_minimal() +
   theme(legend.position = "bottom")
+
+ggsave(file.path(Sys.getenv("USERPROFILE"), "Downloads", "fig-education-income.png"),
+       plot = p, width = 8, height = 6, dpi = 300)
+
+p
+```
+:::
+
+Human capital aids production. In this sense, human capital and physical capital are analogous. This is how we thought about capital in @sec-whereOuptut, but there is a difference: unlike tools and buildings, knowledge and virtues are embedded in people and make them productive directly. For that reason, human capital is a particularly good candidate to explain productivity growth.
+
+How much human capital does a given country have? How could we measure it? Human capital is not quite the same thing as "years in school," because the first few years are life-changing in a way that later years cannot match. It has been estimated that each additional year in school raises a worker's earnings by about 9 percent, on average [@psacharopoulos2018], but the best estimate is that each of the first four years of school (where you learn all of the basics of reading, writing, arithmetic, and basic behavior in modern society) raise worker productivity by about 13.4 percent [@feenstra2015]. To make this concrete, a worker who, without any education, would have earned \$5/hour, will earn \$8.27/hour if he completes fourth grade.
+
+The next four years are worth a productivity improvement of 10.1 percent each, so that the same worker raises his wages to \$12.15/hour if he completes eight grade. The next four years (and every year after that) yield a 6.8 percent improvement, raising wages to \$15.81 for a high-school graduate and to \$20.57 for a college graduate. As you can tell, human capital also exhibits diminishing returns:
+
+- additional years of schooling produce more output,
+
+- but each additional year adds less.
+
+By the way, the best estimates for the United States are the return to education in non-diploma years (in middle school , high school, and college) is approximately 5 percent. The "sheepskin" effect of getting a diploma is about 8 percent for a high school diploma and somewhere between 9 and 33 percent for a college degree.
+
+### How human capital is accumulated and depreciates
+
+Investment is the purchase of new capital goods: for human capital, we call it education and training. The costs we pay (teachers, classrooms, materials, and the opportunity cost in terms of lost income) should all be taken into account: put these as the share of output devoted to education and training, analogous to the saving rate.
+
+Unfortunately, human capital also depreciates: workers die and take their expertise with them; they forget what they do not use and lose the habits they do not practice; some knowledge or skills become outdated. Maintenance of human capital takes continuous investment and practice: replacing retiring workers alone might mean that each year the human capital stock declines by one fortieth.
+
+In short,
+
+- education and training add to the stock of human capital
+
+- depreciation subtracts from it
+
+- each additional unit of human capital adds less than the one before.
+
+### The steady state with human capital
+
+There is a twist. Human capital and machines reinforce each other. Compare two workers: Abner gets up when he wants, shows up when he wants, and never takes orders from the boss. His sister Ava learned to get up early, show up to school, and do what the teacher said. Abner and Ava go to work for the same company, which invests in machines and software. Ava will earn more because her virtues will complement the machines, buildings, and intellectual property of the workforce better. If, in addition, Ava acquired knowledge and habits that are directly relevant (or easily adaptable) to the world of work, she will have even higher returns.
+
+In principle, a country that invests in education will get higher returns, not just from the education, but also from the physical capital it installs. Likewise, a country that invests in physical capital will get more output if it employs an educated workforce. The effect on output will be multiplied through feedback effects. The empirical evidence is that human capital is a strong predictor of real GDP per capita [@mankiw1992].
+
+Nevertheless, diminishing returns are still present. Capital, both human and physical, depreciate. Between the two forces, we will still arrive at a steady state. The stock of physical-capital-per-hour and the stock of human-capital-per-hour eventually stops growing. Investment in human capital raises the level of real GDP per capita but does not permanently increase its growth.
+
+(Someone might say that the solution might be to continually increase education, but years of school come at the expense of years at work. After some point, more years in school cost more than they return.)
+
+## Summary
+
+In this chapter, we have learned about the enormous value of making sacrifice to invest in physical capital (think roads, factories, software) and in human capital (talents, virtues, knowledge, skills). The empirical relation between these investments and higher real GDP per capita is quite strong.
+
+But we also found that these investments eventually stop producing growth. For a given share of output that goes into (human or physical) capital accumulation, there is a steady state where capital and output per hour stop growing. Because more saving (and more education) raise output per hour, a country could try increasing saving rates and diploma-earning rates. But since perpetually increasing saving rates and perpetual schooling are neither possible nor desirable (at least not for the whole population),[^capitaldiminishing-8] the answer must lie in the other parameter we held fixed throughout this chapter, the level of technology (@sec-Technology), as well as the quality of the country's institutions (@sec-institutions).
+
+[^capitaldiminishing-8]: Some of us, your professors, get to stay in school all of our lives. Yes, it is nice.
+
+## Exercises
+
+### Interpret the data
+
+1.  Go to @fig-prodfn and check: with 1 unit of capital per hour worked, how much output is produced per hour? With 2 units of capital per hour? With 4? With 8? Would you say that the relation between output and capital is positive, negative, or something else? Does this graph exhibit diminishing returns? How so?
+2.  Look at @fig-savingfn and compare the amount of investment at 1 unit of capital per hour worked, at 4, and at 8. What is the relation between investment and capital? Does this graph exhibit diminishing returns?
+3.  Why is the depreciation line in @fig-depreciationfn a straight line, unlike the others? Compare depreciation at 1 unit of capital per hour worked, at 4, and at 8.
+4.  Looking at @fig-solow, find capital accumulation at 8 units capital per hour, and at 8.5, 8.75, 8.9, and 8.99.
+5.  Here is a Solow Model exercise: change the starting amount of capital to find the steady state. Keep changing it until capital per hour doesn't change, so that capital accumulation = 0. The parameters in this exercise are different from the ones in the text, for practice. Given these parameters, the formula for the steady-state capital stock is $k^* = \left(\frac{\text{saving rate}}{0.05}\right)^2$. At the steady state, does output per hour grow?
+
+```{ojs}
+//| echo: false
+viewof k0 = Inputs.number([0.01, 1000], {value: 1, step: 0.0000001, label: "Starting capital per hour"})
+viewof s = Inputs.range([0, 1], {value: 0.25, step: 0.01, label: "Saving rate"})
 ```
 
-3.  Look at this graph. For the [countries](https://en.wikipedia.org/wiki/OECD) in the Organization of Economic Co-operation and Development, it shows how poor or rich a country was in 1993 (horizontal axis) against how fast it has grown since then (vertical axis). This kind of graph is supposed to show that the Solow-Swan Growth Model fits reality. What do you think? Would the model predict that poorer countries should grow faster, and that richer countries should grow more slowly?
+```{ojs}
+//| echo: false
+rows = {
+  let k = k0;
+  const out = [];
+  for (let t = 1; t <= 7; t++) {
+    const y   = Math.pow(k, 1/2);   // output per hour
+    const sav = s * y;              // saving
+    const dep = 0.05 * k;           // depreciation
+    const dk  = sav - dep;          // capital accumulation
+    out.push({t, k, y, sav, dep, dk});
+    k = k + dk;                     // next period's capital
+  }
+  return out;
+}
+
+f = x => x.toFixed(3)
+f7 = x => x.toFixed(6)
+
+html`<table class="table">
+  <thead><tr>
+    <th>Period</th><th>Capital per Hour</th><th>Output per Hour</th>
+    <th>Saving</th><th>Depreciation</th><th>Capital Accumulation</th>
+  </tr></thead>
+  <tbody>
+    ${rows.map(r => html`<tr>
+      <td>${r.t}</td><td>${f(r.k)}</td><td>${f(r.y)}</td>
+      <td>${f(r.sav)}</td><td>${f(r.dep)}</td><td>${f7(r.dk)}</td>
+    </tr>`)}
+  </tbody>
+</table>`
+```
+
+6.  Change the saving rate above and find the new steady state. What does a change in the saving rate do to the steady state? Does saving more change the level of output per hour in the steady state? The growth rate? Both? Neither? (Hint: see the hint in the previous problem.)
+
+### Think about it
+
+1.  @fig-I-Y gives you the proportion of US income that goes into investment spending (purchases of new capital goods). [This graph from FRED](https://fred.stlouisfed.org/graph/?g=21xhz) shows the *saving rate*, the proportion of US income that is not consumed, but saved in the financial system. Are they the same? If in any given year, the US economy saved more funds than it used for investment spending, where did the rest of the funds go? If, on the contrary, more funds were used for investment spending than were saved, where did the funds come from?
+
+2.  Human capital, that is, knowledge, virtues, skills, and talents, is another form of capital. It is a durable, produced good that is used to produce other goods. List three ways in which human capital differs from physical capital.
+
+3.  Does human capital help increase production? Are richer countries more educated? Is there a limit to how much you can increase your country's GDP per capita by increasing education?
+
+4.  Look at the graph below. For the [countries](https://en.wikipedia.org/wiki/OECD) in the Organization of Economic Co-operation and Development, it shows how poor or rich a country was in 1993 (horizontal axis) against how fast it has grown since then (vertical axis). What do you think: do countries (with similar saving rates, depreciation, and access to the same technology) converge? Would the Solow-Swan Growth Model predict that poorer countries should grow faster, and that richer countries should grow more slowly?
 
 ```{r}
 #| label: fig-oecd-convergence
-#| fig-cap: "Initial GDP per capita (1993) and average annual growth since 1993, OECD countries."
-#| fig-alt: "Scatter plot of OECD countries. The horizontal axis is GDP per capita in 1960 on a log scale. The vertical axis is average annual growth of GDP per capita since 1960."
+#| fig-cap: "Initial GDP per capita (1993) and average annual growth since 1960, OECD countries. The line is the OLS fit; standard errors in parentheses. Source: WDI, author's calculations."
+#| fig-alt: "Scatter plot of OECD countries with a fitted regression line. The horizontal axis is GDP per capita in 1960 on a log scale. The vertical axis is average annual growth of GDP per capita since 1960."
 #| fig-width: 8
 #| fig-height: 6
 #| echo: false
@@ -328,13 +443,13 @@ oecd <- c("AUS","AUT","BEL","CAN","CHL","COL","CRI","CZE","DNK","EST",
 
 # GDP per capita, constant 2015 US$
 raw <- WDI(country = "all", indicator = "NY.GDP.PCAP.KD",
-           start = 1993, end = as.integer(format(Sys.Date(), "%Y")) - 1,
+           start = 1960, end = as.integer(format(Sys.Date(), "%Y")) - 1,
            extra = FALSE) |>
   filter(iso3c %in% oecd) |>
   rename(gdppc = NY.GDP.PCAP.KD)
 
 # Countries with a 1993 value
-start_year <- 1993   # change to 1993 if you want to include the transition economies
+start_year <- 1960   # change to 1993 if you want to include the transition economies
 
 start_df <- raw |> filter(year == start_year, !is.na(gdppc)) |>
   select(iso3c, country, gdp0 = gdppc)
@@ -353,9 +468,35 @@ d <- start_df |>
   inner_join(end_df, by = "iso3c") |>
   mutate(growth = 100 * (log(gdp1) - log(gdp0)) / (last_year - start_year))
 
+excluded <- c("KOR", "IRL", "COL", "MEX")
+
+d <- d |> filter(!iso3c %in% excluded)
+
+m <- lm(growth ~ log(gdp0), data = d)
+co <- summary(m)$coefficients
+f2 <- function(x) formatC(x, format = "f", digits = 2)
+
+prefix <- "Growth = "
+c0 <- f2(co[1, 1]); c1 <- f2(abs(co[2, 1]))
+sg <- ifelse(co[2, 1] < 0, "-", "+")
+s0 <- paste0("(", f2(co[1, 2]), ")")
+s1 <- paste0("(", f2(co[2, 2]), ")")
+
+l1 <- paste0(prefix, c0, " ", sg, " ", c1, " ln(", start_year, " GDP per capita)")
+l2 <- paste0(strrep(" ", nchar(prefix) -1), s0,
+             strrep(" ", max(1, nchar(c0) + 3 - nchar(s0))), s1)
+# l3 <- paste0("N = ", nobs(m), ",  R\u00B2 = ", f2(summary(m)$r.squared))
+
+w <- max(nchar(c(l1, l2)))
+eq_label <- paste(sprintf(paste0("%-", w, "s"), c(l1, l2)), collapse = "\n")
+
 ggplot(d, aes(x = gdp0, y = growth)) +
   geom_point(color = "steelblue", size = 2.5) +
+  geom_smooth(method = "lm", formula = y ~ x, se = FALSE,
+              color = "firebrick", linewidth = 0.8) +
   geom_text_repel(aes(label = iso3c), size = 3, max.overlaps = Inf) +
+  annotate("text", x = max(d$gdp0), y = max(d$growth), label = eq_label,
+           hjust = 1, vjust = 1, family = "mono", size = 3.3) +
   scale_x_log10(labels = label_dollar()) +
   labs(x = paste0("GDP per capita in ", start_year, " (constant 2015 US$, log scale)"),
        y = paste0("Average annual growth, ", start_year, "–", last_year, " (%)")) +
@@ -364,6 +505,66 @@ ggplot(d, aes(x = gdp0, y = growth)) +
 
 ### Try it yourself
 
-1.  Go to this version of the [Solow Growth Model](https://www.desmos.com/calculator/4dpotl0vo5). You can raise or lower the big green dot on the Investment spending line. It will change the saving rate. The country of Ostrevia has a steady-state capital stock of k\*=2: what is its saving rate? Kazbergia's steady state capital stock is 7: what proportion of their income do they save?
+1.  Go to this version of the [Solow Growth Model](https://www.desmos.com/calculator/4dpotl0vo5). You can raise or lower the big green dot on the Investment spending line. It will change the saving rate. The fictional country of Ostrevia has a steady-state capital stock of k\*=2: what is its saving rate? Kazbergia's steady-state capital stock is 7: what proportion of their income do they save?
 
-2.  The country of Sundarpal has steady-state income per hour worked equal to 1. Ranvistan has steady-state income per hour worked of 2. Use the [Solow Growth Model](https://www.desmos.com/calculator/4dpotl0vo5) graph to find how much each country saves. Ranvistan has twice the output: how much more saving do they need? How does this show the effect of diminishing returns?
+2.  The imaginary country of Sundarpal has steady-state income per hour worked equal to 1. Ranvistan has steady-state income per hour worked of 2. Use the [Solow Growth Model](https://www.desmos.com/calculator/4dpotl0vo5) graph to find how much each country saves. Ranvistan has twice the output: how much more saving do they need? How does this show the effect of diminishing returns?
+
+3.  The capital-per-hour ratio, $K/h$, can fall for two reasons: either the capital stock, $K$, shrinks (due to depreciation) or the amount of hours worked $h$, rises. It seems like a good idea to try to reduce depreciation so that $K/h$ does not fall: can you suggest some reasons for why depreciation might be higher in some countries than others? That is, why would machines fall apart (or be destroyed or stolen) more often in one country than other? The reasons might have to do with politics, security, engineering, etc.
+
+4.  We could prevent $K/h$ from shrinking if we reduced $h$, the number of hours worked. France has tried this a number of times, passing laws to reduce the average work week. Look up whether this has helped France's productivity, and then explain it in your own words.
+
+5.  A proposal for reducing $h$ is to reduce the number of people in the country, for example, by restricting immigration or by widespread contraception. The logic is that rapid population growth requires high levels of investment just to keep up, so reducing it to 3, 2, 1, or even 0 percent would be beneficial. Search the internet for discussion on the current worldwide fertility challenges.
+
+## Key Terms
+
+### Opening
+
+- Capital per hour (K/h): capital divided by hours worked.
+
+- Capital replacement: new capital that only replaces worn-out capital.
+
+- Capital widening: more capital for more workers or hours, keeping capital per hour constant.
+
+- Capital deepening: more capital per hour worked, which raises output per hour.
+
+- Solow-Swan growth model: the model that shows capital accumulation, without technological progress, reaches a steady state with zero growth.
+
+- Level versus growth: a higher saving rate raises the steady-state level of output per hour but not its growth rate.
+
+### Where output comes from: combining capital and labor
+
+- Capital: produced durable goods used to produce other goods. Structures, equipment, intellectual property: the three types of capital. Examples are buildings and roads, machines and computers, and software and operating manuals.
+
+- Capital stock ($K$): the total amount of capital in use.
+
+- Level of technology ($A$): how much output a given combination of inputs produces. The chapter sets $A = 1$ and holds it fixed.
+
+- $\alpha$ (capital elasticity of output): how much output rises when capital rises, holding hours fixed. The data suggest that a good estimate for $\alpha$ is $1/3$.
+
+- Production function: the relationship between inputs and output, $Y = A·K\^\alpha·h\^(1−\alpha)$. Per hour: $Y/h = A·(K/h)\^\alpha$.
+
+### Where capital comes from: capital expenditure
+
+- Investment spending (capital expenditure): purchases of new produced durable goods used to produce other goods.
+
+- Saving and saving rate: income not spent on current consumption, and the share of income saved. At the national level, saving equals investment in a closed economy.
+
+- Investment spending function: investment as a function of capital per hour. It has the production function's shape but lies below it.
+
+### Net investment
+
+- Depreciation (rate $d$): the wearing-out of capital, which requires spending on repairs, maintenance and replacement. If $d$ is 8 percent, the business must spend $dK$ each year to keep the stock from shrinking.
+
+### Capital accumulation: dynamics and stopping point
+
+- Net investment (capital accumulation): the increase in the capital stock, equal to investment spending minus spending on repairs, maintenance and replacement.
+
+- Diminishing returns: if one input is held fixed, adding more of another raises output, but by less each time.
+
+- Steady state ($k^*$): the point where capital per hour no longer grows, so output per hour does not grow. It results from diminishing returns and depreciation.
+
+### Exercises
+
+- Human capital: education, skills and talents. It is a durable, produced good that is used to produce other goods.
+
+- Convergence: the tendency of poorer countries to grow faster than richer ones. It holds only among countries with similar saving rates, depreciation and technology.

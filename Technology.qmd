@@ -1,10 +1,9 @@
 ---
-title: "Technology, Ideas, and Sustained Growth"
 author: "Gabriel X. Martinez"
 format: html
-editor: visual
 ---
 
+# Technology {#sec-Technology}
 
 # Reading
 
@@ -15,6 +14,14 @@ editor: visual
 # Where technology comes from: people's innovation and knowledge
 
 ## A very brief history of technology
+
+Metalworking, writing, irrigation, concrete, engineering, silk, tea, gunpowder, and the compass: where would we be today without them? These were all fairly advanced by the time of the Roman empire. The Middle Ages saw dramatic innovations such as the horse stirrup, the heavy plow, and water power.
+
+Consider the heavy plow, which broke through around 1000 A.D. It replaced what was essentially a stick dragged by a horse a wheeled iron blade with a curved board to turn over the soil, cutting through dense clay. At the same time, farmers began to switch from a two-field to a three-field system (so that only one-third of the land lay unused each year). The result was a increase in agricultural productivity between 33 and 50 percent.
+
+In 1968, butterfly expert Paul Ehrlich predicted a "population bomb" that would bring mass starvation in India. But, in part due to the Green Revolution, India became self-sufficient in food by 1971 and global wheat yields tripled between 1960 and 2000.
+
+![](images/HistoryOfTechnology.png)
 
 ## Catching up versus advancing the technological frontier
 

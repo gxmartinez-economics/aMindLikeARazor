@@ -1,0 +1,6 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
+# The Financial System {#sec-FinancialSystem}

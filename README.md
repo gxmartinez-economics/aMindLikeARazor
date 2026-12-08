@@ -1,25 +1,10 @@
 # aMindLikeARazor
 
-From now on, every time I want to send to GitHub, do this in RStudio Terminal
+Callouts give you colored boxes with no extra CSS. There are five types: note (blue), tip (green), caution (orange), warning (yellow), and important (red).
 
-<https://github.com/gxmartinez-economics/aMindLikeARazor>
-
-git remote set-url origin <https://github.com/gxmartinez-economics/aMindLikeARazor.git>
-
-git remote -v
-
-git push -u origin main
-
-cd "C:/Users/gabriel.martinez/aMindLikeARazor"
-
-```         
-git init 
-```
-
-git add .
-
-git commit -m "Update book"
-
-git push
-
-quarto publish gh-pages
+| Class       | Color        | Suggested use       |
+|:------------|:-------------|:--------------------|
+| `.activity` | teal         | Student activities  |
+| `.keyidea`  | gold on sand | Key takeaways       |
+| `.example`  | navy         | Worked examples     |
+| `.deeper`   | coral        | Optional extensions |

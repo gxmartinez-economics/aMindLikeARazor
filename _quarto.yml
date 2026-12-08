@@ -1,7 +1,10 @@
 project:
   type: book
+  
+lang: en
 
 book:
+  site-url: https://gxmartinez-economics.github.io/aMindLikeARazor/
   title: "aMindLikeARazor"
   author: "Gabriel X. Martinez"
   date: "11/21/2026"
@@ -17,8 +20,17 @@ book:
         - CapitalDiminishing.qmd
         - Technology.qmd
         - Institutions.qmd
-    # - part: "Gross Domestic Product, Saving, and Investment"
-    # - part: "Exchange Rates and the Financial System"
+    - part: "Gross Domestic Product, Saving, and Investment"
+      chapters:
+        - CapitalFlows.qmd
+        - SavingInvestment.qmd
+    - part: "Exchange Rates and the Financial System"
+      chapters:
+        - SavingCredit.qmd
+        - FinancialSystem.qmd
+        - AssetPrices.qmd
+        - ExchangeRates.qmd
+        - FinancialCrises.qmd
     # - part: "Money, Banking, and Inflation"
     # - part: "Business Cycles, Unemployment, and Demand"
     # - part: "Stabilization and supply"
@@ -32,9 +44,11 @@ format:
   html:
     theme:
       - cosmo
+      - custom.scss
       - brand
     link-external-icon: true
     link-external-newwindow: true
 
-editor: visual
+editor: source
+engine: markdown
 
