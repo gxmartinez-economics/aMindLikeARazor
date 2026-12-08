@@ -4,17 +4,7 @@
     "href": "index.html",
     "title": "aMindLikeARazor",
     "section": "",
-    "text": "The CEO of a popular razor-making company is being interviewed by a famous business magazine. “Is it hard to recruit the best minds to work for you?” asks the interviewer. “Well,” says the CEO, “our people could have worked for NASA or Ferrari. But when we tell them that they will be working on the interaction between living biological tissue and the sharpest object known to man, we have no problem getting them to sign up.”1\nEconomics is about the interaction between the sharpest known object – your razor-like intelligence, the sharpest logic, the glint of mathematical steel – and the living, breathing, pulsating ordinary business of life. We answer questions like: what makes some countries rich and others poor? Why do we fall into high unemployment, and how do we get out of it? Why do financial crises always seem to catch us by surprise? Why are things so expensive and who’s to blame and who’s in charge? How does our country interact with the rest of the world?\nAbout me\nProfessor of Economics, Honors College Faculty, Ave Maria University",
-    "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>index.html</span>"
-    ]
-  },
-  {
-    "objectID": "index.html#footnotes",
-    "href": "index.html#footnotes",
-    "title": "aMindLikeARazor",
-    "section": "",
-    "text": "I believe the source is Grant, Linda, “Gillette Knows Shaving—and How to Turn out Hot New Products,” Fortune, October 14, 1996, pp. 207-208, 210.↩︎",
+    "text": "About me\nProfessor of Economics, Honors College Faculty, Ave Maria University",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>index.html</span>"
     ]
@@ -24,7 +14,7 @@
     "href": "00-Preface.html",
     "title": "Preface",
     "section": "",
-    "text": "A note about math in this book\nThis is an Economics book. This means that you should be ready to work hard, and have fun working hard. You are probably taking interesting courses in other disciplines: courses in philosophy or science, in history or politics, in math or theology. In those courses, they challenged you to think and understand. In this book, too, you will be challenged to think and understand: think about the world that surrounds you and understand why it is the way that it is.\nAs a principles of macroeconomics book, this one is somewhat unusual.\nBut, in many ways, this is a standard macroeconomics textbook. It covers GDP, inflation, and unemployment, economic growth, money and banking, aggregate demand and aggregate supply, short run and long run, shocks and stabilization. It uses comparatively simple math, but quite a bit of it. It relies on the ideas of people like Solow, Acemoglu, Keynes, Lucas, Friedman, Dornbusch, Kindleberger, and Bernanke. I hopes to encourage you to think and understand the world around you.\nA student who got a good grade in Algebra II (and remembers it well) should do fine with the math in this book. To be more concrete, I hope you\nIn general, if you are not scared of math, you will do fine. I also hope that you are OK with using a spreadsheet program, and that you look at data with curiosity and looking for answers.\nWould you do better if you good a good grade in pre-calculus, or if you are currently taking calculus? You bet. More brain exercise is always better. We won’t use any advanced math, but if you like math, you will find many concepts much easier.",
+    "text": "A note about math in this book\nThe CEO of a popular razor-making company is being interviewed by a famous business magazine. “Is it hard to recruit the best minds to work for you?” asks the interviewer. “Well,” says the CEO, “our people could have worked for NASA or Ferrari. But when we tell them that they will be working on the interaction between living biological tissue and the sharpest object known to man, we have no problem getting them to sign up.”1\nEconomics is about the interaction between the sharpest known object – your razor-like intelligence, the sharpest logic, the glint of mathematical steel – and the living, breathing, pulsating ordinary business of life. We answer questions like: what makes some countries rich and others poor? Why do we fall into high unemployment, and how do we get out of it? Why do financial crises always seem to catch us by surprise? Why are things so expensive and who’s to blame and who’s in charge? How does our country interact with the rest of the world?\nThis is an Economics book. This means that you should be ready to work hard, and have fun working hard. You are probably taking interesting courses in other disciplines: courses in philosophy or science, in history or politics, in math or theology. In those courses, they challenged you to think and understand. In this book, too, you will be challenged to think and understand: think about the world that surrounds you and understand why it is the way that it is.\nAs a principles of macroeconomics book, this one is somewhat unusual.\nBut, in many ways, this is a standard macroeconomics textbook. It covers GDP, inflation, and unemployment, economic growth, money and banking, aggregate demand and aggregate supply, short run and long run, shocks and stabilization. It uses comparatively simple math, but quite a bit of it. It relies on the ideas of people like Solow, Acemoglu, Keynes, Lucas, Friedman, Dornbusch, Kindleberger, and Bernanke. I hopes to encourage you to think and understand the world around you.\nA student who got a good grade in Algebra II (and remembers it well) should do fine with the math in this book. To be more concrete, I hope you\nIn general, if you are not scared of math, you will do fine. I also hope that you are OK with using a spreadsheet program, and that you look at data with curiosity and looking for answers.\nWould you do better if you good a good grade in pre-calculus, or if you are currently taking calculus? You bet. More brain exercise is always better. We won’t use any advanced math, but if you like math, you will find many concepts much easier.",
     "crumbs": [
       "Introduction",
       "Preface"
@@ -58,6 +48,17 @@
     "title": "Preface",
     "section": "Acknowledgments",
     "text": "Acknowledgments\n\nMy children, Joaquín, Miguel, Marisabel, José Carlos, Xavier, and Enrique, must have wondered what extra-terrestrial being kidnapped their father. They bore the process of writing this book (both my screen-fixated absences and my excitement at the last cool thing I put together) with equanimity and good humor. I am grateful for the privilege of being their father.\nI could not put in words my thankfulness to the light of my life, Theresa Carder, whose patience and encouragement have been extraordinary.\nGratias tibi, Deus, gratias tibi.",
+    "crumbs": [
+      "Introduction",
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "00-Preface.html#footnotes",
+    "href": "00-Preface.html#footnotes",
+    "title": "Preface",
+    "section": "",
+    "text": "I believe the source is Grant, Linda, “Gillette Knows Shaving—and How to Turn out Hot New Products,” Fortune, October 14, 1996, pp. 207-208, 210.↩︎",
     "crumbs": [
       "Introduction",
       "Preface"
