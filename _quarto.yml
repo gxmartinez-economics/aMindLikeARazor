@@ -63,9 +63,9 @@ book:
 #        - 34-DeficitsDebt.qmd
 #        - 35-DebtSustainability.qmd
     - part: "Summing Up"
-#      chapters:
+      chapters:
 #        - 36-MacroeconomicChallenge.qmd
-    - references.qmd
+        - 43-references.qmd
 
 bibliography: references.bib
 
