@@ -42,7 +42,7 @@ book:
 #        - 19-MeasuringInflation.qmd
 #        - 20-PurchasingPower.qmd
     - part: "Business Cycles, Unemployment, and Demand"
-      chapters:
+#      chapters:
 #        - 21-BusinessCycles.qmd
 #        - 22-Shocks.qmd
 #        - 23-MeasuringUnemployment.qmd
