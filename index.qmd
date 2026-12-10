@@ -30,7 +30,11 @@ h1#home {
 FIRST EDITION · FREE TO READ ONLINE
 :::
 
-An intellectually rich introduction to the economy for those who want to understand it and thrive in it. For those who have picked economics as their major, those who are required to learn it (but wonder what the point is), and those who are just interested in understanding the world.
+An intellectually rich introduction to the economy for those who want to understand it and thrive in it.
+
+For those who have picked economics as their major, those who are required to learn it (but wonder what the point is), and those who are just interested in understanding the world.
+
+Full of examples, interactive graphs and applications.
 
 [Start Reading](01-MacroPerspective.qmd){.btn .btn-primary}
 
