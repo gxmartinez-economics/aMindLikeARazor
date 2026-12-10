@@ -8,9 +8,9 @@ engine: knitr
 
 Don Aslett (1935-2024), the "Dean of Clean," started a cleaning company with a college friend. By the end of college, he had some 30 fellow students working for him, and by his death in 2024 his empire reached all 50 US states with 4,000 employees. Could tools alone explain his success?
 
-Suppose you were to start a similar company today, with a broom and a dustpan, a mop and a bucket, and a couple of other things totaling \$100. Expect this basic kit to last ten weeks before it breaks and has to be replaced: \$10/week of equipment. You might borrow your parents' vacuum cleaner for 16 hours a week (equivalent value: \$5/hour, or \$80 a week) and, for tough jobs, rent a carpet shampooer for \$40/day once a week. The value of the equipment available to you, which we call "capital per hour," or $K/h$, is \$10 + \$80 + \$40. If you work 40 hours a week, \$130/40 hours = \$3.25 per hour worked.[^capitaldiminishing-1]
+Suppose you were to start a similar company today, with a broom and a dustpan, a mop and a bucket, and a couple of other things totaling \$100. Expect this basic kit to last ten weeks before it breaks and has to be replaced: \$10/week of equipment. You might borrow your parents' vacuum cleaner for 16 hours a week (equivalent value: \$5/hour, or \$80 a week) and, for tough jobs, rent a carpet shampooer for \$40/day once a week. The value of the equipment available to you, which we call "capital per hour," or $K/h$, is \$10 + \$80 + \$40. If you work 40 hours a week, \$130/40 hours = \$3.25 per hour worked.[^03-steadystate-1]
 
-[^capitaldiminishing-1]: This example uses the value of equipment services, which come out to \$130. To keep it simple, the rest of the chapter will focus on the capital stock instead.
+[^03-steadystate-1]: This example uses the value of equipment services, which come out to \$130. To keep it simple, the rest of the chapter will focus on the capital stock instead.
 
 Your first employee works 40 hours a week, sharing the equipment, meaning that you only have \$130/80 = \$1.625 per hour worked worth of equipment. When you hire a third person, your capital-per-hour-worked drops to \$130/120 hours = \$1.083/hour. It gets very hard to spend 120 hours a week cleaning houses with only one broom, one mop, and so on.
 
@@ -85,9 +85,9 @@ Capital is not the most important resource (people are), but it is a key resourc
 
 Capital includes *structures*: buildings, factories, shopping malls, roads, bridges, ports, airports; *equipment*: machines, tools, furniture, computers; *intellectual property*: software, architectural plans, operating manuals, corporate policies. Here, too, humans have a key role. It is humans who build those structures, install that equipment, and develop the intellectual property. Humans operate the machinery, work within the factories, and apply the standard operating procedures. So we can write
 
-$$Output = \text{A function of the combination of capital and hours worked}$$ If you are interested in math, you might say the above as $Y=F(K,h)$, or even $Y=AK^\alpha h^{1-\alpha}$. In these equations, $Y$ is output produced, $A$ is the level of technology, $K$ stands for the capital stock, $h$ stands for hours worked, and $\alpha$ is the share of output attributable to capital.[^capitaldiminishing-2] The data indicate that a good estimate for $\alpha$ is $1/3$. In other words, a 3 percent increase in the capital stock, holding hours fixed, only increases output by 1 percent.
+$$Output = \text{A function of the combination of capital and hours worked}$$ If you are interested in math, you might say the above as $Y=F(K,h)$, or even $Y=AK^\alpha h^{1-\alpha}$. In these equations, $Y$ is output produced, $A$ is the level of technology, $K$ stands for the capital stock, $h$ stands for hours worked, and $\alpha$ is the share of output attributable to capital.[^03-steadystate-2] The data indicate that a good estimate for $\alpha$ is $1/3$. In other words, a 3 percent increase in the capital stock, holding hours fixed, only increases output by 1 percent.
 
-[^capitaldiminishing-2]: Many textbooks use Labor, $L$, instead of hours worked, $h$. I use $h$ to keep the focus on output per hour.
+[^03-steadystate-2]: Many textbooks use Labor, $L$, instead of hours worked, $h$. I use $h$ to keep the focus on output per hour.
 
 ::: {.callout-note appearance="simple" icon="false"}
 | Symbol    | Meaning                               |
@@ -129,9 +129,9 @@ A Chief Financial Officer would say that every purchase of machinery, every cons
 ```
 :::
 
-Capital expenditure is *not* spending on current needs.[^capitaldiminishing-3] Investment spending requires some sacrifice: funds that could have gone to "current" spending (for example, fun) are devoted to some long-term purpose.
+Capital expenditure is *not* spending on current needs.[^03-steadystate-3] Investment spending requires some sacrifice: funds that could have gone to "current" spending (for example, fun) are devoted to some long-term purpose.
 
-[^capitaldiminishing-3]: Spending on current needs could include workers' wages, payments to suppliers of raw materials or vendors of office supplies, or paying the electricity or water bill.
+[^03-steadystate-3]: Spending on current needs could include workers' wages, payments to suppliers of raw materials or vendors of office supplies, or paying the electricity or water bill.
 
 > **Investment spending**: purchases of new produced durable goods used to produce other goods.
 
@@ -141,9 +141,9 @@ Where do the funds for investment spending come from?
 
 - Or it can borrow the funds from investors, banks, the bond market, or other lenders. Where did *they* get the money? These lenders must have saved.
 
-Either way, someone must have sacrificed some current consumption. At a national level, if there is \$100 million of business investment spending, saving must be \$100 million.[^capitaldiminishing-4]
+Either way, someone must have sacrificed some current consumption. At a national level, if there is \$100 million of business investment spending, saving must be \$100 million.[^03-steadystate-4]
 
-[^capitaldiminishing-4]: This is only true, strictly speaking, if the economy doesn't borrow or lend from other countries. Explore this more in Think About It #1.
+[^03-steadystate-4]: This is only true, strictly speaking, if the economy doesn't borrow or lend from other countries. Explore this more in Think About It #1.
 
 ::: keyidea
 If a country devotes a constant share of output to investment, more capital per hour worked means more investment. But as capital deepens, investment slows down.
@@ -159,15 +159,29 @@ We can draw an "investment spending function." The solid green in @fig-savingfn 
 ```
 :::
 
-Insofar as capital contributes to production, encouraging saving and creating institutions that allocate funds wisely should be major national priorities. Some policies include: a financial system that is trustworthy and dynamic; and a culture of deferred gratification and sound public finances. We will discuss these factors in greater detail in Parts 3 and 7. (There is a bit of a contradiction between the emphasis on saving here and the warning in @sec-MacroPerspective that, if everyone cuts consumption, output will fall. The discrepancy comes from this chapters' very long-run perspective and the warning's short-run focus.)
+#### Policies
+
+Insofar as capital contributes to production, encouraging saving and creating institutions that allocate funds wisely should be major national priorities. Some policies include:
+
+- a financial system that is trustworthy and dynamic (including deposit insurance, credit bureaus, regulations for transparency);
+
+- a culture of deferred gratification;
+
+- public policies such as tax breaks for saving (for example, tax-deferred Individual Retirement Accounts); or for buying machinery, building factories, or investing in software;
+
+- government-funded or subsidized infrastructure (roads, bridges, airports, and so on);
+
+- sound public finances.
+
+We will discuss these factors in greater detail in Parts 3 and 7. There appears to be a contradiction between the emphasis on saving here and the warning in @sec-MacroPerspective that, if everyone cuts consumption, output will fall. The discrepancy comes from this chapters' very long-run perspective and the warning's short-run focus.
 
 ## Net investment: capital expenditure minus maintenance and replacement
 
 Capital (machines, buildings, software) is a good thing. But all good things come to an end on this earth. Capital wears out. Machines break, buildings fall apart, software gets outdated. Any family spends a substantial portion of its income maintaining its house, replacing old appliances, fixing old phones, and paying for software licenses. Any corporation sets aside large amounts of money every year in the anticipation of capital that will have to be maintained and replaced.
 
-This expenditure on capital is also "capital expenditure." But it is not *new* capital. It is just replacement capital. If you have ten machines and one breaks down and replace it, you still have ten machines. Likewise, all of the expense of repairing and maintaining existing capital can reasonably thought of as expenditure on capital,[^capitaldiminishing-5] but it is not new capital.
+This expenditure on capital is also "capital expenditure." But it is not *new* capital. It is just replacement capital. If you have ten machines and one breaks down and replace it, you still have ten machines. Likewise, all of the expense of repairing and maintaining existing capital can reasonably thought of as expenditure on capital,[^03-steadystate-5] but it is not new capital.
 
-[^capitaldiminishing-5]: In accounting, repairs and maintenance are typically categorized as current expenditures, along with raw materials and office supplies. But from an economic perspective, it makes more sense to think of them as capital expenditures: they represent spending on a long-term asset.
+[^03-steadystate-5]: In accounting, repairs and maintenance are typically categorized as current expenditures, along with raw materials and office supplies. But from an economic perspective, it makes more sense to think of them as capital expenditures: they represent spending on a long-term asset.
 
 ### Depreciation
 
@@ -208,11 +222,11 @@ The reason is that deepening capital to 3 units per hour only increases output p
 :::: example
 The fictional country of Valdorania currently has 8.90 units of capital per hour. They use it to produce output (with a technology parameter $A=1$ and capital elasticity of output $\alpha=1/3$), saves a 34.6 percent, and reinvests into capital deepening. Some of this investment goes to replace the 8 percent of capital that wore out, but Valdorania begins the second period with a larger capital stock per hour. The process repeats itself and @tbl-solow-steady-state shows you that
 
-> *as the capital stock grows, output per hour grows, leading to more saving (but decreasingly so) and also more depreciation, so that capital accumulation slows down and eventually stops.*[^capitaldiminishing-6]
+> *as the capital stock grows, output per hour grows, leading to more saving (but decreasingly so) and also more depreciation, so that capital accumulation slows down and eventually stops.*[^03-steadystate-6]
 
 ::: {#tbl-solow-steady-state}
 | Capital per Hour | Output per Hour | Saving | Depreciation | Capital Accumulation |
-|--------------:|--------------:|--------------:|--------------:|--------------:|
+|-------------:|-------------:|-------------:|-------------:|---------------:|
 |             8.90 |           2.072 |  0.717 |        0.712 |               0.0050 |
 |             8.97 |           2.078 |  0.719 |        0.718 |               0.0013 |
 |             8.99 |           2.079 |  0.719 |        0.719 |               0.0002 |
@@ -224,7 +238,7 @@ Capital accumulation per hour slows down as capital per hour rises, leading to a
 Eventually, capital accumulation peters out. Valdorania's new capital stock produces just enough output to pay for the maintenance and repairs of old capital. There is no capital accumulation in the steady state.
 ::::
 
-[^capitaldiminishing-6]: The formula for "steady state" capital per hour is $k^*=\left(\frac{As}{d}\right)^{\frac{1}{1-\alpha}}$
+[^03-steadystate-6]: The formula for "steady state" capital per hour is $k^*=\left(\frac{As}{d}\right)^{\frac{1}{1-\alpha}}$
 
 > **The steady state** is the point in the economy at which the capital stock per hour no longer grows, and therefore there is no growth in output per hour. This is the result of (a) diminishing returns to capital, which means that more capital adds to saving and investment by decreasing amounts and (b) depreciation.
 
@@ -242,9 +256,9 @@ The fact that capital exhibits diminishing returns and that it has to be maintai
 
 What is the growth rate of output per hour in the steady state? With no technological progress and constant saving, in the steady state, output per hour does not grow.
 
-What this means is that an economy like Valdorania's, focused entirely on increasing manufacturing and machines, cannot deliver long-term growth. It could try to raise its living standards by saving more every year, working more hours a week or sending more people into the labor force. But since the saving rate and the employment-to-population ratio cannot exceed 100 percent and hours worked cannot exceed 168 per week, these cannot be explanations for long-run growth. They can raise the *level* once but not growth forever.[^capitaldiminishing-7]
+What this means is that an economy like Valdorania's, focused entirely on increasing manufacturing and machines, cannot deliver long-term growth. It could try to raise its living standards by saving more every year, working more hours a week or sending more people into the labor force. But since the saving rate and the employment-to-population ratio cannot exceed 100 percent and hours worked cannot exceed 168 per week, these cannot be explanations for long-run growth. They can raise the *level* once but not growth forever.[^03-steadystate-7]
 
-[^capitaldiminishing-7]: Empirically, perpetually increasing the saving rate, hours worked, or employment are not explanations: saving rates are rarely more than 40 percent; hours worked rarely average more than 40 a week; employment is between 45 and 65 percent for most rich countries. Moreover, if giving up ever-increasing proportions of income, vacations, school, and retirement were the price for economic growth, would it be worth it?
+[^03-steadystate-7]: Empirically, perpetually increasing the saving rate, hours worked, or employment are not explanations: saving rates are rarely more than 40 percent; hours worked rarely average more than 40 a week; employment is between 45 and 65 percent for most rich countries. Moreover, if giving up ever-increasing proportions of income, vacations, school, and retirement were the price for economic growth, would it be worth it?
 
 ::: deeper
 A controversial analysis of East Asia's extraordinary growth suggests that real GDP per person in Singapore, South Korea, Taiwan and Hong Kong grew at an average of 6 percent over 1966-1990 mostly by accumulating capital, increasing education, and enrolling more people into the labor force: that is, by accumulating factors of production, not by becoming more efficient [@young1995]. Their productivity growth was on par with Latin America's but the Asian Tigers' investment rate increased by a factor of 2 to 4. This finding led other economists to suggest that East Asian growth had to slow down eventually [@krugman1994]. Indeed, only 3 years later the region was engulfed in a major financial crisis: diminishing returns are surely part of the explanation. Growth four these four countries has averaged about 2.9% since 1995.
@@ -341,6 +355,50 @@ In short,
 
 - each additional unit of human capital adds less than the one before.
 
+#### Policies
+
+> *Religion, morality, and knowledge, being necessary to good government and the happiness of mankind, schools and the means of education shall forever be encouraged*. United States Northwest Ordinance (1787), Article 3.
+
+Some policies that encourage the accumulation of human capital include
+
+- Free education through high school, charter schools, and voucher programs for private schools,
+
+- Technical schools, colleges, and universities (public and/or supported by government loans),
+
+- Early-intervention programs like Head Start,
+
+- Job training for unskilled youths and retraining for workers whose skills have become obsolete,
+
+Supporting educational efforts by non-government entities: religious groups, groups of families, private charities, and so on.
+
+Why should we pay for someone else’s education? Put simply, a free republic relies on an educated citizenry to remain free and preserve order. Educated people are more likely than others to contribute to technological development, and hence to general productivity growth, which may benefit many other people besides themselves. FInally, poor people who would like to invest in human capital may not be able to do so because of insufficient income – but everyone else benefits from their contribution.
+
+#### Immigration
+
+When the United States began as a country, it would pay very large rewards to immigrants. They called them “bounties.” Some of these bounties were gifts of cash; some of them were free grants of land out west.[^03-steadystate-8] The concern was that the fledgling U.S. of A. didn’t have enough qualified workers to do everything that needed to be done.
+
+[^03-steadystate-8]: That land often had some Native-born previous residents, who in many cases were dispossessed.
+
+Is immigration good for productivity, in general? It depends on whether the new worker’s productivity higher than the average. Less obviously, whether immigration increases average labor productivity depends on whether the immigrant’s knowledge, skills, and habits are complementary to the knowledge, skills, and habits of the people who are already in the country.
+
+- Some immigrants are very educated and highly skilled: the immigrate because they are overqualified in their own country and are looking for somewhere where they can use their skills. Indeed, the proportion of the college-educated is much higher among immigrants than among native-born (47% versus 32%). 
+
+- Other immigrants have very few skills and few job opportunities in their countries of origin: the proportion of high-school dropouts is also higher among immigrants than among the native-born (29% versus 9%).[^03-steadystate-9]
+
+[^03-steadystate-9]: https://www.migrationpolicy.org/article/frequently-requested-statistics-immigrants-and-immigration-united-states#Demographic
+
+Within a particular job category, the data suggest that immigrants tend to be “overqualified” relative to the native-born population. That is, the average immigrant tends to have a higher level of education than is typical for that job category.[^03-steadystate-10] The share of working-age adults (18-64 years old) in the population is 18 percentage points higher for immigrants than for the US-born (76 versus 58 percent).[^03-steadystate-11]
+
+[^03-steadystate-10]: https://izajodm.springeropen.com/articles/10.1186/s40176-016-0066-y
+
+[^03-steadystate-11]: https://www.migrationpolicy.org/article/frequently-requested-statistics-immigrants-and-immigration-united-states#Demographic
+
+There are all sorts of cultural, political, and security concerns with immigration (the countries that lose these workers have mirror-image concerns). The *economic* concerns about immigration are about whether the immigrants’ skills *compete* with or *complement* those of native-born workers. How can a country design its immigration policy so that it contributes to raising productivity? The answer seems to be focusing on immigration of people with complementary skills: large amounts of unskilled labor to complement a highly-educated workforce; or people with certain kinds of degrees (doctors, engineers, programmers, etc.); or workers in particular industries (agriculture, landscaping, construction, etc.); or people of a certain age group, or with higher fertility.
+
+Another path is to focus on making their skills more complementary, through language and civics education and reward law-abidingness and cultural assimilation.
+
+A related concern is the relative de-population of rich countries.  In the United States, fertility rates have declined from about 2.12 children per native-born woman (which keeps the population replacing itself) in 2006 to just 1.72 today. Insofar as immigrants tend to have higher fertility rates, they help keep the population going rather than shrinking.
+
 ### The steady state with human capital
 
 There is a twist. Human capital and machines reinforce each other. Compare two workers: Abner gets up when he wants, shows up when he wants, and never takes orders from the boss. His sister Ava learned to get up early, show up to school, and do what the teacher said. Abner and Ava go to work for the same company, which invests in machines and software. Ava will earn more because her virtues will complement the machines, buildings, and intellectual property of the workforce better. If, in addition, Ava acquired knowledge and habits that are directly relevant (or easily adaptable) to the world of work, she will have even higher returns.
@@ -355,9 +413,9 @@ Nevertheless, diminishing returns are still present. Capital, both human and phy
 
 In this chapter, we have learned about the enormous value of making sacrifice to invest in physical capital (think roads, factories, software) and in human capital (talents, virtues, knowledge, skills). The empirical relation between these investments and higher real GDP per capita is quite strong.
 
-But we also found that these investments eventually stop producing growth. For a given share of output that goes into (human or physical) capital accumulation, there is a steady state where capital and output per hour stop growing. Because more saving (and more education) raise output per hour, a country could try increasing saving rates and diploma-earning rates. But since perpetually increasing saving rates and perpetual schooling are neither possible nor desirable (at least not for the whole population),[^capitaldiminishing-8] the answer must lie in the other parameter we held fixed throughout this chapter, the level of technology (@sec-Technology), as well as the quality of the country's institutions (@sec-institutions).
+But we also found that these investments eventually stop producing growth. For a given share of output that goes into (human or physical) capital accumulation, there is a steady state where capital and output per hour stop growing. Because more saving (and more education) raise output per hour, a country could try increasing saving rates and diploma-earning rates. But since perpetually increasing saving rates and perpetual schooling are neither possible nor desirable (at least not for the whole population),[^03-steadystate-12] the answer must lie in the other parameter we held fixed throughout this chapter, the level of technology (@sec-Technology), as well as the quality of the country's institutions (@sec-institutions).
 
-[^capitaldiminishing-8]: Some of us, your professors, get to stay in school all of our lives. Yes, it is nice.
+[^03-steadystate-12]: Some of us, your professors, get to stay in school all of our lives. Yes, it is nice.
 
 ## Exercises
 

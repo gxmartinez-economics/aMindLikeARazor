@@ -1,0 +1,21 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
+# Measuring GDP: Nominal and Real {#sec-MeasuringGDP}
+
+Svenson Fishery catches fish from the nearby lake. Some of the fish is sold fresh by the side of the lake. Some fish is sold at their restaurant, where customers get sit-down service. Some fish is packaged in a plant they own and sold to supermarkets near and far.
+
+Click the button to generate a new set of prices and quantities.
+
+{{< include gdp-measurement-table.qmd >}}
+
+The Svensons build their own boats and all the equipment, so they do not use any purchased inputs. They own the factory, but they rent the machinery and buy the plastic for wrapping. At the restaurant, they buy the potatoes, the vegetables, the cutlery, etc. Also, to keep things clean, the fish is "sold" by the lake division to the restaurant and factory division.
+
+
+{{< include gdp-value-added.qmd >}}
+
+Over time, prices change and quantity produced changes. If we just calculate total GDP and compare last year's GDP to this year's GDP, we might not know if we are seeing the effect of price changes, quantity changes, or both. We solve this by redoing the calculation but using the same set of prices for both years. If we use 2019 prices for both years, we would say that Real GDP is being expressed "in 2019 prices."
+
+{{< include nominal-real-gdp-table.qmd >}}

@@ -1,0 +1,469 @@
+<!-- The top panel shows nominal GDP. The bottom panel recomputes GDP at base-year prices, so its growth rate is real GDP growth. Use the base-year control to choose which year supplies the prices in the bottom panel, and **New numbers** to draw a fresh set of prices and quantities. -->
+
+```{=html}
+<style>
+.gva-widget {
+  margin: 1.5rem 0;
+  font-family: inherit;
+}
+.gva-controls {
+  margin: 0.6rem 0 0;
+}
+.gva-widget-scroll {
+  overflow-x: auto;
+}
+.gva-base {
+  margin: 1.75rem 0 0.55rem;
+  font-size: 0.95rem;
+}
+.gva-base button {
+  margin-left: 0.4rem;
+}
+.gva-widget table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 46rem;
+  font-size: 0.86rem;
+}
+.gva-widget th,
+.gva-widget td {
+  padding: 0.4rem 0.34rem;
+  border: none;
+  border-bottom: 1px solid #d9d9d9;
+  text-align: left;
+  vertical-align: baseline;
+}
+.gva-widget thead tr:first-child th {
+  text-align: center;
+  font-weight: 600;
+  border-bottom: 1px solid #d9d9d9;
+}
+.gva-widget thead tr:first-child th:first-child {
+  text-align: left;
+  vertical-align: bottom;
+  border-bottom: 1.5px solid #333;
+}
+.gva-widget thead tr:last-child th {
+  font-weight: 600;
+  font-size: 0.79rem;
+  line-height: 1.2;
+  text-wrap: balance;
+  border-bottom: 1.5px solid #333;
+}
+.gva-widget tbody tr:last-child td {
+  border-bottom: 1.5px solid #333;
+}
+.gva-widget tfoot tr:first-child td {
+  font-weight: 600;
+}
+.gva-widget tfoot tr.gva-growth td {
+  font-weight: 600;
+  padding-top: 0.65rem;
+  border-top: 1px solid #d9d9d9;
+  border-bottom: none;
+}
+.gva-widget .gva-growth-value {
+  text-align: center;
+}
+.gva-widget th:first-child,
+.gva-widget td:first-child {
+  padding-right: 0.85rem;
+}
+.gva-widget td:first-child,
+.gva-widget td.num {
+  white-space: nowrap;
+}
+.gva-widget .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.gva-widget .gap {
+  padding-left: 0.9rem;
+}
+.gva-widget button {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.28rem 0.8rem;
+  color: #111;
+  background: #fff;
+  border: 1px solid #767676;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.gva-widget button:hover {
+  background: #f2f2f2;
+}
+.gva-widget button:active {
+  background: #e6e6e6;
+}
+.gva-widget-error {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: #a00;
+}
+</style>
+
+<div class="gva-widget">
+  <div class="gva-widget-scroll">
+    <table data-panel="nominal" aria-label="Nominal GDP: price, quantity, and sales value for last year and this year">
+  <thead>
+    <tr>
+      <th scope="col" rowspan="2">Good or service</th>
+      <th scope="colgroup" colspan="3">Last Year&rsquo;s GDP</th>
+      <th scope="colgroup" colspan="3" class="gap">This Year&rsquo;s GDP</th>
+    </tr>
+    <tr>
+      <th scope="col" class="num">Price</th>
+      <th scope="col" class="num">Quantity</th>
+      <th scope="col" class="num">Sales value</th>
+      <th scope="col" class="num gap">Price</th>
+      <th scope="col" class="num">Quantity</th>
+      <th scope="col" class="num">Sales value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fresh fish</td>
+      <td class="num">$5</td>
+      <td class="num">100</td>
+      <td class="num">$500</td>
+      <td class="num gap">$5</td>
+      <td class="num">102</td>
+      <td class="num">$510</td>
+    </tr>
+    <tr>
+      <td>Packaged fish</td>
+      <td class="num">$8</td>
+      <td class="num">80</td>
+      <td class="num">$640</td>
+      <td class="num gap">$8</td>
+      <td class="num">84</td>
+      <td class="num">$672</td>
+    </tr>
+    <tr>
+      <td>Restaurant fish</td>
+      <td class="num">$20</td>
+      <td class="num">40</td>
+      <td class="num">$800</td>
+      <td class="num gap">$22</td>
+      <td class="num">42</td>
+      <td class="num">$924</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td>Total</td>
+      <td class="num">&mdash;</td>
+      <td class="num">&mdash;</td>
+      <td class="num">$1,940</td>
+      <td class="num gap">&mdash;</td>
+      <td class="num">&mdash;</td>
+      <td class="num">$2,106</td>
+    </tr>
+    <tr class="gva-growth">
+      <td>Nominal GDP growth</td>
+      <td class="gva-growth-value" colspan="6">8.6%</td>
+    </tr>
+  </tfoot>
+</table>
+  </div>
+
+  <p class="gva-controls">
+    <button type="button" data-action="randomize">New numbers</button>
+  </p>
+
+  <p class="gva-base">
+    Base year: <strong data-base-label>last year</strong>
+    <button type="button" data-action="base">Use this year&rsquo;s prices</button>
+  </p>
+
+  <div class="gva-widget-scroll">
+    <table data-panel="real" aria-label="Real GDP at base-year prices: price, quantity, and sales value for last year and this year">
+  <thead>
+    <tr>
+      <th scope="col" rowspan="2">Good or service</th>
+      <th scope="colgroup" colspan="3">Last Year&rsquo;s GDP</th>
+      <th scope="colgroup" colspan="3" class="gap">This Year&rsquo;s GDP</th>
+    </tr>
+    <tr>
+      <th scope="col" class="num">Price</th>
+      <th scope="col" class="num">Quantity</th>
+      <th scope="col" class="num">Sales value</th>
+      <th scope="col" class="num gap">Price</th>
+      <th scope="col" class="num">Quantity</th>
+      <th scope="col" class="num">Sales value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fresh fish</td>
+      <td class="num">$5</td>
+      <td class="num">100</td>
+      <td class="num">$500</td>
+      <td class="num gap">$5</td>
+      <td class="num">102</td>
+      <td class="num">$510</td>
+    </tr>
+    <tr>
+      <td>Packaged fish</td>
+      <td class="num">$8</td>
+      <td class="num">80</td>
+      <td class="num">$640</td>
+      <td class="num gap">$8</td>
+      <td class="num">84</td>
+      <td class="num">$672</td>
+    </tr>
+    <tr>
+      <td>Restaurant fish</td>
+      <td class="num">$20</td>
+      <td class="num">40</td>
+      <td class="num">$800</td>
+      <td class="num gap">$20</td>
+      <td class="num">42</td>
+      <td class="num">$840</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td>Total</td>
+      <td class="num">&mdash;</td>
+      <td class="num">&mdash;</td>
+      <td class="num">$1,940</td>
+      <td class="num gap">&mdash;</td>
+      <td class="num">&mdash;</td>
+      <td class="num">$2,022</td>
+    </tr>
+    <tr class="gva-growth">
+      <td>Real GDP growth</td>
+      <td class="gva-growth-value" colspan="6">4.2%</td>
+    </tr>
+  </tfoot>
+</table>
+  </div>
+
+  <noscript>
+    <p class="gva-widget-error">These figures are fixed. The <em>New numbers</em> button and the base-year control need JavaScript, which this view is not running.</p>
+  </noscript>
+</div>
+
+<script>
+(function () {
+  // ---------------------------------------------------------------------
+  // PARAMETERS: edit these ranges to control the figures that get drawn.
+  // Every price and quantity is a whole number, drawn uniformly from the
+  // inclusive range [min, max]. Prices are in dollars per unit.
+  //
+  // lastYear sets the prices and quantities in the last-year columns,
+  // and thisYear sets the ones in the this-year columns.
+  // ---------------------------------------------------------------------
+  const CONFIG = {
+    categories: [
+      {
+        name: "Fresh fish",
+        lastYear: { priceMin: 4, priceMax: 7, quantityMin: 90, quantityMax: 110 },
+        thisYear: { priceMin: 4, priceMax: 7, quantityMin: 90, quantityMax: 115 }
+      },
+      {
+        name: "Packaged fish",
+        lastYear: { priceMin: 7, priceMax: 10, quantityMin: 70, quantityMax: 90 },
+        thisYear: { priceMin: 7, priceMax: 11, quantityMin: 70, quantityMax: 95 }
+      },
+      {
+        name: "Restaurant fish",
+        lastYear: { priceMin: 18, priceMax: 24, quantityMin: 35, quantityMax: 45 },
+        thisYear: { priceMin: 18, priceMax: 26, quantityMin: 35, quantityMax: 48 }
+      }
+    ],
+    // Which year supplies the prices in the bottom panel when the page loads:
+    // "lastYear" or "thisYear". The base-year control switches it.
+    startingBaseYear: "lastYear"
+  };
+  // ---------------------------------------------------------------------
+
+  const dollar = new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
+    maximumFractionDigits: 0
+  });
+
+  function randInt(min, max) {
+    const lo = Math.ceil(min);
+    const hi = Math.floor(max);
+    if (!isFinite(lo) || !isFinite(hi) || hi < lo) {
+      throw new Error("Invalid range for integer draw: " + min + " to " + max);
+    }
+    return Math.floor(Math.random() * (hi - lo + 1)) + lo;
+  }
+
+  function growthRate(from, to) {
+    if (!from) return null;
+    return ((to - from) / from) * 100;
+  }
+
+  function drawRows() {
+    return CONFIG.categories.map(function (c) {
+      const pLast = randInt(Math.max(1, c.lastYear.priceMin), c.lastYear.priceMax);
+      const qLast = randInt(Math.max(0, c.lastYear.quantityMin), c.lastYear.quantityMax);
+      const pThis = randInt(Math.max(1, c.thisYear.priceMin), c.thisYear.priceMax);
+      const qThis = randInt(Math.max(0, c.thisYear.quantityMin), c.thisYear.quantityMax);
+      return {
+        name: c.name,
+        pLast: pLast,
+        qLast: qLast,
+        vLast: pLast * qLast,
+        pThis: pThis,
+        qThis: qThis,
+        vThis: pThis * qThis
+      };
+    });
+  }
+
+  // cells: [left price, left quantity, left value, right price, right quantity, right value]
+  function fillTable(table, items, growthLabel) {
+    const body = table.querySelector("tbody");
+    const foot = table.querySelector("tfoot");
+    body.textContent = "";
+    foot.textContent = "";
+
+    let leftTotal = 0;
+    let rightTotal = 0;
+
+    items.forEach(function (it) {
+      const c = it.cells;
+      leftTotal += c[2];
+      rightTotal += c[5];
+      const tr = document.createElement("tr");
+      tr.innerHTML =
+        "<td>" + it.name + "</td>" +
+        '<td class="num">' + dollar.format(c[0]) + "</td>" +
+        '<td class="num">' + c[1].toLocaleString("en-US") + "</td>" +
+        '<td class="num">' + dollar.format(c[2]) + "</td>" +
+        '<td class="num gap">' + dollar.format(c[3]) + "</td>" +
+        '<td class="num">' + c[4].toLocaleString("en-US") + "</td>" +
+        '<td class="num">' + dollar.format(c[5]) + "</td>";
+      body.appendChild(tr);
+    });
+
+    const totalRow = document.createElement("tr");
+    totalRow.innerHTML =
+      "<td>Total</td>" +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">' + dollar.format(leftTotal) + "</td>" +
+      '<td class="num gap">&mdash;</td>' +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">' + dollar.format(rightTotal) + "</td>";
+    foot.appendChild(totalRow);
+
+    const growth = growthRate(leftTotal, rightTotal);
+    const growthRow = document.createElement("tr");
+    growthRow.className = "gva-growth";
+    growthRow.innerHTML =
+      "<td>" + growthLabel + "</td>" +
+      '<td class="gva-growth-value" colspan="6">' +
+      (growth === null ? "&mdash;" : growth.toFixed(1) + "%") +
+      "</td>";
+    foot.appendChild(growthRow);
+  }
+
+  function render(widget, rows, baseYear) {
+    const nominal = widget.querySelector('[data-panel="nominal"]');
+    const real = widget.querySelector('[data-panel="real"]');
+
+    fillTable(nominal, rows.map(function (r) {
+      return {
+        name: r.name,
+        cells: [r.pLast, r.qLast, r.vLast, r.pThis, r.qThis, r.vThis]
+      };
+    }), "Nominal GDP growth");
+
+    // The bottom panel repeats this year's quantities against the base
+    // year's prices, so its two columns differ only in quantity.
+    fillTable(real, rows.map(function (r) {
+      const basePrice = baseYear === "thisYear" ? r.pThis : r.pLast;
+      return {
+        name: r.name,
+        cells: [
+          basePrice, r.qLast, basePrice * r.qLast,
+          basePrice, r.qThis, basePrice * r.qThis
+        ]
+      };
+    }), "Real GDP growth");
+
+    const label = widget.querySelector("[data-base-label]");
+    const button = widget.querySelector('[data-action="base"]');
+    if (label) label.textContent = baseYear === "thisYear" ? "this year" : "last year";
+    if (button) {
+      button.textContent = baseYear === "thisYear"
+        ? "Use last year\u2019s prices"
+        : "Use this year\u2019s prices";
+    }
+  }
+
+  function init() {
+    if (typeof CONFIG.startingBaseYear !== "string" ||
+        (CONFIG.startingBaseYear !== "lastYear" && CONFIG.startingBaseYear !== "thisYear")) {
+      throw new Error("startingBaseYear must be \"lastYear\" or \"thisYear\"");
+    }
+
+    document.querySelectorAll(".gva-widget").forEach(function (widget) {
+      if (widget.dataset.ready === "true") return;
+      widget.dataset.ready = "true";
+
+      try {
+        let baseYear = CONFIG.startingBaseYear;
+        let rows = drawRows();
+
+        const randomizeButton = widget.querySelector('[data-action="randomize"]');
+        const baseButton = widget.querySelector('[data-action="base"]');
+
+        if (randomizeButton) {
+          randomizeButton.addEventListener("click", function () {
+            rows = drawRows();
+            render(widget, rows, baseYear);
+          });
+        }
+
+        if (baseButton) {
+          baseButton.addEventListener("click", function () {
+            baseYear = baseYear === "thisYear" ? "lastYear" : "thisYear";
+            render(widget, rows, baseYear);
+          });
+        }
+
+        render(widget, rows, baseYear);
+      } catch (err) {
+        const msg = document.createElement("p");
+        msg.className = "gva-widget-error";
+        msg.textContent = "Table script error: " + err.message;
+        widget.appendChild(msg);
+        if (window.console && console.error) console.error(err);
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
+```
+
+<!-- ## Changing the parameters -->
+
+<!-- The block near the top of the script controls everything the tables draw: -->
+
+<!-- | Field | Meaning | -->
+<!-- |------------------------------------|------------------------------------| -->
+<!-- | `name` | Row label, shown in the first column | -->
+<!-- | `lastYear.priceMin`, `lastYear.priceMax` | Inclusive range for last year's integer price, in dollars | -->
+<!-- | `lastYear.quantityMin`, `lastYear.quantityMax` | Inclusive range for last year's integer quantity | -->
+<!-- | `thisYear.priceMin`, `thisYear.priceMax` | Same, for this year | -->
+<!-- | `thisYear.quantityMin`, `thisYear.quantityMax` | Same, for this year | -->
+<!-- | `startingBaseYear` | Which year supplies prices in the bottom panel when the page loads: `"lastYear"` or `"thisYear"` | -->
+
+<!-- Sales value in the top panel is always price times quantity, and the totals sum those values. The bottom panel takes its prices from whichever year is the base year and its quantities from the matching year in the top panel, so the two columns differ only in quantity. **New numbers** redraws all twelve prices and quantities; the base-year button only switches which prices the bottom panel uses and leaves the top panel untouched. -->
+
+<!-- The tables ship with one filled-in set of figures in the markup, with last year as base year. A rendered page replaces them immediately with freshly drawn numbers. If scripts do not run in a given view, those fixed figures stay visible, so both panels still read as complete examples. -->

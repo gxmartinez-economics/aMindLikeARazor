@@ -3,7 +3,7 @@ author: "Gabriel X. Martinez"
 format: html
 ---
 
-# Living Standards and Productivity {#sec-LivingStandards}
+# The Worldwide Growth in Living Standards {#sec-LivingStandards}
 
 Imagine living in your hometown, today, with only \$25/week, in today's prices, to pay for rent, groceries, gas, education, clothing, medical care, and fun. Adjusting for changes in prices, this is how the vast majority of humanity lived since the dawn of history until relatively recently. In other words, everyone was not only poor, but miserably poor. Even kings and queens didn't have electricity, toilets, or the internet. Millions died from diseases that today we prevent with soap and water.
 
@@ -13,9 +13,9 @@ Today, when we want light at home (or cooling or heating), we just flip a switch
 
 Information and entertainment, travel and leisure, retirement and vacations. Long-distance communication and transportation by land or air. Personal security and protection from violence. The quality of the legal system, of roads, of water and air. As much as we romanticize the idyllic past, and without denying much charm and community (for the fortunate), there is hardly a material measure in which you are not immensely better off than your great-grandparents.
 
-For that reason, @fig-hockeystick might be one of the most meaningful graphs you will see. Living standards barely changed for a long time. Then, there was a break. Living standards have risen roughly exponentially, for 200 years, in practically every country in the world.[^livingstandards-1]
+For that reason, @fig-hockeystick might be one of the most meaningful graphs you will see. Living standards barely changed for a long time. Then, there was a break. Living standards have risen roughly exponentially, for 200 years, in practically every country in the world.[^02-livingstandards-1]
 
-[^livingstandards-1]: This graph uses "2011 prices," which means a dollar with the purchasing power it would have had in 2011. In other graphs in this chapter, the base year is different.
+[^02-livingstandards-1]: This graph uses "2011 prices," which means a dollar with the purchasing power it would have had in 2011. In other graphs in this chapter, the base year is different.
 
 To take one example, the typical inhabitant of Greece in the year 1 A.D. enjoyed the equivalent of \$1,275 a year, or \$24.5 a week, in today's prices. After eighteen centuries of 0.01% annual growth, his descendant would have enjoyed \$1,537 a year in 1833, or \$29.5 a week. Then, things changed, and in 2007, right before the financial crisis, Greek real GDP per capita was \$28,823 a year, or \$554 a week. Nothing for millennia, nearly a twentyfold increase in the last two hundred years.
 
@@ -51,7 +51,7 @@ Read these short pieces before reading the rest of the chapter:
 
 ::: {#tbl-regional-rates}
 | Region | 1820 to 1870 | 1870 to 1920 | 1920 to 1950 | 1950 to 1980 | 1980 to 2022 |
-|:-----------|-----------:|-----------:|-----------:|-----------:|-----------:|
+|:---|---:|---:|---:|---:|---:|
 | East Asia | 0.17% | 0.40% | -0.30% | 4.53% | 4.00% |
 | Eastern Europe | 0.75% | -0.20% | 3.74% | 2.91% | 1.80% |
 | Latin America | 0.60% | 1.19% | 1.53% | 2.88% | 1.17% |
@@ -175,11 +175,11 @@ $$
 Final\ value = starting\ value \times (1 + growth\ rate)^t
 $$ {#eq-compoundGrowth}
 
-Real GDP per person will be $10000 \times (1+0.02)^2 = 10,404$ at the end of the second year. If you solve @eq-compoundGrowth for the growth rate,[^livingstandards-2] you get the average growth rate between any two periods: $$ 
+Real GDP per person will be $10000 \times (1+0.02)^2 = 10,404$ at the end of the second year. If you solve @eq-compoundGrowth for the growth rate,[^02-livingstandards-2] you get the average growth rate between any two periods: $$ 
 \text{average growth rate} = \left(\frac{final\ value}{starting\ value}\right)^\frac{1}{t} - 1
 $$
 
-[^livingstandards-2]: Raise both sides to the power of $1/t$, then divide both sides by $(\text{starting value})^\frac{1}{t}$, and finally subtract $1$ from both sides.
+[^02-livingstandards-2]: Raise both sides to the power of $1/t$, then divide both sides by $(\text{starting value})^\frac{1}{t}$, and finally subtract $1$ from both sides.
 
 ::: example
 The fictional country of Karimanta's real GDP per person was \$10,000 in year 0 and \$22,000 in year 20. What was Karimanta's average growth rate over those twenty years?
@@ -243,9 +243,9 @@ Here are the answers:
 
 ## Adam Smith's explanation {#sec-ch2-ASmithExplanation}
 
-In 1776, a former professor in Scotland published a book that would change the world.[^livingstandards-3] Adam Smith's [Wealth of Nations](https://www.econlib.org/library/Smith/smWN.html?chapter_num=3#book-reader) opens with the key to the question of this chapter: why do some countries grow richer than others? His answer boils it down to two factors, the effectiveness of labor and the proportion engaged in useful labor.
+In 1776, a former professor in Scotland published a book that would change the world.[^02-livingstandards-3] Adam Smith's [Wealth of Nations](https://www.econlib.org/library/Smith/smWN.html?chapter_num=3#book-reader) opens with the key to the question of this chapter: why do some countries grow richer than others? His answer boils it down to two factors, the effectiveness of labor and the proportion engaged in useful labor.
 
-[^livingstandards-3]: Granted, it is not the *only* famous document that came out that year: the United States Declaration of Independence was published four months later.
+[^02-livingstandards-3]: Granted, it is not the *only* famous document that came out that year: the United States Declaration of Independence was published four months later.
 
 We can improve on Smith's answer, splitting his second factor into two:
 
@@ -271,7 +271,7 @@ But other things might not be equal. Being more productive means that you can ke
 Calculate real GDP per capita for each of these countries:
 
 | Country | Output per hour (\$) | Average hours per worker | Employment-to-population ratio | Real GDP per capita (\$) |
-|:--------------|--------------:|--------------:|--------------:|--------------:|
+|:---|---:|---:|---:|---:|
 | A | 40 | 1,800 | 50% |  |
 | B | 40 | 1,800 | 60% |  |
 | C | 40 | 2,000 | 50% |  |
@@ -290,9 +290,9 @@ The most obvious and historically popular way for a country to become richer tha
 
 ### Natural Resources
 
-A country could discover vast amounts of natural resources (or take them from someone else): the most obvious example is the Spanish conquest of the Americas. **The shortcut**: find a resource whose value is much greater than the effort spent in extracting it. Gold, diamonds and oil come to mind.[^livingstandards-4] Live easy from the proceeds. **Why it fails**: easy access encourages corruption and "rent-seeking" behavior. Entrepreneurs focus their energy on political access and capturing privilege. Institutions are weakened, discouraging other productive activity. When resources run out, the country ends up poorer than it started. **Could it work?** The country could develop institutions to generate incentives for the reinvestment of wealth into productive activity, exploiting the resource with moderation and self-control: the US, Botswana, and Norway are good examples; Venezuela and the Democratic Republic of Congo are counterexamples.
+A country could discover vast amounts of natural resources (or take them from someone else): the most obvious example is the Spanish conquest of the Americas. **The shortcut**: find a resource whose value is much greater than the effort spent in extracting it. Gold, diamonds and oil come to mind.[^02-livingstandards-4] Live easy from the proceeds. **Why it fails**: easy access encourages corruption and "rent-seeking" behavior. Entrepreneurs focus their energy on political access and capturing privilege. Institutions are weakened, discouraging other productive activity. When resources run out, the country ends up poorer than it started. **Could it work?** The country could develop institutions to generate incentives for the reinvestment of wealth into productive activity, exploiting the resource with moderation and self-control: the US, Botswana, and Norway are good examples; Venezuela and the Democratic Republic of Congo are counterexamples.
 
-[^livingstandards-4]: There are dozens of easy examples of this dynamic. Here's a famous one: guano. Guano is accumulated seabird droppings, which were the basis of a huge export boom for Peru between 1840 and 1870, providing 60% of government revenue at the peak and the basis for heavy borrowing. Eventually, guano deposits were exhausted, leading Peru to default on its debts in 1876. A similar story befell Chile's nitrate industry a couple decades later, which was overtaken by the invention of synthetic fertilizers.
+[^02-livingstandards-4]: There are dozens of easy examples of this dynamic. Here's a famous one: guano. Guano is accumulated seabird droppings, which were the basis of a huge export boom for Peru between 1840 and 1870, providing 60% of government revenue at the peak and the basis for heavy borrowing. Eventually, guano deposits were exhausted, leading Peru to default on its debts in 1876. A similar story befell Chile's nitrate industry a couple decades later, which was overtaken by the invention of synthetic fertilizers.
 
 ### More workers
 
@@ -336,13 +336,15 @@ As Pippin says in Tolkien's [-@tolkien1954] *The Lord of the Rings*, "short cuts
 
 ## Productivity as the key determinant of living standards
 
-**Productivity**, as used here, means *output per hour of work*, $$
+**Productivity**, as used here, means *output per hour of work*,
+
+$$
 productivity=\frac{real\ output}{hours\ worked}
 $$
 
-What does @fig-prod-gdppc tell you? Look at these three countries: the United States, China, and India, real GDP per capita of approximately \$73,000, \$22,000, and \$9,000 respectively. The average American worker produces \$83.5 per hour worked. The average Chinese worker produces \$17.7 per hour. The average Indian worker produces \$8.1 per hour. Countries with high incomes tend to have high productivity; middle-income countries have middle productivity; low-income countries have low productivity.[^livingstandards-5]
+What does @fig-prod-gdppc tell you? Look at these three countries: the United States, China, and India, real GDP per capita of approximately \$73,000, \$22,000, and \$9,000 respectively. The average American worker produces \$83.5 per hour worked. The average Chinese worker produces \$17.7 per hour. The average Indian worker produces \$8.1 per hour. Countries with high incomes tend to have high productivity; middle-income countries have middle productivity; low-income countries have low productivity.[^02-livingstandards-5]
 
-[^livingstandards-5]: This graph exhibits a *log scale* in the vertical axis. This kind of scale spaces numbers on a graph, not by how much they add, but by how many times they multiply. The gap between 10 and 100 is as large as the gap between 1,000 and 10,000, because both are an increase by a factor of ten.
+[^02-livingstandards-5]: This graph exhibits a *log scale* in the vertical axis. This kind of scale spaces numbers on a graph, not by how much they add, but by how many times they multiply. The gap between 10 and 100 is as large as the gap between 1,000 and 10,000, because both are an increase by a factor of ten.
 
 ::: keyidea
 The single most important determinant of long-term living standards is productivity, or output per hour worked.
@@ -354,7 +356,9 @@ The single most important determinant of long-term living standards is productiv
 ```
 :::
 
-Evidently, the correlation between output per hour and output per capita shown in @fig-prod-gdppc is not perfect. France and Belgium are more productive than Kuwait, but they have similar real GDP per capita. Iraq and Russia have similar productivity but different living standards. And yet, there is a remarkably strong correlation between worker productivity and living standards.
+Evidently, the correlation between output per hour and output per capita shown in @fig-prod-gdppc is not perfect. France and Belgium are more productive than Kuwait, but they have similar real GDP per capita. Iraq and Russia have similar productivity but different living standards. We would not expect a perfect correlation: @eq-ch2-GDPpopDecomposition explains the discrepancies.
+
+And yet, the correlation is remarkably strong.
 
 ::: example
 Let's take an easy, concrete example, a pizza shop. Last year, 4 workers made 80 pizzas in a typical 4-hour shift. 80 pizzas divided by 16 worker-hours = productivity is *5 pizzas per worker-hour*. Notice that we are not interested in price changes (if the pizza place charges more, that doesn't count as more output), because real output per hour is tied to workers' wages, free time, and the benefit consumers receive.
@@ -380,21 +384,23 @@ If the same hours of work produce more goods and services, competition between p
 
 - The demand for labor may rise: employers can afford to attract more workers with higher wages, increasing the workers' living standards. Real wages may also rise if the improvement in productivity is widespread enough across the economy, so that inflation slows down.
 
-- If the productivity improvement is focused in one industry, and if the demand for labor in that industry falls, workers who move to other industries (whose productivity has not improved) increase the labor available there, yielding higher output (although this structural change may well not lead to higher output per person in the other industries).[^livingstandards-6]
+- If the productivity improvement is focused in one industry, and if the demand for labor in that industry falls, workers who move to other industries (whose productivity has not improved) increase the labor available there, yielding higher output (although this structural change may well not lead to higher output per person in the other industries).[^02-livingstandards-6]
 
-[^livingstandards-6]: This is part of the reason for why the costs of education and health care rise: productivity in this sectors rises much more slowly than in sectors where similar workers could have worked.
+[^02-livingstandards-6]: This is part of the reason for why the costs of education and health care rise: productivity in this sectors rises much more slowly than in sectors where similar workers could have worked.
 
-The cotton textile industry between 1800 and 1900 is an example of the first pattern: at the start of the century there was essentially no employment in mills working on cotton textiles – anyone making a cotton dress was doing it with a hand loom at home. Power looms automated 98 percent of the labor needed to weave a yard of cloth over the nineteenth century [@bessen2015] . What do you think happened to employment in the textile industry, as output per hour grew thirtyfold? Employment grew to over 450,000 jobs in 1920. Why? Because of a hundredfold increase in the demand for cotton cloth, now cheaper and of better quality. Weavers' wages doubled (although only after 1860) and the wages for complementary skills, such as management and coordination, became more valuable.[^livingstandards-7]
+:::: example
+The cotton textile industry between 1800 and 1900 is an example of the first pattern: at the start of the century there was essentially no employment in mills working on cotton textiles – anyone making a cotton dress was doing it with a hand loom at home. Power looms automated 98 percent of the labor needed to weave a yard of cloth over the nineteenth century [@bessen2015] . What do you think happened to employment in the textile industry, as output per hour grew thirtyfold? Employment grew to over 450,000 jobs in 1920. Why? Because of a hundredfold increase in the demand for cotton cloth, now cheaper and of better quality. Weavers' wages doubled (although only after 1860) and the wages for complementary skills, such as management and coordination, became more valuable.[^02-livingstandards-7]
 
-[^livingstandards-7]: If you want to read a paper on rapid productivity change and jobs, [AI and Jobs: The Role of Demand](https://www.nber.org/system/files/working_papers/w24235/w24235.pdf) describes what happened in the textile, steel, and automotive industry. @bessen2015 has more details.
-
-Agriculture (and cotton textiles since 1940) are an example of the second pattern: across the world, as agricultural productivity has increased dramatically over the last century. As a case in point, @fig-cerealprod shows the cereal yield per hectare. At the same time, the share of the world's workers in agriculture fell from two-thirds in 1960 to a quarter in 2025 (for rich countries, less than 5 percent of the population work in agriculture). For example, in the United States the share of workers in agriculture [is less than 2 percent](https://ourworldindata.org/grapher/gdp-vs-agriculture-employment) today, but was around 75 percent in 1800. Where did all those workers go? To manufacturing first, and then to services such as management, education, and health care.
+Agriculture and cotton textiles since 1940 are examples of the second pattern: across the world, as agricultural productivity has increased dramatically over the last century. As a case in point, @fig-cerealprod shows the cereal yield per hectare. At the same time, the share of the world's workers in agriculture fell from two-thirds in 1960 to a quarter in 2025 (for rich countries, less than 5 percent of the population work in agriculture). For example, in the United States the share of workers in agriculture [is less than 2 percent](https://ourworldindata.org/grapher/gdp-vs-agriculture-employment) today, but was around 75 percent in 1800. Where did all those workers go? To manufacturing first, and then to services such as management, education, and health care.
 
 ::: {#fig-cerealprod}
 ```{=html}
 <iframe src="https://ourworldindata.org/grapher/index-of-cereal-production-yield-and-land-use?tab=line" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
 ```
 :::
+::::
+
+[^02-livingstandards-7]: If you want to read a paper on rapid productivity change and jobs, [AI and Jobs: The Role of Demand](https://www.nber.org/system/files/working_papers/w24235/w24235.pdf) describes what happened in the textile, steel, and automotive industry. @bessen2015 has more details.
 
 **Why it might not work**: a number of preconditions and co-requirements must be met:
 
@@ -412,13 +418,43 @@ Agriculture (and cotton textiles since 1940) are an example of the second patter
 
 ### Sources of productivity growth {#sec-ch2-sourcesProdgrowth}
 
-Productivity growth is the most important determinant of the growth of living standards. This raises the next question: how and why does productivity increase? What makes workers more productive? Is it more (or better) tools, or more experience and education, or some combination of both? We will consider three related factors in the next three chapters:
+Productivity growth is the most important determinant of the growth of living standards. This raises the next question: how and why does productivity increase? What makes workers more productive? Is it more (or better) tools, or more experience and education, or some combination of both? We will consider three related factors in detail in the next three chapters. Let us think about them briefly here.
 
-1.  The accumulation of capital, both human (education and so on) and physical (machines, etc.), which we will explore in @sec-CapitalDiminishing.
+#### Human and Physical Capital accumulation
 
-2.  The progress of technology (discussed in @sec-Technology).
+It is often easier to get something done with a machine. Think about levers and pulleys for lifting and moving, or cars and airplanes for transportation, or computers and AI for intellectual work. The sacrifice involved in investment on physical capital (machines, buildings, software, etc.) often pays off in dramatic increases in productivity. Likewise, people who have worked on developing their talents, cultivating virtues and habits, and acquiring knowledge and skills are often much more productive that people who have not invested in their own human capital. Investment in equipment, structures, intellectual property, as well as education and training, are highly correlated with higher living standards (see @fig-yh_kh and @fig-humancapital).
 
-3.  Institutions and the structure of society (studied in @sec-institutions).
+However, both evidence and reflection will show that people cannot keep accumulating college degrees and expect to keep increasing their income by the same proportion. Likewise, while one laptop is useful, two laptops are less so. If the same person owns three laptops, it is likely that the third one will sit unused: people cannot expect to keep increasing their income by accumulating machines. This is an example of the *principle of diminishing returns.*
+
+The point is that capital accumulation is like on the "shortcuts" in section @sec-ch2-alternativeExplanations. Increasing human or physical capital can deliver a step increase in the level of income, but not an increase in its growth rate. We explore the dynamics in more detail in @sec-CapitalDiminishing.
+
+#### The progress of technology
+
+A better technology is like a better recipe or a better technique. Two cooks have the same pots and pans, the same skills, the same ingredients. One is able to combine the same inputs more efficiently, with less waste, getting more output out of the same inputs. That cook will be more productive.
+
+::: keyidea
+**Technology** is the body of knowledge that a society has regarding to combine inputs to produce output. Better technology yields more output, or better output, from the same land, labor and capital.
+:::
+
+Technology is unlike physical capital because it can be shared without loss to the sharer. If you take my machine, I do not have my machine. But if I share my recipe with you, I still have it. This is an important reason why ideas can be much more fruitful than capital investment. Moreover, technology can build on itself, which means that it does not experience diminishing returns in the same way.
+
+As we will discuss in @sec-Technology, technology is the single most important determinant of productivity growth in the long term.
+
+#### Institutions and the structure of society
+
+Investment in physical capital takes time, effort, and money, and for these to make sense, the right institutions must be present. The risk of theft or destruction from political violence reduces the incentive to sacrifice for future production, as does the absence of laws to ensure the reasonable transfer of property and payments. Many machines and buildings need complementary investments in energy and transportation infrastructure that require a strong and capable state.
+
+Likewise, education and training only produce financial rewards if the complementary capital stock and technology are present, and if institutions work. A European-trained medical doctor in the Democratic Republic of Congo might earn about \$2400 a year: limited equipment, medicines, diagnostic tools, and support staff mean fewer patients treated (and treated less effectively). With better tools and technology, and with better insurance, health care, and government institutions, a similarly-trained general practitioner might make \$240,000 a year in the United States.
+
+Research and development of new technologies might not work – and, because technology can be shared and copied, the inventor might not receive full payment for the invention. Technological progress depends on the quality of institutions, including a broad and credible system of protection of intellectual property rights.
+
+As we will see in @sec-institutions, institutions and culture are behind each of these quandaries. Productivity is higher in countries with stronger institutions (such as the Rule of Law, illustrated in @fig-ch2-ruleLaw).
+
+::: {#fig-ch2-ruleLaw}
+```{=html}
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$encoding$y$data$concept=gdpperworking_hour_us_inflation_adjusted&space@=geo&=time;&source=sg;&scale$domain:null&zoomed:null&type=linear;;&x$data$concept=gov_wgi_rl_est&source=wdi&space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;;;;;&chart-type=bubbles&url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen></iframe>
+```
+:::
 
 ## Summary
 
@@ -489,7 +525,7 @@ The challenge, therefore, is not just looking for ways to extract more work out 
 
 ## Key Terms
 
-### Measuring living standards 
+### Measuring living standards
 
 Material living standards: access to goods and services.
 
@@ -571,4 +607,4 @@ Physical capital: machines, structures and intellectual property.
 
 Institutions: markets, property rights, a trustworthy legal system and stable money. They give people incentives to specialize and trade.
 
-Technology (know-how): the knowledge that lets the same inputs produce more.
+Technology (know-how): Technology is the body of knowledge that a society has regarding how to combine inputs to produce output. Better technology yields more output, or better output, from the same land, labor and capital.

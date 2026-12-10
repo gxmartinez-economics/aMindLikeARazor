@@ -15,6 +15,92 @@ Laws, courts, constitutions, regulations. Customs, habits, codes of conduct
 
 Who writes the rules? Extractive and inclusive institutions
 
+Here’s one measure of the Legal and Political Environment, the Heritage Foundation’s Index of Economic Freedom, which measures property rights, judicial effectiveness, government integrity, taxes, government spending, and deficits, and freedom in business, labor, trade, monetary, investment, and financial affairs.
+
+The key to a good economic environment is good governance:
+
+“Governance consists of the traditions and institutions by which authority in a country is exercised.  This includes the process by which governments are selected, monitored and replaced; the capacity of the government to effectively formulate and implement sound policies; and the respect of citizens and the state for the institutions that govern economic and social interactions among them.”[\[1\]](#_ftn1)
+
+A legal and political environment that is conducive to economic growth will
+
+·       make political leaders accountable for their actions; give people an opportunity to participate in governance.
+
+·       be stable and predictable; limit violence, war, terrorism, and crime.
+
+·       be able to carry out and implement plans, policies, laws and regulations.
+
+·       be able to develop policies that promote the development of private firms and businesses.
+
+·       inspire and make sure people to follow the law and the rules of society.
+
+·       limit the ability of individuals and groups to manipulate political power for their own benefit.
+
+Take an example.  Pretty much every business transaction will involve some kind of agreement between two parties that may not have much of a reason to trust each other.  To deal with this, every developed society has established an elaborate system of laws and regulations.  A *good* system of laws and regulations reduces uncertainty among people and makes mutually beneficial transactions more likely.
+
+However, no individual transaction can be entirely covered by laws and regulations: there is too much variety.  So transacting parties enter into *contracts* that specify how each party will act.  The shape of these contracts (and their enforcement in case of disagreements) are also governed by law and regulations.  A good system of laws and regulations ensures that contracts between parties are enforced in a cost-effective manner.
+
+[\[1\]](#_ftnref1) <https://info.worldbank.org/governance/wgi/>
+
+For people to want to invest in the future, putting effort and taking risks, they have to be reasonably sure that
+
+their efforts will not be stolen by a corrupt government or destroyed by war or political violence.
+
+if there is a legal disagreement, the legal system will work to establish justice.
+
+the government will do its job: it will listen to the people, it will provide the necessary services (including regulation that helps and clarifies, rather than confuses or hinders).
+
+This is the biggest failing in underdeveloped countries.                          <http://info.worldbank.org/governance/wgi/#reports>
+
+The Legal and Political Environment
+
+Improve representation and accountability
+
+Clean elections, equal and broad voting rights, free speech
+
+Increase transparency, permit free press
+
+Everyone is under the law, even people in power
+
+Follow rules of governance
+
+Constitution, especially laws about term limits or reelection
+
+Respect the results of elections and terms of office
+
+Reduce crime, terrorism, civil war
+
+Make government more effective
+
+Recruit more talent to work for the government
+
+Increase the quality of government statistics
+
+Improve the managerial processes within the government
+
+Develop policies that promote the development of private firms and businesses
+
+Starting businesses (simplify business registry, reduce number of steps)
+
+Resolving disputes (make rules clearer, judges fairer, the system cleaner and faster)
+
+Obtaining credit (collect information, regulate banking, clarify and expedite bankruptcy)
+
+Inspire people to follow the law
+
+Laws should be developed with broad participation and be clearly written and explained
+
+Laws should set clear expectations about consequences that are believable and believed
+
+People should learn to follow the law by word and example, at church, school, and home
+
+Control of corruption
+
+Expose and resolve conflicts of interest
+
+Introduce better accounting controls and cross-checks
+
+Punish bribery
+
 # Reading
 
 # What institutions protect and promote
@@ -27,13 +113,13 @@ The person and the common good as the end of economic life; Moral and cultural f
 
 Measuring institutional quality; Worldwide Governance Indicators; business-friendliness
 
-# Institutions and capital accumulation
+# Institutions, policies, and capital accumulation
 
 Secure returns encourage investment; the financial system: Banks, stock markets, credit bureaus, deposit insurance; bankruptcy and credit rules
 
 Human capital, public and private education, why we pay for others' education
 
-# Institutions and Technological Progress
+# Institutions, policies, and Technological Progress
 
 Rewards to innovation, patents and copyright, trade-off between incentives and diffusion
 

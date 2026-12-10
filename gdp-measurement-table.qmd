@@ -1,0 +1,263 @@
+<!-- This page demonstrates an interactive table for illustrating how GDP is measured as the sum of the market values of final goods and services. Click **New numbers** to draw a fresh set of prices and quantities. -->
+
+```{=html}
+<style>
+.gdp-widget {
+  margin: 1.5rem 0;
+  font-family: inherit;
+}
+.gdp-widget-scroll {
+  overflow-x: auto;
+}
+.gdp-widget table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 40rem;
+  font-size: 0.95rem;
+}
+.gdp-widget th,
+.gdp-widget td {
+  padding: 0.45rem 0.5rem;
+  border: none;
+  border-bottom: 1px solid #d9d9d9;
+  text-align: left;
+  vertical-align: baseline;
+}
+.gdp-widget thead th {
+  font-weight: 600;
+  border-bottom: 1.5px solid #333;
+}
+.gdp-widget tbody tr:last-child td {
+  border-bottom: 1.5px solid #333;
+}
+.gdp-widget tfoot td {
+  font-weight: 600;
+  border-bottom: none;
+}
+.gdp-widget th:first-child,
+.gdp-widget td:first-child {
+  padding-right: 1.25rem;
+}
+.gdp-widget td:first-child,
+.gdp-widget td.num {
+  white-space: nowrap;
+}
+.gdp-widget .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.gdp-widget-controls {
+  margin: 0.75rem 0 0;
+}
+.gdp-widget button {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.3rem 0.85rem;
+  color: #111;
+  background: #fff;
+  border: 1px solid #767676;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.gdp-widget button:hover {
+  background: #f2f2f2;
+}
+.gdp-widget button:active {
+  background: #e6e6e6;
+}
+.gdp-widget-error {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: #a00;
+}
+</style>
+
+<div class="gdp-widget">
+  <div class="gdp-widget-scroll">
+    <table aria-label="Prices, quantities, values, and shares of total value for three categories of fish">
+  <thead>
+    <tr>
+      <th scope="col">Good or service</th>
+      <th scope="col" class="num">Price per unit</th>
+      <th scope="col" class="num">Quantity</th>
+      <th scope="col" class="num">Value (price &times; quantity)</th>
+      <th scope="col" class="num">Share of total value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fresh fish</td>
+      <td class="num">$6</td>
+      <td class="num">80</td>
+      <td class="num">$480</td>
+      <td class="num">24.1%</td>
+    </tr>
+    <tr>
+      <td>Restaurant fish</td>
+      <td class="num">$22</td>
+      <td class="num">40</td>
+      <td class="num">$880</td>
+      <td class="num">44.2%</td>
+    </tr>
+    <tr>
+      <td>Packaged fish</td>
+      <td class="num">$9</td>
+      <td class="num">70</td>
+      <td class="num">$630</td>
+      <td class="num">31.7%</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td>Total</td>
+      <td class="num">&mdash;</td>
+      <td class="num">&mdash;</td>
+      <td class="num">$1,990</td>
+      <td class="num">100.0%</td>
+    </tr>
+  </tfoot>
+</table>
+  </div>
+  <p class="gdp-widget-controls">
+    <button type="button">New numbers</button>
+  </p>
+  <noscript>
+    <p class="gdp-widget-error">These figures are fixed. The <em>New numbers</em> button needs JavaScript, which this view is not running.</p>
+  </noscript>
+</div>
+
+<script>
+(function () {
+  // ---------------------------------------------------------------------
+  // PARAMETERS: edit these ranges to control the numbers that get drawn.
+  // Every price and quantity is a whole number, drawn uniformly from the
+  // inclusive range [min, max]. Prices are in dollars per unit.
+  // ---------------------------------------------------------------------
+  const CONFIG = {
+    categories: [
+      { name: "Fresh fish",      priceMin: 3,  priceMax: 9,  quantityMin: 40, quantityMax: 120 },
+      { name: "Packaged fish",   priceMin: 6,  priceMax: 15, quantityMin: 30, quantityMax: 100 },
+      { name: "Restaurant fish", priceMin: 14, priceMax: 28, quantityMin: 20, quantityMax: 80  }
+      ],
+    totalLabel: "Total"
+  };
+  // ---------------------------------------------------------------------
+
+  const dollar = new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
+    maximumFractionDigits: 0
+  });
+
+  function randInt(min, max) {
+    const lo = Math.ceil(min);
+    const hi = Math.floor(max);
+    if (!isFinite(lo) || !isFinite(hi) || hi < lo) {
+      throw new Error("Invalid range for integer draw: " + min + " to " + max);
+    }
+    return Math.floor(Math.random() * (hi - lo + 1)) + lo;
+  }
+
+  // Shares that sum exactly to 100.0, using largest-remainder rounding.
+  function sharesToTenths(values, total) {
+    const exact = values.map(function (v) { return (v / total) * 1000; });
+    const whole = exact.map(function (x) { return Math.floor(x); });
+    let leftover = 1000 - whole.reduce(function (a, b) { return a + b; }, 0);
+    const byRemainder = exact
+      .map(function (x, i) { return { frac: x - Math.floor(x), i: i }; })
+      .sort(function (a, b) { return b.frac - a.frac; });
+    for (let k = 0; k < leftover; k++) {
+      whole[byRemainder[k].i] += 1;
+    }
+    return whole.map(function (t) { return t / 10; });
+  }
+
+  function draw(widget) {
+    const rows = CONFIG.categories.map(function (c) {
+      const price = randInt(Math.max(1, c.priceMin), c.priceMax);
+      const quantity = randInt(Math.max(0, c.quantityMin), c.quantityMax);
+      return {
+        name: c.name,
+        price: price,
+        quantity: quantity,
+        value: price * quantity
+      };
+    });
+
+    const total = rows.reduce(function (s, r) { return s + r.value; }, 0);
+    const shares = sharesToTenths(rows.map(function (r) { return r.value; }), total);
+
+    const body = widget.querySelector("tbody");
+    const foot = widget.querySelector("tfoot");
+    body.textContent = "";
+    foot.textContent = "";
+
+    rows.forEach(function (r, i) {
+      const tr = document.createElement("tr");
+      tr.innerHTML =
+        "<td>" + r.name + "</td>" +
+        '<td class="num">' + dollar.format(r.price) + "</td>" +
+        '<td class="num">' + r.quantity.toLocaleString("en-US") + "</td>" +
+        '<td class="num">' + dollar.format(r.value) + "</td>" +
+        '<td class="num">' + shares[i].toFixed(1) + "%</td>";
+      body.appendChild(tr);
+    });
+
+    const totalRow = document.createElement("tr");
+    totalRow.innerHTML =
+      "<td>" + CONFIG.totalLabel + "</td>" +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">' + dollar.format(total) + "</td>" +
+      '<td class="num">100.0%</td>';
+    foot.appendChild(totalRow);
+  }
+
+  function init() {
+    document.querySelectorAll(".gdp-widget").forEach(function (widget) {
+      if (widget.dataset.ready === "true") return;
+      widget.dataset.ready = "true";
+      try {
+        const button = widget.querySelector("button");
+        if (button) {
+          button.addEventListener("click", function () { draw(widget); });
+        }
+        draw(widget);
+      } catch (err) {
+        const msg = document.createElement("p");
+        msg.className = "gdp-widget-error";
+        msg.textContent = "Table script error: " + err.message;
+        widget.appendChild(msg);
+        if (window.console && console.error) console.error(err);
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
+```
+
+<!-- ## Changing the parameters -->
+
+<!-- The block near the top of the script controls everything the table draws: -->
+
+<!-- | Field | Meaning | -->
+
+<!-- | --- | --- | -->
+
+<!-- | `name` | Row label, shown in the first column | -->
+
+<!-- | `priceMin`, `priceMax` | Inclusive range for the randomly drawn integer price, in dollars | -->
+
+<!-- | `quantityMin`, `quantityMax` | Inclusive range for the randomly drawn integer quantity | -->
+
+<!-- | `totalLabel` | Text in the first cell of the bottom row | -->
+
+<!-- Prices are held at \$1 or more so the total is never zero. Quantities may be set to a minimum of zero if you want a category that occasionally produces nothing. Percentages use largest-remainder rounding, so the row shares always add to exactly 100.0%. -->
+
+<!-- The table ships with one filled-in set of figures in the markup. A rendered page replaces them immediately with freshly drawn numbers, and the button draws new ones. If scripts do not run in a given view, those fixed figures stay visible, so the table still reads as a complete example. -->

@@ -1,0 +1,28 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
+# National income and well-being {#sec-IncomeWellBeing}
+
+Rufus goes out partying. He drinks all night, gets plastered, gets into his car, has a major accident, and kills eighteen people. He survives and, after a few months in the hospital, buys a new car.
+
+All in all, not a bad night for GDP. Once you add up the cost of drinks and club entrance fees (and tips to bouncers and bartenders), the tow trucks, the police, the ambulances, the hospital emergency rooms, the funeral homes, the operations, the ICU, the hospital stay, rehab, and the new car, plus repairs of other cars, repairs to the road infrastructure, (probably) a long criminal trial, long-term medical and psychological care for survivors, the value added to Gross Domestic Product from Rufus's night nears 10 million dollars.
+
+|   | Rough estimate |
+|:-----------------------------------|-----------------------------------:|
+| Drinks, cover charges and tips for one night | \$1,500 |
+| Towing, police, fire and rescue response for a major multi-vehicle crash | \$100,000 |
+| Ambulances and ER care for victims (some of the 18 survive briefly) | \$300,000 |
+| Funerals for 18 people at about \$10,000 each | \$180,000 |
+| Rufus's surgeries and a months-long hospital stay, including ICU and rehab | \$2,500,000 |
+| A new car | \$40,000 |
+| Legal, court and insurance administration | \$2,200,000 |
+| Vehicle repair or replacement, plus road cleanup and guardrail repair | \$600,000 |
+| Long criminal trial | \$1,000,000 |
+| Later care for injured victims | \$3,000,000 |
+| **Total** | **\$9,921,500** |
+
+Is this a good deal for society? Clearly not. Even though the hospitals, the car repair shops, the lawyers, and the psychologists all are earning higher incomes, they are merely replacing what was destroyed. A measure of national income that subtracted this depreciation (maybe "net" domestic product) may well give a zero value to all of this activity.
+
+Moreover, the value of the eighteen lives lost is not taken into account. Assuming a representative cross-section of the US population, the cost of these deaths might be around \$150-300 million in terms of income lost. There is no accounting for the grief to parents, relatives, and friends and the harm done to the victims' children's lives, nor for the damage to Rufus's soul from losing control of his senses and his reason.

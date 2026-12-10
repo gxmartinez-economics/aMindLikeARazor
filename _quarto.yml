@@ -22,9 +22,9 @@ book:
         - 05-Institutions.qmd
     - part: "Gross Domestic Product, Saving, and Investment"
       chapters:
-#        - 06-MeasuringGDP.qmd
+        - 06-MeasuringGDP.qmd
 #        - 07-AggregateExpenditure.qmd
-#        - 08-GDPWellbeing.qmd
+        - 08-GDPWellbeing.qmd
         - 09-CapitalFlows.qmd
         - 10-SavingInvestment.qmd
     - part: "Exchange Rates and the Financial System"
