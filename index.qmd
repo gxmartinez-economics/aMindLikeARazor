@@ -19,7 +19,7 @@ h1#home {
 
 :::::::: {.columns .cover-block}
 ::: {.column width="38%"}
-![](images/Sunrise.png){.cover-img fig-alt="Cover of A Mind Like a Razor"}
+![](images/martinez-headshot.jpg){.cover-img fig-alt="Cover of A Mind Like a Razor"}
 :::
 
 ::: {.column width="4%"}
@@ -30,7 +30,7 @@ h1#home {
 FIRST EDITION · FREE TO READ ONLINE
 :::
 
-A principles of macroeconomics book that emphasizes thinking, understanding, and applying a modern approach that emphasizes the economics of growth, finance, and stabilization. Written thinking of undergraduates at Catholic liberal arts colleges: those who have picked economics as their major, those who are required to learn it (but wonder what the point is), and those who are just interested in understanding the world.
+An intellectually rich introduction to the economy for those who want to understand it and thrive in it. For those who have picked economics as their major, those who are required to learn it (but wonder what the point is), and those who are just interested in understanding the world.
 
 [Start Reading](01-MacroPerspective.qmd){.btn .btn-primary}
 

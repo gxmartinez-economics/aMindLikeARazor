@@ -51,7 +51,7 @@ Read these short pieces before reading the rest of the chapter:
 
 ::: {#tbl-regional-rates}
 | Region | 1820 to 1870 | 1870 to 1920 | 1920 to 1950 | 1950 to 1980 | 1980 to 2022 |
-|:---|---:|---:|---:|---:|---:|
+|:-----------|-----------:|-----------:|-----------:|-----------:|-----------:|
 | East Asia | 0.17% | 0.40% | -0.30% | 4.53% | 4.00% |
 | Eastern Europe | 0.75% | -0.20% | 3.74% | 2.91% | 1.80% |
 | Latin America | 0.60% | 1.19% | 1.53% | 2.88% | 1.17% |
@@ -271,7 +271,7 @@ But other things might not be equal. Being more productive means that you can ke
 Calculate real GDP per capita for each of these countries:
 
 | Country | Output per hour (\$) | Average hours per worker | Employment-to-population ratio | Real GDP per capita (\$) |
-|:---|---:|---:|---:|---:|
+|:--------------|--------------:|--------------:|--------------:|--------------:|
 | A | 40 | 1,800 | 50% |  |
 | B | 40 | 1,800 | 60% |  |
 | C | 40 | 2,000 | 50% |  |
@@ -422,7 +422,7 @@ Productivity growth is the most important determinant of the growth of living st
 
 #### Human and Physical Capital accumulation
 
-It is often easier to get something done with a machine. Think about levers and pulleys for lifting and moving, or cars and airplanes for transportation, or computers and AI for intellectual work. The sacrifice involved in investment on physical capital (machines, buildings, software, etc.) often pays off in dramatic increases in productivity. Likewise, people who have worked on developing their talents, cultivating virtues and habits, and acquiring knowledge and skills are often much more productive that people who have not invested in their own human capital. Investment in equipment, structures, intellectual property, as well as education and training, are highly correlated with higher living standards (see @fig-yh_kh and @fig-humancapital).
+It is often easier to get something done with a machine. Think about levers and pulleys for lifting and moving, or cars and airplanes for transportation, or computers and AI for intellectual work. The sacrifice involved in investment on physical capital (machines, buildings, software, etc.) often pays off in dramatic increases in productivity. Likewise, people who have worked on developing their talents, cultivating virtues and habits, and acquiring knowledge and skills are often much more productive that people who have not invested in their own human capital. Investment in equipment, structures, intellectual property, as well as education and training, are highly correlated with higher living standards.
 
 However, both evidence and reflection will show that people cannot keep accumulating college degrees and expect to keep increasing their income by the same proportion. Likewise, while one laptop is useful, two laptops are less so. If the same person owns three laptops, it is likely that the third one will sit unused: people cannot expect to keep increasing their income by accumulating machines. This is an example of the *principle of diminishing returns.*
 
