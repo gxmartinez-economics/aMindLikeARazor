@@ -7,9 +7,11 @@ book:
   site-url: https://gxmartinez-economics.github.io/aMindLikeARazor/
   title: "aMindLikeARazor"
   author: "Gabriel X. Martinez"
-  date: "11/21/2026"
+  date: today
+  date-format: "MMMM D, YYYY"
   chapters:
-    - index.qmd
+    - href: index.qmd
+      text: "Home"
     - part: "Introduction"
       chapters:
         - 00-Preface.qmd
@@ -25,8 +27,8 @@ book:
         - 06-MeasuringGDP.qmd
 #        - 07-AggregateExpenditure.qmd
         - 08-GDPWellbeing.qmd
-        - 09-CapitalFlows.qmd
-        - 10-SavingInvestment.qmd
+        - 09-SavingInvestment.qmd
+        - 10-CapitalFlows.qmd
     - part: "Exchange Rates and the Financial System"
       chapters:
         - 11-SavingCredit.qmd
