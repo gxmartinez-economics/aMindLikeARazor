@@ -226,7 +226,7 @@ The fictional country of Valdorania currently has 8.90 units of capital per hour
 
 ::: {#tbl-solow-steady-state}
 | Capital per Hour | Output per Hour | Saving | Depreciation | Capital Accumulation |
-|-------------:|-------------:|-------------:|-------------:|---------------:|
+|--------------:|--------------:|--------------:|--------------:|--------------:|
 |             8.90 |           2.072 |  0.717 |        0.712 |               0.0050 |
 |             8.97 |           2.078 |  0.719 |        0.718 |               0.0013 |
 |             8.99 |           2.079 |  0.719 |        0.719 |               0.0002 |

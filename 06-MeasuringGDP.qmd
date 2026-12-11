@@ -5,17 +5,264 @@ format: html
 
 # Measuring GDP: Nominal and Real {#sec-MeasuringGDP}
 
-Svenson Fishery catches fish from the nearby lake. Some of the fish is sold fresh by the side of the lake. Some fish is sold at their restaurant, where customers get sit-down service. Some fish is packaged in a plant they own and sold to supermarkets near and far.
+"The economy is doing really well," says the President. "The economy is slowing down," says the leader of the opposition. How can we tell who is right?
+
+"Most everything we buy nowadays says Made Somewhere Else," says the talk-show host. "We don't make anything any more." Can this be true? Is more manufacturing the path to being richer?
+
+The dictator got really good news today. "The economy grew by 300 percent last year, sir," says an aide. How can this be true, if everything seems to be collapsing?
+
+"The Economy" is, after all, tens of trillions of dollars of transactions. The economy's size is \$33 trillion. How big is that? If you had 33 trillion dollar bills and you counted one every second, it would take you 1.05 million years to count them all. Think 342 million residents of the United States making ten thousand \$10 transactions a year, twenty six transactions every day.
+
+\$33 trillion. We buy food, clothing, housing, transportation, home appliances, entertainment, lawn care, hair styling, streaming subscriptions, education, gifts, repair services, babysitting ... Wait! How do we add food, refrigerators, and babysitting? Are they not very different things?
+
+## Aggregation
+
+This is macroeconomics.  We **aggregate** (add up): we put together apples and oranges; refrigerators and cars; houses and boats; and legal services and medical services and national defense. The simplest way to do this is to figure out how much the production *was worth in the market*.
+
+Let us begin with a very simple example.
+
+::: example
+Svensson Fishery catches fish from the nearby lake. Some of the fish is sold fresh by the side of the lake. Some fish is sold at their restaurant, where customers get sit-down service. Some fish is packaged in a plant they own and sold to supermarkets near and far.
 
 Click the button to generate a new set of prices and quantities.
 
 {{< include gdp-measurement-table.qmd >}}
 
-The Svensons build their own boats and all the equipment, so they do not use any purchased inputs. They own the factory, but they rent the machinery and buy the plastic for wrapping. At the restaurant, they buy the potatoes, the vegetables, the cutlery, etc. Also, to keep things clean, the fish is "sold" by the lake division to the restaurant and factory division.
+Let us walk through this. Take the amount of each item produced and multiply it times the price at which each item sold in the market. That will give you the total market value for each category. Then add up the market values. That will be gross domestic product.
+:::
 
+The example can be more complex. Here we are adding physical products (such as apples and cars) with services (such as lawyer hours and national defense). We add short-lived products (such as oranges) with long-lived products (such as refrigerators). We add goods produced by private organizations (such as medical care) and by the government (again, defense).
+
+| Item | Quantity | Unit Price | Total Market Value |
+|:-----------------|-----------------:|-----------------:|------------------:|
+| Apples | five million pounds | \$2/lb | \$10,000,000 |
+| Oranges | four million | \$0.75/each | \$3,000,000 |
+| Refrigerators | one hundred thousand | \$750 each | \$75,000,000 |
+| Cars | five thousand | \$20,000 each | \$100,000,000 |
+| Homes | two thousand | \$250,000 each | \$500,000,000 |
+| Boats | a thousand | \$200,000 each | \$200,000,000 |
+| Lawyer-hours | fifty thousand | \$200/hour | \$10,000,000 |
+| Billable items of medical care | three hundred thousand | \$150/item | \$45,000,000 |
+| National defense | one | \$100,000,000 | \$100,000,000 |
+| **Total** |  |  | **\$1,043,000,000** |
+
+## Defining Gross Domestic Product
+
+::: keyidea
+GDP (gross domestic product) is *the market value of final goods and services newly produced within a country’s borders during a fixed period of time.*
+:::
+
+The most important letter is "P." Keep your eye on *production* as we think through the definition.
+
+| Part of definition | Question | Answer |
+|:-----------------|:-------------------|:---------------------------------|
+| **the market value** | What does this mean? | It is the value that suppliers and demanders give to goods and services, as opposed to a government decree or an abstract rule. |
+|  | How do we measure market value? | The price at which goods and services are bought or sold, measured in units of currency. Prices change all the time, so getting the price right is important. A nominal measure of GDP uses the prices of the year of production; a real measure of GDP uses the prices of a fixed year, called the base year. |
+|  | What about services that the government produces, such as national defense? | Government production is measured at cost: the amount the government spent on producing. |
+|  | Are there goods or services that do not have a market value? What about those? | If a good or a service was not bought or sold, it does not count as part of GDP. Examples include home-cooked meals, stay-at-home parenting, and friendship. |
+| **of final goods and services** | What's included by saying "final"? What's excluded? | Only goods and services purchased by the final user are included. Intermediate goods are excluded. |
+|  | What is an **intermediate good**? Do intermediate goods count as part of GDP? | Intermediate goods are used up in the production of other goods. For example, the paper and ink that go into making a book. |
+|  | What are **capital goods**? Are capital goods final goods? | Capital goods are durable, produced goods used to produce other goods: machines, buildings, software. They are final goods: they are used, but not used up, in production. |
+|  | What is **inventory**? Do we count inventory accumulation, too? | Inventory is goods for sale, held by firms with the purpose of selling them but not yet sold. Yes, we count it, and calculate it as end-of-year inventory minus beginning-of-year inventory. |
+| **newly produced** | What is excluded? | Resold goods are excluded. Only goods or services produced during this specific period are counted. |
+|  | Why do we only count new goods? | Because previously-produced goods were already counted. |
+| **within a country's borders** | Toyota makes something in Kentucky. Ford makes something in Mexico. Which one is part of GDP? | Gross domestic product counts everything produced domestically, even if the producer was a foreign national. There is a separate measure called gross national product that counts everything produced by our citizens, wherever they live. Usually GDP and GNP are pretty close to each other. (There are exceptions: for example, Ireland's GDP is much larger than its GNP). |
+| **during a fixed period of time** | What are the two most popular time periods for measuring GDP? | Annually and quarterly (e.g., January – March). |
+
+: Unpacking the definition of GDP
+
+## Value Added Approach
+
+Most of what you buy was made in more than one location. Parts came from other states and other countries. Parts were produced last year. Some of it was produced by the agricultural sector, some of it by manufacturing, some of it by the service sector. The Value Added Approach allows us to distinguish between them.
+
+::: keyidea
+**Value added** is the market value of a firm's output minus the cost of the intermediate goods and services it bought from other firms to produce that output. The U.S. Bureau of Economic Analysis defines it for a specific industry as gross output minus intermediate inputs.
+:::
+
+In the United States, private industry adds about 89 percent of value, government produces the rest. ([Source](https://fred.stlouisfed.org/release/tables?rid=331&eid=211#snid=877)).
+
+Agriculture (plus fishing, etc.) adds less than one percent of GDP. Is such a small proportion for agriculture unusual – or a problem? The data suggest that, as a country grows and gets richer, it gets an increasingly smaller proportion of its value from agriculture (even as it produces exponentially larger quantities of food). *Low* agricultural productivity is associated with *high* value added from agriculture.
+
+::: {#fig-aggvalueadded}
+```{=html}
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$data$filter$dimensions$geo$/$nor@$geo$/$in@=usa;;;;;;;;&encoding$y$data$concept=agriculture_percent_of_gdp&space@=geo&=time;&source=sg;&scale$domain:null&zoomed@=0.0&=45;&type:null;;&x$data$space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&frame$value=2024;;;;;&chart-type=bubbles&url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen></iframe>
+```
+
+Agriculture as a percentage of GDP versus GDP per capita, by country, 2024. This graph does not include the United States: imagine it is placed at \$75,500 real GDP per capita, with 0.8 percent of value added from agriculture, far to the bottom right. Source: Gapminder.
+:::
+
+Manufacturing is a little less than 10 percent. Utilities and construction (about six percent) and mining (about 1.6 percent), together with manufacturing, are sometimes referred to as "industry," which is approximately 17 percent of value added.
+
+There is no straight-line relation between the proportion of GDP that comes from industry and real GDP per capita. Historically, countries start out with no industry and great poverty (such as Niger), develop a manufacturing base as they achieve middle-income status (such as China) and then, as their income expands, the proportion of income from manufacturing shrinks (such as the Netherlands) even if their manufacturing remains vibrant.
+
+How does this make sense, when (nearly) all that we buy seems to come from factories? The reason is that the machine-intensive parts of production add relatively little value. Most value comes from the human parts of production, which are concentrated in the service sector.
+
+::: {#fig-indvalueadded}
+```{=html}
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$data$filter$dimensions$geo$/$nor@$geo$/$in@=usa;;;;;;;;&encoding$y$data$concept=industry_percent_of_gdp&space@=geo&=time;&source=sg;&scale$domain:null&zoomed:null&type:null;;&x$data$space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&frame$value=2024;;;;;&chart-type=bubbles&url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen></iframe>
+```
+
+Industry (manufacturing, mining, utilities, and construction) as a percentage of GDP versus GDP per capita, by country, 2024. This graph does not include the United States: imagine it is placed at \$75,500 real GDP per capita, with 17 percent of value added from industry, far to the bottom right. Source: Gapminder.
+:::
+
+More than three quarters of the American economy comes from services. By services, we mean wholesalers, retailers, transportation, and warehousing (about 15 percent) or information (about 6 percent); finance, insurance, real estate, rental and leasing (more than 22 percent); managers, scientists, administrators, and waste managers (13 percent); health care and education (nearly 9 percent); arts and entertainment, hotels and restaurants (4 percent). The Federal government adds approximately 3.5 of value and state and local governments produce some 7.5 percent.
+
+There is a very strong correlation between the level of a country's real GDP per capita and the proportion of value added that comes from services such as trade, finance, education, health, and government. Poor countries like Ethiopia have a very small service base. Middle countries like India get approximately 50 percent of their value added from services. Rich countries like Switzerland get more than 70 percent of value added from services.
+
+::: {#fig-servicevalueadded}
+```{=html}
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$data$filter$dimensions$geo$/$nor@$geo$/$in@=usa;;;;;;;;&encoding$y$data$concept=services_percent_of_gdp&space@=geo&=time;&source=sg;&scale$domain:null&zoomed:null&type:null;;&x$data$space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&frame$value=2024;;;;;&chart-type=bubbles&url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen></iframe>
+```
+
+Services as a percentage of GDP versus GDP per capita, by country, 2024. This graph does not include the United States: imagine it is placed at \$75,500 real GDP per capita, with 82 percent of value added from services, far to the top right. Source: Gapminder.
+:::
+
+How would the value added approach work, in practice?
+
+::: example
+Svensson Fishery sells its fish to its manufacturing unit, Svensson Packing, which then sells the frozen fish to the service unit, Svensson Supermarkets. The family would like to know which division contributes more.
+
+Let us walk through it.
+
+- The fish come right out of the lake, so there are no purchased inputs.[^06-measuringgdp-1] The value added by the Fishery is equal to the value of the sales. The table shows you the total value of all of the fish sold in a day to the Packing unit.
+
+- The value of the fish purchased by Packing is, obviously, the value of the fish sold by the Fishery. The manufacturing unit combines the fish with its own contribution: labor, capital, materials, ingenuity, organizational ability, adding value. The result is a bag of frozen fish that is sold for the value of the original fish, plus the value added by the manufacturing unit. The table shows you the total value of all the fish sold by the Packing unit to the supermarket.
+
+- The supermarket buys the frozen fish: the value of the inputs purchased by the supermarket is equal to the value of the output of the packing unit. The supermarket adds many services: people to stock shelves and operate the cash register, a location close to the customers, and managers to put the fish in an easy-to-find location, in addition to freezers, a building with conditioned air, and a parking lot. The value added by the service unit, plus the value of the purchased inputs, equals the sales value.
 
 {{< include gdp-value-added.qmd >}}
 
+Add up the value that the Fishery added plus the value added by the Packing unit plus the value added by the Supermarket. The total value added has to be equal to the value of the final sales by the supermarket. The value of the final good *includes* all of the value added by the previous stages.
+:::
+
+[^06-measuringgdp-1]: To keep this simple, we will ignore any other purchased inputs. Adding more stages would yield exactly the same answer, but make the answering the question more complicated.
+
+### Only final goods; or value added by intermediate stages
+
+We do not add the market value of final goods plus the market value of intermediate goods. Either
+
+- sum all final goods, and only final goods, or
+
+- sum all intermediate stages.
+
+Both options give you the same answer *if* all intermediate stages were domestic and all took place in the same year. What if they were not? That is where the Value Added Approach becomes useful.
+
+Suppose that the fish were caught and packaged in late December, but were sold to consumers in the supermarket in early January. Then only the value added in January counts toward this year's GDP.
+
+Suppose that the fish were caught in a lake in this country, but the manufacturing is done across the border. The packaged fish are then brought back to a domestic supermarket. Then only the value added by the fishery and the supermarket counts as this country's GDP
+
+Here is an example based on a \$1000 iPhone, with real numbers.
+
+![](images/clipboard-4014421515.png){width="300"}
+
+[Source](https://image.slidesharecdn.com/comex2014slidenew-140407174345-phpapp01/95/mapping-global-value-chains-international-inputoutput-table-12-638.jpg?cb=1396892657)
+
+Imagine that Stages 1-3 are done in Year One. Stages 4-6 are completed in Year Two. Stages 7-8 are done in Year Three. How much value added belongs to the United States? How much value added belongs to Year Two? Your phone might say "Made in China." How much was added by China?
+
+| Stage | Activity | Country | Value added (per phone) |
+|------------------|:-----------------|:-----------------|------------------:|
+| 1 | Product design, R&D, software | United States | \$200 |
+| 2 | Chip design | United States | \$80 |
+| 3 | Chip manufacturing | Taiwan | \$150 |
+| 4 | Displays and memory | South Korea | \$90 |
+| 5 | Camera systems and precision parts | Japan | \$85 |
+| 6 | Other smaller parts | Germany, Vietnam, Malaysia | \$45 |
+| 7 | Final assembly | China, India | \$30 |
+| 8 | Distribution | United States | \$70 |
+| 9 | Marketing, brand, retail, customer service, entrepreneurship | United States | \$250 |
+
+: Where the value in a \$1,000 is added, by stage
+
+**Answers**: \$600 out of the \$1000 phone is earned by Americans. \$220 belongs to Year Two. China and India, together, contributed about 3 percent of the value of the phone.
+
+The reason is that the machine-intensive "manufacturing" part of production adds very little value compared to the intellectually-intensive parts like marketing or design.
+
+## Real versus Nominal GDP
+
 Over time, prices change and quantity produced changes. If we just calculate total GDP and compare last year's GDP to this year's GDP, we might not know if we are seeing the effect of price changes, quantity changes, or both. We solve this by redoing the calculation but using the same set of prices for both years. If we use 2019 prices for both years, we would say that Real GDP is being expressed "in 2019 prices."
 
+GDP (gross domestic product) is the market value of final goods and services newly produced within a nation during a fixed period of time. *Market value* means that we use the *prices* of the goods and services to add them up. But prices change independently of production: one can be going up when the other is going down.
+
+As a matter of fact, prices typically rise. That means that if you see GDP going up, a large part of that "increase" is just higher prices, not higher production. Since the "P" in GDP is about production, we don’t really care about these higher prices. We only care about what happened to production.
+
+::: keyidea
+**Nominal GDP** A measure of GDP in which the quantities produced are valued at current-year prices; nominal GDP measures the current dollar value of production.
+:::
+
+::: keyidea
+**Real GDP** A measure of GDP in which the quantities produced are valued at the prices in a base year rather than at current prices; real GDP measures the actual physical volume of production.
+:::
+
+::: keyidea
+**Base Year** Is the reference year in an index.  Values from every other year are measured against the value from the base year.
+:::
+
+What is the current base year for Real GDP in the United States? Find out below. Real GDP equals Nominal GDP at the base year. Prices generally rise, so Nominal GDP is less than Real GDP in the years before the base year; Nominal GDP exceeds Real GDP after the base year.
+
+::: {#fig-nominalRealGDP}
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22175&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+:::
+
+Can Nominal GDP rise even though Real GDP is falling? Yes. Because rising prices “inflate” GDP so that Nominal GDP grows faster than Real GDP, it is possible for Nominal GDP to increase even when Real GDP is falling. For example, in Q1 (January-March) of 2014 Nominal GDP kept increasing even though Real GDP fell. You will see it if you click and drag your mouse over 2013-2015 in @fig-nominalRealGDP.
+
+Can Nominal GDP fall by more than Real GDP falls? Yes, if prices fall. Normally this happens when an economy is in deep recession. For example, in Q2 (April-June) of 2009, the economy had been deep in recession for over a year, and prices fell. Real GDP fell by a little but Nominal GDP fell more: notice how the solid blue line only dips a little while the dashed red line falls by more. You will see it if you click Reset Zoom, and then click and drag your mouse over 2007-2009 in @fig-nominalRealGDP.
+
+::: example
+The Svensson conglomerate is doing well: they are selling fish in different ways, making money. They calculated their production last year (by multiplying prices and quantities)
+
 {{< include nominal-real-gdp-table.qmd >}}
+:::
+
+### Growth Rates: Real and Nominal
+
+In the tables above, we calculated the growth rate of Nominal GDP and of Real GDP. Growth rates are always calculated with the same formula:
+
+$$
+\text{growth rate of GDP}=\left(\frac{\text{New GDP - Old GDP}}{\text{Old GDP}}\right)\times 100\%
+$$
+
+To calculate the growth in a stock's price, for example, we would calculated (new price - old price) / old price. We multiply by 100% to make it look nice. For example, Real GDP in the United States was \$24.665 trillion in the third quarter of 2026, which, compared to \$24.112 in the third quarter of 2025, was
+
+$$
+\begin{aligned}
+\text{growth rate of GDP}&=\left(\frac{24.665 - 24.112}{24.112}\right)\times 100\% \\
+&=0.02293\times 100\% \\
+&=2.293\%
+\end{aligned}
+$$
+
+The behavior of an economy during **hyperinflation** is a dramatic example of why we care about the real-versus-nominal distinction. In 2013, Venezuelan Nominal GDP (that is, the market value of production, using current prices) was 2.4 trillion Bolivares Fuertes. In 2020, nominal GDP was 14,000 trillion Bolivares Fuertes. The economy grew, in nominal terms, by 574,182 percent! Over 2013-2020, prices rose in Venezuela by 2,232,420 percent.
+
+The nominal growth rate, the real growth rate, and the inflation rate are related by this equation:
+
+$$
+\left(1+\text{nominal growth rate}\right)=\left(1+\text{real growth rate}\right)\left(1+\text{inflation rate}\right)
+$$
+
+We can use this to calculate the real growth rate of Venezuelan GDP:
+
+$$
+\begin{aligned}
+\left(1+5741.82\right) &= \left(1+\text{real growth rate}\right)\left(1+22324.20\right) \\
+\left(1+\text{real growth rate}\right) &= \frac{\left(1+5741.82\right)}{\left(1+22324.20\right)}  \\
+&= 0.26 \\
+\text{real growth rate} &= 0.26 - 1 \\
+&= -0.74
+\end{aligned}
+$$
+
+The real change in Venezuelan GDP was a negative 74 percent.
+
+If the numbers are all small (say, the real growth rate is 0.02 and the inflation rate is 0.01, then you can use this approximation
+
+$$
+\text{nominal growth rate}\approx\text{real growth rate}+\text{inflation rate}
+$$
+
+to find that the nominal growth rate is approximately 0.03. Using the U.S. Real GDP growth rate calculated above, and the inflation rate of 3.72, we find that the growth rate of U.S. Nominal GDP was approximately 6 percent.
+
+## Summary
+
+Real Gross Domestic Product is our main measure for the size of an economy. To say this, we have to make many careful definitions (including distinguishing between excluding intermediate goods and adding up values added), but we also have to make some important compromises. For example, we include all domestic production, whether or not it was produced by a citizen of this country; and we use market values, which excludes everything that has value but is not sold in a market.

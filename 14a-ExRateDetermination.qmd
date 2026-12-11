@@ -1,0 +1,93 @@
+---
+title: "14a-ExRateDetermination"
+format: html
+---
+
+# The Determination of the Exchange Rate in the Short Run
+
+People need to buy stuff from other countries: goods and services; stocks and bonds; real estate and bank accounts.  And when they do, they will need the other country’s currency.  There are many wrinkles and complications, but this is the basic principle.
+
+Consider these four words: **Exports**, **Imports**, **Capital Inflows**, **Capital outflows**.
+
+1.       Domestic purchases of foreign goods or services are \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+2.       Foreigners’ purchases of domestic assets (like bonds and bank deposits) are \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+3.       Foreigners’ purchases of domestic goods or services are \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+4.       Domestic purchases of foreign assets (like bonds and bank deposits) are \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+When you think about a transaction, ask yourself this: is this transaction across borders, involving different currencies?  If the answer is “no,” then it doesn’t involve exchange rates.  For example, a purchase of milk at Publix by a Florida resident does not involve exchange rates.
+
+If the answer is “yes, this is a cross-border transaction” you ask:
+
+·       Does this involve domestic residents buying foreign stuff?  If yes, then this is a [supply]{.underline} of our currency in the foreign exchange market. 
+
+·       Is this about foreigners buying domestic stuff?  If so, then it is a [demand]{.underline} for our currency in the foreign exchange market. 
+
+IMPORTANT: This is all about transactions at the currency-exchange booth in the airport, or in the Forex market online.  It is not about the broader financial market or the overall money demand or money supply.
+
+Again, consider these four words: **Exports**, **Imports**, **Capital Inflows**, **Capital outflows**.
+
+5.       What are the reasons why people would [**buy**]{.underline} the domestic currency, selling the foreign currency to get it?  \_\_\_\_\_ and \_\_\_\_\_.
+
+6.       What are the reasons why people would [**sell**]{.underline} the domestic currency in order to buy foreign currency? \
+ \_\_\_\_\_ and \_\_\_\_\_.
+
+Within each kind of transaction, we can distinguish between purchases of goods or services (exports, imports) versus purchases of assets (capital inflows, capital outflows).  For example, a purchase of a refrigerator or a hotel-room rental goes into exports or imports.  A purchase of a bond or the opening of a bank account goes into capital inflows or outflows.
+
+![](images/ForExMarket.png)
+
+There is a demand for domestic currency.  There is a supply of domestic currency.  When foreigners demand domestic currency, they have to give \_\_\_\_\_\_ \_\_\_\_\_\_ in exchange.  When we supply domestic currency, we have to give \_\_\_\_\_\_ \_\_\_\_\_\_ in exchange.
+
+If there is a demand and there is a supply, there’s got to be a price!  What is the price of domestic currency in terms of foreign currency?  It is called the \_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_, the number of units of foreign currency you get when you buy a unit of domestic currency:
+
+$$
+e=\frac{\text{\# units of foreign currency}}{\text{1 unit of domestic currency}}
+$$
+
+## The Demand for Domestic Currency
+
+I want a burger. The Law of Demand says that I will buy more burgers if burgers are cheaper, and I will buy fewer burgers if they are more expensive.
+
+![](images/DemandER.png)
+
+Likewise, let’s say I want to buy a US Dollar.  The Law of Demand says that I will
+
+·       buy more dollars if dollars are cheaper, and
+
+·       fewer dollars if dollars are expensive. 
+
+Let’s put this in different words:
+
+1.       If it takes fewer Euros to buy dollars, should I buy more dollars or fewer?  Explain.
+
+2.       When should I buy fewer dollars: when the dollar has depreciated or when it has appreciated?  Explain.
+
+If the US dollar depreciates, the quantity demanded of dollars increases, and the market moves down and to the right along the Demand curve.
+
+### Shifts in the Demand for Domestic Currency
+
+People demand US dollars in the foreign exchange market because they want to buy either (a) US goods and services (exports) or (b) US bonds or bank deposits (capital inflows).  Therefore **anything that increases the demand for US goods, services, or assets (besides changes in the exchange rate) will increase the demand for US dollars**.
+
+```{=html}
+<iframe src="https://www.desmos.com/calculator/pya5ovoa5t?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+```
+
+The demand for dollars increases if any of this happens:
+
+- If the domestic price level falls, our goods become relatively cheaper, and demand for our goods rises.
+
+- If the foreign economy expands and foreign incomes grow, so that they demand more goods in general, demand for our goods rises.
+
+- If the domestic interest rate rises, domestic assets (bonds and bank accounts) become relatively attractive because they are more rewarding than foreign assets. Therefore, demand for our assets rises.
+
+On a graph, the Demand curve shifts to the right.
+
+Explain what happens to the demand for US dollars when
+
+- prices of US goods rise, relative to Japanese prices.   Explain how this changes the demand for US goods and services, and how that affects the demand for US dollars.
+
+- US interest rates fall.  Explain how this changes the demand for US bonds and bank deposits, and how that affects the demand for US dollars.
+
+- There is a recession in Japan.  Explain how this changes demand for US goods and how that leads to a change in demand for US dollars.

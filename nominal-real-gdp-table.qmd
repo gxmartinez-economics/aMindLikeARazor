@@ -106,66 +106,66 @@
 <div class="gva-widget">
   <div class="gva-widget-scroll">
     <table data-panel="nominal" aria-label="Nominal GDP: price, quantity, and sales value for last year and this year">
-  <thead>
-    <tr>
-      <th scope="col" rowspan="2">Good or service</th>
-      <th scope="colgroup" colspan="3">Last Year&rsquo;s GDP</th>
-      <th scope="colgroup" colspan="3" class="gap">This Year&rsquo;s GDP</th>
-    </tr>
-    <tr>
-      <th scope="col" class="num">Price</th>
-      <th scope="col" class="num">Quantity</th>
-      <th scope="col" class="num">Sales value</th>
-      <th scope="col" class="num gap">Price</th>
-      <th scope="col" class="num">Quantity</th>
-      <th scope="col" class="num">Sales value</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Fresh fish</td>
-      <td class="num">$5</td>
-      <td class="num">100</td>
-      <td class="num">$500</td>
-      <td class="num gap">$5</td>
-      <td class="num">102</td>
-      <td class="num">$510</td>
-    </tr>
-    <tr>
-      <td>Packaged fish</td>
-      <td class="num">$8</td>
-      <td class="num">80</td>
-      <td class="num">$640</td>
-      <td class="num gap">$8</td>
-      <td class="num">84</td>
-      <td class="num">$672</td>
-    </tr>
-    <tr>
-      <td>Restaurant fish</td>
-      <td class="num">$20</td>
-      <td class="num">40</td>
-      <td class="num">$800</td>
-      <td class="num gap">$22</td>
-      <td class="num">42</td>
-      <td class="num">$924</td>
-    </tr>
-  </tbody>
-  <tfoot>
-    <tr>
-      <td>Total</td>
-      <td class="num">&mdash;</td>
-      <td class="num">&mdash;</td>
-      <td class="num">$1,940</td>
-      <td class="num gap">&mdash;</td>
-      <td class="num">&mdash;</td>
-      <td class="num">$2,106</td>
-    </tr>
-    <tr class="gva-growth">
-      <td>Nominal GDP growth</td>
-      <td class="gva-growth-value" colspan="6">8.6%</td>
-    </tr>
-  </tfoot>
-</table>
+      <thead>
+        <tr>
+          <th scope="col" rowspan="2">Good or service</th>
+          <th scope="colgroup" colspan="3">Last Year&rsquo;s GDP</th>
+          <th scope="colgroup" colspan="3" class="gap">This Year&rsquo;s GDP</th>
+        </tr>
+        <tr>
+          <th scope="col" class="num">Price</th>
+          <th scope="col" class="num">Quantity</th>
+          <th scope="col" class="num">Sales value</th>
+          <th scope="col" class="num gap">Price</th>
+          <th scope="col" class="num">Quantity</th>
+          <th scope="col" class="num">Sales value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Fresh fish</td>
+          <td class="num">$5</td>
+          <td class="num">100</td>
+          <td class="num">$500</td>
+          <td class="num gap">$5</td>
+          <td class="num">102</td>
+          <td class="num">$510</td>
+        </tr>
+        <tr>
+          <td>Packaged fish</td>
+          <td class="num">$8</td>
+          <td class="num">80</td>
+          <td class="num">$640</td>
+          <td class="num gap">$8</td>
+          <td class="num">84</td>
+          <td class="num">$672</td>
+        </tr>
+        <tr>
+          <td>Restaurant fish</td>
+          <td class="num">$20</td>
+          <td class="num">40</td>
+          <td class="num">$800</td>
+          <td class="num gap">$22</td>
+          <td class="num">42</td>
+          <td class="num">$924</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td>Total</td>
+          <td class="num">&mdash;</td>
+          <td class="num">&mdash;</td>
+          <td class="num">$1,940</td>
+          <td class="num gap">&mdash;</td>
+          <td class="num">&mdash;</td>
+          <td class="num">$2,106</td>
+        </tr>
+        <tr class="gva-growth">
+          <td>Nominal GDP growth</td>
+          <td class="gva-growth-value" colspan="6">8.6%</td>
+        </tr>
+      </tfoot>
+    </table>
   </div>
 
   <p class="gva-controls">
@@ -179,66 +179,66 @@
 
   <div class="gva-widget-scroll">
     <table data-panel="real" aria-label="Real GDP at base-year prices: price, quantity, and sales value for last year and this year">
-  <thead>
-    <tr>
-      <th scope="col" rowspan="2">Good or service</th>
-      <th scope="colgroup" colspan="3">Last Year&rsquo;s GDP</th>
-      <th scope="colgroup" colspan="3" class="gap">This Year&rsquo;s GDP</th>
-    </tr>
-    <tr>
-      <th scope="col" class="num">Price</th>
-      <th scope="col" class="num">Quantity</th>
-      <th scope="col" class="num">Sales value</th>
-      <th scope="col" class="num gap">Price</th>
-      <th scope="col" class="num">Quantity</th>
-      <th scope="col" class="num">Sales value</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Fresh fish</td>
-      <td class="num">$5</td>
-      <td class="num">100</td>
-      <td class="num">$500</td>
-      <td class="num gap">$5</td>
-      <td class="num">102</td>
-      <td class="num">$510</td>
-    </tr>
-    <tr>
-      <td>Packaged fish</td>
-      <td class="num">$8</td>
-      <td class="num">80</td>
-      <td class="num">$640</td>
-      <td class="num gap">$8</td>
-      <td class="num">84</td>
-      <td class="num">$672</td>
-    </tr>
-    <tr>
-      <td>Restaurant fish</td>
-      <td class="num">$20</td>
-      <td class="num">40</td>
-      <td class="num">$800</td>
-      <td class="num gap">$20</td>
-      <td class="num">42</td>
-      <td class="num">$840</td>
-    </tr>
-  </tbody>
-  <tfoot>
-    <tr>
-      <td>Total</td>
-      <td class="num">&mdash;</td>
-      <td class="num">&mdash;</td>
-      <td class="num">$1,940</td>
-      <td class="num gap">&mdash;</td>
-      <td class="num">&mdash;</td>
-      <td class="num">$2,022</td>
-    </tr>
-    <tr class="gva-growth">
-      <td>Real GDP growth</td>
-      <td class="gva-growth-value" colspan="6">4.2%</td>
-    </tr>
-  </tfoot>
-</table>
+      <thead>
+        <tr>
+          <th scope="col" rowspan="2">Good or service</th>
+          <th scope="colgroup" colspan="3">Last Year&rsquo;s GDP (last year&rsquo;s prices)</th>
+          <th scope="colgroup" colspan="3" class="gap">This Year&rsquo;s GDP (last year&rsquo;s prices)</th>
+        </tr>
+        <tr>
+          <th scope="col" class="num">Price</th>
+          <th scope="col" class="num">Quantity</th>
+          <th scope="col" class="num">Sales value</th>
+          <th scope="col" class="num gap">Price</th>
+          <th scope="col" class="num">Quantity</th>
+          <th scope="col" class="num">Sales value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Fresh fish</td>
+          <td class="num">$5</td>
+          <td class="num">100</td>
+          <td class="num">$500</td>
+          <td class="num gap">$5</td>
+          <td class="num">102</td>
+          <td class="num">$510</td>
+        </tr>
+        <tr>
+          <td>Packaged fish</td>
+          <td class="num">$8</td>
+          <td class="num">80</td>
+          <td class="num">$640</td>
+          <td class="num gap">$8</td>
+          <td class="num">84</td>
+          <td class="num">$672</td>
+        </tr>
+        <tr>
+          <td>Restaurant fish</td>
+          <td class="num">$20</td>
+          <td class="num">40</td>
+          <td class="num">$800</td>
+          <td class="num gap">$20</td>
+          <td class="num">42</td>
+          <td class="num">$840</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td>Total</td>
+          <td class="num">&mdash;</td>
+          <td class="num">&mdash;</td>
+          <td class="num">$1,940</td>
+          <td class="num gap">&mdash;</td>
+          <td class="num">&mdash;</td>
+          <td class="num">$2,022</td>
+        </tr>
+        <tr class="gva-growth">
+          <td>Real GDP growth</td>
+          <td class="gva-growth-value" colspan="6">4.2%</td>
+        </tr>
+      </tfoot>
+    </table>
   </div>
 
   <noscript>
@@ -390,6 +390,14 @@
       };
     }), "Real GDP growth");
 
+    // The bottom panel's headers name the prices it uses.
+    const priceWords = baseYear === "thisYear" ? "this year\u2019s prices" : "last year\u2019s prices";
+    const realHeads = real.querySelectorAll('thead tr:first-child th[scope="colgroup"]');
+    if (realHeads.length === 2) {
+      realHeads[0].textContent = "Last Year\u2019s GDP (" + priceWords + ")";
+      realHeads[1].textContent = "This Year\u2019s GDP (" + priceWords + ")";
+    }
+
     const label = widget.querySelector("[data-base-label]");
     const button = widget.querySelector('[data-action="base"]');
     if (label) label.textContent = baseYear === "thisYear" ? "this year" : "last year";
@@ -456,7 +464,7 @@
 <!-- The block near the top of the script controls everything the tables draw: -->
 
 <!-- | Field | Meaning | -->
-<!-- |------------------------------------|------------------------------------| -->
+<!-- | --- | --- | -->
 <!-- | `name` | Row label, shown in the first column | -->
 <!-- | `lastYear.priceMin`, `lastYear.priceMax` | Inclusive range for last year's integer price, in dollars | -->
 <!-- | `lastYear.quantityMin`, `lastYear.quantityMax` | Inclusive range for last year's integer quantity | -->

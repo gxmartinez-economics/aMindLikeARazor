@@ -1,4 +1,4 @@
-<!-- This page demonstrates an interactive table for illustrating value added: the difference between what a seller receives and what it paid for purchased inputs. Click **New numbers** to draw a fresh set of figures. -->
+<!-- This page demonstrates an interactive table for illustrating value added along a chain of production: the fisherman sells fresh fish, the packager buys it and sells packaged fish, and the supermarket buys that and sells it to households. Click **New numbers** to draw a fresh set of figures. -->
 
 ```{=html}
 <style>
@@ -13,11 +13,11 @@
   border-collapse: collapse;
   width: 100%;
   max-width: 44rem;
-  font-size: 0.95rem;
+  font-size: 0.86rem;
 }
 .va-widget th,
 .va-widget td {
-  padding: 0.45rem 0.5rem;
+  padding: 0.42rem 0.4rem;
   border: none;
   border-bottom: 1px solid #d9d9d9;
   text-align: left;
@@ -25,8 +25,8 @@
 }
 .va-widget thead th {
   font-weight: 600;
-  font-size: 0.9rem;
-  line-height: 1.25;
+  font-size: 0.8rem;
+  line-height: 1.22;
   text-wrap: balance;
   border-bottom: 1.5px solid #333;
 }
@@ -39,7 +39,7 @@
 }
 .va-widget th:first-child,
 .va-widget td:first-child {
-  padding-right: 1.25rem;
+  padding-right: 0.9rem;
 }
 .va-widget td:first-child,
 .va-widget td.num {
@@ -50,12 +50,12 @@
   font-variant-numeric: tabular-nums;
 }
 .va-widget-controls {
-  margin: 0.75rem 0 0;
+  margin: 0.6rem 0 0;
 }
 .va-widget button {
   font: inherit;
-  font-size: 0.9rem;
-  padding: 0.3rem 0.85rem;
+  font-size: 0.85rem;
+  padding: 0.28rem 0.8rem;
   color: #111;
   background: #fff;
   border: 1px solid #767676;
@@ -77,47 +77,47 @@
 
 <div class="va-widget">
   <div class="va-widget-scroll">
-    <table aria-label="Purchased inputs, sales value, value added, and share of total value added for three goods or services">
+    <table aria-label="Purchased inputs, sales value, value added, and share of total value added for three goods">
   <thead>
-    <tr>
-      <th scope="col">Good or service</th>
-      <th scope="col" class="num">Value of purchased inputs</th>
-      <th scope="col" class="num">Sales value</th>
-      <th scope="col" class="num">Value added</th>
-      <th scope="col" class="num">Share of total value added</th>
-    </tr>
+<tr>
+  <th scope="col">Good or service</th>
+  <th scope="col" class="num">Purchased inputs</th>
+  <th scope="col" class="num">Sales value</th>
+  <th scope="col" class="num">Value added</th>
+  <th scope="col" class="num">Share of total value added</th>
+</tr>
   </thead>
   <tbody>
-    <tr>
-      <td>Fresh fish</td>
-      <td class="num">$0</td>
-      <td class="num">$60</td>
-      <td class="num">$60</td>
-      <td class="num">9.8%</td>
-    </tr>
-    <tr>
-      <td>Packaged fish</td>
-      <td class="num">$90</td>
-      <td class="num">$240</td>
-      <td class="num">$150</td>
-      <td class="num">24.6%</td>
-    </tr>
-    <tr>
-      <td>Restaurant fish</td>
-      <td class="num">$300</td>
-      <td class="num">$700</td>
-      <td class="num">$400</td>
-      <td class="num">65.6%</td>
-    </tr>
+<tr>
+  <td>Fresh fish</td>
+  <td class="num">$0</td>
+  <td class="num">$60</td>
+  <td class="num">$60</td>
+  <td class="num">9.7%</td>
+</tr>
+<tr>
+  <td>Packaged fish</td>
+  <td class="num">$60</td>
+  <td class="num">$220</td>
+  <td class="num">$160</td>
+  <td class="num">25.8%</td>
+</tr>
+<tr>
+  <td>Supermarket fish</td>
+  <td class="num">$220</td>
+  <td class="num">$620</td>
+  <td class="num">$400</td>
+  <td class="num">64.5%</td>
+</tr>
   </tbody>
   <tfoot>
-    <tr>
-      <td>Total</td>
-      <td class="num">$390</td>
-      <td class="num">$1,000</td>
-      <td class="num">$610</td>
-      <td class="num">100.0%</td>
-    </tr>
+<tr>
+  <td>Total</td>
+  <td class="num">&mdash;</td>
+  <td class="num">&mdash;</td>
+  <td class="num">$620</td>
+  <td class="num">100.0%</td>
+</tr>
   </tfoot>
 </table>
   </div>
@@ -134,18 +134,18 @@
   // ---------------------------------------------------------------------
   // PARAMETERS: edit these ranges to control the figures that get drawn.
   // Every amount is a whole number of dollars, drawn uniformly from the
-  // inclusive range [min, max]: inputMin/inputMax set the value of
-  // purchased inputs, and vaMin/vaMax set value added.
+  // inclusive range [min, max].
   //
-  // Sales value is computed as purchased inputs plus value added.
+  // vaMin/vaMax set value added for the stage.
+  //
   // Value added is assigned so that fresh fish is smallest, packaged fish
-  // is in the middle, and restaurant fish is largest.
+  // is in the middle, and supermarket fish is largest.
   // ---------------------------------------------------------------------
   const CONFIG = {
     categories: [
-      { name: "Fresh fish",      inputMin: 0,   inputMax: 0,   vaMin: 40,  vaMax: 80  },
-      { name: "Packaged fish",   inputMin: 60,  inputMax: 140, vaMin: 120, vaMax: 200 },
-      { name: "Restaurant fish", inputMin: 250, inputMax: 400, vaMin: 320, vaMax: 520 }
+      { name: "Fresh fish",       vaMin: 40,  vaMax: 80 },
+      { name: "Packaged fish",    vaMin: 120, vaMax: 200 },
+      { name: "Supermarket fish", vaMin: 320, vaMax: 520 }
     ],
     totalLabel: "Total"
   };
@@ -181,27 +181,30 @@
   }
 
   function draw(widget) {
-    // Draw value added for each category, then assign the draws in
-    // ascending order so the ranking fresh < packaged < restaurant holds.
+    // Draw value added for each stage, then assign the draws in ascending
+    // order so the ranking fresh < packaged < supermarket holds.
     const addedDraws = CONFIG.categories
-      .map(function (c) {
-        return randInt(Math.max(0, c.vaMin), c.vaMax);
-      })
+      .map(function (c) { return randInt(Math.max(0, c.vaMin), c.vaMax); })
       .sort(function (a, b) { return a - b; });
 
+    let previousSales = 0;
     const rows = CONFIG.categories.map(function (c, i) {
-      const inputs = randInt(Math.max(0, c.inputMin), c.inputMax);
       const added = addedDraws[i];
+      const fromPrevious = previousSales;
+      const sales = fromPrevious + added;
+      previousSales = sales;
       return {
         name: c.name,
-        inputs: inputs,
-        sales: inputs + added,
+        fromPrevious: fromPrevious,
+        sales: sales,
         added: added
       };
     });
 
     const totalAdded = rows.reduce(function (s, r) { return s + r.added; }, 0);
-    const shares = sharesToTenths(rows.map(function (r) { return r.added; }), totalAdded);
+    const shares = totalAdded > 0
+      ? sharesToTenths(rows.map(function (r) { return r.added; }), totalAdded)
+      : rows.map(function () { return 0; });
 
     const body = widget.querySelector("tbody");
     const foot = widget.querySelector("tfoot");
@@ -212,21 +215,19 @@
       const tr = document.createElement("tr");
       tr.innerHTML =
         "<td>" + r.name + "</td>" +
-        '<td class="num">' + dollar.format(r.inputs) + "</td>" +
+        '<td class="num">' + dollar.format(r.fromPrevious) + "</td>" +
         '<td class="num">' + dollar.format(r.sales) + "</td>" +
         '<td class="num">' + dollar.format(r.added) + "</td>" +
         '<td class="num">' + shares[i].toFixed(1) + "%</td>";
       body.appendChild(tr);
     });
 
-    const totalInputs = rows.reduce(function (s, r) { return s + r.inputs; }, 0);
-    const totalSales = rows.reduce(function (s, r) { return s + r.sales; }, 0);
-
+    // The total row reports only the sum of value added and its share.
     const totalRow = document.createElement("tr");
     totalRow.innerHTML =
       "<td>" + CONFIG.totalLabel + "</td>" +
-      '<td class="num">' + dollar.format(totalInputs) + "</td>" +
-      '<td class="num">' + dollar.format(totalSales) + "</td>" +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">&mdash;</td>' +
       '<td class="num">' + dollar.format(totalAdded) + "</td>" +
       '<td class="num">100.0%</td>';
     foot.appendChild(totalRow);
@@ -261,17 +262,22 @@
 </script>
 ```
 
-<!-- ## Changing the parameters -->
+<!-- ## How the columns fit together -->
 
-<!-- The block near the top of the script controls everything the table draws: -->
+<!-- Each stage sells its good for the value it paid the previous stage, plus its own value added. So sales value equals the value from the previous stage plus value added, and value added is sales value less the value from the previous stage. -->
+
+<!-- Because the value from the previous stage cancels against the earlier row's sales value, the value added of the three stages sums to the sales value of the last stage. That is the no-double-counting point the table is built to show. -->
+
+<!-- Fresh fish has no previous stage, so its value from the previous stage is zero and its value added equals its sales value. -->
+
+<!-- ## Changing the parameters -->
 
 <!-- | Field | Meaning | -->
 <!-- |------------------------------------|------------------------------------| -->
 <!-- | `name` | Row label, shown in the first column | -->
-<!-- | `inputMin`, `inputMax` | Inclusive range for the randomly drawn integer value of purchased inputs, in dollars. Set both to `0` for a seller that buys nothing | -->
 <!-- | `vaMin`, `vaMax` | Inclusive range for the randomly drawn integer value added, in dollars | -->
 <!-- | `totalLabel` | Text in the first cell of the bottom row | -->
 
-<!-- Sales value is always computed as purchased inputs plus value added, so each row reconciles and the totals reconcile with it. Value added is drawn and then assigned in ascending order, so fresh fish stays smallest, packaged fish stays in the middle, and restaurant fish stays largest even if you shift the ranges. Shares use largest-remainder rounding and always add to exactly 100.0%. -->
+<!-- Value added is drawn and then assigned in ascending order, so fresh fish stays smallest, packaged fish stays in the middle, and supermarket fish stays largest even if you shift the ranges. -->
 
 <!-- The table ships with one filled-in set of figures in the markup. A rendered page replaces them immediately with freshly drawn numbers, and the button draws new ones. If scripts do not run in a given view, those fixed figures stay visible, so the table still reads as a complete example. -->

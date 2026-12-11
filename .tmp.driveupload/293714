@@ -1,0 +1,64 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
+# Aggregate Expenditure
+
+We can use expenditure on final goods as another way of measuring production. If someone buys a thing, that thing must have been produced. And if someone spends \$10 on something, that tells you that its market value was \$10.
+
+We are focusing on how much was spent on final goods. “Final” means that it was purchased by its final user: the person or organization that will use it for its intended purpose. For example,
+
+A family buys flour. A bakery buys an oven. A government hires census workers. A foreign tourist buys a ticket for a theme park. Again, our “measuring stick” is market value – the prices paid for goods and services in the market. This means that goods and services not bought or sold in the market don’t get counted as part of GDP.
+
+##Expenditure Approach
+
+Expenditure is a fancy word for “spending.” Who spends? Who buys goods and services in an economy? Households (individuals and families), firms (for-profit businesses and not-for-profit organizations), governments (federal, state, and local), and foreigners. People, business, and governments spend when they purchase goods and services that have been produced. This means that if we sum all of expenditure on domestic goods, we have to get the number for total production, Gross Domestic Product. Because sum of expenditure must equal sum of production, we don’t just put a regular $=$ sign in this formula: we put an identity ($\equiv$) sign. You should memorize this formula, and you should be able to explain why it is true.
+
+$$
+Y \equiv C + I + G + NX
+$$
+
+Y is Gross Domestic Product, also known as output, income, and production. Consumption expenditure, C, is spending by households (that is, families or individuals). I, Private Investment Expenditure, is not purchases of stocks or bonds in the financial market (that’s just a form of saving). I represents purchases, by firms, of machines, buildings, or software; and also residential investment (purchase or construction of new homes or apartments); and the accumulation of goods for sale (called “inventory investment”). Governments also purchase goods and services, from paper clips to airplanes. These expenditures are accounted as part of “Government Purchases.” Finally, foreigners also purchase some of our products. This is called “exports.” Some of the things that businesses, governments, or households buy were not produced in this country (domestic purchases of foreign goods are called “imports”). Since we want to measure domestic production, we need to subtract goods produced abroad that were purchased by this country’s residents.\
+The most important letter in GDP is the P. We are summing expenditure to measure domestic production, so we need to remove imports from the calculation. We do that by subtracting imports from the sum of consumption, investment, government purchases, and exports. Put differently, we add C+I+G+NX, and NX is “Net Exports,” the difference between Exports and Imports, $NX=X - IM$. Some people think we subtract imports because they are bad or because they reduce domestic GDP. That’s not correct. The point is much simpler: if an import is produced, there is no domestic production. Domestic production is unchanged.\
+The confusion comes from noticing that domestic spending has changed although domestic production has not. How do you reconcile these two things? Suppose \$100 billion dollars’ worth of goods and services have been bought from England by domestic firms. Because these are business purchases, they contribute to domestic spending as Private Investment Expenditures. But because they do not contribute to GDP, they are cancelled out by subtracting \$100 billion under the category of Imports. I rises by \$100 billion, NX falls by \$100 billion.
+
+```{r}
+#| echo: false
+#| warning: false
+library(httr2); library(jsonlite); library(dplyr); library(knitr)
+
+tbl_name <- "T10105"
+key <- Sys.getenv("BEA_API_KEY")
+stopifnot(nzchar(key))
+yrs <- paste(as.integer(format(Sys.Date(), "%Y")) - 1:0, collapse = ",")
+
+raw <- request("[https://apps.bea.gov/api/data](https://apps.bea.gov/api/data)") |>
+  req_url_query(UserID = key, method = "GetData", DatasetName = "NIPA",
+                TableName = tbl_name, Frequency = "Q", Year = yrs,
+                ResultFormat = "JSON") |>
+  req_perform() |> resp_body_string()
+d <- fromJSON(raw)$BEAAPI$Results$Data
+
+latest <- max(d$TimePeriod)
+d <- d |>
+  filter(TimePeriod == latest) |>
+  mutate(line = as.integer(LineNumber),
+         value = as.numeric(gsub(",", "", DataValue))) |>
+  arrange(line)
+
+# Indent levels for Table 1.1.5, lines 1-26 (BEA's API does not return indentation)
+indent <- c(0,1,2,3,3,2,1,2,3,4,4,4,3,2,1,2,3,3,2,3,3,1,2,3,3,2)
+lev <- ifelse(d$line <= length(indent), indent[pmin(d$line, length(indent))], 0)
+
+out <- data.frame(
+  Item  = paste0(strrep("&emsp;", lev), d$LineDescription),
+  Value = d$value,
+  Share = 100 * d$value / d$value[d$line == 1]
+)
+
+kable(out, escape = FALSE, format.args = list(big.mark = ","), digits = c(0, 1, 1),
+      col.names = c("Component", "Billions of dollars (SAAR)", "% of GDP"),
+      caption = paste("GDP and its components,", latest, "- Source: BEA NIPA Table 1.1.5"))
+```
+

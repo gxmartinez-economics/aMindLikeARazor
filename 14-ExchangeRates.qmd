@@ -1,5 +1,115 @@
 ---
 author: "Gabriel X. Martinez"
 format: html
+engine: knitr
 ---
+
 # Exchange Rates {#sec-ExchangeRates}
+
+¥€\$
+
+When you want to buy a foreign good (a pound of Indian rice) or a foreign service (tourism in the French Riviera) or a foreign asset (a bank account in China), you first have to buy the foreign currency. Let's look at the price that you would have to pay for that foreign currency.
+
+When the number on these graphs rises, it takes more foreign currency to buy one US Dollar: the US Dollar gains value.
+
+Looking at these graphs,
+
+- Over what other period did the US Dollar gain value against the Canadian dollar? Lose value?
+
+- Over what period did the US Dollar gain value against the Mexican Peso? Lose value?
+
+- Over what period did the US Dollar gain value against the Chinese Renminbi? Lose value?
+
+```{r}
+#| echo: false
+#| warning: false
+library(tidyquant); library(dplyr); library(ggplot2)
+ids <- c(DEXMXUS="Mexican pesos per U.S. dollar", DEXCHUS="Chinese yuan per U.S. dollar", DEXCAUS="Canadian dollars per U.S. dollar")
+d <- tq_get(names(ids), get="economic.data", from="1990-01-01") |>
+  mutate(label=ids[symbol]) |> filter(!is.na(price))
+ggplot(d, aes(date, price)) + geom_line(color="#1f2a6b") +
+  facet_wrap(~label, ncol=1, scales="free_y") +
+  labs(title="U.S. dollar exchange rates: Mexico, China, Canada", x=NULL, y=NULL,
+       caption="Source: Federal Reserve Board via FRED. A rise = dollar appreciation.") + theme_minimal()
+ggsave("usd_three_panels.png", width=9, height=10, dpi=150)
+```
+
+A central bank can choose to keep very tight control over the value of its country's currency. The central bank can also decide to keep somewhat loose control, allowing some for some fluctuations but not too much (some CBs will allow long-term drift but very little daily volatility; others are OK with daily volatility but want to control the long-term drift). Finally, the central bank can decide to essentially never intervene in the foreign exchange market and let the exchange rate go up and down a lot over long periods of time and over short periods of time.
+
+Which of these three countries (China, Canada, Mexico) appears to have
+
+- A fixed exchange rate
+
+- A managed exchange rate
+
+- A floating exchange rate?
+
+::: keyidea
+*Fixed exchange rate* is an exchange rate whose value is set by official government policy. The central bank commits itself to subordinating every other goal in the economy to the protection of this specific value. *Managed exchange rate* is one that the Central Bank allows some ability to fluctuate while frequently intervening. *Flexible exchange rate* is an exchange rate whose value is not officially fixed but varies according to supply and demand in the foreign exchange market.
+:::
+
+There are a lot of exchange rate arrangements. Here’s one that Ecuador tried between January 1995 and February 1999. It is called an “exchange rate band” because the exchange rate (in gold) is allowed to fluctuate around a central parity (in red) and within a band with a maximum and a minimum level. This one is a “crawling band” because, in addition, the whole band trended upwards, which meant that every day it took a few more sucres to buy a US dollar.
+
+![Ecuador's Exchange Rate Band, 1995-1999. A movement up is an appreciation of the US Dollar.](images/EcuadorERband.png)
+
+### The Foreign Exchange Market
+
+The market where you buy or sell domestic currency, using foreign currency.
+
+## Nominal exchange rate
+
+The nominal exchange rate is the price of one currency in terms of another.  In this book we will define it like this:[^14-exchangerates-1]
+
+[^14-exchangerates-1]: In other courses or books you might see the nominal exchange rate defined as units of domestic currency per unit of foreign currency.  Of course “foreign” and “domestic” depend where you reside.  In the financial markets, you write the exchange rate so that the number is greater than 1.
+
+$$
+e=\frac{\text{\# units of foreign currency}}{\text{1 unit of domestic currency}}
+$$
+
+The **nominal exchange rate** is the number of units of foreign currency needed to buy one unit of domestic currency.
+
+If the exchange rate changes, and we have a Flexible (or Floating) Exchange-Rate Regime, we call it
+
+An **Appreciation** if there is an increase in value of domestic currency: it takes more units of foreign currency to buy one unit of domestic currency.  If I sell domestic currency, I get more units of foreign currency back.
+
+A **Depreciation** if there is a decrease in value of domestic currency.
+
+- Go to FRED and look for the exchange rate of the US Dollar against the European Euro. Notice that they define it as the reverse of the way we define it in this book. What is one period in which the USD appreciated against the EUR?
+
+- Likewise, find the Swiss Franc / US dollar exchange rate.  True or False?  “Since the 1970s, the US Dollar has depreciated relative to the Swiss Franc.”  Explain how you come to your conclusion.
+
+- True or False?  “The US dollar has depreciated against the Indian Rupee since the 1970s.”  Explain your conclusion.
+
+If instead we have a Fixed Exchange-Rate Regimes and the exchange rate changes, we call it **Revaluation** if there is an increase in the official value of a currency and **Devaluation** if there is a decrease in the official value of a currency.
+
+| Flexible Regime | Advantage | Disadvantage |
+|:----------------------------|:------------------|:-----------------------|
+| The exchange rate responds to shocks easily. | Suppose there is a negative shock, and you need to sell more of your products to the rest of the world. A depreciation of the currency puts the country "on sale" by lowering the value of the currency. | Currency may fluctuate too much, creating a problem for people who buy and sell goods across borders. |
+| The country keeps monetary policy independence. | The country might want to be policy-independent so to respond to domestic shocks. | The countries policy makers may lack ability, expertise, or responsibility. |
+
+: Advantages and disadvantages of a flexible exchange rate regime
+
+Here's a look at fixed exchange rates
+
+| Fixed Regime | Advantage | Disadvantage |
+|:-------------------------|:--------------------|:-------------------------|
+| The exchange rate does not respond to shocks. | The currency is easy to predict from year to year. This encourages exports and imports – it is a big encouragement for international trade. This is more important if the country exports a huge amount of its production and imports a huge amount of its consumption. | The country is no longer able to adjust to shocks with a change in the value of the currency. Something else has to adjust, typically GDP, unemployment, and inflation.<br><br>Moreover, the stability can be illusory: eventually, the fixed exchange rate may become unsustainable, resulting a big crisis. |
+| The country loses monetary policy independence. | Perhaps policymakers cannot be trusted with running the economy. This is particularly important in "brand new" countries or countries with a history of hyperinflation. | If a country frequently has domestic shocks to which it needs to respond, a fixed exchange rate forces the central bank to give up its influence of GDP, employment, and interest rates. |
+
+: Advantages and disadvantages of a fixed exchange rate regime
+
+## A Common Currency
+
+Suppose your country sells almost every product it makes to foreigners and buys from abroad almost everything it buys. This is typically the case of small countries with large neighbors. In this case, “integration” is very important to you: you want to maximize trade links with neighbors. You will go to some lengths to reduce barriers to trade. One of these barriers to trade is having to (a) exchange one currency for another and (b) deal with ups and downs and fluctuations of the currency. If this describes your country, you may want to “super-fix” your exchange rate. Maybe you would enter into extremely restrictive arrangements. Maybe you would even give up your domestic currency and adopt your trading partner’s currency as your own. This is probably a good description of Belgium and Luxemburg.
+
+Why would this be a bad idea? Fluctuations in the exchange rate are a good way for a country to adjust and adapt to changing circumstances. Having a common currency is probably a bad idea if your country has macroeconomic needs that are very different from your currency partners’ macroeconomic needs. This is probably a good description of the Germany-Greece pair.
+
+Should two economies have the same currency? Two of the most important criteria for a common currency are the amount of trade between the two economies and the economic similarity between them. Should this pair of economies have the same currency? Explain your answer.
+
+- Two neighboring counties in the same US state.
+
+- Florida and Montana
+
+- Argentina and Canada
+
+- France and Australia

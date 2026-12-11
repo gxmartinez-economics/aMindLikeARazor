@@ -22,16 +22,16 @@ book:
         - 03-SteadyState.qmd
         - 04-Technology.qmd
         - 05-Institutions.qmd
-    - part: "Gross Domestic Product, Saving, and Investment"
+    - part: "The Economy"
       chapters:
         - 06-MeasuringGDP.qmd
-#        - 07-AggregateExpenditure.qmd
+        - 07-AggregateExpenditure.qmd
         - 08-GDPWellbeing.qmd
         - 09-SavingInvestment.qmd
-        - 10-CapitalFlows.qmd
-    - part: "Exchange Rates and the Financial System"
+        - 10-GlobalEconomy.qmd
+    - part: "The International Financial System"
       chapters:
-        - 11-SavingCredit.qmd
+        - 11-CapitalFlows.qmd
         - 12-FinancialSystem.qmd
         - 13-AssetPrices.qmd
         - 14-ExchangeRates.qmd

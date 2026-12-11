@@ -1,0 +1,56 @@
+---
+title: "08-GlobalEconomy"
+format: html
+---
+
+“The economy has become more global.” What does this mean? It means, for example, that many of the goods and services we buy were not produced in this country (or that they used foreign raw materials or assembly). It also means that when we save, we can put our wealth in foreign banks or stock markets (and that the rest of the world can lend us its surplus wealth through our financial markets and institutions). Take a look at these two measures of globalization. First, exports and imports as a percentage of world GDP.
+
+```{=html}
+<iframe src="https://data.worldbank.org/share/widget?indicators=NE.TRD.GNFS.ZS" width='450' height='300' frameBorder='0' scrolling="no" ></iframe>
+```
+
+The world has become much more “integrated” over the last 50 years: the proportion of GDP that is bought in a different country or sold to a different country has nearly tripled since 1970. That said, international trade was flat for a few years after the 2008 financial crisis as the world grew tired of globalization.
+
+```{=html}
+<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=21IAN&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+
+You can also see that imports and exports collapse during recessions (mid 1980s, 2008, 2020): people buy much less of everything, including foreign goods.
+
+Being such a large country, international trade is much less important for the US than for the rest of the world: while in 2025 exports were about 30 percent of world GDP, they were a bit less than 11 percent of US GDP.  Nevertheless, the American economy has certainly become more globally integrated since World War II, although our global integration has receded since the global financial crisis.
+
+There is a pattern to rises and falls of exports and imports.  During recessions, people buy fewer things, including fewer foreign goods and services (that’s imports, the red line).  If the US falls into a recession (all those grey bars), US imports will fall, sometimes pretty dramatically: in 2008 imports fell by more than five percentage points of GDP.
+
+**Imports** are domestic purchases of foreign goods or services.
+
+Likewise, when our trade partners enter into recession, they buy fewer things, including fewer US goods.  This appears as a reduction in US exports (the blue line). 
+
+**Exports** are foreign purchases of domestic goods.
+
+In the early 1980s, exports fell, pushing our own GDP down.  One reason for this was that many of our trade partners suffered economic collapse: is one mechanism for international transmission of business cycles.  Another reason for the decline in exports was the appreciation of the US dollar in the early part of the decade.
+
+Another measure of integration with the global economy is our decision to use the international financial system to allocate our savings: placing our wealth in foreign banks, foreign stock markets, foreign bond markets, etc. The following graph shows US ownership of foreign stock shares. In 2024 this exceeded 12 trillion dollars, most of it in other advanced economies or in jurisdictions that have their low taxes.
+
+U.S. holdings of foreign equities (common stock, fund shares and other equity) rose from \$5,253 billion in 2007 to \$12,095 billion in 2024. Advanced economies account for most of the total, and the Caribbean financial centers grew from \$615 billion to \$2,482 billion.
+
+**U.S. Holdings of Foreign Equities**
+
+![U.S. holdings of foreign equity by type of economy, year-end 2007–2024 (billions of dollars). Source: U.S. Department of the Treasury, Federal Reserve Bank of New York and Federal Reserve Board, U.S. Portfolio Holdings of Foreign Securities as of December 31, 2024 (November 2025), Exhibit 3.](images/USholdingsForeignEquity.png){fig-alt="Stacked bar chart of U.S. holdings of foreign equity from 2007 to 2024, in billions of dollars. Each bar has three segments: Caribbean financial centers at the bottom (green), advanced economies in the middle (blue) and emerging markets at the top (orange). Total holdings fall sharply in 2008 to about $2,750 billion. They then recover and climb, with dips in 2018 and 2022, to about $12,100 billion in 2024. Advanced economies are the largest segment every year, reaching about $8,460 billion in 2024. The Caribbean financial centers rise steadily to about $2,480 billion. Emerging markets stay between about $300 and $1,200 billion."}
+
+If to that you add holdings of foreign corporate and government bonds (about \$3.6 trillion in long-term debt at year-end 2025), foreign derivatives, foreign bank accounts, and foreign direct investment into factories, you get about \$47 trillion in foreign assets (the blue line in the graph below). Conversely, foreigners own US stocks, bonds, bank accounts, factories, derivatives, and more. US assets owned by foreigners are US liabilities, and these add up to more than \$69 trillion.
+
+Interestingly, the U.S. pays very low interest rates on its liabilities (debts) and earns high interest rates on its foreign assets. The net result is that, even though it is a net debtor, the U.S. earns positive investment income.
+
+![Source: BEA IIP https://www.bea.gov/system/files/ita-iip226-chart-04_0.png](https://www.bea.gov/system/files/ita-iip226-chart-04_0.png)
+
+**US foreign assets** are foreign stocks, bonds, bank accounts, etc., that are owned by US residents. \
+A US asset = a foreign liability.  Foreigners will have to pay back that money and in the meantime they pay interest or other forms of income to US residents.
+
+**US foreign liabilities** are US stocks, bonds, bank accounts, etc., that are owned by residents of other countries. \
+A US liability = a foreign asset.  US residents will have to pay back that money and in the meantime they pay interest or other forms of income to foreigners.
+
+**Net US foreign assets** is the difference between US foreign assets and US foreign liabilities.
+
+As you can tell, international finance is a pretty big deal. The following graph shows you the size of international financial markets. The US financial market is far bigger than US GDP (about three times larger) and is the largest in the world.  Money flows constantly among the big markets and a lot of any one country’s saving is placed in other countries: you can see that the biggest transactions are between the US and other countries: the United States is at the center of the international financial system.
+
+![Source: IMF's Portfolio Investment Positions by Counterpart Economy (PIP) dataset https://data.imf.org/en/datasets/IMF.STA:PIP](images/CPISinvestmentholdings.png)

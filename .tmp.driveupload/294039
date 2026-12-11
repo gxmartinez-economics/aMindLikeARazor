@@ -7,9 +7,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Gabriel X. Martinez">
-<meta name="dcterms.date" content="2026-12-10">
 
-<title>A Mind Like a Razor – aMindLikeARazor</title>
+<title>8&nbsp; National income and well-being – aMindLikeARazor</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -38,7 +37,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./00-Preface.html" rel="next">
+<link href="./09-SavingInvestment.html" rel="next">
+<link href="./07-AggregateExpenditure.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -90,7 +90,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Home</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">Gross Domestic Product, Saving, and Investment</a></li><li class="breadcrumb-item"><a href="./08-GDPWellbeing.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">National income and well-being</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -117,7 +117,7 @@ ul.task-list li input[type="checkbox"] {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Home</span></a>
   </div>
 </li>
@@ -187,20 +187,26 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./08-GDPWellbeing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">National income and well-being</span></span></a>
+  <a href="./07-AggregateExpenditure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate Expenditure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-GDPWellbeing.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">National income and well-being</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./09-SavingInvestment.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./10-CapitalFlows.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
   </div>
 </li>
       </ul>
@@ -214,31 +220,31 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./11-SavingCredit.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Saving and Credit Markets</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Saving and Credit Markets</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./12-FinancialSystem.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./13-AssetPrices.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./14-ExchangeRates.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./15-FinancialCrises.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></a>
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></a>
   </div>
 </li>
       </ul>
@@ -278,21 +284,15 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">Table of contents</h2>
-   
-  <ul>
-  <li><a href="#home" id="toc-home" class="nav-link active" data-scroll-target="#home">Home</a></li>
-  </ul>
-</nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">Gross Domestic Product, Saving, and Investment</a></li><li class="breadcrumb-item"><a href="./08-GDPWellbeing.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">National income and well-being</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">aMindLikeARazor</h1>
+<h1 class="title"><span id="sec-IncomeWellBeing" class="quarto-section-identifier"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">National income and well-being</span></span></h1>
 </div>
 
 
@@ -306,12 +306,6 @@ ul.task-list li input[type="checkbox"] {
           </div>
   </div>
     
-    <div>
-    <div class="quarto-title-meta-heading">Published</div>
-    <div class="quarto-title-meta-contents">
-      <p class="date">December 10, 2026</p>
-    </div>
-  </div>
   
     
   </div>
@@ -321,38 +315,70 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="home" class="level1 unnumbered">
-<h1 class="unnumbered">Home</h1>
-<style>
-#title-block-header,
-h1.title,
-section#home > h1,
-h1#home {
-  display: none;
-}
-</style>
-<div class="columns cover-block">
-<div class="column" style="width:38%;">
-<p><img src="images/martinez-headshot.jpg" class="cover-img img-fluid" alt="Cover of A Mind Like a Razor"></p>
-</div><div class="column" style="width:4%;">
+<p>Rufus goes out partying. He drinks all night, gets plastered, gets into his car, has a major accident, and kills eighteen people. He survives and, after a few months in the hospital, buys a new car.</p>
+<p>All in all, not a bad night for GDP. Once you add up the cost of drinks and club entrance fees (and tips to bouncers and bartenders), the tow trucks, the police, the ambulances, the hospital emergency rooms, the funeral homes, the operations, the ICU, the hospital stay, rehab, and the new car, plus repairs of other cars, repairs to the road infrastructure, (probably) a long criminal trial, long-term medical and psychological care for survivors, the value added to Gross Domestic Product from Rufus’s night nears 10 million dollars.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Rough estimate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Drinks, cover charges and tips for one night</td>
+<td style="text-align: right;">$1,500</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Towing, police, fire and rescue response for a major multi-vehicle crash</td>
+<td style="text-align: right;">$100,000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ambulances and ER care for victims (some of the 18 survive briefly)</td>
+<td style="text-align: right;">$300,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Funerals for 18 people at about $10,000 each</td>
+<td style="text-align: right;">$180,000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rufus’s surgeries and a months-long hospital stay, including ICU and rehab</td>
+<td style="text-align: right;">$2,500,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A new car</td>
+<td style="text-align: right;">$40,000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Legal, court and insurance administration</td>
+<td style="text-align: right;">$2,200,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Vehicle repair or replacement, plus road cleanup and guardrail repair</td>
+<td style="text-align: right;">$600,000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Long criminal trial</td>
+<td style="text-align: right;">$1,000,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Later care for injured victims</td>
+<td style="text-align: right;">$3,000,000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: right;"><strong>$9,921,500</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Is this a good deal for society? Clearly not. Even though the hospitals, the car repair shops, the lawyers, and the psychologists all are earning higher incomes, they are merely replacing what was destroyed. A measure of national income that subtracted this depreciation (maybe “net” domestic product) may well give a zero value to all of this activity.</p>
+<p>Moreover, the value of the eighteen lives lost is not taken into account. Assuming a representative cross-section of the US population, the cost of these deaths might be around $150-300 million in terms of income lost. There is no accounting for the grief to parents, relatives, and friends and the harm done to the victims’ children’s lives, nor for the damage to Rufus’s soul from losing control of his senses and his reason.</p>
 
-</div><div class="column" style="width:58%;">
-<div class="eyebrow">
-<p>FIRST EDITION · FREE TO READ ONLINE</p>
-</div>
-<p>An intellectually rich introduction to the economy for those who want to understand it and thrive in it.</p>
-<p>For those who have picked economics as their major, those who are required to learn it (but wonder what the point is), and those who are just interested in understanding the world.</p>
-<p>Full of examples, interactive graphs and applications.</p>
-<p><a href="./01-MacroPerspective.html" class="btn btn-primary">Start Reading</a></p>
-<p><a href="https://sites.google.com/view/gabriel-x-martinez/home">Gabriel X. Martinez, Ph.D.</a>, Professor of Economics, Honors College Faculty, Ave Maria University</p>
-<div class="updated">
-<p>Last updated: December 10, 2026</p>
-</div>
-</div>
-</div>
 
-
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -859,10 +885,13 @@ h1#home {
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
+      <a href="./07-AggregateExpenditure.html" class="pagination-link" aria-label="Aggregate Expenditure">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate Expenditure</span></span>
+      </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./00-Preface.html" class="pagination-link" aria-label="Preface">
-        <span class="nav-page-text">Preface</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./09-SavingInvestment.html" class="pagination-link" aria-label="Saving and Investment">
+        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
