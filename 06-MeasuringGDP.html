@@ -37,7 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./08-GDPWellbeing.html" rel="next">
+<link href="./07-AggregateExpenditure.html" rel="next">
 <link href="./05-Institutions.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -78,6 +78,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -90,7 +119,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">Gross Domestic Product, Saving, and Investment</a></li><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Measuring GDP: Nominal and Real</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">The Economy</a></li><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Measuring GDP: Nominal and Real</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -176,7 +205,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-3-label">Gross Domestic Product, Saving, and Investment</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-3-label">The Economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -187,20 +216,26 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./07-AggregateExpenditure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate Expenditure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./08-GDPWellbeing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">National income and well-being</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">National income and well-being</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./09-SavingInvestment.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./10-CapitalFlows.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
+  <a href="./10-GlobalEconomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">08-GlobalEconomy</span></span></a>
   </div>
 </li>
       </ul>
@@ -208,37 +243,37 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-4-label">Exchange Rates and the Financial System</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-4-label">The International Financial System</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./11-SavingCredit.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Saving and Credit Markets</span></span></a>
+  <a href="./11-CapitalFlows.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./12-FinancialSystem.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./13-AssetPrices.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./14-ExchangeRates.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./15-FinancialCrises.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></a>
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></a>
   </div>
 </li>
       </ul>
@@ -278,13 +313,29 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#aggregation" id="toc-aggregation" class="nav-link active" data-scroll-target="#aggregation"><span class="header-section-number">6.1</span> Aggregation</a></li>
+  <li><a href="#defining-gross-domestic-product" id="toc-defining-gross-domestic-product" class="nav-link" data-scroll-target="#defining-gross-domestic-product"><span class="header-section-number">6.2</span> Defining Gross Domestic Product</a></li>
+  <li><a href="#value-added-approach" id="toc-value-added-approach" class="nav-link" data-scroll-target="#value-added-approach"><span class="header-section-number">6.3</span> Value Added Approach</a>
+  <ul class="collapse">
+  <li><a href="#only-final-goods-or-value-added-by-intermediate-stages" id="toc-only-final-goods-or-value-added-by-intermediate-stages" class="nav-link" data-scroll-target="#only-final-goods-or-value-added-by-intermediate-stages"><span class="header-section-number">6.3.1</span> Only final goods; or value added by intermediate stages</a></li>
+  </ul></li>
+  <li><a href="#real-versus-nominal-gdp" id="toc-real-versus-nominal-gdp" class="nav-link" data-scroll-target="#real-versus-nominal-gdp"><span class="header-section-number">6.4</span> Real versus Nominal GDP</a>
+  <ul class="collapse">
+  <li><a href="#growth-rates-real-and-nominal" id="toc-growth-rates-real-and-nominal" class="nav-link" data-scroll-target="#growth-rates-real-and-nominal"><span class="header-section-number">6.4.1</span> Growth Rates: Real and Nominal</a></li>
+  </ul></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">6.5</span> Summary</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">Gross Domestic Product, Saving, and Investment</a></li><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Measuring GDP: Nominal and Real</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">The Economy</a></li><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Measuring GDP: Nominal and Real</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span id="sec-MeasuringGDP" class="quarto-section-identifier"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Measuring GDP: Nominal and Real</span></span></h1>
 </div>
@@ -309,7 +360,17 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Svenson Fishery catches fish from the nearby lake. Some of the fish is sold fresh by the side of the lake. Some fish is sold at their restaurant, where customers get sit-down service. Some fish is packaged in a plant they own and sold to supermarkets near and far.</p>
+<p>“The economy is doing really well,” says the President. “The economy is slowing down,” says the leader of the opposition. How can we tell who is right?</p>
+<p>“Most everything we buy nowadays says Made Somewhere Else,” says the talk-show host. “We don’t make anything any more.” Can this be true? Is more manufacturing the path to being richer?</p>
+<p>The dictator got really good news today. “The economy grew by 300 percent last year, sir,” says an aide. How can this be true, if everything seems to be collapsing?</p>
+<p>“The Economy” is, after all, tens of trillions of dollars of transactions. The economy’s size is $33 trillion. How big is that? If you had 33 trillion dollar bills and you counted one every second, it would take you 1.05 million years to count them all. Think 342 million residents of the United States making ten thousand $10 transactions a year, twenty six transactions every day.</p>
+<p>$33 trillion. We buy food, clothing, housing, transportation, home appliances, entertainment, lawn care, hair styling, streaming subscriptions, education, gifts, repair services, babysitting … Wait! How do we add food, refrigerators, and babysitting? Are they not very different things?</p>
+<section id="aggregation" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="aggregation"><span class="header-section-number">6.1</span> Aggregation</h2>
+<p>This is macroeconomics.&nbsp; We <strong>aggregate</strong> (add up): we put together apples and oranges; refrigerators and cars; houses and boats; and legal services and medical services and national defense. The simplest way to do this is to figure out how much the production <em>was worth in the market</em>.</p>
+<p>Let us begin with a very simple example.</p>
+<div class="example">
+<p>Svensson Fishery catches fish from the nearby lake. Some of the fish is sold fresh by the side of the lake. Some fish is sold at their restaurant, where customers get sit-down service. Some fish is packaged in a plant they own and sold to supermarkets near and far.</p>
 <p>Click the button to generate a new set of prices and quantities.</p>
 <!-- This page demonstrates an interactive table for illustrating how GDP is measured as the sum of the market values of final goods and services. Click **New numbers** to draw a fresh set of prices and quantities. -->
 <style>
@@ -563,8 +624,225 @@ ul.task-list li input[type="checkbox"] {
 <!-- | `totalLabel` | Text in the first cell of the bottom row | -->
 <!-- Prices are held at \$1 or more so the total is never zero. Quantities may be set to a minimum of zero if you want a category that occasionally produces nothing. Percentages use largest-remainder rounding, so the row shares always add to exactly 100.0%. -->
 <!-- The table ships with one filled-in set of figures in the markup. A rendered page replaces them immediately with freshly drawn numbers, and the button draws new ones. If scripts do not run in a given view, those fixed figures stay visible, so the table still reads as a complete example. -->
-<p>The Svensons build their own boats and all the equipment, so they do not use any purchased inputs. They own the factory, but they rent the machinery and buy the plastic for wrapping. At the restaurant, they buy the potatoes, the vegetables, the cutlery, etc. Also, to keep things clean, the fish is “sold” by the lake division to the restaurant and factory division.</p>
-<!-- This page demonstrates an interactive table for illustrating value added: the difference between what a seller receives and what it paid for purchased inputs. Click **New numbers** to draw a fresh set of figures. -->
+<p>Let us walk through this. Take the amount of each item produced and multiply it times the price at which each item sold in the market. That will give you the total market value for each category. Then add up the market values. That will be gross domestic product.</p>
+</div>
+<p>The example can be more complex. Here we are adding physical products (such as apples and cars) with services (such as lawyer hours and national defense). We add short-lived products (such as oranges) with long-lived products (such as refrigerators). We add goods produced by private organizations (such as medical care) and by the government (again, defense).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 24%">
+<col style="width: 24%">
+<col style="width: 24%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Item</th>
+<th style="text-align: right;">Quantity</th>
+<th style="text-align: right;">Unit Price</th>
+<th style="text-align: right;">Total Market Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Apples</td>
+<td style="text-align: right;">five million pounds</td>
+<td style="text-align: right;">$2/lb</td>
+<td style="text-align: right;">$10,000,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Oranges</td>
+<td style="text-align: right;">four million</td>
+<td style="text-align: right;">$0.75/each</td>
+<td style="text-align: right;">$3,000,000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Refrigerators</td>
+<td style="text-align: right;">one hundred thousand</td>
+<td style="text-align: right;">$750 each</td>
+<td style="text-align: right;">$75,000,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cars</td>
+<td style="text-align: right;">five thousand</td>
+<td style="text-align: right;">$20,000 each</td>
+<td style="text-align: right;">$100,000,000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Homes</td>
+<td style="text-align: right;">two thousand</td>
+<td style="text-align: right;">$250,000 each</td>
+<td style="text-align: right;">$500,000,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Boats</td>
+<td style="text-align: right;">a thousand</td>
+<td style="text-align: right;">$200,000 each</td>
+<td style="text-align: right;">$200,000,000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Lawyer-hours</td>
+<td style="text-align: right;">fifty thousand</td>
+<td style="text-align: right;">$200/hour</td>
+<td style="text-align: right;">$10,000,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Billable items of medical care</td>
+<td style="text-align: right;">three hundred thousand</td>
+<td style="text-align: right;">$150/item</td>
+<td style="text-align: right;">$45,000,000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">National defense</td>
+<td style="text-align: right;">one</td>
+<td style="text-align: right;">$100,000,000</td>
+<td style="text-align: right;">$100,000,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>$1,043,000,000</strong></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="defining-gross-domestic-product" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="defining-gross-domestic-product"><span class="header-section-number">6.2</span> Defining Gross Domestic Product</h2>
+<div class="keyidea">
+<p>GDP (gross domestic product) is <em>the market value of final goods and services newly produced within a country’s borders during a fixed period of time.</em></p>
+</div>
+<p>The most important letter is “P.” Keep your eye on <em>production</em> as we think through the definition.</p>
+<table class="caption-top table">
+<caption>Unpacking the definition of GDP</caption>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 27%">
+<col style="width: 47%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Part of definition</th>
+<th style="text-align: left;">Question</th>
+<th style="text-align: left;">Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>the market value</strong></td>
+<td style="text-align: left;">What does this mean?</td>
+<td style="text-align: left;">It is the value that suppliers and demanders give to goods and services, as opposed to a government decree or an abstract rule.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">How do we measure market value?</td>
+<td style="text-align: left;">The price at which goods and services are bought or sold, measured in units of currency. Prices change all the time, so getting the price right is important. A nominal measure of GDP uses the prices of the year of production; a real measure of GDP uses the prices of a fixed year, called the base year.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">What about services that the government produces, such as national defense?</td>
+<td style="text-align: left;">Government production is measured at cost: the amount the government spent on producing.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Are there goods or services that do not have a market value? What about those?</td>
+<td style="text-align: left;">If a good or a service was not bought or sold, it does not count as part of GDP. Examples include home-cooked meals, stay-at-home parenting, and friendship.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>of final goods and services</strong></td>
+<td style="text-align: left;">What’s included by saying “final”? What’s excluded?</td>
+<td style="text-align: left;">Only goods and services purchased by the final user are included. Intermediate goods are excluded.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">What is an <strong>intermediate good</strong>? Do intermediate goods count as part of GDP?</td>
+<td style="text-align: left;">Intermediate goods are used up in the production of other goods. For example, the paper and ink that go into making a book.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">What are <strong>capital goods</strong>? Are capital goods final goods?</td>
+<td style="text-align: left;">Capital goods are durable, produced goods used to produce other goods: machines, buildings, software. They are final goods: they are used, but not used up, in production.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">What is <strong>inventory</strong>? Do we count inventory accumulation, too?</td>
+<td style="text-align: left;">Inventory is goods for sale, held by firms with the purpose of selling them but not yet sold. Yes, we count it, and calculate it as end-of-year inventory minus beginning-of-year inventory.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>newly produced</strong></td>
+<td style="text-align: left;">What is excluded?</td>
+<td style="text-align: left;">Resold goods are excluded. Only goods or services produced during this specific period are counted.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Why do we only count new goods?</td>
+<td style="text-align: left;">Because previously-produced goods were already counted.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>within a country’s borders</strong></td>
+<td style="text-align: left;">Toyota makes something in Kentucky. Ford makes something in Mexico. Which one is part of GDP?</td>
+<td style="text-align: left;">Gross domestic product counts everything produced domestically, even if the producer was a foreign national. There is a separate measure called gross national product that counts everything produced by our citizens, wherever they live. Usually GDP and GNP are pretty close to each other. (There are exceptions: for example, Ireland’s GDP is much larger than its GNP).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>during a fixed period of time</strong></td>
+<td style="text-align: left;">What are the two most popular time periods for measuring GDP?</td>
+<td style="text-align: left;">Annually and quarterly (e.g., January – March).</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="value-added-approach" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="value-added-approach"><span class="header-section-number">6.3</span> Value Added Approach</h2>
+<p>Most of what you buy was made in more than one location. Parts came from other states and other countries. Parts were produced last year. Some of it was produced by the agricultural sector, some of it by manufacturing, some of it by the service sector. The Value Added Approach allows us to distinguish between them.</p>
+<div class="keyidea">
+<p><strong>Value added</strong> is the market value of a firm’s output minus the cost of the intermediate goods and services it bought from other firms to produce that output. The U.S. Bureau of Economic Analysis defines it for a specific industry as gross output minus intermediate inputs.</p>
+</div>
+<p>In the United States, private industry adds about 89 percent of value, government produces the rest. (<a href="https://fred.stlouisfed.org/release/tables?rid=331&amp;eid=211#snid=877">Source</a>).</p>
+<p>Agriculture (plus fishing, etc.) adds less than one percent of GDP. Is such a small proportion for agriculture unusual – or a problem? The data suggest that, as a country grows and gets richer, it gets an increasingly smaller proportion of its value from agriculture (even as it produces exponentially larger quantities of food). <em>Low</em> agricultural productivity is associated with <em>high</em> value added from agriculture.</p>
+<div id="fig-aggvalueadded" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-aggvalueadded-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$data$filter$dimensions$geo$/$nor@$geo$/$in@=usa;;;;;;;;&amp;encoding$y$data$concept=agriculture_percent_of_gdp&amp;space@=geo&amp;=time;&amp;source=sg;&amp;scale$domain:null&amp;zoomed@=0.0&amp;=45;&amp;type:null;;&amp;x$data$space@=geo&amp;=time;;&amp;scale$domain:null&amp;zoomed:null&amp;type:null;;&amp;frame$value=2024;;;;;&amp;chart-type=bubbles&amp;url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen=""></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-aggvalueadded-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6.1: Agriculture as a percentage of GDP versus GDP per capita, by country, 2024. This graph does not include the United States: imagine it is placed at $75,500 real GDP per capita, with 0.8 percent of value added from agriculture, far to the bottom right. Source: Gapminder.
+</figcaption>
+</figure>
+</div>
+<p>Manufacturing is a little less than 10 percent. Utilities and construction (about six percent) and mining (about 1.6 percent), together with manufacturing, are sometimes referred to as “industry,” which is approximately 17 percent of value added.</p>
+<p>There is no straight-line relation between the proportion of GDP that comes from industry and real GDP per capita. Historically, countries start out with no industry and great poverty (such as Niger), develop a manufacturing base as they achieve middle-income status (such as China) and then, as their income expands, the proportion of income from manufacturing shrinks (such as the Netherlands) even if their manufacturing remains vibrant.</p>
+<p>How does this make sense, when (nearly) all that we buy seems to come from factories? The reason is that the machine-intensive parts of production add relatively little value. Most value comes from the human parts of production, which are concentrated in the service sector.</p>
+<div id="fig-indvalueadded" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-indvalueadded-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$data$filter$dimensions$geo$/$nor@$geo$/$in@=usa;;;;;;;;&amp;encoding$y$data$concept=industry_percent_of_gdp&amp;space@=geo&amp;=time;&amp;source=sg;&amp;scale$domain:null&amp;zoomed:null&amp;type:null;;&amp;x$data$space@=geo&amp;=time;;&amp;scale$domain:null&amp;zoomed:null&amp;type:null;;&amp;frame$value=2024;;;;;&amp;chart-type=bubbles&amp;url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen=""></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-indvalueadded-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6.2: Industry (manufacturing, mining, utilities, and construction) as a percentage of GDP versus GDP per capita, by country, 2024. This graph does not include the United States: imagine it is placed at $75,500 real GDP per capita, with 17 percent of value added from industry, far to the bottom right. Source: Gapminder.
+</figcaption>
+</figure>
+</div>
+<p>More than three quarters of the American economy comes from services. By services, we mean wholesalers, retailers, transportation, and warehousing (about 15 percent) or information (about 6 percent); finance, insurance, real estate, rental and leasing (more than 22 percent); managers, scientists, administrators, and waste managers (13 percent); health care and education (nearly 9 percent); arts and entertainment, hotels and restaurants (4 percent). The Federal government adds approximately 3.5 of value and state and local governments produce some 7.5 percent.</p>
+<p>There is a very strong correlation between the level of a country’s real GDP per capita and the proportion of value added that comes from services such as trade, finance, education, health, and government. Poor countries like Ethiopia have a very small service base. Middle countries like India get approximately 50 percent of their value added from services. Rich countries like Switzerland get more than 70 percent of value added from services.</p>
+<div id="fig-servicevalueadded" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-servicevalueadded-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$data$filter$dimensions$geo$/$nor@$geo$/$in@=usa;;;;;;;;&amp;encoding$y$data$concept=services_percent_of_gdp&amp;space@=geo&amp;=time;&amp;source=sg;&amp;scale$domain:null&amp;zoomed:null&amp;type:null;;&amp;x$data$space@=geo&amp;=time;;&amp;scale$domain:null&amp;zoomed:null&amp;type:null;;&amp;frame$value=2024;;;;;&amp;chart-type=bubbles&amp;url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen=""></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-servicevalueadded-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6.3: Services as a percentage of GDP versus GDP per capita, by country, 2024. This graph does not include the United States: imagine it is placed at $75,500 real GDP per capita, with 82 percent of value added from services, far to the top right. Source: Gapminder.
+</figcaption>
+</figure>
+</div>
+<p>How would the value added approach work, in practice?</p>
+<div class="example">
+<p>Svensson Fishery sells its fish to its manufacturing unit, Svensson Packing, which then sells the frozen fish to the service unit, Svensson Supermarkets. The family would like to know which division contributes more.</p>
+<p>Let us walk through it.</p>
+<ul>
+<li><p>The fish come right out of the lake, so there are no purchased inputs.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> The value added by the Fishery is equal to the value of the sales. The table shows you the total value of all of the fish sold in a day to the Packing unit.</p></li>
+<li><p>The value of the fish purchased by Packing is, obviously, the value of the fish sold by the Fishery. The manufacturing unit combines the fish with its own contribution: labor, capital, materials, ingenuity, organizational ability, adding value. The result is a bag of frozen fish that is sold for the value of the original fish, plus the value added by the manufacturing unit. The table shows you the total value of all the fish sold by the Packing unit to the supermarket.</p></li>
+<li><p>The supermarket buys the frozen fish: the value of the inputs purchased by the supermarket is equal to the value of the output of the packing unit. The supermarket adds many services: people to stock shelves and operate the cash register, a location close to the customers, and managers to put the fish in an easy-to-find location, in addition to freezers, a building with conditioned air, and a parking lot. The value added by the service unit, plus the value of the purchased inputs, equals the sales value.</p></li>
+</ul>
+<!-- This page demonstrates an interactive table for illustrating value added along a chain of production: the fisherman sells fresh fish, the packager buys it and sells packaged fish, and the supermarket buys that and sells it to households. Click **New numbers** to draw a fresh set of figures. -->
 <style>
 .va-widget {
   margin: 1.5rem 0;
@@ -577,11 +855,11 @@ ul.task-list li input[type="checkbox"] {
   border-collapse: collapse;
   width: 100%;
   max-width: 44rem;
-  font-size: 0.95rem;
+  font-size: 0.86rem;
 }
 .va-widget th,
 .va-widget td {
-  padding: 0.45rem 0.5rem;
+  padding: 0.42rem 0.4rem;
   border: none;
   border-bottom: 1px solid #d9d9d9;
   text-align: left;
@@ -589,8 +867,8 @@ ul.task-list li input[type="checkbox"] {
 }
 .va-widget thead th {
   font-weight: 600;
-  font-size: 0.9rem;
-  line-height: 1.25;
+  font-size: 0.8rem;
+  line-height: 1.22;
   text-wrap: balance;
   border-bottom: 1.5px solid #333;
 }
@@ -603,7 +881,7 @@ ul.task-list li input[type="checkbox"] {
 }
 .va-widget th:first-child,
 .va-widget td:first-child {
-  padding-right: 1.25rem;
+  padding-right: 0.9rem;
 }
 .va-widget td:first-child,
 .va-widget td.num {
@@ -614,12 +892,12 @@ ul.task-list li input[type="checkbox"] {
   font-variant-numeric: tabular-nums;
 }
 .va-widget-controls {
-  margin: 0.75rem 0 0;
+  margin: 0.6rem 0 0;
 }
 .va-widget button {
   font: inherit;
-  font-size: 0.9rem;
-  padding: 0.3rem 0.85rem;
+  font-size: 0.85rem;
+  padding: 0.28rem 0.8rem;
   color: #111;
   background: #fff;
   border: 1px solid #767676;
@@ -642,11 +920,11 @@ ul.task-list li input[type="checkbox"] {
 <div class="va-widget">
   <div class="va-widget-scroll">
     
-<table class="caption-top table" aria-label="Purchased inputs, sales value, value added, and share of total value added for three goods or services">
+<table class="caption-top table" aria-label="Purchased inputs, sales value, value added, and share of total value added for three goods">
 <thead>
 <tr class="header">
 <th data-quarto-table-cell-role="th" scope="col">Good or service</th>
-<th class="num" data-quarto-table-cell-role="th" scope="col">Value of purchased inputs</th>
+<th class="num" data-quarto-table-cell-role="th" scope="col">Purchased inputs</th>
 <th class="num" data-quarto-table-cell-role="th" scope="col">Sales value</th>
 <th class="num" data-quarto-table-cell-role="th" scope="col">Value added</th>
 <th class="num" data-quarto-table-cell-role="th" scope="col">Share of total value added</th>
@@ -658,28 +936,28 @@ ul.task-list li input[type="checkbox"] {
 <td class="num">$0</td>
 <td class="num">$60</td>
 <td class="num">$60</td>
-<td class="num">9.8%</td>
+<td class="num">9.7%</td>
 </tr>
 <tr class="even">
 <td>Packaged fish</td>
-<td class="num">$90</td>
-<td class="num">$240</td>
-<td class="num">$150</td>
-<td class="num">24.6%</td>
+<td class="num">$60</td>
+<td class="num">$220</td>
+<td class="num">$160</td>
+<td class="num">25.8%</td>
 </tr>
 <tr class="odd">
-<td>Restaurant fish</td>
-<td class="num">$300</td>
-<td class="num">$700</td>
+<td>Supermarket fish</td>
+<td class="num">$220</td>
+<td class="num">$620</td>
 <td class="num">$400</td>
-<td class="num">65.6%</td>
+<td class="num">64.5%</td>
 </tr>
 </tbody><tfoot>
 <tr class="odd">
 <td>Total</td>
-<td class="num">$390</td>
-<td class="num">$1,000</td>
-<td class="num">$610</td>
+<td class="num">—</td>
+<td class="num">—</td>
+<td class="num">$620</td>
 <td class="num">100.0%</td>
 </tr>
 </tfoot>
@@ -700,18 +978,18 @@ ul.task-list li input[type="checkbox"] {
   // ---------------------------------------------------------------------
   // PARAMETERS: edit these ranges to control the figures that get drawn.
   // Every amount is a whole number of dollars, drawn uniformly from the
-  // inclusive range [min, max]: inputMin/inputMax set the value of
-  // purchased inputs, and vaMin/vaMax set value added.
+  // inclusive range [min, max].
   //
-  // Sales value is computed as purchased inputs plus value added.
+  // vaMin/vaMax set value added for the stage.
+  //
   // Value added is assigned so that fresh fish is smallest, packaged fish
-  // is in the middle, and restaurant fish is largest.
+  // is in the middle, and supermarket fish is largest.
   // ---------------------------------------------------------------------
   const CONFIG = {
     categories: [
-      { name: "Fresh fish",      inputMin: 0,   inputMax: 0,   vaMin: 40,  vaMax: 80  },
-      { name: "Packaged fish",   inputMin: 60,  inputMax: 140, vaMin: 120, vaMax: 200 },
-      { name: "Restaurant fish", inputMin: 250, inputMax: 400, vaMin: 320, vaMax: 520 }
+      { name: "Fresh fish",       vaMin: 40,  vaMax: 80 },
+      { name: "Packaged fish",    vaMin: 120, vaMax: 200 },
+      { name: "Supermarket fish", vaMin: 320, vaMax: 520 }
     ],
     totalLabel: "Total"
   };
@@ -747,27 +1025,30 @@ ul.task-list li input[type="checkbox"] {
   }
 
   function draw(widget) {
-    // Draw value added for each category, then assign the draws in
-    // ascending order so the ranking fresh < packaged < restaurant holds.
+    // Draw value added for each stage, then assign the draws in ascending
+    // order so the ranking fresh < packaged < supermarket holds.
     const addedDraws = CONFIG.categories
-      .map(function (c) {
-        return randInt(Math.max(0, c.vaMin), c.vaMax);
-      })
+      .map(function (c) { return randInt(Math.max(0, c.vaMin), c.vaMax); })
       .sort(function (a, b) { return a - b; });
 
+    let previousSales = 0;
     const rows = CONFIG.categories.map(function (c, i) {
-      const inputs = randInt(Math.max(0, c.inputMin), c.inputMax);
       const added = addedDraws[i];
+      const fromPrevious = previousSales;
+      const sales = fromPrevious + added;
+      previousSales = sales;
       return {
         name: c.name,
-        inputs: inputs,
-        sales: inputs + added,
+        fromPrevious: fromPrevious,
+        sales: sales,
         added: added
       };
     });
 
     const totalAdded = rows.reduce(function (s, r) { return s + r.added; }, 0);
-    const shares = sharesToTenths(rows.map(function (r) { return r.added; }), totalAdded);
+    const shares = totalAdded > 0
+      ? sharesToTenths(rows.map(function (r) { return r.added; }), totalAdded)
+      : rows.map(function () { return 0; });
 
     const body = widget.querySelector("tbody");
     const foot = widget.querySelector("tfoot");
@@ -778,21 +1059,19 @@ ul.task-list li input[type="checkbox"] {
       const tr = document.createElement("tr");
       tr.innerHTML =
         "<td>" + r.name + "</td>" +
-        '<td class="num">' + dollar.format(r.inputs) + "</td>" +
+        '<td class="num">' + dollar.format(r.fromPrevious) + "</td>" +
         '<td class="num">' + dollar.format(r.sales) + "</td>" +
         '<td class="num">' + dollar.format(r.added) + "</td>" +
         '<td class="num">' + shares[i].toFixed(1) + "%</td>";
       body.appendChild(tr);
     });
 
-    const totalInputs = rows.reduce(function (s, r) { return s + r.inputs; }, 0);
-    const totalSales = rows.reduce(function (s, r) { return s + r.sales; }, 0);
-
+    // The total row reports only the sum of value added and its share.
     const totalRow = document.createElement("tr");
     totalRow.innerHTML =
       "<td>" + CONFIG.totalLabel + "</td>" +
-      '<td class="num">' + dollar.format(totalInputs) + "</td>" +
-      '<td class="num">' + dollar.format(totalSales) + "</td>" +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">&mdash;</td>' +
       '<td class="num">' + dollar.format(totalAdded) + "</td>" +
       '<td class="num">100.0%</td>';
     foot.appendChild(totalRow);
@@ -825,17 +1104,140 @@ ul.task-list li input[type="checkbox"] {
   }
 })();
 </script>
+<!-- ## How the columns fit together -->
+<!-- Each stage sells its good for the value it paid the previous stage, plus its own value added. So sales value equals the value from the previous stage plus value added, and value added is sales value less the value from the previous stage. -->
+<!-- Because the value from the previous stage cancels against the earlier row's sales value, the value added of the three stages sums to the sales value of the last stage. That is the no-double-counting point the table is built to show. -->
+<!-- Fresh fish has no previous stage, so its value from the previous stage is zero and its value added equals its sales value. -->
 <!-- ## Changing the parameters -->
-<!-- The block near the top of the script controls everything the table draws: -->
 <!-- | Field | Meaning | -->
 <!-- |------------------------------------|------------------------------------| -->
 <!-- | `name` | Row label, shown in the first column | -->
-<!-- | `inputMin`, `inputMax` | Inclusive range for the randomly drawn integer value of purchased inputs, in dollars. Set both to `0` for a seller that buys nothing | -->
 <!-- | `vaMin`, `vaMax` | Inclusive range for the randomly drawn integer value added, in dollars | -->
 <!-- | `totalLabel` | Text in the first cell of the bottom row | -->
-<!-- Sales value is always computed as purchased inputs plus value added, so each row reconciles and the totals reconcile with it. Value added is drawn and then assigned in ascending order, so fresh fish stays smallest, packaged fish stays in the middle, and restaurant fish stays largest even if you shift the ranges. Shares use largest-remainder rounding and always add to exactly 100.0%. -->
+<!-- Value added is drawn and then assigned in ascending order, so fresh fish stays smallest, packaged fish stays in the middle, and supermarket fish stays largest even if you shift the ranges. -->
 <!-- The table ships with one filled-in set of figures in the markup. A rendered page replaces them immediately with freshly drawn numbers, and the button draws new ones. If scripts do not run in a given view, those fixed figures stay visible, so the table still reads as a complete example. -->
+<p>Add up the value that the Fishery added plus the value added by the Packing unit plus the value added by the Supermarket. The total value added has to be equal to the value of the final sales by the supermarket. The value of the final good <em>includes</em> all of the value added by the previous stages.</p>
+</div>
+<section id="only-final-goods-or-value-added-by-intermediate-stages" class="level3" data-number="6.3.1">
+<h3 data-number="6.3.1" class="anchored" data-anchor-id="only-final-goods-or-value-added-by-intermediate-stages"><span class="header-section-number">6.3.1</span> Only final goods; or value added by intermediate stages</h3>
+<p>We do not add the market value of final goods plus the market value of intermediate goods. Either</p>
+<ul>
+<li><p>sum all final goods, and only final goods, or</p></li>
+<li><p>sum all intermediate stages.</p></li>
+</ul>
+<p>Both options give you the same answer <em>if</em> all intermediate stages were domestic and all took place in the same year. What if they were not? That is where the Value Added Approach becomes useful.</p>
+<p>Suppose that the fish were caught and packaged in late December, but were sold to consumers in the supermarket in early January. Then only the value added in January counts toward this year’s GDP.</p>
+<p>Suppose that the fish were caught in a lake in this country, but the manufacturing is done across the border. The packaged fish are then brought back to a domestic supermarket. Then only the value added by the fishery and the supermarket counts as this country’s GDP</p>
+<p>Here is an example based on a $1000 iPhone, with real numbers.</p>
+<p><img src="images/clipboard-4014421515.png" class="img-fluid" width="300"></p>
+<p><a href="https://image.slidesharecdn.com/comex2014slidenew-140407174345-phpapp01/95/mapping-global-value-chains-international-inputoutput-table-12-638.jpg?cb=1396892657">Source</a></p>
+<p>Imagine that Stages 1-3 are done in Year One. Stages 4-6 are completed in Year Two. Stages 7-8 are done in Year Three. How much value added belongs to the United States? How much value added belongs to Year Two? Your phone might say “Made in China.” How much was added by China?</p>
+<table class="caption-top table">
+<caption>Where the value in a $1,000 is added, by stage</caption>
+<colgroup>
+<col style="width: 24%">
+<col style="width: 24%">
+<col style="width: 24%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Stage</th>
+<th style="text-align: left;">Activity</th>
+<th style="text-align: left;">Country</th>
+<th style="text-align: right;">Value added (per phone)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td style="text-align: left;">Product design, R&amp;D, software</td>
+<td style="text-align: left;">United States</td>
+<td style="text-align: right;">$200</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td style="text-align: left;">Chip design</td>
+<td style="text-align: left;">United States</td>
+<td style="text-align: right;">$80</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td style="text-align: left;">Chip manufacturing</td>
+<td style="text-align: left;">Taiwan</td>
+<td style="text-align: right;">$150</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td style="text-align: left;">Displays and memory</td>
+<td style="text-align: left;">South Korea</td>
+<td style="text-align: right;">$90</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td style="text-align: left;">Camera systems and precision parts</td>
+<td style="text-align: left;">Japan</td>
+<td style="text-align: right;">$85</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td style="text-align: left;">Other smaller parts</td>
+<td style="text-align: left;">Germany, Vietnam, Malaysia</td>
+<td style="text-align: right;">$45</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td style="text-align: left;">Final assembly</td>
+<td style="text-align: left;">China, India</td>
+<td style="text-align: right;">$30</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td style="text-align: left;">Distribution</td>
+<td style="text-align: left;">United States</td>
+<td style="text-align: right;">$70</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td style="text-align: left;">Marketing, brand, retail, customer service, entrepreneurship</td>
+<td style="text-align: left;">United States</td>
+<td style="text-align: right;">$250</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Answers</strong>: $600 out of the $1000 phone is earned by Americans. $220 belongs to Year Two. China and India, together, contributed about 3 percent of the value of the phone.</p>
+<p>The reason is that the machine-intensive “manufacturing” part of production adds very little value compared to the intellectually-intensive parts like marketing or design.</p>
+</section>
+</section>
+<section id="real-versus-nominal-gdp" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="real-versus-nominal-gdp"><span class="header-section-number">6.4</span> Real versus Nominal GDP</h2>
 <p>Over time, prices change and quantity produced changes. If we just calculate total GDP and compare last year’s GDP to this year’s GDP, we might not know if we are seeing the effect of price changes, quantity changes, or both. We solve this by redoing the calculation but using the same set of prices for both years. If we use 2019 prices for both years, we would say that Real GDP is being expressed “in 2019 prices.”</p>
+<p>GDP (gross domestic product) is the market value of final goods and services newly produced within a nation during a fixed period of time. <em>Market value</em> means that we use the <em>prices</em> of the goods and services to add them up. But prices change independently of production: one can be going up when the other is going down.</p>
+<p>As a matter of fact, prices typically rise. That means that if you see GDP going up, a large part of that “increase” is just higher prices, not higher production. Since the “P” in GDP is about production, we don’t really care about these higher prices. We only care about what happened to production.</p>
+<div class="keyidea">
+<p><strong>Nominal GDP</strong> A measure of GDP in which the quantities produced are valued at current-year prices; nominal GDP measures the current dollar value of production.</p>
+</div>
+<div class="keyidea">
+<p><strong>Real GDP</strong> A measure of GDP in which the quantities produced are valued at the prices in a base year rather than at current prices; real GDP measures the actual physical volume of production.</p>
+</div>
+<div class="keyidea">
+<p><strong>Base Year</strong> Is the reference year in an index.&nbsp; Values from every other year are measured against the value from the base year.</p>
+</div>
+<p>What is the current base year for Real GDP in the United States? Find out below. Real GDP equals Nominal GDP at the base year. Prices generally rise, so Nominal GDP is less than Real GDP in the years before the base year; Nominal GDP exceeds Real GDP after the base year.</p>
+<div id="fig-nominalRealGDP" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-nominalRealGDP-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22175&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-nominalRealGDP-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6.4
+</figcaption>
+</figure>
+</div>
+<p>Can Nominal GDP rise even though Real GDP is falling? Yes. Because rising prices “inflate” GDP so that Nominal GDP grows faster than Real GDP, it is possible for Nominal GDP to increase even when Real GDP is falling. For example, in Q1 (January-March) of 2014 Nominal GDP kept increasing even though Real GDP fell. You will see it if you click and drag your mouse over 2013-2015 in <a href="#fig-nominalRealGDP" class="quarto-xref">Figure&nbsp;<span>6.4</span></a>.</p>
+<p>Can Nominal GDP fall by more than Real GDP falls? Yes, if prices fall. Normally this happens when an economy is in deep recession. For example, in Q2 (April-June) of 2009, the economy had been deep in recession for over a year, and prices fell. Real GDP fell by a little but Nominal GDP fell more: notice how the solid blue line only dips a little while the dashed red line falls by more. You will see it if you click Reset Zoom, and then click and drag your mouse over 2007-2009 in <a href="#fig-nominalRealGDP" class="quarto-xref">Figure&nbsp;<span>6.4</span></a>.</p>
+<div class="example">
+<p>The Svensson conglomerate is doing well: they are selling fish in different ways, making money. They calculated their production last year (by multiplying prices and quantities)</p>
 <!-- The top panel shows nominal GDP. The bottom panel recomputes GDP at base-year prices, so its growth rate is real GDP growth. Use the base-year control to choose which year supplies the prices in the bottom panel, and **New numbers** to draw a fresh set of prices and quantities. -->
 <style>
 .gva-widget {
@@ -1021,8 +1423,8 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th rowspan="2" data-quarto-table-cell-role="th" scope="col">Good or service</th>
-<th colspan="3" data-quarto-table-cell-role="th" scope="colgroup">Last Year’s GDP</th>
-<th colspan="3" class="gap" data-quarto-table-cell-role="th" scope="colgroup">This Year’s GDP</th>
+<th colspan="3" data-quarto-table-cell-role="th" scope="colgroup">Last Year’s GDP (last year’s prices)</th>
+<th colspan="3" class="gap" data-quarto-table-cell-role="th" scope="colgroup">This Year’s GDP (last year’s prices)</th>
 </tr>
 <tr class="even">
 <th class="num" data-quarto-table-cell-role="th" scope="col">Price</th>
@@ -1230,6 +1632,14 @@ ul.task-list li input[type="checkbox"] {
       };
     }), "Real GDP growth");
 
+    // The bottom panel's headers name the prices it uses.
+    const priceWords = baseYear === "thisYear" ? "this year\u2019s prices" : "last year\u2019s prices";
+    const realHeads = real.querySelectorAll('thead tr:first-child th[scope="colgroup"]');
+    if (realHeads.length === 2) {
+      realHeads[0].textContent = "Last Year\u2019s GDP (" + priceWords + ")";
+      realHeads[1].textContent = "This Year\u2019s GDP (" + priceWords + ")";
+    }
+
     const label = widget.querySelector("[data-base-label]");
     const button = widget.querySelector('[data-action="base"]');
     if (label) label.textContent = baseYear === "thisYear" ? "this year" : "last year";
@@ -1292,7 +1702,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- ## Changing the parameters -->
 <!-- The block near the top of the script controls everything the tables draw: -->
 <!-- | Field | Meaning | -->
-<!-- |------------------------------------|------------------------------------| -->
+<!-- | --- | --- | -->
 <!-- | `name` | Row label, shown in the first column | -->
 <!-- | `lastYear.priceMin`, `lastYear.priceMax` | Inclusive range for last year's integer price, in dollars | -->
 <!-- | `lastYear.quantityMin`, `lastYear.quantityMax` | Inclusive range for last year's integer quantity | -->
@@ -1301,8 +1711,56 @@ ul.task-list li input[type="checkbox"] {
 <!-- | `startingBaseYear` | Which year supplies prices in the bottom panel when the page loads: `"lastYear"` or `"thisYear"` | -->
 <!-- Sales value in the top panel is always price times quantity, and the totals sum those values. The bottom panel takes its prices from whichever year is the base year and its quantities from the matching year in the top panel, so the two columns differ only in quantity. **New numbers** redraws all twelve prices and quantities; the base-year button only switches which prices the bottom panel uses and leaves the top panel untouched. -->
 <!-- The tables ship with one filled-in set of figures in the markup, with last year as base year. A rendered page replaces them immediately with freshly drawn numbers. If scripts do not run in a given view, those fixed figures stay visible, so both panels still read as complete examples. -->
+</div>
+<section id="growth-rates-real-and-nominal" class="level3" data-number="6.4.1">
+<h3 data-number="6.4.1" class="anchored" data-anchor-id="growth-rates-real-and-nominal"><span class="header-section-number">6.4.1</span> Growth Rates: Real and Nominal</h3>
+<p>In the tables above, we calculated the growth rate of Nominal GDP and of Real GDP. Growth rates are always calculated with the same formula:</p>
+<p><span class="math display">\[
+\text{growth rate of GDP}=\left(\frac{\text{New GDP - Old GDP}}{\text{Old GDP}}\right)\times 100\%
+\]</span></p>
+<p>To calculate the growth in a stock’s price, for example, we would calculated (new price - old price) / old price. We multiply by 100% to make it look nice. For example, Real GDP in the United States was $24.665 trillion in the third quarter of 2026, which, compared to $24.112 in the third quarter of 2025, was</p>
+<p><span class="math display">\[
+\begin{aligned}
+\text{growth rate of GDP}&amp;=\left(\frac{24.665 - 24.112}{24.112}\right)\times 100\% \\
+&amp;=0.02293\times 100\% \\
+&amp;=2.293\%
+\end{aligned}
+\]</span></p>
+<p>The behavior of an economy during <strong>hyperinflation</strong> is a dramatic example of why we care about the real-versus-nominal distinction. In 2013, Venezuelan Nominal GDP (that is, the market value of production, using current prices) was 2.4 trillion Bolivares Fuertes. In 2020, nominal GDP was 14,000 trillion Bolivares Fuertes. The economy grew, in nominal terms, by 574,182 percent! Over 2013-2020, prices rose in Venezuela by 2,232,420 percent.</p>
+<p>The nominal growth rate, the real growth rate, and the inflation rate are related by this equation:</p>
+<p><span class="math display">\[
+\left(1+\text{nominal growth rate}\right)=\left(1+\text{real growth rate}\right)\left(1+\text{inflation rate}\right)
+\]</span></p>
+<p>We can use this to calculate the real growth rate of Venezuelan GDP:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\left(1+5741.82\right) &amp;= \left(1+\text{real growth rate}\right)\left(1+22324.20\right) \\
+\left(1+\text{real growth rate}\right) &amp;= \frac{\left(1+5741.82\right)}{\left(1+22324.20\right)}  \\
+&amp;= 0.26 \\
+\text{real growth rate} &amp;= 0.26 - 1 \\
+&amp;= -0.74
+\end{aligned}
+\]</span></p>
+<p>The real change in Venezuelan GDP was a negative 74 percent.</p>
+<p>If the numbers are all small (say, the real growth rate is 0.02 and the inflation rate is 0.01, then you can use this approximation</p>
+<p><span class="math display">\[
+\text{nominal growth rate}\approx\text{real growth rate}+\text{inflation rate}
+\]</span></p>
+<p>to find that the nominal growth rate is approximately 0.03. Using the U.S. Real GDP growth rate calculated above, and the inflation rate of 3.72, we find that the growth rate of U.S. Nominal GDP was approximately 6 percent.</p>
+</section>
+</section>
+<section id="summary" class="level2" data-number="6.5">
+<h2 data-number="6.5" class="anchored" data-anchor-id="summary"><span class="header-section-number">6.5</span> Summary</h2>
+<p>Real Gross Domestic Product is our main measure for the size of an economy. To say this, we have to make many careful definitions (including distinguishing between excluding intermediate goods and adding up values added), but we also have to make some important compromises. For example, we include all domestic production, whether or not it was produced by a citizen of this country; and we use market values, which excludes everything that has value but is not sold in a market.</p>
 
 
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>To keep this simple, we will ignore any other purchased inputs. Adding more stages would yield exactly the same answer, but make the answering the question more complicated.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -1814,8 +2272,8 @@ ul.task-list li input[type="checkbox"] {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./08-GDPWellbeing.html" class="pagination-link" aria-label="National income and well-being">
-        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">National income and well-being</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./07-AggregateExpenditure.html" class="pagination-link" aria-label="Aggregate Expenditure">
+        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate Expenditure</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

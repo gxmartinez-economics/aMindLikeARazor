@@ -8,7 +8,7 @@
 
 <meta name="author" content="Gabriel X. Martinez">
 
-<title>13&nbsp; Exchange Rates – aMindLikeARazor</title>
+<title>14&nbsp; Exchange Rates – aMindLikeARazor</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -78,6 +78,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -90,7 +119,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./11-SavingCredit.html">Exchange Rates and the Financial System</a></li><li class="breadcrumb-item"><a href="./14-ExchangeRates.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Exchange Rates</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./11-CapitalFlows.html">The International Financial System</a></li><li class="breadcrumb-item"><a href="./14-ExchangeRates.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Exchange Rates</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -176,7 +205,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-3-label">Gross Domestic Product, Saving, and Investment</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-3-label">The Economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -187,20 +216,26 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./07-AggregateExpenditure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate Expenditure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./08-GDPWellbeing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">National income and well-being</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">National income and well-being</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./09-SavingInvestment.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./10-CapitalFlows.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
+  <a href="./10-GlobalEconomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">08-GlobalEconomy</span></span></a>
   </div>
 </li>
       </ul>
@@ -208,37 +243,37 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-4-label">Exchange Rates and the Financial System</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-4-label">The International Financial System</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./11-SavingCredit.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Saving and Credit Markets</span></span></a>
+  <a href="./11-CapitalFlows.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./12-FinancialSystem.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./13-AssetPrices.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./14-ExchangeRates.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./15-FinancialCrises.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></a>
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></a>
   </div>
 </li>
       </ul>
@@ -278,15 +313,23 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#the-foreign-exchange-market" id="toc-the-foreign-exchange-market" class="nav-link active" data-scroll-target="#the-foreign-exchange-market"><span class="header-section-number">14.0.1</span> The Foreign Exchange Market</a></li>
+  <li><a href="#nominal-exchange-rate" id="toc-nominal-exchange-rate" class="nav-link" data-scroll-target="#nominal-exchange-rate"><span class="header-section-number">14.1</span> Nominal exchange rate</a></li>
+  <li><a href="#a-common-currency" id="toc-a-common-currency" class="nav-link" data-scroll-target="#a-common-currency"><span class="header-section-number">14.2</span> A Common Currency</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./11-SavingCredit.html">Exchange Rates and the Financial System</a></li><li class="breadcrumb-item"><a href="./14-ExchangeRates.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Exchange Rates</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./11-CapitalFlows.html">The International Financial System</a></li><li class="breadcrumb-item"><a href="./14-ExchangeRates.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Exchange Rates</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span id="sec-ExchangeRates" class="quarto-section-identifier"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></h1>
+<h1 class="title"><span id="sec-ExchangeRates" class="quarto-section-identifier"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></h1>
 </div>
 
 
@@ -309,8 +352,137 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p>¥€$</p>
+<p>When you want to buy a foreign good (a pound of Indian rice) or a foreign service (tourism in the French Riviera) or a foreign asset (a bank account in China), you first have to buy the foreign currency. Let’s look at the price that you would have to pay for that foreign currency.</p>
+<p>When the number on these graphs rises, it takes more foreign currency to buy one US Dollar: the US Dollar gains value.</p>
+<p>Looking at these graphs,</p>
+<ul>
+<li><p>Over what other period did the US Dollar gain value against the Canadian dollar? Lose value?</p></li>
+<li><p>Over what period did the US Dollar gain value against the Mexican Peso? Lose value?</p></li>
+<li><p>Over what period did the US Dollar gain value against the Chinese Renminbi? Lose value?</p></li>
+</ul>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="14-ExchangeRates_files/figure-html/unnamed-chunk-1-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>A central bank can choose to keep very tight control over the value of its country’s currency. The central bank can also decide to keep somewhat loose control, allowing some for some fluctuations but not too much (some CBs will allow long-term drift but very little daily volatility; others are OK with daily volatility but want to control the long-term drift). Finally, the central bank can decide to essentially never intervene in the foreign exchange market and let the exchange rate go up and down a lot over long periods of time and over short periods of time.</p>
+<p>Which of these three countries (China, Canada, Mexico) appears to have</p>
+<ul>
+<li><p>A fixed exchange rate</p></li>
+<li><p>A managed exchange rate</p></li>
+<li><p>A floating exchange rate?</p></li>
+</ul>
+<div class="keyidea">
+<p><em>Fixed exchange rate</em> is an exchange rate whose value is set by official government policy. The central bank commits itself to subordinating every other goal in the economy to the protection of this specific value. <em>Managed exchange rate</em> is one that the Central Bank allows some ability to fluctuate while frequently intervening. <em>Flexible exchange rate</em> is an exchange rate whose value is not officially fixed but varies according to supply and demand in the foreign exchange market.</p>
+</div>
+<p>There are a lot of exchange rate arrangements. Here’s one that Ecuador tried between January 1995 and February 1999. It is called an “exchange rate band” because the exchange rate (in gold) is allowed to fluctuate around a central parity (in red) and within a band with a maximum and a minimum level. This one is a “crawling band” because, in addition, the whole band trended upwards, which meant that every day it took a few more sucres to buy a US dollar.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/EcuadorERband.png" class="img-fluid figure-img"></p>
+<figcaption>Ecuador’s Exchange Rate Band, 1995-1999. A movement up is an appreciation of the US Dollar.</figcaption>
+</figure>
+</div>
+<section id="the-foreign-exchange-market" class="level3" data-number="14.0.1">
+<h3 data-number="14.0.1" class="anchored" data-anchor-id="the-foreign-exchange-market"><span class="header-section-number">14.0.1</span> The Foreign Exchange Market</h3>
+<p>The market where you buy or sell domestic currency, using foreign currency.</p>
+</section>
+<section id="nominal-exchange-rate" class="level2" data-number="14.1">
+<h2 data-number="14.1" class="anchored" data-anchor-id="nominal-exchange-rate"><span class="header-section-number">14.1</span> Nominal exchange rate</h2>
+<p>The nominal exchange rate is the price of one currency in terms of another.&nbsp; In this book we will define it like this:<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p><span class="math display">\[
+e=\frac{\text{\# units of foreign currency}}{\text{1 unit of domestic currency}}
+\]</span></p>
+<p>The <strong>nominal exchange rate</strong> is the number of units of foreign currency needed to buy one unit of domestic currency.</p>
+<p>If the exchange rate changes, and we have a Flexible (or Floating) Exchange-Rate Regime, we call it</p>
+<p>An <strong>Appreciation</strong> if there is an increase in value of domestic currency: it takes more units of foreign currency to buy one unit of domestic currency.&nbsp; If I sell domestic currency, I get more units of foreign currency back.</p>
+<p>A <strong>Depreciation</strong> if there is a decrease in value of domestic currency.</p>
+<ul>
+<li><p>Go to FRED and look for the exchange rate of the US Dollar against the European Euro. Notice that they define it as the reverse of the way we define it in this book. What is one period in which the USD appreciated against the EUR?</p></li>
+<li><p>Likewise, find the Swiss Franc / US dollar exchange rate.&nbsp; True or False?&nbsp; “Since the 1970s, the US Dollar has depreciated relative to the Swiss Franc.”&nbsp; Explain how you come to your conclusion.</p></li>
+<li><p>True or False?&nbsp; “The US dollar has depreciated against the Indian Rupee since the 1970s.”&nbsp; Explain your conclusion.</p></li>
+</ul>
+<p>If instead we have a Fixed Exchange-Rate Regimes and the exchange rate changes, we call it <strong>Revaluation</strong> if there is an increase in the official value of a currency and <strong>Devaluation</strong> if there is a decrease in the official value of a currency.</p>
+<table class="caption-top table">
+<caption>Advantages and disadvantages of a flexible exchange rate regime</caption>
+<colgroup>
+<col style="width: 40%">
+<col style="width: 26%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Flexible Regime</th>
+<th style="text-align: left;">Advantage</th>
+<th style="text-align: left;">Disadvantage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">The exchange rate responds to shocks easily.</td>
+<td style="text-align: left;">Suppose there is a negative shock, and you need to sell more of your products to the rest of the world. A depreciation of the currency puts the country “on sale” by lowering the value of the currency.</td>
+<td style="text-align: left;">Currency may fluctuate too much, creating a problem for people who buy and sell goods across borders.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">The country keeps monetary policy independence.</td>
+<td style="text-align: left;">The country might want to be policy-independent so to respond to domestic shocks.</td>
+<td style="text-align: left;">The countries policy makers may lack ability, expertise, or responsibility.</td>
+</tr>
+</tbody>
+</table>
+<p>Here’s a look at fixed exchange rates</p>
+<table class="caption-top table">
+<caption>Advantages and disadvantages of a fixed exchange rate regime</caption>
+<colgroup>
+<col style="width: 35%">
+<col style="width: 28%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Fixed Regime</th>
+<th style="text-align: left;">Advantage</th>
+<th style="text-align: left;">Disadvantage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">The exchange rate does not respond to shocks.</td>
+<td style="text-align: left;">The currency is easy to predict from year to year. This encourages exports and imports – it is a big encouragement for international trade. This is more important if the country exports a huge amount of its production and imports a huge amount of its consumption.</td>
+<td style="text-align: left;">The country is no longer able to adjust to shocks with a change in the value of the currency. Something else has to adjust, typically GDP, unemployment, and inflation.<br><br>Moreover, the stability can be illusory: eventually, the fixed exchange rate may become unsustainable, resulting a big crisis.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">The country loses monetary policy independence.</td>
+<td style="text-align: left;">Perhaps policymakers cannot be trusted with running the economy. This is particularly important in “brand new” countries or countries with a history of hyperinflation.</td>
+<td style="text-align: left;">If a country frequently has domestic shocks to which it needs to respond, a fixed exchange rate forces the central bank to give up its influence of GDP, employment, and interest rates.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="a-common-currency" class="level2" data-number="14.2">
+<h2 data-number="14.2" class="anchored" data-anchor-id="a-common-currency"><span class="header-section-number">14.2</span> A Common Currency</h2>
+<p>Suppose your country sells almost every product it makes to foreigners and buys from abroad almost everything it buys. This is typically the case of small countries with large neighbors. In this case, “integration” is very important to you: you want to maximize trade links with neighbors. You will go to some lengths to reduce barriers to trade. One of these barriers to trade is having to (a) exchange one currency for another and (b) deal with ups and downs and fluctuations of the currency. If this describes your country, you may want to “super-fix” your exchange rate. Maybe you would enter into extremely restrictive arrangements. Maybe you would even give up your domestic currency and adopt your trading partner’s currency as your own. This is probably a good description of Belgium and Luxemburg.</p>
+<p>Why would this be a bad idea? Fluctuations in the exchange rate are a good way for a country to adjust and adapt to changing circumstances. Having a common currency is probably a bad idea if your country has macroeconomic needs that are very different from your currency partners’ macroeconomic needs. This is probably a good description of the Germany-Greece pair.</p>
+<p>Should two economies have the same currency? Two of the most important criteria for a common currency are the amount of trade between the two economies and the economic similarity between them. Should this pair of economies have the same currency? Explain your answer.</p>
+<ul>
+<li><p>Two neighboring counties in the same US state.</p></li>
+<li><p>Florida and Montana</p></li>
+<li><p>Argentina and Canada</p></li>
+<li><p>France and Australia</p></li>
+</ul>
 
 
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>In other courses or books you might see the nominal exchange rate defined as units of domestic currency per unit of foreign currency.&nbsp; Of course “foreign” and “domestic” depend where you reside.&nbsp; In the financial markets, you write the exchange rate so that the number is greater than 1.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -818,12 +990,12 @@ ul.task-list li input[type="checkbox"] {
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="./13-AssetPrices.html" class="pagination-link" aria-label="Asset Prices, Interest Rates, and Risk">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span>
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
       <a href="./15-FinancialCrises.html" class="pagination-link" aria-label="Financial Crises">
-        <span class="nav-page-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Financial Crises</span></span> <i class="bi bi-arrow-right-short"></i>
+        <span class="nav-page-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
