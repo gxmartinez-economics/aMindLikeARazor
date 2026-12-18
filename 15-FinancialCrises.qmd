@@ -4,3 +4,32 @@ format: html
 ---
 
 # Financial Crises {#sec-FinancialCrises}
+
+
+
+
+### Six of the best films about the 2008 Global Financial Crisis
+
+Taken from [the internet](https://www.icaew.com/insights/features/archive/six-of-the-best-films-about-the-financial-crash):
+
+- **The Big Short** Based on the book by journalist Michael Lewis, the film is likely the most well-known of the events leading to the financial crash, examining conflicts of interest between several characters who foresaw the crash, including hedge fund managers, a Deutsche Bank salesman, and the investors who benefited from it.
+
+- **Queen of Versailles** The documentary by Lauren Greenfield follows mega-rich couple Mr. and Mrs. Siegel and their seven children as they build an ambitious dream home – a wildly ostentatious Versailles replica, predicted to be largest private residence in the US.
+  Halfway through shooting the market crashes and a flood of financial problems hit the family.
+  Greenfield was there to capture it all on film.
+
+- **Margin Call** takes place in a Manhattan bank over the 36 hours during the financial crash.
+  It starts when a risk analyst informs a new employee of the bank’s imminent failure due to dodgy dealings in mortgage packages.
+  As the problem works its way up the chain to the boss and people scramble to cover their own backs, it becomes increasingly obvious that regard for the public’s wellbeing is not at the top of the bank’s interests.
+
+- **Inside Job**, a 2010 academy-award winning documentary feature, narrated by Matt Damon, is an in depth look at what caused the crash and who was impacted.
+  Across five parts it unpacks everything from the deregulation of Iceland, the housing boom and the credit default swap, to the collapse of the Lehman Brothers.
+  Finally it looks at arguments for who should be held accountable and what options the country has for the future under the then-current Obama administration.
+
+- **Too Big To Fail** Adapted from Andrew Ross Sorkin’s book, the 2011 film chronicles the tense weeks leading up to the crash, from the government’s point of view.
+  The narrative centers on treasury secretary Henry Paulson and Federal Reserve chair Ben Bernanke as they try and secure the future of the country’s financial sector.
+  It becomes obvious that while the banks are not large enough to avoid collapse, they are too big for the government to allow them to do so.
+
+- **Wall Street: Money Never Sleeps** Wall Street’s most notorious banker Gordon Gekko makes his return to the Big Apple after a stint in jail for insider trading – just in time to watch the economy plummet.
+  Gekko finds himself caught up in a mission to reconnect with his estranged daughter, help her young stockbroker boyfriend and get revenge on a heartless banker who is using the crash to destroy firms for personal profit.
+  (It’s a sequel of the more famous 1980s film *Wall Street*.)

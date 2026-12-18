@@ -1,6 +1,7 @@
 ---
 author: "Gabriel X. Martinez"
 format: html
+engine: knitr
 ---
 
 # National income and well-being {#sec-IncomeWellBeing}
@@ -10,7 +11,7 @@ Rufus goes out partying. He drinks all night, gets plastered, gets into his car,
 All in all, not a bad night for GDP. Once you add up the cost of drinks and club entrance fees (and tips to bouncers and bartenders), the tow trucks, the police, the ambulances, the hospital emergency rooms, the funeral homes, the operations, the ICU, the hospital stay, rehab, and the new car, plus repairs of other cars, repairs to the road infrastructure, (probably) a long criminal trial, long-term medical and psychological care for survivors, the value added to Gross Domestic Product from Rufus's night nears 10 million dollars.
 
 |   | Rough estimate |
-|:---|---:|
+|:-----------------------------------|-----------------------------------:|
 | Drinks, cover charges and tips for one night | \$1,500 |
 | Towing, police, fire and rescue response for a major multi-vehicle crash | \$100,000 |
 | Ambulances and ER care for victims (some of the 18 survive briefly) | \$300,000 |
@@ -29,6 +30,88 @@ Moreover, the value of the eighteen lives lost is not taken into account. Assumi
 
 ## National Income
 
+If Abel produces something worth \$100 and Bertha buys it for \$100, what happens to the \$100? Obviously, it becomes income for Abel. Abel earns \$100 for his \$100 production because Bertha spent \$100 on it.
+
+Across the economy, this has to be true too: everyone's expenditure is someone else's income, in exchange for their production. This means that there are *three* ways of measuring production in a country: the value-added production approach, the aggregate expenditure approach, and the national income approach.
+
+```{r}
+#| warning: false
+#| echo: false
+#| fig-width: 8.5
+#| fig-height: 6.5
+library(ggplot2)
+
+va <- data.frame(
+ label = c("Government", "Finance &\nreal estate", "Information &\nbusiness services",
+      "Trade &\ntransport", "Education, health\n& personal services",
+      "Industry", "Agriculture"),
+ share = c(10.8, 22.6, 18.6, 15.3, 14.8, 17.1, 0.8))
+
+nx <- 2
+cig <- c(Consumption = 68, Investment = 18, Government = 17)
+cig <- cig - (sum(cig) - (100 - nx)) / 3
+ex <- data.frame(label = c("Net Exports", "Government\nspending", "Investment", "Consumption"),
+         share = c(nx, cig["Government"], cig["Investment"], cig["Consumption"]))
+
+inc <- data.frame(label = c("Net transfer\nreceipts", "Dividends", "Interest",
+              "Rental income", "Proprietors' income",
+              "Compensation\nof employees"),
+         share = c(11, 8, 9, 5, 8, 59))
+
+stack <- function(d, x0, x1, total = 100) {
+ d$ymax <- total - cumsum(c(0, head(d$share, -1)))
+ d$ymin <- d$ymax - d$share
+ d$mid <- (d$ymin + d$ymax) / 2
+ d$xmin <- x0; d$xmax <- x1
+ d[, c("label","xmin","xmax","ymin","ymax","mid")]
+}
+va_b <- stack(va, 0, 1)
+boxes <- rbind(va_b, stack(ex, 2, 3), stack(inc, 4, 5))
+inside <- boxes[boxes$label != "Agriculture", ]
+ag <- va_b[va_b$label == "Agriculture", ]
+
+pal <- c(Industry = "#fdd0a2", Agriculture = "#a1d99b",
+     Consumption = "#c6dbef", Investment = "#fdae6b",
+     `Government\nspending` = "#d9d9d9", `Net Exports` = "#fcbba1")
+pal[va$label[1:5]] <- c("#d9d9d9", "#9ecae1", "#c6dbef", "#deebf7", "#bdd7e7")
+pal[inc$label] <- c("#d9d9d9", "#fee391", "#fdd49e", "#dadaeb",
+          "#c7e9b4", "#9ecae1")
+
+ggplot(boxes) +
+ geom_rect(aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax,
+        fill = label),
+      colour = "black", linewidth = 0.8, show.legend = FALSE) +
+ geom_text(data = inside, aes(x = (xmin + xmax) / 2, y = mid, label = label),
+      size = 3.1, lineheight = 0.85) +
+ annotate("segment", x = -0.12, xend = 0, y = ag$mid, yend = ag$mid) +
+ annotate("text", x = -0.15, y = ag$mid, label = "Agriculture",
+      hjust = 1, size = 3.1) +
+ annotate("segment", x = -0.1, xend = 5.1, y = 0, yend = 0, linewidth = 1.5) +
+ annotate("text", x = c(0.5, 2.5, 4.5), y = 107,
+      label = c("Value added", "Expenditure", "Income"),
+      fontface = "bold", size = 5.5) +
+ annotate("text", x = c(1.5, 3.5), y = 50, label = "\u2261", size = 16) +
+ scale_fill_manual(values = pal) +
+ coord_cartesian(xlim = c(-0.8, 5.2), ylim = c(-3, 112), clip = "off") +
+ theme_void()
+```
+
+We care about National Income because living standards, a huge concern of this book, do not come from production or from expenditure, but from income. Income comes as
+
+- compensation from work: wages, salaries, and benefits,
+
+- related to the owning of property
+
+  - rent is income from real estate
+
+  - dividends come from owning of shares of stock
+
+  - interest comes from loans or bonds
+
+  - proprietor's income is profits sole proprietorships (typically, small businesses)
+
+- transfers from the government (e.g., Social Security payments)
+
 ```{r}
 #| echo: false
 #| warning: false
@@ -41,30 +124,240 @@ yrs <- paste(as.integer(format(Sys.Date(), "%Y")) - 1:0, collapse = ",")
 
 base <- paste0("https://", "apps.bea.gov/api/data")
 raw <- request(base) |>
-  req_url_query(UserID = key, method = "GetData", DatasetName = "NIPA",
-                TableName = tbl_name, Frequency = "Q", Year = yrs,
-                ResultFormat = "JSON") |>
-  req_perform() |> resp_body_string()
+ req_url_query(UserID = key, method = "GetData", DatasetName = "NIPA",
+        TableName = tbl_name, Frequency = "Q", Year = yrs,
+        ResultFormat = "JSON") |>
+ req_perform() |> resp_body_string()
 d <- fromJSON(raw)$BEAAPI$Results$Data
 
 latest <- max(d$TimePeriod)
 d <- d |>
-  filter(TimePeriod == latest) |>
-  mutate(line = as.integer(LineNumber),
-         value = as.numeric(gsub(",", "", DataValue))) |>
-  arrange(line)
+ filter(TimePeriod == latest) |>
+ mutate(line = as.integer(LineNumber),
+     value = as.numeric(gsub(",", "", DataValue))) |>
+ arrange(line)
 
 # Indent levels for Table 1.1.5, lines 1-26 (BEA's API does not return indentation)
 indent <- c(0,1,2,3,3,2,1,1,1,2,3,3,3,3,3,4,4,5,5,2,1,2,2,1)
 lev <- ifelse(d$line <= length(indent), indent[pmin(d$line, length(indent))], 0)
 
 out <- data.frame(
-  Item  = paste0(strrep("&emsp;", lev), d$LineDescription),
-  Value = d$value,
-  Share = 100 * d$value / d$value[d$line == 1]
+ Item = paste0(strrep("&emsp;", lev), d$LineDescription),
+ Value = d$value,
+ Share = 100 * d$value / d$value[d$line == 1]
 )
 
 kable(out, escape = FALSE, format.args = list(big.mark = ","), digits = c(0, 1, 1),
-      col.names = c("Component", "Billions of dollars (SAAR)", "% of GDP"),
-      caption = paste("GDP and its components,", latest, "- Source: BEA NIPA Table 1.1.5"))
+   col.names = c("Component", "Billions of dollars (SAAR)", "% of GDP"),
+   caption = paste("GDP and its components,", latest, "- Source: BEA NIPA Table 1.1.5"))
 ```
+
+## A famous speech
+
+> “Even if we act to erase material poverty, there is another greater task, it is to confront the poverty of satisfaction - purpose and dignity - that afflicts us all.
+>
+> Too much and for too long, we seemed to have surrendered personal excellence and community values in the mere accumulation of material things. Our Gross National Product, now, is over \$800 billion dollars a year, but that Gross National Product - if we judge the United States of America by that - that Gross National Product counts air pollution and cigarette advertising, and ambulances to clear our highways of carnage.
+>
+> It counts special locks for our doors and the jails for the people who break them. It counts the destruction of the redwood and the loss of our natural wonder in chaotic sprawl.
+>
+> It counts napalm and counts nuclear warheads and armored cars for the police to fight the riots in our cities. It counts Whitman's rifle and Speck's knife, and the television programs which glorify violence in order to sell toys to our children.
+>
+> Yet the gross national product does not allow for the health of our children, the quality of their education or the joy of their play. It does not include the beauty of our poetry or the strength of our marriages, the intelligence of our public debate or the integrity of our public officials.
+>
+> It measures neither our wit nor our courage, neither our wisdom nor our learning, neither our compassion nor our devotion to our country, it measures everything in short, except that which makes life worthwhile.
+>
+> And it can tell us everything about America except why we are proud that we are Americans.”
+>
+> *Robert Kennedy*
+>
+> *University of Kansas, March 18, 1968*
+
+What do you think? Is GDP pretty much useless? Why do we bother measuring the total production of worthless stuff like apples and refrigerators and medical services? Is erasing material poverty not all that important?
+
+## GDP is Related to Well-Being
+
+It’s pretty clear that having more income is not the same thing has having a richer, more fulfilling life; a society with more GDP per capita is not necessarily a better society. But when you think about what makes a better society, you end up including items that either require more GDP … or that *are* more GDP.
+
+### Availability of Goods and Services
+
+More GDP means a greater quantity of goods and services. Start from a basic level: more food, more clothing, more housing, are all good things. In countries where GDP is very low, the prevalence of undernourishment is very high: as many as 4 out of 10 people in the Democratic Republic of Congo do not have enough food for proper nutrition. In a richer country like Brazil the proportion of undernourished people might be only 1 in 40.
+
+```{=html}
+<iframe src="https://data.worldbank.org/share/widget?indicators=SN.ITK.DEFC.ZS&view=map" width='450' height='300' frameBorder='0' scrolling="no" ></iframe>
+```
+
+This is striking and dramatic when you think about the necessities of life, but it is also true when the increase in quantity of goods and services is only about “nice to have” things. For example, being able to replace broken furniture or appliances.
+
+Higher quality of goods also tends to be a consequence of higher GDP. For all our concerns about GMO food, etc., water quality is higher in richer countries, as is the quality of home construction or of roads. Your food is less likely to have parasites, your milk is more likely to be fortified with Vitamin D. Toys, computers, and cars produced in richer countries are more likely to have better features and be longer-lasting than those produced in poorer countries.
+
+Finally, the variety of good and services, which greatly contribute to richness and diversity of enjoyment, is greater in richer countries. In a poor country, the market is very limited and can only support a few producers making a very narrow range of products. In a rich country, supermarket shelves are full of a huge variety of goods. To get a sense of how different it feels to come from a poor country to a rich one, check out this scene from [*Moscow on the Hudson*](https://youtu.be/VHIcmoY3_lE).
+
+## Health and Education
+
+To make this point very obvious, consider the relation between income per person (GDP per capita) and health and education. People in richer countries (like those in North America, Western Europe, or Australia) tend to live longer than people in poorer countries. Why?
+
+- The biggest reason is child and maternal mortality, from diseases like malaria, diarrhea, tuberculosis, measles, and HIV/AIDS. About half of the gap between poor and rich countries comes from infectious.
+
+- Combine the burden of infectious disease with weak health systems and low health spending: a poor country cannot afford the hospital systems, training of doctors and nurses, and education levels that you would expect in a rich country. Other contributing factors include conflict, violence, and civil war; inadequate investment in immunization programs; and insufficient stocks of vaccines, again, due to poverty.
+
+- Low urbanization rates, lack of access to clean water, basic sanitation, and electricity, all related to low income levels, are also contributors.
+
+That said, things are improving: if you use the slider, you will see that the life-expectancy gap between rich and poor countries was 30 years in 1990 and is around 15 years today.
+
+```{=html}
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$encoding$y$data$space@=geo&=time;;&scale$domain:null&zoomed@=50&=95;&type:null;;&x$data$space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;;;;;&chart-type=bubbles&url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen></iframe>
+```
+
+To make this more rigorous, consider the Human Development Index. The idea of this index was to “go beyond” GDP. Instead of just focusing on the availability of goods and services, we would also include other things that make it possible to enjoy life. Other “capabilities,” to use the term proposed by Amartya Sen, the originator of the idea.
+
+Divide the countries of the world into four categories according to their Human Development Index. Clearly, countries with high HDIs have much better life expectancy and schooling than countries with low HDIs. But length of life and length of schooling are also strongly related to high income.
+
+|   | GNI per capita (2021 PPP \$) | Human Development Index (HDI) | Life expectancy at birth | Expected years of schooling | Mean years of schooling |
+|:-----------|-----------:|-----------:|-----------:|-----------:|-----------:|
+| Very high human development | 39,203 | 0.868 | 79.2 | 16.0 | 10.6 |
+| High human development | 12,735 | 0.731 | 73.0 | 13.7 | 8.2 |
+| Medium human development | 6,639 | 0.610 | 66.4 | 10.2 | 6.6 |
+| Low human development | 2,216 | 0.508 | 64.5 | 9.4 | 4.5 |
+
+: Human development indicators by HDI group, 2025. Source: UNDP, Human Development Report 2026, Table 1 (2025 data).
+
+Two patterns emerge: one, more income seems to be clearly correlated with more human development. More income is related with more “human development,” that is, more life expectancy and longer schooling.
+
+But, two, there are clear *diminishing returns* to the contribution of more income per person to human development. Going from \$600 to \$20,000 makes a big difference in life expectancy and schooling. Going from \$20,000 to \$50,000 makes a much smaller difference. Going past \$50,000 seems to have a *negative* effect on human development (this is probably just a figment of how few observations there are at high levels of income per person).
+
+Think about it: this means that there are some countries that have tons of money but don’t invest much in their people’s health and education. Indeed, these countries typically have high GDP per capita … but undemocratic politics and a high level of income inequality.
+
+## GDP is Not the Same as Well-Being
+
+### Leisure Time
+
+If people work more hours, more gets produced. But we don’t live to produce – we produce in order to live. Some highly productive societies may choose to “trade” income for leisure. Is the fact that people are working fewer hours, on average, a good thing or a bad thing? (Notice how average worked hours rose during the 2020 pandemic, probably because workers who remained at the stores had to work longer hours).
+
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22aJm&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+
+### Non-Market Economic Activities
+
+The percentage of stay-at-home mothers was 49% in 1967 and fell to 23% in 1999. It has been stable since. But fewer mothers are working part time, which means more income but also more time away from children. Is this a good or a bad thing?
+
+| Year | Stay home (%) | Work full time (%) | Work part time (%) |
+|------|--------------:|-------------------:|-------------------:|
+| 1990 |            24 |                 48 |                 25 |
+| 2019 |            23 |                 55 |                 17 |
+| 2020 |            22 |                 56 |                 17 |
+| 2021 |            22 |                 57 |                 16 |
+| 2022 |            22 |                 57 |                 15 |
+| 2023 |            21 |                 58 |                 16 |
+| 2024 |            22 |                 57 |                 17 |
+| 2025 |            22 |                 58 |                 17 |
+| 2026 |            22 |                 58 |                 16 |
+
+: Employment status of U.S. mothers ages 18–64 living with a spouse or partner and a child under 18
+
+*Source: Pew Research Center analysis of the Current Population Survey, Annual Social and Economic Supplement (IPUMS), December 2026.*
+
+Interestingly, the share of stay-at-home mothers rose from 35 percent in 1990 to 43 percent today among low-income households. Among high-income households, the share fell from 19 percent to 10 percent. Approximately half of stay-at-home mothers live in lower-income households.
+
+### Environmental Quality and Resource Depletion
+
+> “\[The earth\] now cries out to us because of the harm we have inflicted on her by our irresponsible use and abuse of the goods with which God has endowed her. We have come to see ourselves as her lords and masters, entitled to plunder her at will. The violence present in our hearts, wounded by sin, is also reflected in the symptoms of sickness evident in the soil, in the water, in the air and in all forms of life. This is why the earth herself, burdened and laid waste, is among the most abandoned and maltreated of our poor; she “groans in travail” (Rom 8:22). We have forgotten that we ourselves are dust of the earth (cf. Gen 2:7); our very bodies are made up of her elements, we breathe her air and we receive life and refreshment from her waters.
+>
+> The social dimensions of global change include the effects of technological innovations on employment, social exclusion, an inequitable distribution and consumption of energy and other services, social breakdown, increased violence and a rise in new forms of social aggression, drug trafficking, growing drug use by young people, and the loss of identity. These are signs that the growth of the past two centuries has not always led to an integral development and an improvement in the quality of life. Some of these signs are also symptomatic of real social decline, the silent rupture of the bonds of integration and social cohesion.”
+>
+> Pope Francis, *Laudato Si’*, pars. 2-22.
+
+The environment is a very complex thing. The quality of the environment might be best measured with the Ecological Footprint measure: an indicator of the demands that people put on the biosphere, the biocapacity that an economy needs to sustain its activity. Another popular measure is the Environmental Performance Index, which looks at issues of biodiversity, forest health, fisheries, NOx and SO~2~ emissions, agriculture, water resources, air quality (for example, particles in the air we breathe), waste management, and mitigation of climate change.
+
+Take four simple examples. Better environmental quality means that the first two indicators should be higher; the last two should be lower.
+
+- Air pollution (PM2.5 exposure): fine particles the average person breathes
+
+- CO₂ emissions per person: climate impact per resident
+
+- Forest area: share of land covered by forest
+
+- Safe drinking water: population using safely managed drinking water
+
+| Income group | PM2.5 exposure, 2024 (µg/m³) | CO₂ per person, 2025 (tonnes) | Forest area, 2023 (% of land) | Safely managed drinking water, 2024 (% of population) |
+|:--------------|--------------:|--------------:|--------------:|--------------:|
+| Low income | 30.0 | 0.28 | 19.9 | 30.9 |
+| Lower-middle income | 42.5 | 1.58 | 30.2 | 69.1 |
+| Upper-middle income | 26.0 | 6.14 | 29.2 | 78.2 |
+| High income | 12.5 | 9.78 | 36.2 | 95.8 |
+
+: Environmental indicators by World Bank income group. Sources: Our World in Data (PM2.5 exposure, CO₂ per capita, drinking water); World Bank, World Development Indicators (forest area).
+
+The graph below shows the amount of raw materials extracted every year to meet final demand, per person, compared to the country's GDP per capita. It is evident that poor countries have a much smaller material footprint – that is, use a lot less of the earth's resources – than rich countries. To take an example, the consumption of the average American takes four times as much raw materials as that of the average Colombian, and fifteen times as much as that of the average Sudanese.
+
+```{=html}
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$encoding$y$data$concept=matfootp_cap&space@=geo&=time;;&scale$domain:null&zoomed@=0.00060&=80;&type:null;;&x$data$space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&frame$value=2024;;;;;&chart-type=bubbles&url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen></iframe>
+```
+
+## Poverty and Economic Inequality
+
+> “Just as the commandment “Thou shalt not kill” sets a clear limit in order to safeguard the value of human life, today we also have to say “thou shalt not” to an economy of exclusion and inequality. Such an economy kills. How can it be that it is not a news item when an elderly homeless person dies of exposure, but it is news when the stock market loses two points? This is a case of exclusion. Can we continue to stand by when food is thrown away while people are starving? This is a case of inequity. Today everything comes under the laws of competition and the survival of the fittest, where the powerful feed upon the powerless. As a consequence, masses of people find themselves excluded and marginalized: without work, without possibilities, without any means of escape.
+>
+> Human beings are themselves considered consumer goods to be used and then discarded. We have created a “throw away” culture which is now spreading. It is no longer simply about exploitation and oppression, but something new. Exclusion ultimately has to do with what it means to be a part of the society in which we live; those excluded are no longer society’s underside or its fringes or its disenfranchised – they are no longer even a part of it. The excluded are not the “exploited” but the outcast, the “leftovers”.”
+>
+> Pope Francis, *Evangelii Gaudium*, par. 53.
+
+One measure of economic exclusion is the proportion of youth not in employment, education, or training (NEET). While the reasons why a young person might be thus excluded are varied, a few patterns can be discerned. The job markets may be temporarily weak (due to recessions, which hit inexperience workers harder) but also due to poor labor market institutions (regulations, taxes, and unions). Temporary and low-quality jobs are harmful to youth employment, but these are more prevalent in excessively onerous regulatory regimes that raise the cost of labor.
+
+Educational attainment is the strongest predictor of NEET rates: failing to complete high school or to receive adequate job-market training produce a vicious cycle. Family background and structure are important predictors: NEET rates are higher among low-income households and among children of single parents, especially single mothers.
+
+As the graph suggests, NEET rates are higher in poor countries, especially for females.
+
+```{r}
+#| warning: false
+#| echo: false
+#| label: fig-neet-sex
+#| fig-cap: "Youth NEET rate by sex and real GDP per capita"
+library(WDI)
+library(ggplot2)
+library(tidyr)
+
+d <- WDI(country = "all",
+         indicator = c(female = "SL.UEM.NEET.FE.ME.ZS",
+                       male   = "SL.UEM.NEET.MA.ME.ZS",
+                       gdppc  = "NY.GDP.PCAP.PP.KD"),
+         start = 2015, end = 2025, extra = TRUE)
+
+# Countries only; latest year with all three values
+d <- d[d$region != "Aggregates" &
+       !is.na(d$female) & !is.na(d$male) & !is.na(d$gdppc), ]
+d <- d[order(d$iso3c, -d$year), ]
+d <- d[!duplicated(d$iso3c), ]
+
+long <- pivot_longer(d, c(female, male), names_to = "Sex", values_to = "neet")
+long$Sex <- factor(long$Sex, levels = c("female", "male"),
+                   labels = c("Female", "Male"))
+
+ggplot(long, aes(gdppc, neet, colour = Sex, shape = Sex)) +
+  geom_point(alpha = 0.7, size = 2) +
+  geom_smooth(method = "lm", se = FALSE) +
+  scale_x_log10(labels = scales::comma) +
+  scale_colour_manual(values = c(Female = "#C0392B", Male = "#2471A3")) +
+  labs(x = "Real GDP per capita (2021 PPP $, log scale)",
+       y = "Youth NEET rate (% of ages 15–24)",
+       caption = "Source: World Bank WDI; ILO modelled estimates. Latest year per country.")
+```
+
+## Summary
+
+Money cannot buy you love, happiness, or holiness. It sometimes comes at the expense of leisure, nature, meaning, identity, community, and family. But money can help with health care, education, and lots of things that we do are about.
+
+Perhaps the best way of expressing this tension was written sometime between the 8th and the 5th centuries before Christ:
+
+> Two things I ask of you,\
+>     do not deny them to me before I die:\
+> Put falsehood and lying far from me,\
+>     give me neither poverty nor riches;\
+>     provide me only with the food I need;\
+> Lest, being full, I deny you,\
+>     saying, “Who is the [Lord]{.smallcaps}?”\
+> Or, being in want, I steal,\
+>     and profane the name of my God.
+>
+> Proverbs, 30, 7-9
+

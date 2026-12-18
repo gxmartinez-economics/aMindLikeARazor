@@ -1,9 +1,15 @@
 ---
-title: "08-GlobalEconomy"
+author: "Gabriel X. Martinez"
 format: html
 ---
 
-“The economy has become more global.” What does this mean? It means, for example, that many of the goods and services we buy were not produced in this country (or that they used foreign raw materials or assembly). It also means that when we save, we can put our wealth in foreign banks or stock markets (and that the rest of the world can lend us its surplus wealth through our financial markets and institutions). Take a look at these two measures of globalization. First, exports and imports as a percentage of world GDP.
+# The Global Economy {#sec-globaleconomy}
+
+“The economy has become more global.” What does this mean? It means, for example, that many of the goods and services we buy were not produced in this country (or that they used foreign raw materials or assembly). It also means that when we save, we can put our wealth in foreign banks or stock markets (and that the rest of the world can lend us its surplus wealth through our financial markets and institutions). Take a look at these two measures of globalization.
+
+## Exports and imports
+
+First, exports and imports as a percentage of world GDP.
 
 ```{=html}
 <iframe src="https://data.worldbank.org/share/widget?indicators=NE.TRD.GNFS.ZS" width='450' height='300' frameBorder='0' scrolling="no" ></iframe>
@@ -29,6 +35,8 @@ Likewise, when our trade partners enter into recession, they buy fewer things, i
 
 In the early 1980s, exports fell, pushing our own GDP down.  One reason for this was that many of our trade partners suffered economic collapse: is one mechanism for international transmission of business cycles.  Another reason for the decline in exports was the appreciation of the US dollar in the early part of the decade.
 
+## International financial transactions
+
 Another measure of integration with the global economy is our decision to use the international financial system to allocate our savings: placing our wealth in foreign banks, foreign stock markets, foreign bond markets, etc. The following graph shows US ownership of foreign stock shares. In 2024 this exceeded 12 trillion dollars, most of it in other advanced economies or in jurisdictions that have their low taxes.
 
 U.S. holdings of foreign equities (common stock, fund shares and other equity) rose from \$5,253 billion in 2007 to \$12,095 billion in 2024. Advanced economies account for most of the total, and the Caribbean financial centers grew from \$615 billion to \$2,482 billion.
@@ -53,4 +61,36 @@ A US liability = a foreign asset.  US residents will have to pay back that mone
 
 As you can tell, international finance is a pretty big deal. The following graph shows you the size of international financial markets. The US financial market is far bigger than US GDP (about three times larger) and is the largest in the world.  Money flows constantly among the big markets and a lot of any one country’s saving is placed in other countries: you can see that the biggest transactions are between the US and other countries: the United States is at the center of the international financial system.
 
-![Source: IMF's Portfolio Investment Positions by Counterpart Economy (PIP) dataset https://data.imf.org/en/datasets/IMF.STA:PIP](images/CPISinvestmentholdings.png)
+![Source: IMF's Portfolio Investment Positions by Counterpart Economy (PIP) dataset https://data.imf.org/en/datasets/IMF.STA:PIP. The figures are the amount of other region's securities held by that region's residents; intra-region holdings are not counted.](images/CPISinvestmentholdings.png)
+
+## A brief look at balance of payments accounting
+
+US domestic residents make payments to foreigners in exchange for foreign goods, foreign services, or foreign financial assets. Foreign residents make payments to US residents in exchange for US goods, US services, or US financial assets. Very simply put, the sum of all **payments to** the US and **payments from** the US have to balance, that is, add up to zero.
+
+An Australian buys a refrigerator from a California firm (a US export of a good). The same Australian spends \$1000 at Disneyland (a US export of a service). Meanwhile, an American travels in a cruise on a European river (a US import of a service) and buys some souvenirs (a US import of goods).
+
+A Frenchman opens a \$10,000 bank account in New York, buys \$10,000 worth of stock in the New York Stock Exchange, and a \$1 million apartment in Manhattan. These are Capital Inflows (increased holdings by a foreign resident of US bank deposits, US portfolio assets, and US real estate, respectively). If the Frenchman decided to bring some money into the US and start a business, it would be considered foreign direct investment into the US (and if he bought futures or options contracts, it would be listed under "US derivatives owned by foreigners"). In all of these cases, the US owes something to the Frenchman, so this can be thought of as "increase in US liabilities" (or as a reduction in US assets).
+
+If the US Central Bank (the Federal Reserve) buys gold or foreign currencies, this is called "US Net Reserve Accumulation."
+
+Exports of US goods and services and foreign accumulation of US assets are *payments to* the US. Imports, US accumulation of foreign assets, and US accumulation of reserves are all *payments from* the US. The payments to and payments from have to add up to zero
+
+$$
+Exports+Capital\ Inflows=Imports+Capital\ Outflows+Accumulation\ of\ Reserves
+$$
+
+We can rearrange to say
+
+$$
+Net\ Exports+Net\ Capital\ Inflows=Accumulation\ of\ Reserves
+$$ {#eq-BOPaccounting}
+
+Why would a country accumulate reserves? The most important reason is to defend a fixed exchange rate. China, Hong Kong, Saudi Arabia, the UAE and Denmark all have explicit "pegs" (an official, unchanging value of their currency relative to another currency) and they defend this peg with by buying or selling the other currency, which they hold as reserve. The Central Banks of India and Türkiye (as well as Argentina and Singapore) often intervene in the foreign exchange market to guide the path of the exchange rate or to stabilize it.
+
+Countries like Canada or the US, or the European Union do not control the value of their currencies.
+
+Two exceptions: Mexico experienced large reserve accumulation (in spite of a flexible exchange rate) because of high interest yields on existing reserves (and sales of dollars to the central bank by the central government and state-owned companies, to build a cushion against possible shocks). China keeps a managed crawling band, but in 2025 its net capital inflows were negative (meaning that it accumulated foreign assets), which balanced its net export surplus.
+
+### 2025 Net reserve accumulation as a percent of nominal GDP
+
+![](images/clipboard-181254224.png)

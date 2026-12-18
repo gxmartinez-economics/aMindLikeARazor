@@ -71,7 +71,92 @@ The most important letter is "P." Keep your eye on *production* as we think thro
 
 : Unpacking the definition of GDP
 
+### Limitations of Gross Domestic Product
+
+Most of the objections to GDP as a measure is that it focuses on "market values," on the price that a good or a service gets in the market as a result of demand and supply.
+
+A first, obvious objection is that prices change: within a country we deal with this by using Real GDP rather than Nominal GDP (see @sec-RealVSNominal). Across countries, we could deal with this by converting all countries' currencies into a single one (using the exchange rate). This works, but not as well as we would like: the preferred approach is the **purchasing power parity (PPP)** approach: this converts incomes across countries using the price of the same set of goods and services, rather than the market exchange rate.
+
+Most objections are more serious because they address the inadequacy of market values at measuring value. As John Paul II said, the market works well "for those resources which are 'marketable', insofar as they are capable of obtaining a satisfactory price" @johnpaulii1991 [par. 34]. But many human resources (e.g., friendship) are not marketable.
+
+- **Non-market goods or services**: what makes a nation rich and prosperous? People, their dignity and purpose, their friendships and relationships, their creativity and their love. Gross domestic product cannot measure any of that because they are not measurable at all. GDP uses market values, that is, prices. Things that are not bought or sold in a market, and therefore are do not have a market value, cannot count. If a father hires a babysitter and plays videogames, the babysitter services and the in-game purchases count as part of GDP. If the father had taken care of his kids himself, GDP would not have reflected it. More broadly, any good or service provided out of the market does not count as part of GDP: for example, caring for family members, home cooking, cleaning and laundry (when done by family members), home repair, volunteering, homeschooling, or farming your own food. Gifts and donations, which imply a real benefit to the recipient (and often, also to the donor) are not counted.
+
+- **Market bads and disservices**: There are many products that count as part of GDP (for example, pornography, media violence, abortion, slanderous social media campaigns, and addiction-producing games or chemicals) that actively reduce welfare. Producers of these items do not pay for the costs they impose on others – in many cases, direct producers and consumers are harmed, as well. To take an example, lying on social media: the victim suffers with no compensating benefit, the liars damage their souls, the people read or repost the lies come to believe something that is not true.
+
+- **Unrecorded market values**: Some activities *should* count in GDP because they have market value but, because they are not reported, they do not enter the official accounts. *Underground activity*: illegal transactions (say, hiring someone to kill someone else) or cash jobs (such as babysitting services) that are not reported to the IRS are not included in GDP.
+
+- **Personal goods damaged by externalities** such as the health of our children or our elderly, the quality of education (not just the quantity or the value of inputs), our sense of personal safety and our freedom. Think of all of the market goods or services we need to provide to deal with a bad thing. For example, an increase in crime will necessitate more police services, county jails, ambulances, emergency rooms, courts, and prisons. A reduction in the quality of the air we breathe due to pollution requires more spending on health care. An increase in the provision of these services is hardly desirable: we would prefer not to need them. Sometimes people refer to this as "the Broken Window fallacy:" a window-breaking spree by hooligans would mean more window-repair services, and therefore more GDP. But this is hardly the way to make a country prosperous.
+
+- **Changes in the quality of goods and services**: over the last few decades, computers have been getting much cheaper and much more powerful. GDP will count the reduction in market value, but not the increase in productivity.
+
+- **Inequality and fairness**: GDP says nothing about whether incomes are distributed fairly or if there is exploitation or a rigged economic system, nothing about social solidarity or patriotism.
+
+- **Financial transactions**: GDP counts the financial service, for example, the brokerage fee or the transfer fee, but it does not count the value of the financing. For example, suppose that Mark and Marcia both face the same medical emergency. Marcia has enough money to face it, but Mark needs a \$1000 loan from her ("Blessed be the one who takes pity and lends" (Ps 112:5)). The medical goods and services bought by both will count in GDP equally, but the additional service provided by the loan will not. (The interest payment will count as income for Marcia, but nothing will be accounted as having been "produced.")
+
+Put it like this: when it comes to GDP, we would like to UNHIDE, accounting for: underground transactions; non-market transactions; health, education, safety, and freedom; inequality; damage from externalities; or environmental costs.
+
+A very different objection to Gross *Domestic* Product is that it counts all of the production by people residing in this country, whether they are citizens of this country or not; and it will not count production by our citizens who are living in a foreign country. There is a solution: Gross *National* Product counts all production by our nationals (wherever they reside), and only production by our nationals (excluding production by foreigners who reside in this country). For example, the profits from a Ford plant in Mexico count as part of US GNP, but not as part of US GDP; the profits from Toyota plant in Kentucky counts in US GDP but not in US GDP. For most countries, this distinction makes very little difference (the gaps between the two measures cancel out), although there are exceptions. For example, Ireland has so much foreign investment (concretely, manufacturing firms owned by foreigners, such as Intel) that its domestic production is much larger than its national income.
+
+```{r}
+library(WDI); library(dplyr); library(ggplot2); library(scales)
+
+ind <- c(GDP = "NY.GDP.PCAP.PP.CD",   # GDP per capita, PPP (current international $)
+         GNI = "NY.GNP.PCAP.PP.CD")   # GNI per capita, PPP (current international $)
+
+raw <- WDI(country = "all", indicator = ind,
+           start = 2000, end = as.integer(format(Sys.Date(), "%Y")),
+           extra = TRUE)
+
+# Drop regional/income aggregates; keep each country's latest year with both values
+dat <- raw |>
+  filter(region != "Aggregates", !is.na(GDP), !is.na(GNI)) |>
+  group_by(iso3c) |>
+  slice_max(year, n = 1) |>
+  ungroup()
+
+yr <- paste(range(dat$year), collapse = "–")
+
+ggplot(dat, aes(x = GDP, y = GNI, label = iso3c)) +
+  geom_abline(slope = 1, intercept = 0, colour = "grey60", linetype = "dashed") +
+  geom_text(size = 2.8, check_overlap = TRUE) +
+  scale_x_log10(labels = label_dollar()) +
+  scale_y_log10(labels = label_dollar()) +
+  labs(x = "GDP per capita, PPP (current international $, log scale)",
+       y = "GNI per capita, PPP (current international $, log scale)",
+       caption = paste("Latest available year per country,", yr, "· Source: World Bank WDI")) +
+  theme_minimal(base_size = 12)
+```
+
+Yet another kind of objection is the distinction between production and income. In practice, the numerical difference comes down to errors of recording or omissions, but in principle these are very different things. We will discuss the Income approach in @sec-IncomeWellBeing.
+
 ## Value Added Approach
+
+```{r}
+#| echo: false
+#| warning: false
+#| fig-width: 3.5
+#| fig-height: 6
+library(ggplot2)
+
+parts <- data.frame(
+  sector = c("Services", "Industry", "Agriculture"),
+  share  = c(73, 22, 5)
+)
+parts$ymax <- 100 - cumsum(c(0, head(parts$share, -1)))
+parts$ymin <- parts$ymax - parts$share
+parts$mid  <- (parts$ymin + parts$ymax) / 2
+
+ggplot(parts) +
+  geom_rect(aes(xmin = 0, xmax = 1, ymin = ymin, ymax = ymax, fill = sector),
+            colour = "black", linewidth = 0.8, show.legend = FALSE) +
+  geom_text(aes(x = 0.5, y = mid, label = sector), size = 3.5) +
+  annotate("text", x = 0.5, y = 105, label = "Value added",
+           fontface = "bold", size = 5.5) +
+  scale_fill_manual(values = c(Services = "#9ecae1", Industry = "#fdd0a2",
+                               Agriculture = "#a1d99b")) +
+  coord_cartesian(xlim = c(-0.05, 1.05), ylim = c(0, 110), clip = "off") +
+  theme_void()
+```
 
 Most of what you buy was made in more than one location. Parts came from other states and other countries. Parts were produced last year. Some of it was produced by the agricultural sector, some of it by manufacturing, some of it by the service sector. The Value Added Approach allows us to distinguish between them.
 
@@ -177,7 +262,7 @@ Imagine that Stages 1-3 are done in Year One. Stages 4-6 are completed in Year T
 
 The reason is that the machine-intensive "manufacturing" part of production adds very little value compared to the intellectually-intensive parts like marketing or design.
 
-## Real versus Nominal GDP
+## Real versus Nominal GDP {#sec-RealVSNominal}
 
 Over time, prices change and quantity produced changes. If we just calculate total GDP and compare last year's GDP to this year's GDP, we might not know if we are seeing the effect of price changes, quantity changes, or both. We solve this by redoing the calculation but using the same set of prices for both years. If we use 2019 prices for both years, we would say that Real GDP is being expressed "in 2019 prices."
 
@@ -217,11 +302,11 @@ The Svensson conglomerate is doing well: they are selling fish in different ways
 
 ### Growth Rates: Real and Nominal
 
-In the tables above, we calculated the growth rate of Nominal GDP and of Real GDP. Growth rates are always calculated with the same formula:
+In the tables above, we calculated the growth rate of Nominal GDP and of Real GDP. Growth rates are always calculated with the same formula, whether you are asking about GDP, prices, or anything else:
 
 $$
-\text{growth rate of GDP}=\left(\frac{\text{New GDP - Old GDP}}{\text{Old GDP}}\right)\times 100\%
-$$
+\text{growth rate}=\left(\frac{\text{New Value - Old Value}}{\text{Old Value}}\right)\times 100\%
+$$ {#eq-GrowthRate}
 
 To calculate the growth in a stock's price, for example, we would calculated (new price - old price) / old price. We multiply by 100% to make it look nice. For example, Real GDP in the United States was \$24.665 trillion in the third quarter of 2026, which, compared to \$24.112 in the third quarter of 2025, was
 
@@ -233,15 +318,23 @@ $$
 \end{aligned}
 $$
 
-The behavior of an economy during **hyperinflation** is a dramatic example of why we care about the real-versus-nominal distinction. In 2013, Venezuelan Nominal GDP (that is, the market value of production, using current prices) was 2.4 trillion Bolivares Fuertes. In 2020, nominal GDP was 14,000 trillion Bolivares Fuertes. The economy grew, in nominal terms, by 574,182 percent! Over 2013-2020, prices rose in Venezuela by 2,232,420 percent.
-
-The nominal growth rate, the real growth rate, and the inflation rate are related by this equation:
+The **nominal growth rate** is the percentage increase in dollar values. The **real growth rate** is the percentage increase in terms of goods and services: in the case of GDP, it is the percentage increase in actual production. The **inflation rate** is the percentage change in prices. The nominal growth rate, the real growth rate, and the inflation rate are related by this equation:
 
 $$
 \left(1+\text{nominal growth rate}\right)=\left(1+\text{real growth rate}\right)\left(1+\text{inflation rate}\right)
-$$
+$$ {#eq-GrowthRateExact}
 
-We can use this to calculate the real growth rate of Venezuelan GDP:
+If the numbers are all small (say, the real growth rate is 0.02 and the inflation rate is 0.01, then you can use this approximation
+
+$$
+\text{nominal growth rate}\approx\text{real growth rate}+\text{inflation rate}
+$$ {#eq-GrowthRateApprox}
+
+to find that the nominal growth rate is approximately 0.03. Using the U.S. Real GDP growth rate calculated above, and the inflation rate of 3.72, we find that the growth rate of U.S. Nominal GDP was approximately 6 percent.
+
+The behavior of an economy during **hyperinflation** is a dramatic example of why we care about the real-versus-nominal distinction. In 2013, Venezuelan Nominal GDP (that is, the market value of production, using current prices) was 2.4 trillion Bolivares Fuertes. In 2020, nominal GDP was 14,000 trillion Bolivares Fuertes. The economy grew, in nominal terms, by 574,182 percent! Over 2013-2020, prices rose in Venezuela by 2,232,420 percent.
+
+Then, what happened to the real growth rate of Venezuelan GDP? Because the numbers are so large, we cannot use the approximation in @eq-GrowthRateApprox. We must use @eq-GrowthRateExact:
 
 $$
 \begin{aligned}
@@ -255,14 +348,14 @@ $$
 
 The real change in Venezuelan GDP was a negative 74 percent.
 
-If the numbers are all small (say, the real growth rate is 0.02 and the inflation rate is 0.01, then you can use this approximation
-
-$$
-\text{nominal growth rate}\approx\text{real growth rate}+\text{inflation rate}
-$$
-
-to find that the nominal growth rate is approximately 0.03. Using the U.S. Real GDP growth rate calculated above, and the inflation rate of 3.72, we find that the growth rate of U.S. Nominal GDP was approximately 6 percent.
-
 ## Summary
 
 Real Gross Domestic Product is our main measure for the size of an economy. To say this, we have to make many careful definitions (including distinguishing between excluding intermediate goods and adding up values added), but we also have to make some important compromises. For example, we include all domestic production, whether or not it was produced by a citizen of this country; and we use market values, which excludes everything that has value but is not sold in a market.
+
+## Exercises
+
+### Interpret the data
+
+### Think about it
+
+### Try it yourself

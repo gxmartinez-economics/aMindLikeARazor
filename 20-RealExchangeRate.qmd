@@ -1,0 +1,6 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
+# The real exchange rate and purchasing power parity {#sec-RealExchangeRate}

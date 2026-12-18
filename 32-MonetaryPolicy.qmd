@@ -1,0 +1,6 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
+# Monetary policy {#sec-MonetaryPolicy}

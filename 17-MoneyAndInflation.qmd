@@ -1,0 +1,6 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
+# Money growth and long-run inflation {#sec-MoneyAndInflation}

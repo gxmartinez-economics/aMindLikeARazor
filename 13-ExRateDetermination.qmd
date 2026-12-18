@@ -1,0 +1,277 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
+# The Determination of the Exchange Rate in the Short Run
+
+People buy things from other countries: goods and services; stocks and bonds; real estate and bank accounts. And when they do, they will need the other country’s currency. There are many wrinkles and complications, but this is the basic principle.
+
+Recall these definitions:
+
+- Domestic purchases of foreign goods or services are **imports**.
+
+- Foreigners’ purchases of domestic assets (like bonds and bank deposits) are **capital inflows**.
+
+- Foreigners’ purchases of domestic goods or services are **exports**.
+
+- Domestic purchases of foreign assets (like bonds and bank deposits) are **capital outflows**.
+
+If a transaction is not across borders, then it does not involve exchange rates. For example, a purchase of milk at a Florida supermarket by a Florida resident does not involve exchange rates. If the transaction crosses borders, it will involve exchange rates because it involves more than one currency.
+
+If a transaction involves different currencies, the next question arises: is the purchaser a domestic resident or a foreign resident? If domestic residents are buying foreign goods, services, or assets, then we observe a *supply* of our currency in the foreign exchange market. If foreigners buy domestic goods, services or assets, we observe a *demand* for our currency in the foreign exchange market. From that point of view,
+
++--------------------+------------------------------+-----------------------------+
+|                    | Demand for domestic currency | Supply of domestic currency |
++====================+==============================+=============================+
+| Goods and services | Exports                      | Imports                     |
++--------------------+------------------------------+-----------------------------+
+| Assets             | Capital inflows              | Capital outflows            |
++--------------------+------------------------------+-----------------------------+
+|                    | **buy domestic currency,\    | **sell domestic currency,\  |
+|                    | sell foreign currency**      | buy foreign currency**      |
++--------------------+------------------------------+-----------------------------+
+
+IMPORTANT: This chapter is about transactions at the currency-exchange booth in the airport, or in the Forex market online. It is not about the domestic financial market or the domestic demand for or domestic supply of domestic money: these concepts do not involve a cross-border transaction: they do not involve more than one currency.
+
+Within each kind of transaction, we can distinguish between purchases of goods or services (exports, imports) versus purchases of assets (capital inflows, capital outflows). For example, a purchase of a refrigerator or a hotel-room rental goes into exports or imports. A purchase of a bond or the opening of a bank account goes into capital inflows or outflows.
+
+![](images/ForExMarket.png)
+
+There is a demand for domestic currency. There is a supply of domestic currency. When foreigners demand domestic currency, they have to give foreign currency in exchange. When we supply domestic currency, we have to give domestic currency in exchange.
+
+If there is a demand and there is a supply, there’s got to be a price! What is the price of domestic currency in terms of foreign currency? It is called the **nominal exchange rate**, the number of units of foreign currency you get when you buy a unit of domestic currency:
+
+$$
+e=\frac{\text{\# units of foreign currency}}{\text{1 unit of domestic currency}}
+$$
+
+## The Demand for Domestic Currency
+
+I want a burger. The Law of Demand says that I will buy more burgers if burgers are cheaper, and I will buy fewer burgers if they are more expensive. Likewise, the Law of Demand says that people will buy more dollars if dollars are cheaper (because it takes fewer units of foreign currency to buy them), and fewer dollars if dollars are expensive.
+
+![](images/DemandER.png)
+
+Let’s put this in different words: if it takes fewer euros to buy dollars, I should buy more dollars. People buy fewer dollars when the dollar has appreciated (because it takes more units of foreign currency to buy them). If the US dollar depreciates, the quantity demanded of dollars increases, and the market moves down and to the right along the Demand curve.
+
+An **appreciation** is an increase in the value of one currency relative to another. If it takes more units of foreign currency to buy a US dollar, the dollar has appreciated. Conversely, a **depreciation** is a reduction in the value of one currency relative to another. If it takes fewer units of foreign currency to buy a US dollar, the dollar has depreciated.
+
+Since we know that exports are demands for domestic currency, a cheaper (more depreciated) dollar means more demand for our exports. Conversely, an appreciated dollar means that foreigners will demand fewer US goods.
+
+### Shifts in the Demand for Domestic Currency
+
+People demand US dollars in the foreign exchange market because they want to buy either (a) US goods and services (exports) or (b) US bonds or bank deposits (capital inflows). Therefore **anything that increases the demand for US goods, services, or assets (besides changes in the exchange rate) will increase the demand for US dollars**.
+
+::: {#fig-ForExshiftDemand}
+```{=html}
+<iframe src="https://www.desmos.com/calculator/m5gtycnokc?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+```
+:::
+
+The demand for dollars increases if there is an increase in foreigner's demand for US goods and services (more demand for exports) or in the demand for our assets (bank deposits, stocks, bonds, real estate, etc.):
+
+- If the domestic price level falls, our goods and services become relatively cheaper, and demand for our exports rises.
+
+- If the foreign economy expands and foreign incomes grow, so that they demand more goods in general, demand for our exports rises.
+
+- If the domestic interest rate rises, domestic assets (bonds and bank accounts) become relatively attractive because they are more rewarding than foreign assets. Therefore, demand for our assets rises, increasing capital inflows.
+
+On @fig-ForExshiftDemand, if the demand for dollars increases (for any reason that is not a change in the exchange rate), the Demand curve shifts to the right. Explain what happens to the demand for US dollars when
+
+- prices of US goods rise, relative to Japanese prices. Explain how this changes the demand for US goods and services, and how that affects the demand for US dollars.
+
+- US interest rates fall. Explain how this changes the demand for US bonds and bank deposits, and how that affects the demand for US dollars.
+
+- There is a recession in Japan. Explain how this changes demand for US goods and how that leads to a change in demand for US dollars.
+
+To find the answer, first ask what is happening to either exports or capital inflows.
+
+## The Supply of Domestic Currency
+
+You want to sell burgers. The Law of Supply says that if burgers are more expensive, you will want to sell more burgers. Conversely, you will want to sell fewer burgers if they are cheaper. Likewise, the Law of Supply says that people will want to sell fewer dollars if dollars are cheaper (because they get fewer units of foreign currency in return), and sell more dollars if dollars are expensive.
+
+Put more technically: if the US dollar appreciates, the quantity supplied of dollars increases, and the market moves up and to the right along the Supply curve
+
+![](images/clipboard-3210649633.png)
+
+### Shifts in the Supply of Domestic Currency
+
+Since domestic residents supply US dollars in the foreign exchange market because they want to buy either (a) foreign goods and services (imports) or (b) foreign bonds or bank deposits (capital outflows), it follows that **anything that increases the demand for foreign goods, services, or assets (besides changes in the exchange rate) will increase the supply of US dollars**.
+
+::: {#fig-ForExshiftSupply}
+```{=html}
+<iframe src="https://www.desmos.com/calculator/mmbhdz2hfm?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+```
+:::
+
+The supply of dollars in the foreign exchange market rises if we are more interested in foreign goods or services (that is, if our demand for imports rises) or if we are more interested in foreign assets.
+
+- If the foreign price level falls, foreign goods become relatively cheap, so that demand for foreign goods (imports into our country) rises.
+
+- If the domestic US economy expands and our domestic incomes grow (so that domestic residents demand more goods in general), demand for foreign goods rises: more imports.
+
+- If the foreign interest rate rises, foreign assets (bonds and bank accounts) become relatively attractive, and demand for foreign assets rises: more capital outflows.
+
+On @fig-ForExshiftSupply, if the supply of dollars increases (for any reason that is not a change in the exchange rate), the Supply curve shifts to the right. Explain what happens to the supply of US dollars when
+
+- prices of Japanese goods rise, relative to US prices.
+
+- interest rates on Japanese assets rise, relative to US interest rates.
+
+- the US economy enters into a recession.
+
+To find the answer, first ask what is happening to either imports or capital outflows.
+
+## Short-run determination of the exchange rate: equilibrium in the foreign exchange market
+
+There’s a demand for domestic currency, there’s a supply of domestic currency, and there is a price of domestic currency. The equilibrium price of domestic currency (the exchange rate) is found where the quantity demanded of domestic currency is equal to the quantity supplied of domestic currency.
+
+The **equilibrium exchange rate** is also known as the “fundamental” exchange rate, or the “market” exchange rate. It is the **fundamental** exchange rate because it reflects the fundamentals: the demand for and supply of currency by actual people who want to buy or sell the things that these countries make. It is the **market** exchange rate because it is determined in the market: by the forces of demand and supply of people freely choosing to interact in the foreign exchange market.
+
+```{=html}
+<iframe src="https://www.desmos.com/calculator/2ojidfeylt?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+```
+
+### Disequilibrium in the Foreign Exchange Market {#sec-ForEx-Disequil}
+
+This morning, at the current exchange rate, people want to sell 100 million dollars in the foreign exchange market (asking for Mexican Pesos in return). However, the people who want to buy dollars only want to buy 80 million dollars. What do you think will happen to the exchange rate?
+
+If the exchange rate is MXN 7 per USD, we see that the quantity supplied of dollars is \$8 billion and the quantity demanded of dollars is \$3.21 billion. This means that there is an excess supply of dollars of \$4.79 billion: there are many people trying to sell dollars who are not able to do so at the current price.
+
+Eventually, one of these dissatisfied sellers will announce that he’s willing to accept a lower price: maybe MXN 6 per USD. At that lower price, a few more buyers are willing to buy: this is an increase in the quantity demanded, to \$4.18 billion. At the same time, MXN 6 per USD is too few Euros for some sellers, so some of them leave the market: this is a reduction in the quantity supplied, to just \$7 billion. Notice that there is still an excess supply (of \$2.82 billion).
+
+This keeps happening until the exchange rate has fallen so much that quantity demanded is equal to quantity supplied. When the exchange rate is MXN 5.569 per USD, the quantities are equal to each other at \$4.569. At that point, there is no excess demand and no excess supply. Summarizing: If the dollar is **overvalued** (the exchange rate is above the equilibrium exchange rate), an excess supply of dollars will arise. This surplus will lead to a dollar depreciation, which stops when the excess supply disappears.
+
+The forces of demand and supply automatically move the market so that any gaps between quantity demanded and quantity supplied are eliminated.
+
+## Shocks to the Economy and the Equilibrium Exchange rate
+
+### Increased demand for domestic currency
+
+Suppose that the domestic interest rate rises. In other words, funds placed in our country will now be earning a higher interest rate; lenders to our country will make larger profits; buyers of our bonds will earn higher incomes. It should be obvious that our country has become a *more attractive* destination for the world's funds. Foreigners will want to withdraw their funds from foreign banks and transfer them to our banks. We will want to keep our funds home, or bring them back.
+
+When people withdraw funds from a foreign bank and transfer them to our banks, they have to complete an intermediate step: they must buy the domestic currency.[^14a-exratedetermination-1] In other words, that transfer is a demand for the domestic currency.
+
+[^14a-exratedetermination-1]: It is possible to keep funds in country A that are denominated in the currency of country B. The main case, however, is that when you put your funds in country A, you use the currency of country A.
+
+Increased demand for the domestic currency is drawn as a shift to the right of the Demand curve. At the old equilibrium exchange rate, an excess demand for domestic currency arises. This pulls the exchange rate up, reducing quantity demanded and increasing quantity supplied, until a new, higher equilibrium exchange rate is reached.
+
+You can see the effect of higher domestic interest rates in the following graph. A shift right of the Demand curve means that equilibrium happens at a higher exchange rate.
+
+```{=html}
+<iframe src="https://www.desmos.com/calculator/wfkhywd5mr?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+```
+
+The exchange rate is sort of a "grade" on the economy. In this example, it now takes more units of foreign currency to buy one USD. You could somewhat interpret this as saying that the world thinks the US has become a more attractive place to deposit funds.
+
+### Increased supply of domestic currency
+
+Suppose that, according to the world, our country has become a riskier place. In other words, people fear that funds placed in our country may not be repaid. It should be obvious that our country has become a *less attractive* destination for the world's funds. Foreigners will want to withdraw their funds from domestic banks and transfer them to foreign banks. We will want to send our funds away.
+
+When people withdraw funds from a domestic bank and transfer them to foreign banks, they have to complete an intermediate step: they must sell the domestic currency.[^14a-exratedetermination-2] In other words, that transfer is a supply of the domestic currency.
+
+[^14a-exratedetermination-2]: It is possible to keep funds in country A that are denominated in the currency of country B. The main case, however, is that when you put your funds in country A, you use the currency of country A.
+
+Increased supply of the domestic currency is drawn as a shift to the right of the Supply curve. At the old equilibrium exchange rate, an excess supply of domestic currency arises. This pulls the exchange rate down, increasing quantity demanded and reducing quantity supplied, until a new, lower equilibrium exchange rate is reached.
+
+You can see the effect of heightened perceptions of risk in the following graph. A shift right of the Supply curve means that equilibrium happens at a lower exchange rate.
+
+```{=html}
+<iframe src="https://www.desmos.com/calculator/lhtdfefrfo?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+```
+
+Again, the exchange rate is sort of a "grade" on the economy. In this example, it now takes fewer units of foreign currency to buy one USD. You could somewhat interpret this as saying that the world thinks the US has become a less attractive place to deposit funds.
+
+## Imbalances of payments
+
+@sec-ForEx-Disequil shows that, if the exchange rate is above its equilibrium, the quantity supplied of dollars is too high and the quantity demanded of dollars is too low. We know that dollar supply comes from imports or capital outflows and that dollar demand comes from exports or capital inflows. Therefore, it must be that, if the dollar is **overvalued** (the exchange rate is above the equilibrium exchange rate), this country is receiving fewer payments than it is making, it is experiencing a **balance-of-payments deficit.**
+
+$$
+Exports+Capital\ Inflows<Imports+Capital\ Outflows
+$$
+
+Conversely, if the dollar is **undervalued** (the exchange rate is below the equilibrium exchange rate), the quantity demanded of dollars is greater than the quantity supplied. Because this country is receiving more payments than it is making, it is experiencing a **balance-of-payments surplus.**
+
+$$
+Exports+Capital\ Inflows>Imports+Capital\ Outflows
+$$
+
+As we saw above, under a *flexible exchange rate* regime, these imbalances will push the exchange rate up or down until they are eliminated. In equilibrium,
+
+$$
+Exports+Capital\ Inflows=Imports+Capital\ Outflows
+$$
+
+so that
+
+$$
+Net\ Exports+Net\ Capital\ Inflows=0
+$$
+
+Under a *fixed exchange rate* regime, adjustment is not automatic. In @sec-ExRateRegimes, you learned that the central bank can decide to keep the exchange rate fixed at a certain level. Ideally, the central bank picks a rate that is fairly close to equilibrium, so that the role of the fixed exchange rate is merely to reduce uncertainty arising from fluctuations. But it is possible for the fixed exchange rate to be very different from the equilibrium exchange rate. In that case, the excess demand that results from an undervaluation will not clear by itself with rising exchange rates – the central bank will prevent it. Often over- or undervaluations will reverse themselves relatively quickly.
+
+A persistent overvaluation of the domestic currency, because it produces a balance-of-payment deficit, leads a loss of foreign reserves: if the central bank runs out of reserves, it has to give up the fixed exchange rate. Mexico's loss of reserves through 1994 is what lead to the devaluation of the Peso in December of that year:
+
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22f04&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+
+On the other hand, if the domestic currency is persistently undervalued, the country will experience a balance-of-payments surplus, leading to consistent accumulation of foreign reserves. You can see in the graph below that this is precisely what happened in China during 1994-2014, when the People's Bank of China kept the exchange rate on a tight leash.
+
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22eZK&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+
+## Summary
+
+Under a flexible exchange rate, the forces of demand and supply in the foreign exchange market bring about an equilibrium: the resulting exchange rate ensures that payments (for exports, imports, capital inflows, and capital outflows) are in balance. Changes in the demand for or supply of goods, services, and assets will change the equilibrium exchange rate.
+
+Under a fixed exchange rate, the central bank prevents these forces from bringing the exchange rate to equilibrium. The resulting payments imbalance produces a loss of reserves in the case of an undervaluation.
+
+## Try it yourself
+
+1.  Yesterday morning, the exchange rate was such that people wanted to sell 75 million dollars in the foreign exchange market (asking for Euros in return) but the people who wanted to buy dollars wanted to buy 110 million dollars.
+    1.  Is this an excess demand or an excess supply of dollars?
+    2.  Is the dollar overvalued or undervalued? (is the exchange rate above or below the equilibrium?)
+    3.  Is there a balance-of-payments deficit or surplus?
+    4.  Draw what yesterday looked like in the Foreign Exchange Market graph.
+    5.  What will happen to the US dollar: will it appreciate or depreciate?
+2.  Draw a graph of the Foreign Exchange Market. Make sure to label the axes very carefully: Foreign/Domestic on the vertical axis, quantity of domestic currency on the horizontal axis. Using the graph, find out what would happen to the value of the domestic currency if any of these events take place. Steps: (1) does the shock shift Demand for or Supply of Dollars? (2) Shift the correct curve in the correct direction. (3) Identify the new point of equilibrium. (4) Is the result more foreign currency per dollars (appreciation) or less foreign currency per dollar (depreciation)?
+    1.  domestic interest rates rise.
+    2.  domestic prices rise.
+    3.  preference for foreign goods rise.
+    4.  perceptions of the riskiness of this country rise.
+    5.  domestic spending (on foreign and domestic goods) increase.
+    6.  foreign interest rates rise.
+    7.  foreign prices rise.
+    8.  preference for domestic goods rise.
+    9.  perceptions of the riskiness of the foreign country rise.
+    10. foreign spending (on foreign and domestic goods) increase.
+3.  In the foreign exchange market, the Demand curve has shifted to the right. This can be due to (select all that apply)
+    1.  An increase in exports
+    2.  An increase in imports
+    3.  An increase in capital inflows
+    4.  An increase in capital outflows
+    5.  Does this show a dollar appreciation or depreciation? Explain your conclusion.
+4.  In the foreign exchange market, the Supply curve has shifted to the right. This can be due to (select all that apply)
+    1.  An increase in exports
+    2.  An increase in imports
+    3.  An increase in capital inflows
+    4.  An increase in capital outflows
+    5.  Does this show a dollar appreciation or depreciation? Explain your conclusion.
+5.  In the foreign exchange market, the Demand curve has shifted to the right. This can be due to (select all that apply)
+    1.  An increase in perceived riskiness of our country
+    2.  An increase in Home GDP
+    3.  An increase in Foreign GDP
+    4.  An increase in preferences for our goods
+    5.  An increase in domestic interest rates
+    6.  An increase in foreign interest rates
+    7.  Does this show a dollar appreciation or depreciation? Explain your conclusion.
+6.  In the foreign exchange market, the Supply curve has shifted to the right. This can be due to (select all that apply)
+    1.  An increase in perceived riskiness of our country
+    2.  An increase in Home GDP
+    3.  An increase in Foreign GDP
+    4.  An increase in preferences for our goods
+    5.  An increase in domestic interest rates
+    6.  An increase in foreign interest rates
+    7.  Does this show a dollar appreciation or depreciation? Explain your conclusion.

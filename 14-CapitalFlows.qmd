@@ -1,0 +1,112 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
+# Capital Flows and Trade Imbalances {#sec-CapitalFlows}
+
+**Notation.** $KI$ = net capital inflow (foreign purchases of domestic assets minus domestic purchases of foreign assets); $S$ = national saving; $I$ = domestic investment.
+
+Recall @eq-uses-sources
+
+$$
+\underbrace{I}_{\text{uses of loanable funds}} = \underbrace{S + KI}_{\text{sources of loanable funds}}
+$$
+
+and @eq-BOPaccounting
+
+$$
+Net\ Exports+Net\ Capital\ Inflows=Accumulation\ of\ Reserves
+$$
+
+# Definitions
+
+**Exports**: foreigners' purchases of domestic goods and services. **Imports**: domestic purchases of foreign goods and services. **Capital inflows**: foreigners' purchases of domestic assets (bonds, bank deposits, stocks, real estate). **Capital outflows**: domestic purchases of foreign assets.
+
+Capital inflows create *demand* for domestic currency in the foreign exchange market; capital outflows create *supply* of it. **Net capital inflow**:
+
+$$
+KI = \text{inflows} - \text{outflows}
+$$
+
+# Determinants of Capital Inflows
+
+**Domestic interest rates relative to foreign rates.** A higher domestic rate makes domestic assets more rewarding, so inflows rise. More broadly, expected financial returns in general: Stock and real estate returns, growth prospects, expected exchange-rate changes.
+
+**Perceived relative risk.** If our country looks riskier relative to others, inflows fall; if others look riskier, inflows rise. This can be very narrow and transitory (e.g., a banking failure) or it can be broad and long-lasting: property rights, capital controls, taxes on foreign investors, political stability.
+
+As we know, there are other determinants of interest rates, especially domestic saving in our country (and the saving that foreigners do in their own country) and investment (at home and in their foreigners' country). So, if domestic saving falls, domestic interest rates will rise, attracting capital inflows. If opportunities to invest fall in the rest of the world, foreign interest rates will fall, pushing capital inflows towards us (see @sec-flip).
+
+It is useful to think of of "push" factors and "pull" factors. If the Home country increases its profitability and reduces its perceived risk, it will pull funds in. Funds will also flow to Home if they are pushed out of Foreign by lower interest rates or higher perceived risk there.
+
+# Capital Inflows in the Loanable Funds Market
+
+Supply of funds: national saving $S$ plus foreign saving. Demand for funds: investment $I$. In a closed economy, $S$ and $I$ alone set the real interest rate. In an open economy, funds available to domestic borrowers are $S + KI$.
+
+An increase in $KI$ shifts loanable-funds supply right. The real interest rate falls; investment rises. Investment exceeds domestic saving by exactly $KI$. There are some winners and some losers: Domestic savers earn less; borrowers gain.
+
+In a small open economy, the domestic rate is pinned to the world rate, and $KI$ adjusts to fill the $I - S$ gap. For a large open economy, like the US, interest rates are determined jointly: an excess demand for funds in the US is met by an excess supply of funds by the rest of the world, and the world interest rate makes sure that these two quantities are equal.
+
+```{=html}
+<iframe src="https://www.desmos.com/calculator/grlnsk70qp?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+```
+
+# Why a Rise in $KI$ Reduces $NX$ {#sec-ki-nx}
+
+Suppose that the rest of the world wants to lend more to us. Perhaps they see us as an attractive destination: low risk, high profitability, solid institutions, a currency that is accepted as means of payment world wide and/or with international-reserve status (see @sec-FinancialSystem). Perhaps their own countries have been able to generate far more savings than they are able to use domestically, or perhaps their own institutions or politics are unstable and uncertain.
+
+Capital inflows are a demand for our currency, so larger capital inflows mean more currency demand and a currency appreciation. Exports fall as a result of becoming too expensive for foreigners; imports become cheaper and rise. The result is a reduction in Net Exports.
+
+The central bank can try to prevent this appreciation, "sterilizing" the capital inflows by accumulating foreign reserves. They do this by buying up the foreign currency before it hits the market, paying out domestic currency in exchange. The result is an increase in the money supply and inflation, as we will see in chapter @sec-MoneyAndInflation. Higher domestic prices make our exports more expensive and foreign goods cheaper. The result is a reduction in Net Exports.
+
+An additional channel is at work. More capital inflows means more loanable funds, creating an excess supply of funds that is resolved as interest rates fall, encouraging investment spending (and possibly also consumption). Some of these new capital and consumer goods will be foreign, so imports rise. The result is a reduction in Net Exports.
+
+At a more fundamental level, because the rest of the world is providing us with resources, borrowing from abroad allows us to spend more than we produce. The extra goods must arrive as imports: the result is lower NX.
+
+# The Flip Side: Why a Rise in $I - S$ Brings Trade Deficits and Inflows {#sec-flip}
+
+In the 1980s, the federal deficit grew due to lower taxes and more government spending. At the same time, net exports turned negative: a persistent trade deficit arose. That is, as $S$ fell (because of a fall in $S_{public}$), Net Exports shrank.
+
+The connection is not automatic (for example, investment could have been crowded out, shrinking so much that $I-S$ would not have changed. Or $S_{private}$ might have increased). In the event, Investment rose in the 1980s and private saving fell, so that Net Exports did fall.
+
+There are other ways that this could play out. In the graph below, the left-hand pane portrays the United States. The US has relatively abundant and profitable investment opportunities: demand for capital goods is large relative to the saving provided by households and the government. If the economy did not have access to foreign funds, the quantity invested would be much lower and interest rates would be much higher. (In the graph, interest rates would be above 4 percent and investment would be 5.3 billion, at the intersection of the I~US~ and S~US~ lines.)
+
+The situation is reversed across the world (notice that the scale of the horizontal axis is different, reflecting that the "rest of the world" is larger than the US). Putting together all of the world's economies, investment opportunities are scarce, compared to the amount of saving available: there is a worldwide saving glut.
+
+If you put together the two markets, the excess demand for funds in the US can be cleared, not by higher interest rates, but by foreign funds. At 2 percent interest rates, domestic savers lend \$5.2 billion, foreigners provide \$2.4 billion, and investment is \$7.6 billion. The flip side of this excess of investment over saving is a trade deficit: $NX=\$-2.4\ billion$.
+
+![](images/clipboard-707050614.png)
+
+1.  **A rise in** $I - S$.
+    - $I$ up: better expected returns, lower taxes on capital.
+    - $S$ down: larger government budget deficit, lower private saving, consumption boom.
+    - More domestic spending (by businesses, governments, or households), without a corresponding change in output, means that we are spending more than we produce. The extra goods must come as imports: net exports must fall.
+2.  **Loanable funds.** Domestic saving falls short of desired investment (supply shifts left or demand shifts right), so the domestic interest rate rises.
+3.  **Capital inflows.** The higher domestic rate attracts foreign buyers of our bonds and deposits; $KI$ fills the gap $I - S$.
+4.  **Currency and trade.** Inflows raise demand for dollars; the dollar appreciates; $NX$ falls and a trade deficit appears.
+5.  **End result.** By equation @eq-BOPaccounting, in the absence of reserve accumulation, $KI=-NX$, so the increase in capital inflows must be balanced by a deterioration of net exports.
+
+A larger federal budget deficit lowers national saving, raising interest rates; foreign funds flow in, the dollar strengthens, and $NX$ falls ("twin deficits").
+
+If the US government and households really wanted to eliminate the trade deficit, this is how they should do it. First, encourage the rest of the world to save less and spend more on all goods and services, including US goods and services, which turns the rest-of-the-world trade surplus into a trade deficit. Second, increase saving by US governments and households, reducing spending. As US spending falls, spending on imported goods will fall. The combination of more exports and fewer imports turns the US trade deficit into a surplus.
+
+In the graph, reduced saving from the rest of the world raises world interest rates, which reduces domestic investment to \$3.4 billion. If at the same time US savers increase the amount of funds they make available for investment (to \$8 billion), the result is an excess of saving over investment. The excess funds (\$4.6 billion) are lent out to the rest of the world.
+
+# ![](images/clipboard-3076469859.png)Caveats and Discussion
+
+1.  Inflows that fund investment add future capacity; inflows that fund consumption do not.
+2.  A trade deficit is not automatically bad; it depends on how the borrowed funds are used.
+3.  Sudden stops: a rapid reversal depreciates the currency and raises interest rates.
+4.  Causation can run either way: a foreign saving glut can raise $KI$ first, or a rise in $I - S$ can come first.
+
+## Exercises
+
+### Try it yourself
+
+1.  [Click here](https://classroom.amplify.com/activity/6b243b588cbb10fa9346e47d?utm_campaign=share&utm_content=activity) to access an animated version of the International Loanable Funds market. Then click on the graphs. Using this animation, what happens to (a) worldwide interest rates, (b) the trade balance in the rest of the world (NX~world~), (c) the trade balance in the US (NX~US~), (d) the quantity of US investment (I~US~), and (e) the quantity of worldwide investment (I~world~), if
+    1.  The rest of the world gets safer for investment, so that there is more investment spending in foreign countries.
+    2.  The rest of the world saves less, due to increased spending on retirees.
+    3.  The US saves less, due to fewer people of working age.
+    4.  The US saves more, as the government raises taxes and cuts spending.
+    5.  Investment in the US expands even more, due to excitement with a new technology.
+    6.  Investment in the US contracts due to a financial crisis.

@@ -1,0 +1,7 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+
+---
+
+# Aggregate Demand and its components {#sec-AggregateDemand}

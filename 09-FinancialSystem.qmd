@@ -1,0 +1,469 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+editor: 
+  markdown: 
+    wrap: sentence
+---
+
+# The Financial System {#sec-FinancialSystem}
+
+The Nelsons work hard and save for their kids’ college, so they need their money to work for them, earning income.
+Bear’s Bearings, Inc., a ball-bearing manufacturer that has expanded rapidly, needs a new factory.
+Sales will be strong and justify the investment, but they do not have the cash to build the new structures and buy the new equipment.
+
+While the Nelsons and Bear’s owners do not know each other, they both know GTH Bank.
+GTH provides the incentive for the Nelsons to save and ascertains Bear’s creditworthiness.
+The money flows, the factory gets built, Bear’s earns profits, and the Nelsons’ college fund grows.
+
+The financial system turns saving into investment, connecting people who do not know of each other’s needs.
+The system can do this well (providing solid and safe income for savings; offering funds and judgment about borrowers) or it can do it badly.
+This chapter is about the how and why of the financial system’s functions and instruments, especially how banks solve the information problem.
+A well-run financial system (which requires government regulation) fuels growth and innovation, but (as @sec-FinancialCrises shows) a financial sector that does its job badly produces lost saving and economic contraction.
+In @sec-AggregateDemand we will discuss how the working of the financial system also affects its short-run performance.
+
+## What the financial system does {#sec-functions}
+
+The **financial system** are markets and institutions that move resources across people, places, and time.
+@sec-CapitalDiminishing and @sec-Technology show that capital investment and research & development are key for the growth of living standards: but business projects need cash.
+Function 1 provides liquidity to borrowers, which comes from households’ willingness to postpone consumption and save in the financial system, due to three benefits: liquidity (function 5), safety (functions 2-4), and income (functions 3-4).
+
+1.  Channel saved funds into investment: recordkeeping and information management.
+
+2.  Share and diversify risk.
+    Bear’s Bearings might **default** (not be able to pay back the loan). 
+
+    (1) Bear’s funds come from thousands of financial-system savers, each exposed to a small fraction of the risk.
+    (2) GTH makes thousands of loans: if each borrowers’ probability of default is independent of the others’, each year it can expect to lose only a small fraction of the total loan portfolio.
+
+::: {.callout-warning title="Diversification is a tool, and tools have limits"}
+Diversification can reduce risk that is specific to a borrower, but it cannot make *aggregate* risk go away.
+Sometimes people put too much trust in diversification and fail to pay enough attention: this was one of the contributing factors of the 2008 housing and financial crisis.
+Another disadvantage is that diversification means you pay less attention to individual projects.
+That is, it weakens the incentive to produce information.
+:::
+
+3.  Produce information about borrowers and screen business projects.
+    Credit bureaus and financial statements summarize Bear’s financial history and status, and GTH’s expertise helps it assess a business plan and judge Bear’s expected profitability.
+
+4.  Monitor borrowers’ activities and status and enforce contracts.
+    Bear’s might engage in behavior that endangers its ability to repay.
+    GTH would insist on frequent reporting, random audits, insurance, and specified actions to reduce risk.
+
+5.  Provide a payments mechanism and liquidity for savers.
+    The Nelsons might keep their wealth in gold, which is hard to exchange for goods and services quickly.
+    Holding cash can be inconvenient.
+    By making it easier to transfer funds to others with convenience and speed, credit cards, debit cards, and financial apps reduce the need to hold cash.
+    That said, at any moment, Martha Nelson might need the cash she deposited at GTH.
+    Because GTH Bank has a million depositors, it can calculate the probability of any given amount being withdrawn, and prepare.
+
+Functions 3 and 4 are often the hardest, as we will see below.
+The difference between a well-functioning financial system and a failing one often comes down to how well they perform these functions.
+
+### Markets and institutions {#sec-markets-institutions}
+
+A **financial market** is a mechanism by which savers buy and sell financial assets (such as stocks and bonds) directly from each other, engaging in direct finance.
+A **financial institution** carries out indirect finance: it is a firm that connects savers and borrowers.
+It might literally match people with each other but, more often than not, it will pool the resources of savers into a large, undifferentiated fund and distribute it among borrowers.
+
+In a typical financial transaction, the borrower gets a liquid asset (mainly cash) and gives a promise to repay in exchange: an IOU (I owe you).
+The saver accepts the IOU in exchange for some additional income to be provided at a future time.
+Finance, in other words, is the market for promises.
+
+::: {#fig-bondLoan}
+![](images/clipboard-1468079377.png)
+:::
+
+In a financial market, savers themselves hold the IOU.
+For example, Bear’s may have issued one thousand **bonds**, each of them with a face value of \$1000, for a total of \$1,000,000.
+When savers buy them, they provide liquidity to Bear’s, in exchange for a promise to repay at a date (and with additional interest) as set out in the indenture document.
+The savers who buy the bonds in the **primary market** (directly from the borrower) can sell these bonds to other savers in the **secondary market**, recovering their own liquidity and transferring the promised income to the buyers.
+Funds in the secondary market do not go to the borrower.
+
+A financial institution might collect money from a million savers like the Nelsons.
+The Nelsons **bank deposits** (which are assets to them) become the bank’s liabilities: the bank is obligated to pay them back, often on demand.
+Maybe GTH bank has \$1 billion in deposits.
+Out of those funds, the bank will make loans to many borrowers like Bear’s: the loan agreement is the bank’s IOU.[\[1\]](#_ftn1) The depositors will never see the loan agreement, because the bank holds it.
+
+In a financial market, the savers (for example, the bondholders) are charged with assessing the creditworthiness of the borrower, based on its reputation or disclosed financial statements: their collective judgment is summarized in the bond’s price. 
+On the other hand, the function of a financial institution is to specialize in the work of acquiring information about borrowers and assessing it.
+
+Intermediaries have some advantages: economies of scale (it is cheaper, as a percentage, to make lots of loans than to analyze a single bond), pooling (which shares and diversifies risk), maturity transformation (turning on-demand deposits into longer-term loans) and a comparative advantage in producing private information about individual borrowers (because they can build relationships with them).
+The advantage that markets have is that, because their securities are more liquid, they can price information faster.
+While most countries have some of both, Germany's and Japan's systems are more bank-based, while the UK's and the US's markets are more central.
+
+[\[1\]](#_ftnref1) Sometimes, a *promissory note* is attached to the agreement, stating the amount, interest rate, and due dates, and is signed only by the borrower.
+This makes reselling the note easier, although it is not necessary.
+
+## Interest rates: the price of consuming today {#sec-interest}
+
+Ben Nelson carries a balance on his credit card (he does not pay back the statement balance at the end of the month): he will be charged 20 percent interest.
+Martha puts her wealth a 5-percent money market mutual fund in a bank: her wealth will grow by 5 percent every year.
+The **interest rate** is the compensation Martha gets from postponing her consumption.
+Likewise, Ben is charged interest because he is using the bank’s money.
+This means that we could define the interest rate that Ben pays as the price of consuming today (rather than waiting and consuming tomorrow): it is the price of borrowing.
+From Martha’s point of view, it is the reward for lending.
+
+Interest rates are normally expressed as a percentage.
+Martha had \$100 in her bank account at the start of the year (the **present value**), and it grew to \$105 by the end (the **future value**): the formula tells us the interest rate was 5 percent.
+
+\begin{aligned}
+\text{interest rate}
+&=\frac{\text{future value}-\text{present value}}
+{\text{present value}} 
+\times 100 \% \\
+&=\frac{105-100}{100}\times 100 \% \\
+&=\frac{5}{100}\times 100 \% \\
+&=0.05\times 100 \% \\
+&= 5 \%
+
+\end{aligned}
+
+If the interest rate is 5 percent, the present value of \$105 a year from now is \$100 today.
+$$
+\text{present value}=\frac{$105}{1+0.05}=$100
+$$
+
+If Martha lent her \$100 at 10 percent, the present value of \$110 a year from now would be \$100 today.
+If she wanted \$110 at the end of the year, and the interest rate is 10 percent, she would need to put in \$110 today.
+$$
+\text{present value}=\frac{$110}{1+0.10}=$100
+$$ Suppose someone has promised Ben \$100 at the end of the year.
+Ben knows that he could put money into a bank and earn 5 percent interest.
+How much is that promise worth today?
+$$
+\text{present value}=\frac{$100}{1+0.05}=$95.238
+$$ The present value of \$100 at the end of the year is \$95.24, at $interest\ rate = 5\ percent$.
+If the interest rate rises to 10 percent, the present value falls to \$90.91.
+$$
+\text{present value}=\frac{$100}{1+0.10}=$90.909
+$$
+
+### Bonds, equities, and loans {#sec-instruments}
+
+*Budget: about 500 words. Core.*
+
+A **bond**, in general, is an IOU with a promised stream of payments.
+Most bonds pay interest.
+The issuer is contractually obligated to pay both the principal and the interest at specified times.
+The **principal** is what the issuer of the bond (the borrower) promises to repay the bond holder when the bond matures (at the due date) and is typically the **face value** of the bond.
+The **coupon rate** is the interest set out on a bond.
+In the bond in @fig-bondLoan, the principal is \$1000 and the coupon rate is 6%.
+
+The simplest bond is called a discount bond, which simply promises to pay back the face value at the end of the time period, with a coupon rate of zero (you make money by buying the bond for a price below face value).
+The Nelsons need to have \$1000 at the end of the year and want a **yield** (a financial return) of 5 percent.
+How much will they pay for this \$1000 one-year bond?
+Answer: the present value of the \$1000, given a discount rate of 5 percent:
+
+$$
+\text{present value}=\frac{$1000}{1+0.05}=$952.38
+$$
+
+Why does this work?
+Because, if \$952.38 grows to \$1000, it has grown by 5 percent.
+
+$$
+\begin{aligned}
+\text{interest rate} &=\frac{1000-952.38}{952.38}\times 100 \% \\
+&=\frac{47.62}{952.38}\times 100 \% \\
+&=0.05\times 100 \% \\
+&= 5 \%
+\end{aligned}
+$$
+
+The Nelsons might insist on a yield of 5 percent because every other financial instrument available to them is paying a 5 percent yield: that **market yield** becomes the opportunity cost of buying this bond.
+Very importantly, what happens to the price of the bond if the market yield changes?
+
+| Market yield (desired financial return) | Price of a \$1,000 bond |
+|----------------------------------------:|------------------------:|
+|                                      1% |                \$990.10 |
+|                                      5% |                \$952.38 |
+|                                     10% |                \$909.09 |
+|                                     12% |                \$892.86 |
+
+: Price of a one-year \$1,000 discount bond at different desired returns. Price $= Face\ value/(1+yield)$.
+
+::: keyidea
+There is an inverse relation between the market interest rate and the price of a bond.
+For a given face value and a given coupon rate, higher market interest rates push bond prices down.
+Conversely, higher bond prices mean lower yields.
+:::
+
+An **equity** security is a share of ownership in a company, a share of stock.
+It gives the owner of the share a participation in the profits of the company, which is "residual" (whatever is left after everyone else is paid).
+Because profits may vary, the shareholder is not entitled to any fixed payment.
+A **bank loan** is a negotiated, private IOU.
+Bonds and equity shares are normally bought and sold in financial markets.
+Loans are made by financial intermediaries and can often be sold to another financial intermediary.
+
+| Feature | Bond | Equity | Bank loan |
+|----|----|----|----|
+| Claim | Fixed payments | Residual profits | Fixed payments |
+| Return | Interest | Dividends, capital gains | Interest |
+| Risk to holder | Moderate | High | Moderate |
+| Control rights | Few | Votes, ownership | Covenants, monitoring |
+| Who gets paid first | Before equity | Last | Before equity |
+
+### Price signals in the financial market
+
+The interest rate is the price of waiting, so it is related to people’s impatience.
+There are other considerations:
+
+- **Maturity**: interest rates on 30-year bonds are higher than interest rates on 10-year bonds because the borrower is keeping the money for a longer time.
+
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22gsd&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+
+- **Risk**: Baa-rated bonds are less likely to be paid back than Aaa bonds, so they include a **risk premium** that compensates for the higher probability of loss. Notice how the risk premium grew in the 1930s Great Depression and the 2008 Global Financial Crisis, and normally rises during recessions.
+
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22grQ&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+
+- **Liquidity**: if it is very easy to sell a borrower's IOUs (so lenders can easily get cash when they need it), the borrower will pay a lower interest rate. As the price of borrowing and the reward for lending, the interest rate is a signal that rations scarce capital for the best projects (and separates the most impatient lenders from the patient ones), as shown in @sec-SavingInvestment.
+
+Now, suppose that there is new information that reveals that a borrower is riskier than had originally appeared.
+There will be less demand for the borrowers' bonds or equity.
+We already know that less demand means lower prices: news of higher risk levels will lower the price on the borrowers' bonds or equity, leading to higher prices.
+
+| News           | Effect on prices   | Effect on yields |
+|:---------------|:-------------------|:-----------------|
+| More risk      | Lower bond prices  | Higher yields    |
+| Less risk      | Higher bond prices | Lower yields     |
+| More liquidity | Higher bond prices | Lower yields     |
+| Less liquidity | Lower bond prices  | Higher yields    |
+
+: How news about risk and liquidity moves bond prices and yields.
+
+## The information problem: asymmetric information {#sec-asymmetric}
+
+### Why information is the central problem
+
+The financial market is the market for promises: GTH Bank promises to provide financing for Bear’s when needed.
+Bear’s promises to pay GTH Bank back.
+The Nelsons rely on GTH’s promise to give bank the money they deposited.
+
+The ability to keep a promise depends on the person’s character and circumstances.
+But in all of these transactions, one party knows more than the other.
+Bear’s knows more about the competence of its managers and the effectiveness of its salesforce.
+It also knows more about its honesty and effort level.
+GTH Bank knows a lot about the business in general and has a big-picture view that Bear’s may lack, while Bear’s knows more about its products and customers.
+GTH Bank has a pretty clear idea about its financial solvency and liquidity – the Nelsons have no clear idea of whether their bank is likely to survive the month.
+But the Nelsons know their own plans and when they will withdraw their money (and they have not told the bank).
+
+Lack of information, to put it simply, is a problem in two places: before the transaction and after the transaction.
+
+### Adverse selection (before signing the loan contract)
+
+@akerlof1970 won a Nobel prize for his insight that, if participants in a market cannot tell the difference in quality between two sellers, they will offer an average price, which will be too low for high-quality sellers.
+The same can happen in the equity market.
+Suppose a firm is offering new shares in the market (either as an initial public offering or as an additional share offering).
+The firm knows its own internal situation, but the market does not.
+Firm A is an excellent firm with wonderful prospects; Firm B sells the same kind of product but its salesforce is not very good.
+The market will offer a share price that is the average of A’s and B’s true value.
+That means that Firm A will be selling part of itself for too low a price and will hold off; the Firm B’s of the world will be more than happy to offer stock.
+The conclusion is that, in the absence of enough information, only low-prospect firms offer stock [@myers1984].
+
+In the bond market, prices and interest rates are inversely related.
+If a saver cannot tell the difference in creditworthiness between two bond issuers, it will offer an average price and an average yield.
+This price will be too low (and the yield too high) for the more creditworthy borrowers.
+Safer borrowers will withdraw from the market: the borrowers most likely to pay that high interest rates are those with the riskiest projects.
+We call this **adverse selection** because the borrowers who self-select are the least desirable.
+
+Normally, banks might want to raise interest rates to compensate against this risk.
+But higher interest rates will do more damage than good: by pushing safer borrowers away, it will worsen the pool of applicants.
+When faced with an increase in adverse selection due to a worse pool of applicants, lenders might simply ration credit (that is, offer fewer loans) rather than charge higher interest rates [@stiglitz1981].
+
+### Moral hazard (after the loan)
+
+Rufus was on his best behavior before the wedding, to impress the in-laws.
+After the wedding, he stopped trying.
+Likewise, an applicant for a job or a loan might do everything right before the contract is signed; after the loan is granted, they now have incentive to work less hard, take on more risk, or even misuse or steal funds, knowing that the lender will bear part of the costs \[\@jensen2019\].
+
+We call this moral hazard because the borrowers’ immoral behavior presents a risk to the lender.
+Limited liability (borrowers are only responsible for what they put into the business) makes the problem worse.
+While this is present in equity markets as well, it is particularly clear in debt markets and loans.
+Suppose the borrower takes a risk that, if successful, will double the money; if unsuccessful, it will lead to bankruptcy.
+The lender does not get any additional reward if the case of success, but loses the whole loan in the case of a failure.
+
+### Costly fixes, and why they are never complete
+
+Much of the structure of modern finance, both private arrangements and government regulations, are attempts to deal with problems arising from asymmetric information.
+
++-------------------+---------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| Problem           | Typical remedy                                                      | Limits                                                                                                                |
++===================+=====================================================================+=======================================================================================================================+
+| Adverse selection | - Screening to reject low-quality borrowers.                        | - Costly: the process of screening is expensive, acquiring credit information requires a massive infrastructure.      |
+|                   |                                                                     |                                                                                                                       |
+|                   | - Credit bureaus and credit scores.                                 | - New borrowers have no history and little collateral.                                                                |
+|                   |                                                                     |                                                                                                                       |
+|                   | - Collateral (borrower's assets that can be used to pay of a loan). | - The value of net worth rises during economic booms and contracts during recessions, amplifying the cycle.           |
+|                   |                                                                     |                                                                                                                       |
+|                   | - Borrower net worth (as a cushion against losses.                  |                                                                                                                       |
++-------------------+---------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| Moral hazard      | - Covenants (restrictions on borrower actions).                     | - Costly: loan documents become more complicated, auditing requires staff, frequent renewals strain lender resources. |
+|                   |                                                                     |                                                                                                                       |
+|                   | - Monitoring and auditing.                                          | - It is hard to observe effort: was it bad luck or lack of trying?                                                    |
+|                   |                                                                     |                                                                                                                       |
+|                   | - Requiring the owner to have a stake, "skin in the game"           | - Limits participation from low-net worth individuals.                                                                |
+|                   |                                                                     |                                                                                                                       |
+|                   | - Shorter-term loans.                                               |                                                                                                                       |
++-------------------+---------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| Both              | Long-term relationships; reputation                                 | Slow to build; can fail when relationships end; discrimination or social exclusion.                                   |
++-------------------+---------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+
+Collateral and net worth matter because they align incentives: a borrower with something to lose will act like the lender will want him to act.
+In normal times, requiring more collateral reduces adverse selection (the borrowers who can post more collateral are demonstrating by it that they have more of a history of financial progress) and moral hazard (if the borrower's assets are on the line, not just the lender's, the borrower is more likely to avoid actions that are injurious to financial prospects of the firm.
+
+Relying on collateral can make things worse: if the economy is booming and all asset prices (including the values of collateral) are rising, borrower can appear to be more creditworthy than they are, leading to worse credit decisions.
+And, during crises, collateral values will drop faster, and the information problems get worse.
+For example, borrowers who have already lost a great deal will have an incentive to gamble.
+
+### Why this favors intermediaries
+
+The financial system, based on promises, depends on information.
+Information is a *public good*.
+It is non-rival (if a bondholder gets information that a bank produced, the bank does not lose the information) and non-excludable (secrets can be kept but, once a secret is out, it is impossible to take it back).
+If a bondholder pays to investigate a firm, other bondholders can free-ride on that effort by buying or selling the bonds in the same way, making the bonds more expensive for me.
+The incentive to acquire information, therefore, is diminished, and too little information is produced.
+
+Bank information, on the other hand, is (somewhat) more private.
+While others can see me buying Bear's bonds, a bank does not need to publicize the loan.
+If the bank holds the loan to maturity, it keeps all of the benefit of the acquisition of information.
+(That said, because of the extra effort a bank puts into acquiring information, it serves as a "seal of approval" for other loans or bond issues.)
+
+It would be prohibitively expensive for thousands of small, unsophisticated savers to monitor every possible borrower.
+Delegated monitoring [@diamond1984] means that many small savers rely on a bank to monitor borrowers at scale.
+Savers must now trust the bank.
+Who monitors the monitor?
+Saving in a bank is essentially lending to a bank, which also involves problems of adverse selection and moral hazard.
+To guard against these, regulations limit what banks can do and demand appropriate levels of liquidity and bank capital.
+If all else fails, governments offer deposit insurance.
+
+### What the research says: finance, growth, and innovation {#sec-research}
+
+Schumpeter [-@schumpeter1912] argued that well-functioning banks spur innovation by identifying and funding entrepreneurs.
+King and Levine [-@king1993] used data from 80 countries over 1960--1989 and found that financial development is strongly associated with per capita GDP growth, and capital accumulation, and that it predicts future growth.
+The research suggests that finance promotes growth mainly by improving the efficiency of capital allocation, not by raising the investment rate [@levine2011], which is consistent with @sec-CapitalDiminishing and @sec-Technology and connects directly to the information-production role of banks.
+
+Finance is a tool, not a panacea.
+Arcand, Berkes, and Panizza [-@arcand2015] find that finance starts to have a negative effect on growth when private credit reaches 100% of GDP.
+Related work places the turning point between 70% and 120% of GDP, but the result is controversial [@cline2015].
+
+- *Optional:* fintech sidebar [@cevik2025].
+
+::: {.callout-note title="Sidebar: Is fintech the new Schumpeterian engine?"}
+Digital lending, payment apps, and online capital raising are new ways of performing old financial functions: moving savings to borrowers, processing payments, and screening risk.
+Does this "financial innovation" promote growth, as Schumpeter predicted?
+Cevik [-@cevik2025] finds evidence that it can, but not every type of fintech acts as a growth accelerator.
+The effects depend on which instrument is used.
+:::
+
+## The role of government {#sec-government}
+
+Finance deals in promises.
+“A bird in hand is better than two in the bush,” but what if a bit of clever financial engineering – or if a timely loan to an entrepreneurial borrower – could turn a bird into two?
+The government gets involved in the gambling industry because the opportunities for cheating are tremendous.
+There is plenty of gambling in finance, too, and the government gets involved for the same reason.
+
+In addition, financial institutions typically gamble with someone else’s money (the depositors’), which gives them an incentive to misrepresent their risk level.
+Because depositors rarely have the sophistication and almost never have the access to private information, governments get involved through prudential supervision (e.g., enforcing requirements to avoid concentrating loan portfolios into a single sector), capital requirements (to make sure bank owners have enough of their own money at risk, “skin in the game,” and as a cushion).
+
+Suppose two identical-looking banks, GTH and HYI, are rumored to have made bad loans.
+Depositors have no real way of telling the difference: they both have impressive buildings and nice websites.
+How can tell which one is the “bad bank” and which one the good.
+They will take all of their money out of both, indiscriminately.
+
+```{=html}
+<iframe width="560" height="315" src="https://www.youtube.com/embed/iPkJH6BT7dM?si=3LExaoCCdIj2u00h" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+To protect banks (and the other depositors) from some depositor’s unjustified fears, most countries have **deposit insurance**, a government guarantee that depositors (at least up to a certain minimum amount) will get their funds back.
+The downside is that this creates moral hazard: now depositors have even less reason to investigate the quality of the banks to which they lend.
+Governments counterbalance this misaligned incentive with more prudential regulation.
+
+On the borrower side of the transaction, lenders can use their power over borrowers (in providing needed liquidity, and in collecting debts) to take advantage of the unsophisticated or those in dire need.
+
+Catholic teaching has long held that if the other party in the transaction is well informed, free, and well educated, there is a presumption that the transaction is probably fair.
+But in finance transactions are often opaque (often purposefully opaque).
+Borrowers often go to lenders in situations of stress or without any real options (both stress and lack of options are sometimes manufactured by the lender).
+Predatory lenders target unsophisticated borrowers with much to lose and little knowledge of financial instruments.
+
+Government get involved in finance in the enforcement of contracts and by setting up the bankruptcy system, as well as creditor and investor protection (e.g., requiring clear loan documents to minimize the incidence of predatory lending).
+Governments also pass laws and set up agencies to deal with asymmetric information: disclosure requirements and securities regulations are examples.
+
+There are downsides to regulation.
+At their mildest, they impose costs and make liquidity more expensive.
+Regulations that are intended to slow things down avoid risk may well compromise dynamism and innovation.
+At their worse, they create an opening for governments to extract wealth out of the financial system to pay for government deficits or to favor cronies or misdirected policies.
+
+### The Central Bank
+
+Families, businesses, and governments need banks to manage payments, keep deposits, and get loans.
+Banks need other banks for the same reasons: they process payments (e.g., a check deposited in one bank that is drawn on an account at another bank), deposit their funds, and get loans from other banks.
+Historically, banking systems discovered that it was not enough for banks to perform these services for each other equally, and started relying on bigger banks, located in major cities and backed by the general trust of the public.
+In time, it became clear that a government-owned institution needed to play this role (especially for the government's own payments and deposits), known as **the Central Bank**.
+
+Banks' deposits at the central bank are known as **bank reserves**: they are typically held for the purpose of meeting deposit withdrawals.
+In @sec-MoneyBanking we will see that these reserves (plus the currency that the central bank also produces) are key for the creation of a nation's supply of money.
+The management of the money supply is a crucial function of the central bank, as we will see in @sec-MonetaryPolicy.
+
+Because the central bank stands at the center of the payments system and has the ability to create reserves by lending to banks (and through open-market operations, see @sec-MoneyBanking), it is the key institution for dealing with financial panics and ensuring financial stability.
+Indeed, in the United States, the central bank, known as **the Federal Reserve System**, came into being because, after the 1907 Panic, private banks felt that they were no longer able to deal with financial crises.
+Central banks monitor, supervise, and regulate to promote stability.
+When all fails, commercial banks that cannot meet deposit withdrawals can turn to the central bank as the lender of last resort.
+
+@bagehot1873 (founder of *The Economist* newspaper) gave the famous definition of what a lender of last resort should do.
+In a crisis, he wrote, should lend to all who apply for loans and offer good security (for example, government bonds) "quickly, freely, and readily." If a bank finds it hard to meet deposit withdrawals and asks the central bank for help, the central bank should be ready to buy securities from banks and provide liquidity.
+But it should buy these securities at a discount, perhaps at a very heavy discount (which implies "a very high rate of interest"), as a precaution against borrowing from the lender of last resort for no good reason.
+
+Finally, in a system with fixed exchange rates (see @sec-ExRateRegimes), the central bank is in charge of making the commitment to sell unlimited amounts of foreign currency (or buy it) in response to increases in demand for domestic currency (or supply of it) in order to maintain the value of the domestic currency at a predetermined rate.
+These holdings of foreign currency are called **foreign reserves**, and they also help a country make international payments and they serve as a cushion against global shocks.
+
+In the 2008 crisis, the Federal Reserve set up "swap lines" with other central banks.
+The concern was similar to a bank run: other countries might find themselves in urgent need of US dollars, so they agree to buy them from the Fed and sell them back at a later date, at the same exchange rate.
+Swaps outstanding peaked at more than \$580 billion at the end of 2008.
+
+::: {.callout-note title="Box: How the Federal Reserve is organized"}
+The Federal Reserve Act of 1913 created a hybrid system: a central governing Board and a decentralized set of regional Reserve Banks.
+Three entities share the work.
+
+- **Board of Governors.** An independent federal agency in Washington, D.C., with seven members nominated by the President and confirmed by the Senate. It oversees the 12 Reserve Banks and reports to Congress. Governors serve staggered 14-year terms, which helps insulate them from short-term political pressure.
+- **12 Reserve Banks.** Regional operating arms of the system, each in its own district, owned by the member banks in that district (in proportion to their capital). Each has a nine-member board of directors and a president. They supervise banks, provide services to banks and the Treasury, and report on regional conditions.
+- **Federal Open Market Committee (FOMC).** The body that sets monetary policy. It has twelve voting members: the seven governors, the president of the New York Fed, and four other Reserve Bank presidents who rotate. All twelve Reserve Bank presidents attend and take part in the discussion.
+
+Congress sets the goals, but the Board and the FOMC make decisions without approval from the President or anyone else in the executive or legislative branches.
+The Fed is therefore "independent within government."
+:::
+
+# Summary {#sec-wrapup}
+
+The financial system provides a real service to society - undisputed value.
+It moves resources from those who have them, but do not need them, to those who have the need but lack resources.
+The prices (and interest yields) on financial securities provide a summary of the market's judgment on the quality of a borrower.
+But information problems plague this promise-heavy market: too-risky borrowers have more of an incentive to participate and change their behavior.
+The system thus relies heavily on government supervision and insurance, especially from the central bank.
+
+# End-of-chapter materials {.unnumbered}
+
+*Outside the word count.*
+
+- Key terms: financial intermediary, diversification, asymmetric information, adverse selection, moral hazard, collateral, screening, monitoring.
+- Concept questions (five or six), including: Why might a higher interest rate make a lender worse off? Give one example each of adverse selection and moral hazard in a student loan.
+- Two numerical problems: present value; bond price versus yield. One adverse-selection expected-return problem.
+- Data exercise (FRED): private credit to GDP versus real GDP per capita for several countries.
+
+# Prioritization {.unnumbered}
+
++---------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Priority                  | Topics                                                                                                                                                                                                                   |
++===========================+==========================================================================================================================================================================================================================+
+| Must keep                 | Functions, interest rate, bonds and equities, markets vs. intermediaries, asymmetric information, what banks do, finance-and-investment link, King--Levine and innovation evidence, role of government, bridge to crises |
++---------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Trim if long              | payments examples in the bank section, "too much finance" debate (two sentences), equity adverse selection                                                                                                               |
++---------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Optional or later chapter | yield curve,                                                                                                                                                                                                             |
++---------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+# References {.unnumbered}

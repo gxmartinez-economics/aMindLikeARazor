@@ -1,6 +1,0 @@
----
-author: "Gabriel X. Martinez"
-format: html
----
-
-# Capital Flows and Trade Imbalances {#sec-CapitalFlows}
