@@ -502,10 +502,22 @@ indicators <- c(C  = "NE.CON.PRVT.ZS",
                 EX = "NE.EXP.GNFS.ZS",
                 IM = "NE.IMP.GNFS.ZS")
 
-raw <- WDI(country = countries, indicator = indicators,
-           start = 2000, end = as.integer(format(Sys.Date(), "%Y")),
-           extra = FALSE) |>
-  mutate(NX = EX - IM)
+dir.create("data", showWarnings = FALSE)
+cache <- "data/ae_wdi.rds"
+
+if (file.exists(cache)) {
+  raw <- readRDS(cache)
+} else {
+  raw <- WDI(country = countries, indicator = indicators,
+             start = 2000, end = as.integer(format(Sys.Date(), "%Y")),
+             extra = FALSE)
+  raw$NX <- raw$EX - raw$IM
+  saveRDS(raw, cache)
+}
+
+need <- c("C", "G", "I", "EX", "IM", "NX")
+stopifnot("WDI did not return all series: rerun or check indicator codes" =
+            all(need %in% names(raw)))
 
 country_order <- c("United States", "France", "China", "Brazil", "Sweden", "South Africa")
 group_order   <- c("Consumption", "Investment", "Government expenditure", "Net Exports")

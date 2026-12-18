@@ -1,0 +1,599 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+engine: knitr
+---
+
+# Aggregate expenditure: the expenditure approach to measuring GDP {#sec-AggregateExpenditure}
+
+Expenditure on final goods is another way of measuring production. This should make intuitive sense: if someone buys a thing, that thing must have been produced. And if someone spends \$10 on something, that tells you that its market value was \$10. Remember that our “measuring stick” is market value – the prices paid for goods and services in the market. This means that goods and services not bought or sold in the market don’t get counted as part of GDP.
+
+Recall that our focus is spending on final goods. “Final” means that it was purchased by its final user: the person or organization that will use it for its intended purpose. For example: a family buys flour, a bakery buys an oven, a government hires census workers, a foreign tourist buys a ticket for a theme park.
+
+Adding up all of the value added in production, as we did in @sec-MeasuringGDP or adding up all of the spending on that production, as we will do in this chapter, should give exactly the same answer. Why, then, spend our time with another way of getting the same answer? Because (a) it is fun, (b) sometimes the data for one way are not available, and the second way helps us get there, and (c) because understanding the kinds of expenditure helps us understand the human motivations behind them, which (d) allows us to predict events and address problems.
+
+```{r}
+#| echo: false
+#| fig-width: 6
+#| fig-height: 6.5
+#| warning: false
+library(ggplot2)
+
+va <- data.frame(label = c("Services", "Industry", "Agriculture"),
+                 share = c(73, 22, 5))
+
+nx  <- 2
+cig <- c(Consumption = 68, Investment = 18, Government = 17)
+cig <- cig - (sum(cig) - (100 - nx)) / 3
+ex <- data.frame(label = c("Net Exports", "Government", "Investment", "Consumption"),
+                 share = c(nx, cig["Government"], cig["Investment"], cig["Consumption"]))
+
+stack <- function(d, x0, x1, total) {
+  d$ymax <- total - cumsum(c(0, head(d$share, -1)))
+  d$ymin <- d$ymax - d$share
+  d$mid  <- (d$ymin + d$ymax) / 2
+  d$xmin <- x0; d$xmax <- x1
+  d
+}
+va <- stack(va, 0, 1, 100)
+ex <- stack(ex, 2, 3, 100)
+boxes <- rbind(va[, c("label","xmin","xmax","ymin","ymax","mid")],
+               ex[, c("label","xmin","xmax","ymin","ymax","mid")])
+
+ggplot(boxes) +
+  geom_rect(aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax,
+                fill = label),
+            colour = "black", linewidth = 0.8, show.legend = FALSE) +
+  geom_text(aes(x = (xmin + xmax) / 2, y = mid, label = label), size = 3.5) +
+  annotate("segment", x = -0.1, xend = 3.1, y = 0, yend = 0, linewidth = 1.5) +
+  annotate("text", x = 0.5, y = 107, label = "Value added",
+           fontface = "bold", size = 5.5) +
+  annotate("text", x = 2.5, y = 107, label = "Expenditure",
+           fontface = "bold", size = 5.5) +
+  annotate("text", x = 1.5, y = 50, label = "\u2261", size = 16) +
+  scale_fill_manual(values = c(
+    Services = "#9ecae1", Industry = "#fdd0a2", Agriculture = "#a1d99b",
+    Consumption = "#c6dbef", Investment = "#fdae6b", Government = "#bcbddc",
+    `Net Exports` = "#fcbba1")) +
+  coord_cartesian(xlim = c(-0.2, 3.2), ylim = c(-3, 112), clip = "off") +
+  theme_void()
+```
+
+## Readings
+
+1.  Planet Money, NPR (2025). ["Can We Just Change How We Measure GDP?"](https://www.npr.org/2025/03/21/1239865438/change-gross-domestic-product-gdp) What four categories of spending are added together to get GDP, and why are government transfers like Social Security left out?
+
+2.  FRED Blog, Federal Reserve Bank of St. Louis (2018). ["Do Imports Subtract from GDP?"](https://fred.stlouisfed.org/blog/2018/09/do-imports-subtract-from-gdp) If GDP measures domestic production, why does the formula subtract imports?
+
+3.  U.S. Bureau of Economic Analysis (2025). ["The Expenditures Approach to Measuring GDP"](https://www.bea.gov/news/blog/2025-06-03/expenditures-approach-measuring-gdp) What does each letter in C + I + G + X − M stand for, and why is the expenditures approach called a demand-based approach?
+
+## The expenditure approach
+
+Expenditure means spending. Who spends? Who buys goods and services in an economy?
+
+- Households (individuals and families)
+
+- Firms (for-profit businesses and not-for-profit organizations)
+
+- Governments (federal, state, and local), and
+
+- Foreigners.
+
+We say that people, business, and governments spend when they purchase goods and services that have been produced (I hope that is very obvious). Therefore, if we sum all of expenditure on domestic goods, *necessarily* we obtain total domestic production, Gross Domestic Product.
+
+Spending on $Y$, Gross Domestic Product (also known as output, income, and production), is divided into
+
+- Consumption expenditure, $C$, the spending by households (that is, families or individuals).
+
+- Private Investment Expenditure, $I$, purchases (by firms) of new capital goods. Investment is not purchases of stocks or bonds in the financial market (that’s just a form of saving).
+
+- Government Purchases of goods and services, labeled $G$, from paper clips to airplanes.
+
+- Net Exports, $NX$, the difference between what foreigners purchase from us (exports, $X$) and what we purchase from them (imports, $IM$).[^07-aggregateexpenditure-1]
+
+[^07-aggregateexpenditure-1]: Since we want to measure domestic production, we need to subtract foreign goods and services that were purchased by this country’s residents. More on this below.
+
+Because the sum of expenditure **must** equal the sum of production, we don’t just put a regular $=$ sign in this formula: we put an identity ($\equiv$) sign. You should memorize this formula, and you should be able to explain why it is true.
+
+$$ Y \equiv C + I + G + NX $$
+
+Now, let us get into more detail into each category of spending.
+
+## Household consumption spending
+
+"Consumption" is spending by households (families or individuals) on
+
+- Durable goods: cars and refrigerators, and so on (but *not* purchases of real estate). Because these purchases can be postponed, they tend to be very volatile, as show in @fig-AExp-Consumption. Because they are relatively big, they are typically financed by borrowing, so they are sensitive to changes in interest rates. Approximately 13 percent of all consumer spending is on durables.
+
+- Nondurable goods, such as food, gasoline or clothing, denoted by the green dashed line in @fig-AExp-Consumption. These (mostly) necessities amount to about 21 percent of all consumer spending.
+
+- Services. The biggest category is rent and "own-housing services" and it includes medical care, restaurant meals, hotel stays and rental cars, travel and tourism, and home maintenance. This is approximately 66 percent of all consumer spending and (as you can see from the red dotted line in @fig-AExp-Consumption) it is the most stable category of consumer spending.[^07-aggregateexpenditure-2]
+
+  - "Own-housing services" deserves a little more explanation. Renting an apartment is a service in the same way that renting a hotel room or a car are services. But what are "own-housing services"? Think about Alfred, a renter, who lives in a house and enjoys shelter: the monthly rent payment to the landlord is part of GDP. His twin sister, Anastasia, lives in an identical house, which she owns, and enjoys exactly the same shelter. We want to account for the "own-housing services" that Anastasia receives, so we "impute" the value of the housing services she receives from her owner-occupied house. About 23 percent of all consumer service spending (or 15 percent of total consumer spending) goes to all categories of housing services.
+
+[^07-aggregateexpenditure-2]: Families' spending on private K-12 or college are part of "education services." Most private schools cost more to run than tuition revenue, which is covered by donations accounted as "consumption spending by nonprofits serving households." In the case of public schools, the portion not covered by tuition is accounted as government spending. Notice something curious: even though education spending is investment in human capital, it is not counted as part of investment spending.
+
+::: {#fig-AExp-Consumption}
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22a2n&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+:::
+
+Generally speaking, people with more **disposable income** (income after taxes) spend more on consumer goods. How, exactly, are disposable income and consumer spending related?
+
+$$
+\begin{align}
+\text{marginal propensity to consume}&=\frac{\text{change in consumption}}{\text{change in disposable income}} \\
+mpc&=\frac{\Delta C}{\Delta (Y-T)} \\
+mpc&=\frac{$340}{$1000}=0.34
+\end{align}
+$$
+
+::: deeper
+The **marginal propensity to consume** is the change in consumer spending that is associated with a given change in disposable income, and it depends on (a) the kind of consumer expenditure, (b) the temporariness of the income change, and (c) the time horizon. Looking at United States data since 1990 (and taking account the 2020 Pandemic), we can make some estimates.
+
+- There are changes to disposable income all the time: every quarter, income after taxes might go up or down by one percentage point. Such short-term changes barely affect durable (e.g., refrigerators) and nondurable goods (e.g., food) consumption. Spending on nonhousing services (e.g., travel) changes by about \$257 (and spending on housing services changes by \$76) for every \$1000 short-term change in disposable income, so that total consumer spending might rise by approximately \$333 for every \$1000 of additional temporary disposable income.[^07-aggregateexpenditure-3] From that we can say
+
+$$
+mpc=0.333=1/3
+$$
+
+- Consider a big but temporary change in disposable income (e.g., a one-time bonus or a one-time government tax rebate). Spending on consumer durable goods tends to rise quite a bit ("we finally can change the refrigerator"); spending on nondurable goods and on nonhousing services changes some (maybe 10 cents for every additional dollar for each category); spending on housing services barely changes (people don't move to a different house after just a bonus). People save most of these temporary income changes (or use them to pay off credit cards rather than buy new things). The $mpc$ for temporary income shocks has been estimated to be somewhere between 0 and 0.2.
+
+- Patterns in long-term income (for example, a permanent salary raise) are a different matter. In this case, it is not really an issue of *marginal* but a question of *average*, covering a longer period of time, maybe a year to four years.[^07-aggregateexpenditure-4] People tend to spend the vast majority of such long-term changes in income: for every \$1000, \$86 on durable goods, \$120 on nondurables, \$157 on housing services, and \$595 on nonhousing services. The average propensity to consume is approximately 0.96.
+
+You can see how closely personal consumption expenditures tracks disposable personal income. The gap between disposable personal income and overall income is personal current taxes.
+
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22agK&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+:::
+
+[^07-aggregateexpenditure-3]: These estimates are the result of running a regression of the change of each kind of consumption on the change of disposable income.
+
+[^07-aggregateexpenditure-4]: We can get this estimate using a statistical technique called "dynamic ordinary least squares." It is essentially a regression that includes values of variables over many periods. The numbers above are obtained using a sixteen-quarter horizon.
+
+There are non-income determinants of consumption, evidently. People buy refrigerators or go on trips or live in houses for many reasons. Some of those reasons may include:
+
+- Physical necessity
+
+- Social expectations
+
+- Confidence about the future
+
+- Changes in wealth (if your stock market portfolio gains in value or the value of your house increases, you may increase your spending)
+
+- Interest rates, to a very small extent
+
+We will lump all of the consumption spending that depends on non-income factors into **autonomous consumption**, and denote it as $\bar{C}$. @sec-SavingInvestment discusses these determinants in a bit more detail, from the point of view the reverse behavior: saving.
+
+### The consumption function
+
+With all of this information, we can write an equation, the Consumption Function:
+
+$$
+\underbrace{C}_{\substack{\text{household}\\ \text{consumption spending}}} 
+=\underbrace{\bar{C}}_{\substack{\text{autonomous}\\ \text{consumption}}}
++\underbrace{\underbrace{mpc}_{\substack{\text{marginal propensity}\\ \text{to consume}}}\times 
+\underbrace{(Y-T)}_{\substack{\text{disposable}\\ \text{income}}}}_{\text{induced consumption}}
+$$ {#eq-consumptionfn}
+
+It says something remarkably simple: (a) some consumption does not depend on income, but on other factors, and we call it autonomous consumption while (b) some consumption depends on disposable income, and we call it **induced consumption**. The exact dependence of induced consumption on disposable income is governed by the $mpc$.
+
+## Investment spending
+
+Investment spending, as we defined it in @sec-CapitalDiminishing is purchases of new capital goods, that is, produced, durable goods that are used to produce other goods. Investment is divided into big XXXX categories.
+
+1.  **Inventory investment**, or inventory accumulation (also known as change in private inventories). If a business produces more than they can sell (or if a supermarket buys more products for sale than they are able to sell), their goods for sale, or **inventory**, will rise. Because these goods were, in effect, bought by the business itself, they are part of business spending; because they are intended for resale, they are part of investment.
+
+$$
+\text{inventory accumulation}=\text{end of period inventory}-\text{beginning of period inventory}
+$$
+
+2.  **Fixed investment**, which is in turn divided into
+    a.  **Residential investment**, the building of private single- and multi-family homes and apartment buildings, or improvements to existing housing. Housing is a long lived asset that produces a multi-year stream of housing services (as would be evident if you built the house to rent it). Therefore, the construction of a new house counts as part of investment while the services count as part of consumption. Naturally, sale and resale of *existing* homes does not count as part of investment (but the broker's commissions or legal transfer fees do).
+    b.  **Nonresidential investment**, which is subdivided into investment in
+        i.  Structures, such as buildings (factories, commercial real estate, etc.).
+        ii. Equipment, such as machines.
+        iii. Intellectual property products, such as software licenses and research & development at private universities or corporations.
+
+What determines investment spending? Keeping it simple,
+
+$$
+\underbrace{I}_{\substack{\text{business}\\ \text{investment spending}}}
+=
+\underbrace{\bar{I}}_{\substack{\text{autonomous}\\ \text{investment}}}
+-
+\underbrace{b}_{\substack{\text{investment sensitivity}\\ \text{to interest rates}}}
+\times
+\underbrace{r}_{\text{interest rate}}
+$$
+
+This just says that some portion of investment $(b\times r)$ depends negatively on the interest rate, while another portion $\bar{I}$ does not depend on the interest rate.
+
+#### Why does buying stocks and bonds not count as part of Investment in GDP?
+
+Steve owns a company and uses his funds to buy a machine for it: he has invested in the machine. Darryl becomes Steve's business partner and buys a quarter of the company, giving Steve funds with which to buy a new building: has he invested in the building? Not quite, but sort of, in an indirect way.
+
+Annabelle buys some of Darryl's shares through the New York Stock Exchange, allowing Darryl to get some of his cash back while Annabelle now becomes a part-owner. In what sense has Annabelle "invested" in the company? In reality, she has *not* invested in the company: there is no new machine, no new building, no new software. For that reason, we do *not* use the word "investment" to refer to buying stocks or bonds.
+
+But you can see why we use the word this way. One of the reasons Darryl was comfortable with becoming Steve's business partner is that he thought he could reduce his exposure to the company by selling stock in the stock exchange. Also, Darryl knew that he could get his hands on cash if he needed, by selling stock. So, while Annabelle has not really invested in the company, her purchase of Darryl's stock will encourage other people like Darryl to give Steve funds with which to invest. We will see more of this connection in @sec-FinancialSystem.
+
+In this book, "investment" means purchases of capital goods, not purchases of financial instruments. So, what happens when Annabelle buys some stocks? She mere transfers part of her wealth from one mode of saving to another mode of saving, just like you would if you transferred part of your wealth from your checking to yours savings account.
+
+```{mermaid}
+flowchart LR
+    A[Checking account] --> B[Savings account] --> C[Stock portfolio]
+```
+
+In none of these transfers do you see a good or a service being produced in exchange. (Of course, the brokerage fee that you pay your broker is in exchange for the broker's service, just like the real estate broker gets paid a commission in exchange for her services). Because GDP only counts production, these transfers do not enter into the calculation of GDP.
+
+::: deeper
+### Determinants of investment
+
+#### 1. The cost of capital
+
+Funds for investment are not provided for free: businesses have to pay the owners of loanable funds for the privilege of using them. The cost of capital is mainly the real interest rate, but it also includes the depreciation rate and the price of the capital goods (e.g., the machines). Think of the real interest rate as inflation-adjusted interest rates.
+
+- Purchases that are large, long-lived, and financed with debt (for example, residential structures or machinery) are likely to be highly sensitive to the interest rate. This is about 60 percent of all investment spending.
+
+- Purchases of capital like intellectual property (software, research & development, high-tech equipment) tend to be much less sensitive to interest rates.
+
+#### 2. Expected sales
+
+Capital goods are "produced, durable goods used to produce other goods." Business buy capital when they expect to be able to sell those "other goods." Thus, the expected future state of the economy helps determine business's willingness to invest. Business confidence matters hugely investment is a bet on conditions decades ahead, so confidence can swing from depressed to delirious.
+
+#### 3. Financing conditions
+
+Moreover, changes in the (expected future) state in the economy have a magnified effect on investment: a better economy means businesses appear more creditworthy, which increases the funds available to them, which leads to more investment and a better economy, and so on. Conversely, in recessions firms find it harder to raise capital, because they look less creditworthy, and thus cut investment.
+
+#### 4. Uncertainty
+
+Businesses are less willing to commit billions of dollars into capital goods if they are more uncertain of the results. Here is a small illustration. The growth rate of Investment (dashed red line) became negative each time that the "Econonomic Policy Uncertainty Index" (solid blue line).
+
+The reason is that investment in capital goods is very difficult to reverse, so that waiting has value. Uncertainty also means that any positive news (e.g., an expected future increase in sales) is partly discounted
+
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=228CJ&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+
+#### 5. Taxes and regulations
+
+For example, if the government allows a capital good that is expected to last 10 years to be counted against income right away, capital becomes cheaper.
+
+#### 6. Technology and the composition of capital
+
+New technology that raises the productivity of capital raises the expected return and moves I right.
+
+The mix of capital matters for how steep I is. Intangibles are less rate-sensitive, as covered earlier.
+:::
+
+## Net Exports
+
+**Net exports** is the difference between exports and imports.
+
+$$
+NX=X-IM
+$$
+
+### Exports
+
+**Exports** are goods or services produced in this country and purchased by foreign residents. Why do foreign residents want to buy our goods and services?
+
+- They prefer our domestic goods over other country's goods and services.
+
+- Their incomes have risen: an increase in foreign GDP leads to higher exports for us.
+
+- Our goods are cheaper than theirs: the prices of our domestic goods are low relative to the prices of their goods, once the currency conversion is done. This last factor means that we need to consider a third variable: the nominal exchange rate (for example, it take 100 Japanese Yen to buy one US dollar). A *depreciation* of our currency makes our goods relatively cheap, increasing the demand for them and thus increasing our exports.
+
+- Tariffs, quotas (quantitative restrictions), or other barriers to selling goods across borders.[^07-aggregateexpenditure-5]
+
+[^07-aggregateexpenditure-5]: It is against the US Constitution for the US government to impose export tariffs (taxes on exports) on our own goods, but other countries can impose tariffs on them when they arrive there.
+
+### Imports
+
+**Imports** are goods or services produced in a foreign country that are purchased by domestic residents. This is very important: spending on imports is spending by domestic residents, but *not* on domestic production. So this spending is not part of GDP. Why do domestic residents want to buy foreign goods or services?
+
+- We prefer foreign goods over domestic goods.
+
+- Our incomes have risen: higher domestic GDP leads to more spending in general, and also more spending on foreign goods, leading to rising imports.
+
+- Their goods are cheaper than ours. An *appreciation* of our currency increases its purchasing power, encouraging our purchases of foreign goods.
+
+- Tariffs, quotas, and so on, which increase the cost of foreign goods.
+
+#### Why we subtract imports
+
+Do we subtract imports because they are bad or because they reduce domestic GDP? Of course not. The point is much simpler: it is merely not a domestic product.
+
+Remember that the most important letter in GDP is the P. Now, some of what domestic residents buy is not produced domestically:
+
+$$
+\begin{align}
+Imports=IM&=\text{imported goods bought by consumers}\\
+&+\text{imported goods bought by businesses}\\
+&+\text{imported goods bought by governments}
+\end{align}
+$$
+
+We are summing expenditure to measure domestic production, so we need to remove imports from the calculation. We could do that buy subtracting "imported consumer goods" from consumption, imported business goods from business investment, and imported government purchases from government purchases. Or we can simply take the total of imports and subtract it from the sum of consumption, investment, government purchases.
+
+$$
+\text{spending on domestic goods by domestic residents}=C+I+G-IM
+$$
+
+From that starting point, if we want to calculate spending on domestic goods by anyone, we add exports
+
+$$
+\text{spending on domestic goods by domestic and foreign residents}=C+I+G-IM+X
+$$
+
+As a result $Y\equiv C+I+G+NX$.
+
+::: example
+Suppose \$100 billion dollars’ worth of goods and services have been bought from England by domestic firms. Because these are business purchases, they contribute to domestic spending as Private Investment Expenditures. But because they do not contribute to GDP, they are cancelled out by subtracting \$100 billion under the category of Imports. I rises by \$100 billion, NX falls by \$100 billion.
+
+|                                            |        |
+|:-------------------------------------------|-------:|
+| Private Investment Expenditure goes up by  | \+ 100 |
+| Net Exports fall (because Imports rise) by |  – 100 |
+| Change in GDP                              |      0 |
+:::
+
+In the United States, the sum of $C+I+G$ is greater than the total value added of domestic US production. Why? Part of $C+I+G$ goes to goods produced abroad, $IM$, and Exports are not large enough to compensate for it. The graph is drawn so that $C+I+G+NX=117$, while the height of the $IM$ box is 17, hanging below the line to indicate a negative value. Subtracting 17 from 117 gives 100, which equals value added.
+
+```{r}
+#| echo: false
+#| fig-width: 6
+#| fig-height: 6.5
+library(ggplot2)
+
+va <- data.frame(label = c("Services", "Industry", "Agriculture"),
+                 share = c(73, 22, 5))
+ex <- data.frame(label = c("Exports", "Government", "Investment", "Consumption"),
+                 share = c(11, 17, 20, 69))
+
+stack <- function(d, x0, x1, total) {
+  d$ymax <- total - cumsum(c(0, head(d$share, -1)))
+  d$ymin <- d$ymax - d$share
+  d$mid  <- (d$ymin + d$ymax) / 2
+  d$xmin <- x0; d$xmax <- x1
+  d
+}
+va <- stack(va, 0, 1, sum(va$share))
+ex <- stack(ex, 2, 3, sum(ex$share))
+imp <- data.frame(label = "Imports", xmin = 2, xmax = 3, ymin = -17, ymax = 0,
+                  mid = -7)
+boxes <- rbind(va[, c("label","xmin","xmax","ymin","ymax","mid")],
+               ex[, c("label","xmin","xmax","ymin","ymax","mid")], imp)
+
+ggplot(boxes) +
+  geom_rect(aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax,
+                fill = label),
+            colour = "black", linewidth = 0.8, show.legend = FALSE) +
+  geom_text(aes(x = (xmin + xmax) / 2, y = mid, label = label), size = 3.5) +
+  annotate("segment", x = -0.1, xend = 3.1, y = 0, yend = 0, linewidth = 1.5) +
+  annotate("text", x = 0.5, y = 120, label = "Value added",
+           fontface = "bold", size = 5.5) +
+  annotate("text", x = 2.5, y = 120, label = "Expenditure",
+           fontface = "bold", size = 5.5) +
+  annotate("text", x = 1.5, y = 57, label = "\u2261", size = 16) +
+  scale_fill_manual(values = c(
+    Services = "#9ecae1", Industry = "#fdd0a2", Agriculture = "#a1d99b",
+    Consumption = "#c6dbef", Investment = "#fdae6b", Government = "#bcbddc",
+    Exports = "#a1d99b", Imports = "#fcbba1")) +
+  coord_cartesian(xlim = c(-0.2, 3.2), ylim = c(-16, 125), clip = "off") +
+  theme_void()
+```
+
+## Government spending
+
+### Federal spending
+
+In the United States, approximately 36 percent of all government spending is due to the Federal government. Approximately 60 percent of federal spending is defense. Three quarters of federal spending is goes to investment items like military hardware and intellectual property. The other quarter includes consumption items like military pay, civilian agency staff, fuel, and supplies.
+
+Total federal outlays were \$7,010 trillion in fiscal 2025. Of those outlays, most are not spending! Therefore, they are not part of $G$, but are **transfers**, a payment from one party to another that is *not* made in exchange for a good or a service that the payer receives.
+
+- About 60 percent of outlays were transfers such as Social Security (\$1.6 trillion), Medicare, Medicaid, and other health programs (\$1.9 trillion), Supplemental Nutrition Assistance and other income security programs (\$702 billion), and veterans benefits (\$377 billion).
+
+- Approximately 14 percent were interest payments on the federal debt.
+
+Why is this? Remember that GDP measures *production*. If a retiree receives a Social Security check and uses the money to buy food at the grocery store, the spending on the food is counted as part of GDP (because there is a good or service at the other side of the transaction). But the transfer of money from the government to the retiree does not have a good or a service on the other side. Likewise for food stamps (the recipient getting the funds does not have any good or service on the other side of the transaction: this only happens when the SNAP recipient goes to the grocer store). Health programs pay for medical care, but health spending by the program recipients is recorded as consumption by the recipient (not government spending, since the government does not get the care), just like it would if private insurance paid for it.
+
+To make this clear, see what happens when the government provides a medical service at a Veterans Administration hospital: the government pays for the doctor's services and runs the facility, so these outlays are counted as government purchases and are part of $G$.
+
+Likewise, when the government pays interest on its debt, there is no good or service that flows back to the government in exchange. Simply put, "paying interest" is not the same as purchasing. (It is not considered a transfer, either: interest on debt is its own category.)
+
+### State and local
+
+Approximately 81 percent of what states, counties, and cities spend on is consumption: salaries for public school teachers and bus drivers; police, firefighters, and emergency dispatchers, road maintenance crews and parks employees. State and local investment includes new highways and bridges; firetrucks, police cars, and public school buses; software, and research and development at public universities.
+
+To take an example: the salary for a school teacher is consumption because it pays for a service delivered that period. But a new school building is investment because it will provide a stream of services for many decades.
+
+#### Why do taxes not count in GDP?
+
+When you pay your taxes, what good or service do you receive from the government in exchange? You get an email confirmation from the Internal Revenue Service. Not unlike what happens when you send a gift to your friend or a donation to your favorite charity: you do not receive a good or a service, but (hopefully) a thank-you note.
+
+When you pay taxes, you have transferred part of your income to the government, and now the government will decide what to do with it: provide you with roads, or provide someone else with public schooling, or provide everyone with national defense. Likewise, when you make a donation to a non-profit, the organization will decide what to do with the money, and is not likely to send back an equivalent value of goods and services.
+
+Once again, GDP counts production. There is no good or service produced in exchange for the tax payment or for any other transfer.
+
+"Wait," you might say. "With taxes, I buy national security, roads, public education, and so on." Oliver Wendell Holmes, Jr., the U.S. Supreme Court Justice, said in a dissent in a 1927 case, "*Taxes are what we pay for civilized society.*" But a moment's reflection should make it clear that you are not buying a road or a public school when you pay your taxes. If you pay a grocery store, you expect to get a particular jug of milk and walk away with it. When you pay your taxes, you cannot point to a square foot of road and take it.
+
+In that sense, taxes are like gifts or donations, a required contribution to the common good. My donation the orphanage does not purchase goods or services: I could not walk away with the baby crib that my money helped buy, even if I can complain to the management for not using my donation properly. Taxes, gifts, donations, and government assistance are all *transfers* and do not count as part of GDP.
+
+## The data
+
+Here are the most updated GDP numbers. Are you surprised to find out the biggest component of total spending?
+
+```{r}
+#| echo: false
+#| warning: false
+library(httr2); library(jsonlite); library(dplyr); library(knitr)
+
+tbl_name <- "T10106"
+key <- trimws(Sys.getenv("BEA_API_KEY"))
+yrs <- paste(as.integer(format(Sys.Date(), "%Y")) - 1:0, collapse = ",")
+
+cache_file   <- paste0("bea_", tbl_name, "_", gsub(",", "-", yrs), ".rds")
+max_age_days <- 7
+
+get_bea_raw <- function() {
+  fresh <- file.exists(cache_file) &&
+    difftime(Sys.time(), file.mtime(cache_file), units = "days") < max_age_days
+  if (fresh) return(readRDS(cache_file))
+
+  tryCatch({
+    stopifnot(nzchar(key))
+    base <- paste0("https://", "apps.bea.gov/api/data")
+    raw <- request(base) |>
+      req_url_query(UserID = key, method = "GetData", DatasetName = "NIPA",
+                    TableName = tbl_name, Frequency = "Q", Year = yrs,
+                    ResultFormat = "JSON") |>
+      req_retry(max_tries = 5, backoff = ~ 5 * .x) |>
+      req_perform() |> resp_body_string()
+    if (is.null(fromJSON(raw)$BEAAPI$Results$Data)) stop("BEA returned no data")
+    saveRDS(raw, cache_file)
+    raw
+  }, error = function(e) {
+    if (file.exists(cache_file)) {
+      warning("BEA unavailable; using cached copy from ",
+              format(file.mtime(cache_file)))
+      readRDS(cache_file)
+    } else stop(e)
+  })
+}
+
+raw <- get_bea_raw()
+d <- fromJSON(raw)$BEAAPI$Results$Data
+
+latest <- max(d$TimePeriod)
+d <- d |>
+  filter(TimePeriod == latest) |>
+  mutate(line = as.integer(LineNumber),
+         value = as.numeric(gsub(",", "", DataValue))) |>
+  arrange(line)
+
+# Indent levels for Table 1.1.6, lines 1-26 (BEA's API does not return indentation)
+indent <- c(0,1,2,3,3,2,1,2,3,4,4,4,3,2,1,2,3,3,2,3,3,1,2,3,3,2)
+lev <- ifelse(d$line <= length(indent), indent[pmin(d$line, length(indent))], 0)
+
+out <- data.frame(
+  Item  = paste0(strrep("&emsp;", lev), d$LineDescription),
+  Value = d$value,
+  Share = 100 * d$value / d$value[d$line == 1]
+)
+
+kable(out, escape = FALSE, format.args = list(big.mark = ","), digits = c(0, 1, 1),
+      col.names = c("Component", "Billions chained 2017 of dollars (SAAR)", "% of GDP"),
+      caption = paste("Real GDP and its components,", latest, "- Source: BEA NIPA Table 1.1.6"))
+```
+
+```{r}
+#| label: setup
+#| echo: false
+#| warning: false
+library(WDI); library(dplyr); library(tidyr); library(ggplot2); library(knitr)
+
+countries  <- c("USA", "FRA", "CHN", "BRA", "SWE", "ZAF")
+indicators <- c(C  = "NE.CON.PRVT.ZS",
+                G  = "NE.CON.GOVT.ZS",
+                I  = "NE.GDI.TOTL.ZS",
+                EX = "NE.EXP.GNFS.ZS",
+                IM = "NE.IMP.GNFS.ZS")
+
+raw <- WDI(country = countries, indicator = indicators,
+           start = 2000, end = as.integer(format(Sys.Date(), "%Y")), extra = FALSE)
+raw$NX <- raw$EX - raw$IM
+
+need <- c("C","G","I","EX","IM")
+stopifnot("WDI did not return all series: rerun or check indicator codes" = all(need %in% names(raw)))
+
+country_order <- c("United States", "France", "China", "Brazil", "Sweden", "South Africa")
+group_order   <- c("Consumption", "Investment", "Government expenditure", "Net Exports")
+
+avg <- raw |>
+  group_by(country) |>
+  summarise(Consumption              = mean(C,  na.rm = TRUE),
+            Investment               = mean(I,  na.rm = TRUE),
+            `Government expenditure` = mean(G,  na.rm = TRUE),
+            `Net Exports`            = mean(NX, na.rm = TRUE),
+            .groups = "drop")
+
+plot_data <- avg |>
+  pivot_longer(-country, names_to = "Component", values_to = "Percent") |>
+  mutate(Component = factor(Component, levels = group_order),
+         country   = factor(country,   levels = country_order))
+
+if (file.exists("data/ae_wdi.rds")) {
+  raw <- readRDS("data/ae_wdi.rds")
+} else {
+  raw <- WDI(...) |> mutate(NX = EX - IM)
+  dir.create("data", showWarnings = FALSE)
+  saveRDS(raw, "data/ae_wdi.rds")
+}
+```
+
+### How does expenditure in the US compare with other countries?
+
+Consumption spending in the United States is relatively high. Why? Explanations go from the relatively dynamic financial system (that makes credit available) to a culture of consumerism. China is the opposite: its leaders are ideologically opposed to supporting consumption.
+
+Investment in China is a remarkably high proportion of GDP, consistent with a focus on capital accumulation that we studied in @sec-CapitalDiminishing, while US investment is relatively low.
+
+Government purchases are not very large in the United States (remember that this does not include transfer spending): the US tends to rely much more on its private sector than Sweden France, or even South Africa.
+
+Of these six countries, the US has the largest trade deficit (negative net exports) with the rest of the world; Sweden and China have trade surpluses. For a look at the entire world, [here are the data](https://data.worldbank.org/indicator/NE.RSB.GNFS.ZS?end=2025&most_recent_value_desc=false&start=1960&view=chart#:~:text=All%20Countries%20and%20Economies) from the World Development Indicators.
+
+```{r}
+#| label: fig-shares
+#| echo: false
+#| fig-cap: "Average expenditure shares of GDP, 2000 to latest available year. Source: World Bank WDI."
+#| fig-width: 9
+#| fig-height: 4.5
+cols <- c("United States" = "#4F81BD", "France" = "#C0504D", "China" = "#9BBB59",
+          "Brazil" = "#8064A2", "Sweden" = "#4BACC6", "South Africa" = "#F79646")
+
+ggplot(plot_data, aes(x = Component, y = Percent, fill = country)) +
+  geom_col(position = position_dodge(width = 0.85), width = 0.8) +
+  geom_hline(yintercept = 0, colour = "grey40") +
+  scale_fill_manual(values = cols) +
+  scale_y_continuous(breaks = seq(-10, 80, 10)) +
+  labs(x = NULL, y = "Percent of GDP", fill = NULL) +
+  theme_minimal(base_size = 12) +
+  theme(legend.position = "top",
+        panel.grid.minor = element_blank(),
+        panel.grid.major.x = element_blank())
+```
+
+## Exercises
+
+### Interpret the data
+
+### Think about it
+
+All of these statements are false. What is wrong with them? Explain in detail.
+
+- My "investments" into the stock market count as part of GDP.
+
+- The activities of governments and businesses are not part of GDP because only people buy things.
+
+- Purchases of new homes are part of consumption of durable goods.
+
+- Imports are subtracted from US GDP because they destroy US production.
+
+- Exports never count because they are bought by foreigners.
+
+- Consumption is the only kind of expenditure that counts because all production serves people’s needs.
+
+- Expenditure on software and legal services are not part of GDP because they are not physical.
+
+- Household purchases of durable goods, such as refrigerators, contribute to GDP as Fixed Investment.
+
+- To find the contribution of inventory to GDP, add up all available inventories at the end of the year.
+
+- To calculate inventory accumulation, subtract beginning-of-year inventory minus end-of-year inventory.
+
+Here are the four main components of the expenditure approach, for six representative countries.
+
+### Try it yourself
+
