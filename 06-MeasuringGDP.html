@@ -27,7 +27,61 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -217,7 +271,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./07-AggregateExpenditure.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate Expenditure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -228,14 +282,14 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./09-SavingInvestment.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
+  <a href="./09-FinancialSystem.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./10-GlobalEconomy.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">08-GlobalEconomy</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Global Economy</span></span></a>
   </div>
 </li>
       </ul>
@@ -248,26 +302,26 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./11-CapitalFlows.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
+  <a href="./11-SavingInvestment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./12-FinancialSystem.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
+  <a href="./12-ExchangeRates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./13-AssetPrices.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+  <a href="./13-ExRateDetermination.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">The Determination of the Exchange Rate in the Short Run</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./14-ExchangeRates.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
+  <a href="./14-CapitalFlows.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -279,12 +333,50 @@ window.Quarto = {
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
-      <span class="sidebar-item-text sidebar-link text-start">
- <span class="menu-text">Money, Banking, and Inflation</span></span>
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Money, Banking, and Inflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-MoneyBanking.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Money and Commercial Banking</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-MoneyAndInflation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Money growth and long-run inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-PurchasingPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-RealExchangeRate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
+  </div>
+</li>
+      </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
-      <span class="sidebar-item-text sidebar-link text-start">
- <span class="menu-text">Business Cycles, Unemployment, and Demand</span></span>
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Business Cycles, Unemployment, and Demand</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+  </div>
+</li>
+      </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <span class="sidebar-item-text sidebar-link text-start">
@@ -319,16 +411,25 @@ window.Quarto = {
    
   <ul>
   <li><a href="#aggregation" id="toc-aggregation" class="nav-link active" data-scroll-target="#aggregation"><span class="header-section-number">6.1</span> Aggregation</a></li>
-  <li><a href="#defining-gross-domestic-product" id="toc-defining-gross-domestic-product" class="nav-link" data-scroll-target="#defining-gross-domestic-product"><span class="header-section-number">6.2</span> Defining Gross Domestic Product</a></li>
+  <li><a href="#defining-gross-domestic-product" id="toc-defining-gross-domestic-product" class="nav-link" data-scroll-target="#defining-gross-domestic-product"><span class="header-section-number">6.2</span> Defining Gross Domestic Product</a>
+  <ul class="collapse">
+  <li><a href="#limitations-of-gross-domestic-product" id="toc-limitations-of-gross-domestic-product" class="nav-link" data-scroll-target="#limitations-of-gross-domestic-product"><span class="header-section-number">6.2.1</span> Limitations of Gross Domestic Product</a></li>
+  </ul></li>
   <li><a href="#value-added-approach" id="toc-value-added-approach" class="nav-link" data-scroll-target="#value-added-approach"><span class="header-section-number">6.3</span> Value Added Approach</a>
   <ul class="collapse">
   <li><a href="#only-final-goods-or-value-added-by-intermediate-stages" id="toc-only-final-goods-or-value-added-by-intermediate-stages" class="nav-link" data-scroll-target="#only-final-goods-or-value-added-by-intermediate-stages"><span class="header-section-number">6.3.1</span> Only final goods; or value added by intermediate stages</a></li>
   </ul></li>
-  <li><a href="#real-versus-nominal-gdp" id="toc-real-versus-nominal-gdp" class="nav-link" data-scroll-target="#real-versus-nominal-gdp"><span class="header-section-number">6.4</span> Real versus Nominal GDP</a>
+  <li><a href="#sec-RealVSNominal" id="toc-sec-RealVSNominal" class="nav-link" data-scroll-target="#sec-RealVSNominal"><span class="header-section-number">6.4</span> Real versus Nominal GDP</a>
   <ul class="collapse">
   <li><a href="#growth-rates-real-and-nominal" id="toc-growth-rates-real-and-nominal" class="nav-link" data-scroll-target="#growth-rates-real-and-nominal"><span class="header-section-number">6.4.1</span> Growth Rates: Real and Nominal</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">6.5</span> Summary</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">6.6</span> Exercises</a>
+  <ul class="collapse">
+  <li><a href="#interpret-the-data" id="toc-interpret-the-data" class="nav-link" data-scroll-target="#interpret-the-data"><span class="header-section-number">6.6.1</span> Interpret the data</a></li>
+  <li><a href="#think-about-it" id="toc-think-about-it" class="nav-link" data-scroll-target="#think-about-it"><span class="header-section-number">6.6.2</span> Think about it</a></li>
+  <li><a href="#try-it-yourself" id="toc-try-it-yourself" class="nav-link" data-scroll-target="#try-it-yourself"><span class="header-section-number">6.6.3</span> Try it yourself</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -789,9 +890,94 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
+<section id="limitations-of-gross-domestic-product" class="level3" data-number="6.2.1">
+<h3 data-number="6.2.1" class="anchored" data-anchor-id="limitations-of-gross-domestic-product"><span class="header-section-number">6.2.1</span> Limitations of Gross Domestic Product</h3>
+<p>Most of the objections to GDP as a measure is that it focuses on “market values,” on the price that a good or a service gets in the market as a result of demand and supply.</p>
+<p>A first, obvious objection is that prices change: within a country we deal with this by using Real GDP rather than Nominal GDP (see <a href="#sec-RealVSNominal" class="quarto-xref"><span>Section 6.4</span></a>). Across countries, we could deal with this by converting all countries’ currencies into a single one (using the exchange rate). This works, but not as well as we would like: the preferred approach is the <strong>purchasing power parity (PPP)</strong> approach: this converts incomes across countries using the price of the same set of goods and services, rather than the market exchange rate.</p>
+<p>Most objections are more serious because they address the inadequacy of market values at measuring value. As John Paul II said, the market works well “for those resources which are ‘marketable’, insofar as they are capable of obtaining a satisfactory price” <span class="citation" data-cites="johnpaulii1991">John Paul II (<a href="43-references.html#ref-johnpaulii1991" role="doc-biblioref">1991</a>, par. 34)</span>. But many human resources (e.g., friendship) are not marketable.</p>
+<ul>
+<li><p><strong>Non-market goods or services</strong>: what makes a nation rich and prosperous? People, their dignity and purpose, their friendships and relationships, their creativity and their love. Gross domestic product cannot measure any of that because they are not measurable at all. GDP uses market values, that is, prices. Things that are not bought or sold in a market, and therefore are do not have a market value, cannot count. If a father hires a babysitter and plays videogames, the babysitter services and the in-game purchases count as part of GDP. If the father had taken care of his kids himself, GDP would not have reflected it. More broadly, any good or service provided out of the market does not count as part of GDP: for example, caring for family members, home cooking, cleaning and laundry (when done by family members), home repair, volunteering, homeschooling, or farming your own food. Gifts and donations, which imply a real benefit to the recipient (and often, also to the donor) are not counted.</p></li>
+<li><p><strong>Market bads and disservices</strong>: There are many products that count as part of GDP (for example, pornography, media violence, abortion, slanderous social media campaigns, and addiction-producing games or chemicals) that actively reduce welfare. Producers of these items do not pay for the costs they impose on others – in many cases, direct producers and consumers are harmed, as well. To take an example, lying on social media: the victim suffers with no compensating benefit, the liars damage their souls, the people read or repost the lies come to believe something that is not true.</p></li>
+<li><p><strong>Unrecorded market values</strong>: Some activities <em>should</em> count in GDP because they have market value but, because they are not reported, they do not enter the official accounts. <em>Underground activity</em>: illegal transactions (say, hiring someone to kill someone else) or cash jobs (such as babysitting services) that are not reported to the IRS are not included in GDP.</p></li>
+<li><p><strong>Personal goods damaged by externalities</strong> such as the health of our children or our elderly, the quality of education (not just the quantity or the value of inputs), our sense of personal safety and our freedom. Think of all of the market goods or services we need to provide to deal with a bad thing. For example, an increase in crime will necessitate more police services, county jails, ambulances, emergency rooms, courts, and prisons. A reduction in the quality of the air we breathe due to pollution requires more spending on health care. An increase in the provision of these services is hardly desirable: we would prefer not to need them. Sometimes people refer to this as “the Broken Window fallacy:” a window-breaking spree by hooligans would mean more window-repair services, and therefore more GDP. But this is hardly the way to make a country prosperous.</p></li>
+<li><p><strong>Changes in the quality of goods and services</strong>: over the last few decades, computers have been getting much cheaper and much more powerful. GDP will count the reduction in market value, but not the increase in productivity.</p></li>
+<li><p><strong>Inequality and fairness</strong>: GDP says nothing about whether incomes are distributed fairly or if there is exploitation or a rigged economic system, nothing about social solidarity or patriotism.</p></li>
+<li><p><strong>Financial transactions</strong>: GDP counts the financial service, for example, the brokerage fee or the transfer fee, but it does not count the value of the financing. For example, suppose that Mark and Marcia both face the same medical emergency. Marcia has enough money to face it, but Mark needs a $1000 loan from her (“Blessed be the one who takes pity and lends” (Ps 112:5)). The medical goods and services bought by both will count in GDP equally, but the additional service provided by the loan will not. (The interest payment will count as income for Marcia, but nothing will be accounted as having been “produced.”)</p></li>
+</ul>
+<p>Put it like this: when it comes to GDP, we would like to UNHIDE, accounting for: underground transactions; non-market transactions; health, education, safety, and freedom; inequality; damage from externalities; or environmental costs.</p>
+<p>A very different objection to Gross <em>Domestic</em> Product is that it counts all of the production by people residing in this country, whether they are citizens of this country or not; and it will not count production by our citizens who are living in a foreign country. There is a solution: Gross <em>National</em> Product counts all production by our nationals (wherever they reside), and only production by our nationals (excluding production by foreigners who reside in this country). For example, the profits from a Ford plant in Mexico count as part of US GNP, but not as part of US GDP; the profits from Toyota plant in Kentucky counts in US GDP but not in US GDP. For most countries, this distinction makes very little difference (the gaps between the two measures cancel out), although there are exceptions. For example, Ireland has so much foreign investment (concretely, manufacturing firms owned by foreigners, such as Intel) that its domestic production is much larger than its national income.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(WDI); <span class="fu">library</span>(dplyr); <span class="fu">library</span>(ggplot2); <span class="fu">library</span>(scales)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Warning: package 'dplyr' was built under R version 4.4.3</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>
+Attaching package: 'dplyr'</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>The following objects are masked from 'package:stats':
+
+    filter, lag</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>The following objects are masked from 'package:base':
+
+    intersect, setdiff, setequal, union</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Warning: package 'ggplot2' was built under R version 4.4.3</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Warning: package 'scales' was built under R version 4.4.3</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>ind <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="at">GDP =</span> <span class="st">"NY.GDP.PCAP.PP.CD"</span>,   <span class="co"># GDP per capita, PPP (current international $)</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>         <span class="at">GNI =</span> <span class="st">"NY.GNP.PCAP.PP.CD"</span>)   <span class="co"># GNI per capita, PPP (current international $)</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>raw <span class="ot">&lt;-</span> <span class="fu">WDI</span>(<span class="at">country =</span> <span class="st">"all"</span>, <span class="at">indicator =</span> ind,</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>           <span class="at">start =</span> <span class="dv">2000</span>, <span class="at">end =</span> <span class="fu">as.integer</span>(<span class="fu">format</span>(<span class="fu">Sys.Date</span>(), <span class="st">"%Y"</span>)),</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>           <span class="at">extra =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Drop regional/income aggregates; keep each country's latest year with both values</span></span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>dat <span class="ot">&lt;-</span> raw <span class="sc">|&gt;</span></span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(region <span class="sc">!=</span> <span class="st">"Aggregates"</span>, <span class="sc">!</span><span class="fu">is.na</span>(GDP), <span class="sc">!</span><span class="fu">is.na</span>(GNI)) <span class="sc">|&gt;</span></span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(iso3c) <span class="sc">|&gt;</span></span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">slice_max</span>(year, <span class="at">n =</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
+<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>()</span>
+<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a>yr <span class="ot">&lt;-</span> <span class="fu">paste</span>(<span class="fu">range</span>(dat<span class="sc">$</span>year), <span class="at">collapse =</span> <span class="st">"–"</span>)</span>
+<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dat, <span class="fu">aes</span>(<span class="at">x =</span> GDP, <span class="at">y =</span> GNI, <span class="at">label =</span> iso3c)) <span class="sc">+</span></span>
+<span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_abline</span>(<span class="at">slope =</span> <span class="dv">1</span>, <span class="at">intercept =</span> <span class="dv">0</span>, <span class="at">colour =</span> <span class="st">"grey60"</span>, <span class="at">linetype =</span> <span class="st">"dashed"</span>) <span class="sc">+</span></span>
+<span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">size =</span> <span class="fl">2.8</span>, <span class="at">check_overlap =</span> <span class="cn">TRUE</span>) <span class="sc">+</span></span>
+<span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_x_log10</span>(<span class="at">labels =</span> <span class="fu">label_dollar</span>()) <span class="sc">+</span></span>
+<span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_y_log10</span>(<span class="at">labels =</span> <span class="fu">label_dollar</span>()) <span class="sc">+</span></span>
+<span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"GDP per capita, PPP (current international $, log scale)"</span>,</span>
+<span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a>       <span class="at">y =</span> <span class="st">"GNI per capita, PPP (current international $, log scale)"</span>,</span>
+<span id="cb8-24"><a href="#cb8-24" aria-hidden="true" tabindex="-1"></a>       <span class="at">caption =</span> <span class="fu">paste</span>(<span class="st">"Latest available year per country,"</span>, yr, <span class="st">"· Source: World Bank WDI"</span>)) <span class="sc">+</span></span>
+<span id="cb8-25"><a href="#cb8-25" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">12</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="06-MeasuringGDP_files/figure-html/unnamed-chunk-1-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Yet another kind of objection is the distinction between production and income. In practice, the numerical difference comes down to errors of recording or omissions, but in principle these are very different things. We will discuss the Income approach in <a href="08-GDPWellbeing.html" class="quarto-xref"><span>Chapter 8</span></a>.</p>
+</section>
 </section>
 <section id="value-added-approach" class="level2" data-number="6.3">
 <h2 data-number="6.3" class="anchored" data-anchor-id="value-added-approach"><span class="header-section-number">6.3</span> Value Added Approach</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="06-MeasuringGDP_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid figure-img" width="336"></p>
+</figure>
+</div>
+</div>
+</div>
 <p>Most of what you buy was made in more than one location. Parts came from other states and other countries. Parts were produced last year. Some of it was produced by the agricultural sector, some of it by manufacturing, some of it by the service sector. The Value Added Approach allows us to distinguish between them.</p>
 <div class="keyidea">
 <p><strong>Value added</strong> is the market value of a firm’s output minus the cost of the intermediate goods and services it bought from other firms to produce that output. The U.S. Bureau of Economic Analysis defines it for a specific industry as gross output minus intermediate inputs.</p>
@@ -1209,8 +1395,8 @@ Figure&nbsp;6.3: Services as a percentage of GDP versus GDP per capita, by count
 <p>The reason is that the machine-intensive “manufacturing” part of production adds very little value compared to the intellectually-intensive parts like marketing or design.</p>
 </section>
 </section>
-<section id="real-versus-nominal-gdp" class="level2" data-number="6.4">
-<h2 data-number="6.4" class="anchored" data-anchor-id="real-versus-nominal-gdp"><span class="header-section-number">6.4</span> Real versus Nominal GDP</h2>
+<section id="sec-RealVSNominal" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="sec-RealVSNominal"><span class="header-section-number">6.4</span> Real versus Nominal GDP</h2>
 <p>Over time, prices change and quantity produced changes. If we just calculate total GDP and compare last year’s GDP to this year’s GDP, we might not know if we are seeing the effect of price changes, quantity changes, or both. We solve this by redoing the calculation but using the same set of prices for both years. If we use 2019 prices for both years, we would say that Real GDP is being expressed “in 2019 prices.”</p>
 <p>GDP (gross domestic product) is the market value of final goods and services newly produced within a nation during a fixed period of time. <em>Market value</em> means that we use the <em>prices</em> of the goods and services to add them up. But prices change independently of production: one can be going up when the other is going down.</p>
 <p>As a matter of fact, prices typically rise. That means that if you see GDP going up, a large part of that “increase” is just higher prices, not higher production. Since the “P” in GDP is about production, we don’t really care about these higher prices. We only care about what happened to production.</p>
@@ -1714,10 +1900,10 @@ Figure&nbsp;6.4
 </div>
 <section id="growth-rates-real-and-nominal" class="level3" data-number="6.4.1">
 <h3 data-number="6.4.1" class="anchored" data-anchor-id="growth-rates-real-and-nominal"><span class="header-section-number">6.4.1</span> Growth Rates: Real and Nominal</h3>
-<p>In the tables above, we calculated the growth rate of Nominal GDP and of Real GDP. Growth rates are always calculated with the same formula:</p>
-<p><span class="math display">\[
-\text{growth rate of GDP}=\left(\frac{\text{New GDP - Old GDP}}{\text{Old GDP}}\right)\times 100\%
-\]</span></p>
+<p>In the tables above, we calculated the growth rate of Nominal GDP and of Real GDP. Growth rates are always calculated with the same formula, whether you are asking about GDP, prices, or anything else:</p>
+<p><span id="eq-GrowthRate"><span class="math display">\[
+\text{growth rate}=\left(\frac{\text{New Value - Old Value}}{\text{Old Value}}\right)\times 100\%
+\tag{6.1}\]</span></span></p>
 <p>To calculate the growth in a stock’s price, for example, we would calculated (new price - old price) / old price. We multiply by 100% to make it look nice. For example, Real GDP in the United States was $24.665 trillion in the third quarter of 2026, which, compared to $24.112 in the third quarter of 2025, was</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -1726,12 +1912,17 @@ Figure&nbsp;6.4
 &amp;=2.293\%
 \end{aligned}
 \]</span></p>
-<p>The behavior of an economy during <strong>hyperinflation</strong> is a dramatic example of why we care about the real-versus-nominal distinction. In 2013, Venezuelan Nominal GDP (that is, the market value of production, using current prices) was 2.4 trillion Bolivares Fuertes. In 2020, nominal GDP was 14,000 trillion Bolivares Fuertes. The economy grew, in nominal terms, by 574,182 percent! Over 2013-2020, prices rose in Venezuela by 2,232,420 percent.</p>
-<p>The nominal growth rate, the real growth rate, and the inflation rate are related by this equation:</p>
-<p><span class="math display">\[
+<p>The <strong>nominal growth rate</strong> is the percentage increase in dollar values. The <strong>real growth rate</strong> is the percentage increase in terms of goods and services: in the case of GDP, it is the percentage increase in actual production. The <strong>inflation rate</strong> is the percentage change in prices. The nominal growth rate, the real growth rate, and the inflation rate are related by this equation:</p>
+<p><span id="eq-GrowthRateExact"><span class="math display">\[
 \left(1+\text{nominal growth rate}\right)=\left(1+\text{real growth rate}\right)\left(1+\text{inflation rate}\right)
-\]</span></p>
-<p>We can use this to calculate the real growth rate of Venezuelan GDP:</p>
+\tag{6.2}\]</span></span></p>
+<p>If the numbers are all small (say, the real growth rate is 0.02 and the inflation rate is 0.01, then you can use this approximation</p>
+<p><span id="eq-GrowthRateApprox"><span class="math display">\[
+\text{nominal growth rate}\approx\text{real growth rate}+\text{inflation rate}
+\tag{6.3}\]</span></span></p>
+<p>to find that the nominal growth rate is approximately 0.03. Using the U.S. Real GDP growth rate calculated above, and the inflation rate of 3.72, we find that the growth rate of U.S. Nominal GDP was approximately 6 percent.</p>
+<p>The behavior of an economy during <strong>hyperinflation</strong> is a dramatic example of why we care about the real-versus-nominal distinction. In 2013, Venezuelan Nominal GDP (that is, the market value of production, using current prices) was 2.4 trillion Bolivares Fuertes. In 2020, nominal GDP was 14,000 trillion Bolivares Fuertes. The economy grew, in nominal terms, by 574,182 percent! Over 2013-2020, prices rose in Venezuela by 2,232,420 percent.</p>
+<p>Then, what happened to the real growth rate of Venezuelan GDP? Because the numbers are so large, we cannot use the approximation in <a href="#eq-GrowthRateApprox" class="quarto-xref">Equation&nbsp;<span>6.3</span></a>. We must use <a href="#eq-GrowthRateExact" class="quarto-xref">Equation&nbsp;<span>6.2</span></a>:</p>
 <p><span class="math display">\[
 \begin{aligned}
 \left(1+5741.82\right) &amp;= \left(1+\text{real growth rate}\right)\left(1+22324.20\right) \\
@@ -1742,18 +1933,30 @@ Figure&nbsp;6.4
 \end{aligned}
 \]</span></p>
 <p>The real change in Venezuelan GDP was a negative 74 percent.</p>
-<p>If the numbers are all small (say, the real growth rate is 0.02 and the inflation rate is 0.01, then you can use this approximation</p>
-<p><span class="math display">\[
-\text{nominal growth rate}\approx\text{real growth rate}+\text{inflation rate}
-\]</span></p>
-<p>to find that the nominal growth rate is approximately 0.03. Using the U.S. Real GDP growth rate calculated above, and the inflation rate of 3.72, we find that the growth rate of U.S. Nominal GDP was approximately 6 percent.</p>
 </section>
 </section>
 <section id="summary" class="level2" data-number="6.5">
 <h2 data-number="6.5" class="anchored" data-anchor-id="summary"><span class="header-section-number">6.5</span> Summary</h2>
 <p>Real Gross Domestic Product is our main measure for the size of an economy. To say this, we have to make many careful definitions (including distinguishing between excluding intermediate goods and adding up values added), but we also have to make some important compromises. For example, we include all domestic production, whether or not it was produced by a citizen of this country; and we use market values, which excludes everything that has value but is not sold in a market.</p>
+</section>
+<section id="exercises" class="level2" data-number="6.6">
+<h2 data-number="6.6" class="anchored" data-anchor-id="exercises"><span class="header-section-number">6.6</span> Exercises</h2>
+<section id="interpret-the-data" class="level3" data-number="6.6.1">
+<h3 data-number="6.6.1" class="anchored" data-anchor-id="interpret-the-data"><span class="header-section-number">6.6.1</span> Interpret the data</h3>
+</section>
+<section id="think-about-it" class="level3" data-number="6.6.2">
+<h3 data-number="6.6.2" class="anchored" data-anchor-id="think-about-it"><span class="header-section-number">6.6.2</span> Think about it</h3>
+</section>
+<section id="try-it-yourself" class="level3" data-number="6.6.3">
+<h3 data-number="6.6.3" class="anchored" data-anchor-id="try-it-yourself"><span class="header-section-number">6.6.3</span> Try it yourself</h3>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-johnpaulii1991" class="csl-entry" role="listitem">
+John Paul II. 1991. <span>“Centesimus Annus.”</span> <em>Roma: Libreria Editrice Vaticana</em>. <a href="https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html">https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html</a>.
+</div>
+</div>
+</section>
 </section>
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
@@ -2272,8 +2475,8 @@ Figure&nbsp;6.4
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./07-AggregateExpenditure.html" class="pagination-link" aria-label="Aggregate Expenditure">
-        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate Expenditure</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./07-AggregateExpenditure.html" class="pagination-link" aria-label="Aggregate expenditure: the expenditure approach to measuring GDP">
+        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

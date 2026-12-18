@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="author" content="Gabriel X. Martinez">
 
-<title>10&nbsp; 08-GlobalEconomy – aMindLikeARazor</title>
+<title>10&nbsp; The Global Economy – aMindLikeARazor</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -36,8 +37,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./11-CapitalFlows.html" rel="next">
-<link href="./09-SavingInvestment.html" rel="prev">
+<link href="./11-SavingInvestment.html" rel="next">
+<link href="./09-FinancialSystem.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -77,6 +78,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -89,7 +119,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">The Economy</a></li><li class="breadcrumb-item"><a href="./10-GlobalEconomy.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">08-GlobalEconomy</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">The Economy</a></li><li class="breadcrumb-item"><a href="./10-GlobalEconomy.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Global Economy</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -187,7 +217,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./07-AggregateExpenditure.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate Expenditure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -198,14 +228,14 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./09-SavingInvestment.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
+  <a href="./09-FinancialSystem.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./10-GlobalEconomy.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">08-GlobalEconomy</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Global Economy</span></span></a>
   </div>
 </li>
       </ul>
@@ -218,26 +248,26 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./11-CapitalFlows.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
+  <a href="./11-SavingInvestment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./12-FinancialSystem.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
+  <a href="./12-ExchangeRates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./13-AssetPrices.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+  <a href="./13-ExRateDetermination.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">The Determination of the Exchange Rate in the Short Run</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./14-ExchangeRates.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
+  <a href="./14-CapitalFlows.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -249,12 +279,50 @@ ul.task-list li input[type="checkbox"] {
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
-      <span class="sidebar-item-text sidebar-link text-start">
- <span class="menu-text">Money, Banking, and Inflation</span></span>
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Money, Banking, and Inflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-MoneyBanking.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Money and Commercial Banking</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-MoneyAndInflation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Money growth and long-run inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-PurchasingPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-RealExchangeRate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
+  </div>
+</li>
+      </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
-      <span class="sidebar-item-text sidebar-link text-start">
- <span class="menu-text">Business Cycles, Unemployment, and Demand</span></span>
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Business Cycles, Unemployment, and Demand</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+  </div>
+</li>
+      </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <span class="sidebar-item-text sidebar-link text-start">
@@ -283,21 +351,38 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#exports-and-imports" id="toc-exports-and-imports" class="nav-link active" data-scroll-target="#exports-and-imports"><span class="header-section-number">10.1</span> Exports and imports</a></li>
+  <li><a href="#international-financial-transactions" id="toc-international-financial-transactions" class="nav-link" data-scroll-target="#international-financial-transactions"><span class="header-section-number">10.2</span> International financial transactions</a></li>
+  <li><a href="#a-brief-look-at-balance-of-payments-accounting" id="toc-a-brief-look-at-balance-of-payments-accounting" class="nav-link" data-scroll-target="#a-brief-look-at-balance-of-payments-accounting"><span class="header-section-number">10.3</span> A brief look at balance of payments accounting</a>
+  <ul class="collapse">
+  <li><a href="#net-reserve-accumulation-as-a-percent-of-nominal-gdp" id="toc-net-reserve-accumulation-as-a-percent-of-nominal-gdp" class="nav-link" data-scroll-target="#net-reserve-accumulation-as-a-percent-of-nominal-gdp"><span class="header-section-number">10.3.1</span> 2025 Net reserve accumulation as a percent of nominal GDP</a></li>
+  </ul></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">The Economy</a></li><li class="breadcrumb-item"><a href="./10-GlobalEconomy.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">08-GlobalEconomy</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">The Economy</a></li><li class="breadcrumb-item"><a href="./10-GlobalEconomy.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Global Economy</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">08-GlobalEconomy</span></h1>
+<h1 class="title"><span id="sec-globaleconomy" class="quarto-section-identifier"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Global Economy</span></span></h1>
 </div>
 
 
 
 <div class="quarto-title-meta">
 
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Gabriel X. Martinez </p>
+          </div>
+  </div>
     
   
     
@@ -308,10 +393,13 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>“The economy has become more global.” What does this mean? It means, for example, that many of the goods and services we buy were not produced in this country (or that they used foreign raw materials or assembly). It also means that when we save, we can put our wealth in foreign banks or stock markets (and that the rest of the world can lend us its surplus wealth through our financial markets and institutions). Take a look at these two measures of globalization. First, exports and imports as a percentage of world GDP.</p>
+<p>“The economy has become more global.” What does this mean? It means, for example, that many of the goods and services we buy were not produced in this country (or that they used foreign raw materials or assembly). It also means that when we save, we can put our wealth in foreign banks or stock markets (and that the rest of the world can lend us its surplus wealth through our financial markets and institutions). Take a look at these two measures of globalization.</p>
+<section id="exports-and-imports" class="level2" data-number="10.1">
+<h2 data-number="10.1" class="anchored" data-anchor-id="exports-and-imports"><span class="header-section-number">10.1</span> Exports and imports</h2>
+<p>First, exports and imports as a percentage of world GDP.</p>
 <iframe src="https://data.worldbank.org/share/widget?indicators=NE.TRD.GNFS.ZS" width="450" height="300" frameborder="0" scrolling="no"></iframe>
 <p>The world has become much more “integrated” over the last 50 years: the proportion of GDP that is bought in a different country or sold to a different country has nearly tripled since 1970. That said, international trade was flat for a few years after the 2008 financial crisis as the world grew tired of globalization.</p>
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=21IAN&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></main></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=21IAN&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></section></main></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
 <p>You can also see that imports and exports collapse during recessions (mid 1980s, 2008, 2020): people buy much less of everything, including foreign goods.</p>
 <p>Being such a large country, international trade is much less important for the US than for the rest of the world: while in 2025 exports were about 30 percent of world GDP, they were a bit less than 11 percent of US GDP.&nbsp; Nevertheless, the American economy has certainly become more globally integrated since World War II, although our global integration has receded since the global financial crisis.</p>
 <p>There is a pattern to rises and falls of exports and imports.&nbsp; During recessions, people buy fewer things, including fewer foreign goods and services (that’s imports, the red line).&nbsp; If the US falls into a recession (all those grey bars), US imports will fall, sometimes pretty dramatically: in 2008 imports fell by more than five percentage points of GDP.</p>
@@ -319,6 +407,9 @@ ul.task-list li input[type="checkbox"] {
 <p>Likewise, when our trade partners enter into recession, they buy fewer things, including fewer US goods.&nbsp; This appears as a reduction in US exports (the blue line).&nbsp;</p>
 <p><strong>Exports</strong> are foreign purchases of domestic goods.</p>
 <p>In the early 1980s, exports fell, pushing our own GDP down.&nbsp; One reason for this was that many of our trade partners suffered economic collapse: is one mechanism for international transmission of business cycles.&nbsp; Another reason for the decline in exports was the appreciation of the US dollar in the early part of the decade.</p>
+
+<section id="international-financial-transactions" class="level2" data-number="10.2">
+<h2 data-number="10.2" data-anchor-id="international-financial-transactions"><span class="header-section-number">10.2</span> International financial transactions</h2>
 <p>Another measure of integration with the global economy is our decision to use the international financial system to allocate our savings: placing our wealth in foreign banks, foreign stock markets, foreign bond markets, etc. The following graph shows US ownership of foreign stock shares. In 2024 this exceeded 12 trillion dollars, most of it in other advanced economies or in jurisdictions that have their low taxes.</p>
 <p>U.S. holdings of foreign equities (common stock, fund shares and other equity) rose from $5,253 billion in 2007 to $12,095 billion in 2024. Advanced economies account for most of the total, and the Caribbean financial centers grew from $615 billion to $2,482 billion.</p>
 <p><strong>U.S. Holdings of Foreign Equities</strong></p>
@@ -345,11 +436,34 @@ A US liability = a foreign asset.&nbsp; US residents will have to pay back that 
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/CPISinvestmentholdings.png" class="img-fluid figure-img"></p>
-<figcaption>Source: IMF’s Portfolio Investment Positions by Counterpart Economy (PIP) dataset https://data.imf.org/en/datasets/IMF.STA:PIP</figcaption>
+<figcaption>Source: IMF’s Portfolio Investment Positions by Counterpart Economy (PIP) dataset https://data.imf.org/en/datasets/IMF.STA:PIP. The figures are the amount of other region’s securities held by that region’s residents; intra-region holdings are not counted.</figcaption>
 </figure>
 </div>
+</section>
+<section id="a-brief-look-at-balance-of-payments-accounting" class="level2" data-number="10.3">
+<h2 data-number="10.3" data-anchor-id="a-brief-look-at-balance-of-payments-accounting"><span class="header-section-number">10.3</span> A brief look at balance of payments accounting</h2>
+<p>US domestic residents make payments to foreigners in exchange for foreign goods, foreign services, or foreign financial assets. Foreign residents make payments to US residents in exchange for US goods, US services, or US financial assets. Very simply put, the sum of all <strong>payments to</strong> the US and <strong>payments from</strong> the US have to balance, that is, add up to zero.</p>
+<p>An Australian buys a refrigerator from a California firm (a US export of a good). The same Australian spends $1000 at Disneyland (a US export of a service). Meanwhile, an American travels in a cruise on a European river (a US import of a service) and buys some souvenirs (a US import of goods).</p>
+<p>A Frenchman opens a $10,000 bank account in New York, buys $10,000 worth of stock in the New York Stock Exchange, and a $1 million apartment in Manhattan. These are Capital Inflows (increased holdings by a foreign resident of US bank deposits, US portfolio assets, and US real estate, respectively). If the Frenchman decided to bring some money into the US and start a business, it would be considered foreign direct investment into the US (and if he bought futures or options contracts, it would be listed under “US derivatives owned by foreigners”). In all of these cases, the US owes something to the Frenchman, so this can be thought of as “increase in US liabilities” (or as a reduction in US assets).</p>
+<p>If the US Central Bank (the Federal Reserve) buys gold or foreign currencies, this is called “US Net Reserve Accumulation.”</p>
+<p>Exports of US goods and services and foreign accumulation of US assets are <em>payments to</em> the US. Imports, US accumulation of foreign assets, and US accumulation of reserves are all <em>payments from</em> the US. The payments to and payments from have to add up to zero</p>
+<p><span class="math display">\[
+Exports+Capital\ Inflows=Imports+Capital\ Outflows+Accumulation\ of\ Reserves
+\]</span></p>
+<p>We can rearrange to say</p>
+<p><span id="eq-BOPaccounting"><span class="math display">\[
+Net\ Exports+Net\ Capital\ Inflows=Accumulation\ of\ Reserves
+\tag{10.1}\]</span></span></p>
+<p>Why would a country accumulate reserves? The most important reason is to defend a fixed exchange rate. China, Hong Kong, Saudi Arabia, the UAE and Denmark all have explicit “pegs” (an official, unchanging value of their currency relative to another currency) and they defend this peg with by buying or selling the other currency, which they hold as reserve. The Central Banks of India and Türkiye (as well as Argentina and Singapore) often intervene in the foreign exchange market to guide the path of the exchange rate or to stabilize it.</p>
+<p>Countries like Canada or the US, or the European Union do not control the value of their currencies.</p>
+<p>Two exceptions: Mexico experienced large reserve accumulation (in spite of a flexible exchange rate) because of high interest yields on existing reserves (and sales of dollars to the central bank by the central government and state-owned companies, to build a cushion against possible shocks). China keeps a managed crawling band, but in 2025 its net capital inflows were negative (meaning that it accumulated foreign assets), which balanced its net export surplus.</p>
+<section id="net-reserve-accumulation-as-a-percent-of-nominal-gdp" class="level3" data-number="10.3.1">
+<h3 data-number="10.3.1" data-anchor-id="net-reserve-accumulation-as-a-percent-of-nominal-gdp"><span class="header-section-number">10.3.1</span> 2025 Net reserve accumulation as a percent of nominal GDP</h3>
+<p><img src="images/clipboard-181254224.png" class="img-fluid"></p>
 
 
+</section>
+</section>
 
  <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -856,13 +970,13 @@ A US liability = a foreign asset.&nbsp; US residents will have to pay back that 
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="./09-SavingInvestment.html" class="pagination-link" aria-label="Saving and Investment">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span>
+      <a href="./09-FinancialSystem.html" class="pagination-link" aria-label="The Financial System">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">The Financial System</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./11-CapitalFlows.html" class="pagination-link" aria-label="Capital Flows and Trade Imbalances">
-        <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./11-SavingInvestment.html" class="pagination-link" aria-label="Saving and Investment">
+        <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

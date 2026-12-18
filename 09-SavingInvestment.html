@@ -78,6 +78,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -206,7 +235,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./10-GlobalEconomy.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">08-GlobalEconomy</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Global Economy</span></span></a>
   </div>
 </li>
       </ul>
@@ -284,8 +313,40 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#determinants-of-saving" id="toc-determinants-of-saving" class="nav-link active" data-scroll-target="#determinants-of-saving"><span class="header-section-number">9.1</span> Determinants of saving</a>
+  <ul class="collapse">
+  <li><a href="#income-and-its-growth" id="toc-income-and-its-growth" class="nav-link" data-scroll-target="#income-and-its-growth"><span class="header-section-number">9.1.1</span> 1. Income and its growth</a></li>
+  <li><a href="#wealth-and-uncertainty" id="toc-wealth-and-uncertainty" class="nav-link" data-scroll-target="#wealth-and-uncertainty"><span class="header-section-number">9.1.2</span> 2. Wealth and Uncertainty</a></li>
+  <li><a href="#government-policy" id="toc-government-policy" class="nav-link" data-scroll-target="#government-policy"><span class="header-section-number">9.1.3</span> 3. Government policy</a></li>
+  <li><a href="#interest-rates-inflation-and-finance" id="toc-interest-rates-inflation-and-finance" class="nav-link" data-scroll-target="#interest-rates-inflation-and-finance"><span class="header-section-number">9.1.4</span> 4. Interest rates, inflation, and finance</a></li>
+  <li><a href="#determinants-of-capital-inflows" id="toc-determinants-of-capital-inflows" class="nav-link" data-scroll-target="#determinants-of-capital-inflows"><span class="header-section-number">9.1.5</span> 5. Determinants of Capital Inflows</a></li>
+  </ul></li>
+  <li><a href="#determinants-of-investment" id="toc-determinants-of-investment" class="nav-link" data-scroll-target="#determinants-of-investment"><span class="header-section-number">9.2</span> Determinants of Investment</a>
+  <ul class="collapse">
+  <li><a href="#the-cost-of-capital" id="toc-the-cost-of-capital" class="nav-link" data-scroll-target="#the-cost-of-capital"><span class="header-section-number">9.2.1</span> 1. The cost of capital</a></li>
+  <li><a href="#expected-sales" id="toc-expected-sales" class="nav-link" data-scroll-target="#expected-sales"><span class="header-section-number">9.2.2</span> 2. Expected sales</a></li>
+  <li><a href="#financing-conditions" id="toc-financing-conditions" class="nav-link" data-scroll-target="#financing-conditions"><span class="header-section-number">9.2.3</span> 3. Financing conditions</a></li>
+  <li><a href="#uncertainty" id="toc-uncertainty" class="nav-link" data-scroll-target="#uncertainty"><span class="header-section-number">9.2.4</span> 4. Uncertainty</a></li>
+  <li><a href="#taxes-and-regulations" id="toc-taxes-and-regulations" class="nav-link" data-scroll-target="#taxes-and-regulations"><span class="header-section-number">9.2.5</span> 5. Taxes and regulations</a></li>
+  <li><a href="#technology-and-the-composition-of-capital" id="toc-technology-and-the-composition-of-capital" class="nav-link" data-scroll-target="#technology-and-the-composition-of-capital"><span class="header-section-number">9.2.6</span> 6. Technology and the composition of capital</a></li>
+  </ul></li>
+  <li><a href="#crowding-out" id="toc-crowding-out" class="nav-link" data-scroll-target="#crowding-out"><span class="header-section-number">9.3</span> Crowding Out</a></li>
+  <li><a href="#investment-boom" id="toc-investment-boom" class="nav-link" data-scroll-target="#investment-boom"><span class="header-section-number">9.4</span> Investment Boom</a></li>
+  <li><a href="#global-savings-glut" id="toc-global-savings-glut" class="nav-link" data-scroll-target="#global-savings-glut"><span class="header-section-number">9.5</span> Global Savings Glut</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">9.6</span> Summary</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">9.7</span> Exercises</a>
+  <ul class="collapse">
+  <li><a href="#interpret-the-data" id="toc-interpret-the-data" class="nav-link" data-scroll-target="#interpret-the-data"><span class="header-section-number">9.7.1</span> Interpret the data</a></li>
+  <li><a href="#think-about-it" id="toc-think-about-it" class="nav-link" data-scroll-target="#think-about-it"><span class="header-section-number">9.7.2</span> Think about it</a></li>
+  <li><a href="#try-it-yourself" id="toc-try-it-yourself" class="nav-link" data-scroll-target="#try-it-yourself"><span class="header-section-number">9.7.3</span> Try it yourself</a></li>
+  </ul></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -315,8 +376,235 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p>“A high Federal deficit is keeping mortgage rates high.” “Interest rates falls in the United States as the rest of the world saves more.” “The US investment boom outstrips domestic resources.”</p>
+<p>In this book, we will be looking at the financial market in many ways. Here is the first way: the interaction between the uses of funds for investment and the sources of those funds (national saving and foreign capital flows), called the Market for Loanable Funds.</p>
+<p><em>Investment</em> is purchases of new capital goods (such as machines, buildings, and software). To finance these purchases, a business needs funds that it can borrow: <strong>loanable funds</strong>. Someone must have saved: the business itself, other businesses, families, governments, or possibly foreigners. This leads to an equation:</p>
+<p><span id="eq-uses-sources"><span class="math display">\[
+\underbrace{I}_{\text{uses of loanable funds}} = \underbrace{S + KI}_{\text{sources of loanable funds}}
+\tag{9.1}\]</span></span></p>
+<p>A business’s use for loanable funds is to purchase capital. What are the sources of loanable funds?</p>
+<ul>
+<li><p>Foreign saving, known as net capital inflows <span class="math inline">\(KI\)</span>. In this chapter, we will take net capital inflows as a fixed number, and will say more about them in <a href="11-CapitalFlows.html" class="quarto-xref"><span>Chapter 11</span></a>.</p></li>
+<li><p>National saving, <span class="math inline">\(S\)</span></p>
+<ul>
+<li><p>Private saving, <span class="math inline">\(S_{private}=Income-Saving-Taxes\)</span></p></li>
+<li><p>Public saving, <span class="math inline">\(S_{public}=Taxes-\text{Government Spending}\)</span></p></li>
+</ul></li>
+</ul>
+<p>Why do people save? In surveys, people give answers such as retirement and bequests to heirs, having a buffer to deal with unexpected declines in income or unexpected expenses, and purchases of durable goods (refrigerators, etc.). These savings can be thought of as the <strong>supply of loanable funds</strong> because savers make these funds available in the financial market to be lent to borrowers.</p>
+<p>The most important determinant of people’s supply of loanable funds is a person’s current level of income (and expected growth of income). Research has also established that wealth and age matter (more working-age people in a country means more saving). Rather naturally, increases in uncertainty and volatility increase people’s desire to save. Government policy affects saving directly (because taxes and government spending determine public saving) and indirectly, through regulations and incentives. In a diagram with “Billions of Dollars” on the horizontal axis and <span class="math inline">\(r\)</span> (the interest rate) on the vertical axis, any change in these factors that increases saving will shift the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve to the right.</p>
+<p>What about the interest rate? The best research is that the interest rate barely has any effect on the amount of domestic saving, or perhaps just a small positive effect. In a diagram, higher interest rates move the economy up and to the right along the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve.</p>
+<p>Now, let us think about the demand for loanable funds. Loanable funds are used to buy capital goods. Why do businesses buy capital? Business investment depends on the cost of capital (mainly the interest rate), the expected return on capital (which depends on profit forecasts and the state of the economy), and the availability of credit (determined by the state and the quality of the financial system). Higher real interest rates move the economy down and to the left along the Investment curve. The other factors shift the curve. For example, expectations of higher future profits increase the amount of investment at any interest rate: in a diagram with “Billions of Dollars” on the horizontal axis and <span class="math inline">\(r\)</span> (the interest rate) on the vertical axis, the <span class="math inline">\(Investment\)</span> curve will shift to the right.</p>
+<section id="determinants-of-saving" class="level2 deeper" data-number="9.1">
+<h2 data-number="9.1" class="anchored" data-anchor-id="determinants-of-saving"><span class="header-section-number">9.1</span> Determinants of saving</h2>
+<section id="income-and-its-growth" class="level3" data-number="9.1.1">
+<h3 data-number="9.1.1" class="anchored" data-anchor-id="income-and-its-growth"><span class="header-section-number">9.1.1</span> 1. Income and its growth</h3>
+<ul>
+<li><p>Saving rates rise with income. The poorest people might negative saving rates (accumulating debts rather than assets); as your income rises, you save more.</p></li>
+<li><p>Saving rates rise when population or income rises faster. Younger workers tend to save more than retirees: if the incomes (or the numbers) of the young are rising, there will be more saving. A larger cohort of older workers reduces saving.</p></li>
+<li><p>Saving rates are higher when income gains are unexpected.</p></li>
+<li><p>Saving rates are higher for income gains that are expected to be permanent, compared to one-off increases in income.</p></li>
+</ul>
+</section>
+<section id="wealth-and-uncertainty" class="level3" data-number="9.1.2">
+<h3 data-number="9.1.2" class="anchored" data-anchor-id="wealth-and-uncertainty"><span class="header-section-number">9.1.2</span> 2. Wealth and Uncertainty</h3>
+<ul>
+<li><p>Less wealth: people often save for with a particular future purchase in mind. If wealth falls (due to a stock market crash, for example), people save more. For example, saving rates fell during the 2004-2006 housing boom; the rose quickly during the financial crisis and its aftermath.</p></li>
+<li><p>Availability of commercial insurance or social programs (public health care, social security) reduce precautionary saving.</p></li>
+<li><p>Higher income uncertainty (e.g., more fear or concerns about unemployment) raises saving.</p></li>
+</ul>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=228AH&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</section>
+<section id="government-policy" class="level3" data-number="9.1.3">
+<h3 data-number="9.1.3" class="anchored" data-anchor-id="government-policy"><span class="header-section-number">9.1.3</span> 3. Government policy</h3>
+<ul>
+<li><p>Changes in public saving change national saving directly. Higher taxes or lower government spending will increase national saving.</p></li>
+<li><p>Policies that reduce people’s need for private saving: for example, government-funded retirement programs.</p></li>
+<li><p>Expectations of higher taxes raise saving. This can take the shape of an announcement of future higher taxes, or people’s belief that lower taxes today will lead to more debts and higher taxes to pay them.</p></li>
+<li><p>Specific policies, such as IRAs and 401(k)s.</p></li>
+</ul>
+</section>
+<section id="interest-rates-inflation-and-finance" class="level3" data-number="9.1.4">
+<h3 data-number="9.1.4" class="anchored" data-anchor-id="interest-rates-inflation-and-finance"><span class="header-section-number">9.1.4</span> 4. Interest rates, inflation, and finance</h3>
+<ul>
+<li><p>Higher interest rates increase the cost of current consumption (the substitution effect) but increase future wealth (income effect): the result is ambiguous in theory and very small in practice.</p>
+<ul>
+<li><p>Spending on big ticket items like cars and appliances is very sensitive to interest rates: these purchases can be postponed and are often financed with debt.</p></li>
+<li><p>Spending on non-durables or services is less sensitive to interest rates. Here is where much of the ambiguity may happen: higher interest rates increase a saver’s return on saved funds, increasing this kind of consumption; but they also make credit-card debt more expensive. This group is the largest part of consumption.</p></li>
+<li><p>Spending on necessities and housing services (e.g., rent, heating, food) is not at all sensitive to interest rates. Very few people look at the interest rate while at the grocery store.</p></li>
+</ul></li>
+<li><p>Reform of the financial sector that reduces inflation and liberalizes interest rates tends to mobilize saving, increasing saving rates. On the other hand, financial liberalization that increases the availability of credit tends to reduce the incentive to save.</p></li>
+</ul>
+</section>
+<section id="determinants-of-capital-inflows" class="level3" data-number="9.1.5">
+<h3 data-number="9.1.5" class="anchored" data-anchor-id="determinants-of-capital-inflows"><span class="header-section-number">9.1.5</span> 5. Determinants of Capital Inflows</h3>
+<p>More will be said in <a href="11-CapitalFlows.html" class="quarto-xref"><span>Chapter 11</span></a>, but for the moment we can say that a country attracts more foreign funds if other countries have abundant savings but few investment opportunities and if the country is perceived to be safer and growing faster.</p>
+<p>Importantly, if a country’s interest rate is high relative to the foreign interest rate, it will attract foreign funds. This source of funds, therefore, is more sensitive to interest rates.</p>
+</section>
+</section>
+<p>Suppose for a moment that suppliers of loanable funds, who are savers (both domestic and foreign), behave this way:</p>
+<p><span id="eq-savingfn"><span class="math display">\[
+S+KI=-10300+100r
+\tag{9.2}\]</span></span></p>
+<p>and businesses, who demand loanable funds to buy capital, behave this way</p>
+<p><span id="eq-investmentfn"><span class="math display">\[
+I=25000-1000r
+\tag{9.3}\]</span></span></p>
+<p>What do these numbers mean? First, pay attention to <strong>the slope of each line</strong>, that is, the number that multiplies <span class="math inline">\(r\)</span>. For the saving function, that parameter is <span class="math inline">\(100\)</span>, consistent with a relatively small effect of interest rates. The slope would be smaller if only domestic saving were considered (probably closer to 20), but since higher interest rates attract foreign funds, we will write it as 100. For the investment function, the parameter is <span class="math inline">\(1000\)</span>, consistent with a much larger effect.</p>
+<ul>
+<li><p>The saving equation says that if interest rates rise by 1 percentage point (0.01), the amount that the domestic and foreign residents save will rise by <span class="math inline">\(0.01\times 100=1 billion USD\)</span>, increasing the supply of loanable funds by that amount.</p></li>
+<li><p>The investment function says that if interest rates rise by 1 percentage point, the amount that businesses spend on new capital goods will fall by <span class="math inline">\(0.01\times 1000=10 billion USD\)</span>, reducing the demand for loanable funds by that amount.</p></li>
+</ul>
+<p>Clearly, investment is much more sensitive to interest rates than saving.</p>
+<section id="determinants-of-investment" class="level2 deeper" data-number="9.2">
+<h2 data-number="9.2" class="anchored" data-anchor-id="determinants-of-investment"><span class="header-section-number">9.2</span> Determinants of Investment</h2>
+<section id="the-cost-of-capital" class="level3" data-number="9.2.1">
+<h3 data-number="9.2.1" class="anchored" data-anchor-id="the-cost-of-capital"><span class="header-section-number">9.2.1</span> 1. The cost of capital</h3>
+<p>Funds for investment are not provided for free: businesses have to pay the owners of loanable funds for the privilege of using them. The cost of capital is mainly the real interest rate, but it also includes the depreciation rate and the price of the capital goods (e.g., the machines). Think of the real interest rate as inflation-adjusted interest rates.</p>
+<ul>
+<li><p>Purchases that are large, long-lived, and financed with debt (for example, residential structures or machinery) are likely to be highly sensitive to the interest rate. This is about 60 percent of all investment spending.</p></li>
+<li><p>Purchases of capital like intellectual property (software, research &amp; development, high-tech equipment) tend to be much less sensitive to interest rates.</p></li>
+</ul>
+</section>
+<section id="expected-sales" class="level3" data-number="9.2.2">
+<h3 data-number="9.2.2" class="anchored" data-anchor-id="expected-sales"><span class="header-section-number">9.2.2</span> 2. Expected sales</h3>
+<p>Capital goods are “produced, durable goods used to produce other goods.” Business buy capital when they expect to be able to sell those “other goods.” Thus, the expected future state of the economy helps determine business’s willingness to invest. Business confidence matters hugely investment is a bet on conditions decades ahead, so confidence can swing from depressed to delirious.</p>
+</section>
+<section id="financing-conditions" class="level3" data-number="9.2.3">
+<h3 data-number="9.2.3" class="anchored" data-anchor-id="financing-conditions"><span class="header-section-number">9.2.3</span> 3. Financing conditions</h3>
+<p>Moreover, changes in the (expected future) state in the economy have a magnified effect on investment: a better economy means businesses appear more creditworthy, which increases the funds available to them, which leads to more investment and a better economy, and so on. Conversely, in recessions firms find it harder to raise capital, because they look less creditworthy, and thus cut investment.</p>
+</section>
+<section id="uncertainty" class="level3" data-number="9.2.4">
+<h3 data-number="9.2.4" class="anchored" data-anchor-id="uncertainty"><span class="header-section-number">9.2.4</span> 4. Uncertainty</h3>
+<p>Businesses are less willing to commit billions of dollars into capital goods if they are more uncertain of the results. Here is a small illustration. The growth rate of Investment (dashed red line) became negative each time that the “Econonomic Policy Uncertainty Index” (solid blue line).</p>
+<p>The reason is that investment in capital goods is very difficult to reverse, so that waiting has value. Uncertainty also means that any positive news (e.g., an expected future increase in sales) is partly discounted</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=228CJ&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</section>
+<section id="taxes-and-regulations" class="level3" data-number="9.2.5">
+<h3 data-number="9.2.5" class="anchored" data-anchor-id="taxes-and-regulations"><span class="header-section-number">9.2.5</span> 5. Taxes and regulations</h3>
+<p>For example, if the government allows a capital good that is expected to last 10 years to be counted against income right away, capital becomes cheaper.</p>
+</section>
+<section id="technology-and-the-composition-of-capital" class="level3" data-number="9.2.6">
+<h3 data-number="9.2.6" class="anchored" data-anchor-id="technology-and-the-composition-of-capital"><span class="header-section-number">9.2.6</span> 6. Technology and the composition of capital</h3>
+<p>New technology that raises the productivity of capital raises the expected return and moves I right.</p>
+<p>The mix of capital matters for how steep I is. Intangibles are less rate-sensitive, as covered earlier.</p>
+</section>
+</section>
+<p>The following graph illustrates the market for loanable funds as purely the interaction between the sources of funds (Saving plus Net Capital Inflows) and the uses of funds (Investment Spending).</p>
+<div id="fig-SavingInvestment" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-SavingInvestment-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe src="https://www.desmos.com/calculator/ewwamx5jg8?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder="0"></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-SavingInvestment-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;9.1
+</figcaption>
+</figure>
+</div>
+<p>In <a href="#fig-SavingInvestment" class="quarto-xref">Figure&nbsp;<span>9.1</span></a>, you could see that, if the real interest rate equals 0%, the people of the country still save and still invest in new capital. That is, the <strong>horizontal intercept</strong> (the point where each of the lines touch the horizontal axis, which is the amount at <span class="math inline">\(r=0\)</span>) is a positive number.</p>
+<p>This makes sense: you save for many reasons, including as a precaution against unforeseen events: think of the horizontal intercept of the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve as the amount of saving in an economy that is independent of the interest rate. Likewise, business buy capital for many reasons, including expected future profits: think of the horizontal intercept of the <span class="math inline">\(Investment\)</span> curve as the amount of investment that happens in the economy independent of the interest rate.</p>
+<p>The third element of <a href="#fig-SavingInvestment" class="quarto-xref">Figure&nbsp;<span>9.1</span></a> you should pay attention to is the <strong>intersection</strong> between the curves: the place where the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve meets the <span class="math inline">\(Investment\)</span> curve.</p>
+<ul>
+<li><p>At the point where the curves meet, labeled “Equilibrium,” the loanable funds market is in equilibrium. Domestic and foreign savers are making available the quantity of loanable funds that businesses want to use for investment. In this graph, the number is $11,000 billion.</p></li>
+<li><p>Below the point of Equilibrium, the quantity of desired Investment is greater than the quantity of available funds. For example, at an interest rates of 5 percent, businesses want to invest $16,000 billion, but domestic and foreign savers only make $10,500 billion available. The excess demand for loanable funds will pull the interest rate up. Higher interest rates will discourage investment spending (moving up and to the left on the <span class="math inline">\(Investment\)</span> curve) and encourage saving and capital inflows (moving up and to the right on the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve).</p></li>
+<li><p>Above Equilibrium, businesses demand fewer loanable funds than are available. For example, at <span class="math inline">\(r=20\)</span> percent, domestic and foreign savers make $12,000 billion available, but businesses only want to borrow $19,000 billion. This pushes interest rates downward until they get to equilibrium.</p></li>
+</ul>
+<p>Go back to <a href="#fig-SavingInvestment" class="quarto-xref">Figure&nbsp;<span>9.1</span></a> and determine what happens to the equilibrium interest rate when (a) the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve shifts to the right and (b) when the <span class="math inline">\(Investment\)</span> curve shifts to the left.</p>
+<section id="crowding-out" class="level2" data-number="9.3">
+<h2 data-number="9.3" class="anchored" data-anchor-id="crowding-out"><span class="header-section-number">9.3</span> Crowding Out</h2>
+<p>Suppose that the government reduces its <em>budget surplus</em> (excess of tax revenues over government spending) or increases its <em>budget deficit</em> (excess of government spending over taxes.) Either way, <span class="math inline">\(Taxes - Government\ Spending\)</span> is now smaller.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> For example, for political and national-security reasons, the government embarks on a path of tax cuts and higher military spending. How will that affect the loanable funds market?</p>
+<ul>
+<li><p>Higher taxes reduce public saving because <span class="math inline">\(S_{public}=T-G\)</span>, where <span class="math inline">\(T\)</span> stands for tax revenue.</p></li>
+<li><p>Higher government spending (on the military, or on anything else) reduce public saving because <span class="math inline">\(S_{public}=T-G\)</span>, where <span class="math inline">\(G\)</span> stands for government spending.</p></li>
+</ul>
+<p>This means that, at any level of the interest rate, now there are fewer sources of loanable funds. For example, <a href="#fig-crowdingout" class="quarto-xref">Figure&nbsp;<span>9.2</span></a> is drawn as if the increase in the budget deficit were equal to $6,600 billion. While at <span class="math inline">\(r=10%\)</span> there used to be $11,000 billion available from domestic and foreign savers, now at the same interest rate there are only $4,400 billion available from the same sources. We see this shock on <a href="#fig-crowdingout" class="quarto-xref">Figure&nbsp;<span>9.2</span></a> as a shift to the left of the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve.</p>
+<p>At <span class="math inline">\(r=10%\)</span>, now there is an excess demand for loanable funds: you can see that the demand for funds on the <span class="math inline">\(Investment\)</span> curve is still $11,000 billion, yielding an excess demand of $6,600 billion (equal to the increase in the budget deficit). This excess demand pushes up the interest rate. A higher interest rate will attract more loanable funds from domestic and foreign savers (moving up and to the right on the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve) and, very importantly, will discourage businesses from borrowing to finance investment projects, moving the market up and to the left on the <span class="math inline">\(Investment\)</span> curve.</p>
+<p>The $6,000 billion increase in the budget deficit has (a) resulted in higher interest rates (from 10% to 16%), which has (b) encouraged a small amount of additional private saving ($600 billion), but also (c) discouraged investment spending (which fell from $11,000 to $5,000 billion.</p>
+<div id="fig-crowdingout" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-crowdingout-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe src="https://www.desmos.com/calculator/rcas4mpynw?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder="0"></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-crowdingout-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;9.2
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="investment-boom" class="level2" data-number="9.4">
+<h2 data-number="9.4" class="anchored" data-anchor-id="investment-boom"><span class="header-section-number">9.4</span> Investment Boom</h2>
+<p>What happens if some businesses decide to increase their capital spending? Investment spending will be larger at any interest rate, creating an excess demand for loanable funds and pushing up interest rates. Let us work it out.</p>
+<iframe src="https://www.desmos.com/calculator/bntnpnt4q7?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder="0"></iframe>
+<p>Suppose that the technology sector of the economy decides to splurge on $5,500 billion of capital goods – data centers, chips, software, electricity, water, and so on – as a response to changes in the available technology (and not due to changes in interest rates). Evidently, at unchanged interest rates, this means that an excess demand for loanable funds of $5,500 billion opens up, pulling interest rates upward.</p>
+<p>Higher interest rates will encourage saving (a little bit) and <em>discourage other businesses’ investment</em>. That is, while the technology sector’s capital expenditure booms, other industries – real estate, manufacturing, health care, education – face higher borrowing costs and cut their investment plans.</p>
+<p>Eventually, a new equilibrium is reached: interest rates rise from 10% to 15%, which has increased the amount of saving from $11,000 to $11,500 billion. Notice that this increase in saving is not enough to finance the additional $5,500 billion demanded by the technology sector (saving would have had to have risen to $16,500 billion). Thus, other industries’ investment must have fallen by $5,000 billion.</p>
+</section>
+<section id="global-savings-glut" class="level2" data-number="9.5">
+<h2 data-number="9.5" class="anchored" data-anchor-id="global-savings-glut"><span class="header-section-number">9.5</span> Global Savings Glut</h2>
+<p>Suppose that the rest of the world is saving more: foreign governments are have cut their deficits and are running balanced budgets. Foreign financial systems have improved and are mobilizing more savings. How will that affect our country?</p>
+<p>Concretely, suppose that net capital inflows available to our country have increased by $3,300 billion at any level of the interest rate.</p>
+<iframe src="https://www.desmos.com/calculator/9xsvzyutzt?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder="0"></iframe>
+<p>At the previous level of the interest rate, <span class="math inline">\(r=10%\)</span>, now there is a $3,300 billion excess supply of loanable funds. This excess supply pushes interest rates down.</p>
+<p>You can see that the new equilibrium has risen from $11,000 billion to $14,000 billion. Why is the new equilibrium not $14,300, if foreign savers are lending us an additional $3,300 billion? Because, as interest rates fall, the quantity supplied of loanable funds shrinks a little bit (domestic savers save $3,000 less), moving the market down and to the left along the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve.</p>
+<p>At the same time, the quantity demanded of loanable funds rises, as businesses find it more attractive to borrow to finance purchases of capital goods. Investment has risen by $3,000 billion.</p>
+</section>
+<section id="summary" class="level2" data-number="9.6">
+<h2 data-number="9.6" class="anchored" data-anchor-id="summary"><span class="header-section-number">9.6</span> Summary</h2>
+<p>The market for loanable funds connects the sources of funds (savers, domestic and foreign) and the uses of funds (businesses who want to buy new capital). Domestic saving is largely determined by wealth and income, with interest rates playing a minor role; interest rates are a much larger determinant of foreign saving that is made available to our country (capital inflows). This is drawn as a very steep <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve in a graph with interest rates on the vertical axis and billions of dollars on the horizontal axis. Investment spending is significantly affected by the interest rate (which is why the <span class="math inline">\(Investment\)</span> curve is drawn as a relatively flat curve) and by factors such as confidence and expectations of future profits.</p>
+<p>Changes in the interest rate bring about equilibrium in the loanable funds market. An excess demand for funds (<span class="math inline">\(Investment&gt;Saving+Capital\ Inflows\)</span>) pulls the interest rate upward, reducing investment spending, increasing capital inflows and, to a lesser degree, domestic saving. An excess supply of funds (<span class="math inline">\(Saving+Capital\ Inflows&gt;Investment\)</span>) pushes interest rates down, increasing investment while capital inflows (and, to a lesser extent, saving) decreases. The market is in equilibrium when the quantity supplied of loanable funds (by domestic and foreign savers) is equal to the quantity demanded of funds (by investors into capital goods).</p>
+<p>Changes of interest rates in the loanable funds</p>
+</section>
+<section id="exercises" class="level2" data-number="9.7">
+<h2 data-number="9.7" class="anchored" data-anchor-id="exercises"><span class="header-section-number">9.7</span> Exercises</h2>
+<section id="interpret-the-data" class="level3" data-number="9.7.1">
+<h3 data-number="9.7.1" class="anchored" data-anchor-id="interpret-the-data"><span class="header-section-number">9.7.1</span> Interpret the data</h3>
+<ol type="1">
+<li>Fear and saving: What do you think happened to the Personal Saving Rate during the Pandemic or right after the September 11, 2001 attacks? In <a href="https://fred.stlouisfed.org/">FRED</a>, search for Personal Saving Rate and find out. (In these cases, the issue is a bit confused: the government issued large stimulus packages that people largely saved. In the case of the Pandemic, lockdowns prevented people from spending.)</li>
+<li><a href="https://fred.stlouisfed.org/series/FYFSD">This graph shows</a> the excess of tax revenues over spending (positive number, surplus). If the number is negative, it indicates a federal budget deficit. What is the trend?</li>
+<li><a href="https://fred.stlouisfed.org/release/tables?rid=53&amp;eid=1229794">This release table</a> shows you the kinds of investment in the United States. What is the biggest component of private investment? Residential investment, non-residential investment in structures, investment in equipment, investment in intellectual property products, or change in private inventories? What is the biggest component of government investment?</li>
+</ol>
+</section>
+<section id="think-about-it" class="level3" data-number="9.7.2">
+<h3 data-number="9.7.2" class="anchored" data-anchor-id="think-about-it"><span class="header-section-number">9.7.2</span> Think about it</h3>
+<ol type="1">
+<li><p>A government wants to encourage domestic investment. At the same time, it does not want to increase borrowing from foreign savers. What would you advise it to do?</p></li>
+<li><p>In the United States, between the mid-1990s and 2020, investment spending rose while domestic saving (both public and private) fell. What would you predict would happen to interest rates? Now, take a look at <a href="https://fred.stlouisfed.org/graph/?g=228PH">what actually happened</a>. What <em>else</em> do you think was happening at the same time?</p></li>
+<li><p>As the world’s population gets older (the worldwide median age has risen from 20.3 years in 1970 to 31 years in 2026, and is predicted to rise to 36 years in 2050 and to 42 by 2100), the proportion of the population that will be 65+ years old will grow (from 5.5 percent in the 1970s to 10 percent today to 17 percent in 2050). By 2100, a quarter of the world’s population will be older than today’s retirement age. What would you expect will happen to investment in capital goods? What would you advise governments to do?</p></li>
+<li><p>We have focused on physical capital, but people invest in human capital, often borrowing for their education and training. The flipside of worldwide aging is that there are fewer young people: about 38 percent of the world’s population was under 15 in 1970, about 25 percent today, and projected to be around 16 percent in 2100. If there are fewer students, there will be less demand for education: how will that shift the <span class="math inline">\(Investment\)</span> curve? What would that do to interest rates?</p></li>
+</ol>
+</section>
+<section id="try-it-yourself" class="level3" data-number="9.7.3">
+<h3 data-number="9.7.3" class="anchored" data-anchor-id="try-it-yourself"><span class="header-section-number">9.7.3</span> Try it yourself</h3>
+<ol type="1">
+<li>Using <a href="#fig-SavingInvestment" class="quarto-xref">Figure&nbsp;<span>9.1</span></a>, determine what will happen to (a) the interest rate and (b) the equilibrium quantity of investment after each of the following events. Most of these shocks effect either the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve or the <span class="math inline">\(Investment\)</span> curve, but some shocks might affect both curves in varying degrees. Some of these headlines represent <em>movements along the curve;</em>&nbsp;others represent shifts of the curve: make sure to distinguish this carefully.
+<ol type="1">
+<li>“Banks Ease Lending Standards, Small Firms Line Up for Equipment Loans”</li>
+<li>“Orders Pile Up as Economy Surges; Manufacturers Rush to Add Production Lines”</li>
+<li>“Hiring Boom Has Young Workers Stashing Away Raises, Survey Finds”</li>
+<li>“Deficit Hits $2.4 Trillion; Mortgage Rates Climb as Government Borrowing Absorbs Savings”</li>
+<li>“Corporate Tax Increase Dents Business Plans as Firms Rethink New Factories”</li>
+<li>“Layoff Fears Send Household Saving Rate Soaring to a Ten-Year High”</li>
+<li>“New Tax Law Lets Firms Write Off Machinery Immediately; Equipment Orders Jump”</li>
+<li>“Market Rally Has CEOs Boasting of Bold Expansion Plans”</li>
+<li>“Fed Holds Rates High; Builders Shelve Warehouse Projects as Loans Get Costly”</li>
+<li>“Banks Offer Best Savings Rates in 15 Years; Households Respond, but Only Modestly”</li>
+<li>“Retirements Surge: Nation’s Savings Pool Shrinks as Boomers Start Drawing It Down”</li>
+<li>“Baby-Boom Echo Reaches Peak Earning Years; Saving Climbs as 45-to-54 Group Hits Record Share”</li>
+<li>“Congress Expands Retirement Benefits; Economists Expect Workers to Save Less”</li>
+<li>“Trade-Policy Chaos Leaves Firms Waiting: Capital Spending Plans Put on Hold”</li>
+<li>“Stock and Home Prices Hit Record Highs; Households Cut Back on Saving as Portfolios Swell”</li>
+</ol></li>
+</ol>
 
 
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Importantly, this change in fiscal policy is <em>not</em> happening due to a change in interest rates. If it were, then we would not see a shift in the curve (as below) but a movement along. While fiscal-policy changes can in principle be driven by interest rates, this is rather rare (and mainly higher taxes and lower spending the response to a budget crisis). Lower taxes and more spending are typically driven by political considerations.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -828,8 +1116,8 @@ ul.task-list li input[type="checkbox"] {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./10-GlobalEconomy.html" class="pagination-link" aria-label="08-GlobalEconomy">
-        <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">08-GlobalEconomy</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./10-GlobalEconomy.html" class="pagination-link" aria-label="The Global Economy">
+        <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Global Economy</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

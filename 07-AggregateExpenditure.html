@@ -8,7 +8,7 @@
 
 <meta name="author" content="Gabriel X. Martinez">
 
-<title>7&nbsp; Aggregate Expenditure – aMindLikeARazor</title>
+<title>7&nbsp; Aggregate expenditure: the expenditure approach to measuring GDP – aMindLikeARazor</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -77,6 +77,9 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -119,7 +122,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">The Economy</a></li><li class="breadcrumb-item"><a href="./07-AggregateExpenditure.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate Expenditure</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">The Economy</a></li><li class="breadcrumb-item"><a href="./07-AggregateExpenditure.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -217,7 +220,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./07-AggregateExpenditure.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate Expenditure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -228,14 +231,14 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./09-SavingInvestment.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
+  <a href="./09-FinancialSystem.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./10-GlobalEconomy.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">08-GlobalEconomy</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Global Economy</span></span></a>
   </div>
 </li>
       </ul>
@@ -248,26 +251,26 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./11-CapitalFlows.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
+  <a href="./11-SavingInvestment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./12-FinancialSystem.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
+  <a href="./12-ExchangeRates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./13-AssetPrices.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+  <a href="./13-ExRateDetermination.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">The Determination of the Exchange Rate in the Short Run</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./14-ExchangeRates.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
+  <a href="./14-CapitalFlows.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -279,12 +282,50 @@ window.Quarto = {
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
-      <span class="sidebar-item-text sidebar-link text-start">
- <span class="menu-text">Money, Banking, and Inflation</span></span>
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Money, Banking, and Inflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-MoneyBanking.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Money and Commercial Banking</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-MoneyAndInflation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Money growth and long-run inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-PurchasingPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-RealExchangeRate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
+  </div>
+</li>
+      </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
-      <span class="sidebar-item-text sidebar-link text-start">
- <span class="menu-text">Business Cycles, Unemployment, and Demand</span></span>
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Business Cycles, Unemployment, and Demand</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+  </div>
+</li>
+      </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <span class="sidebar-item-text sidebar-link text-start">
@@ -318,16 +359,45 @@ window.Quarto = {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#expenditure-approach" id="toc-expenditure-approach" class="nav-link active" data-scroll-target="#expenditure-approach"><span class="header-section-number">7.1</span> Expenditure Approach</a></li>
+  <li><a href="#readings" id="toc-readings" class="nav-link active" data-scroll-target="#readings"><span class="header-section-number">7.1</span> Readings</a></li>
+  <li><a href="#the-expenditure-approach" id="toc-the-expenditure-approach" class="nav-link" data-scroll-target="#the-expenditure-approach"><span class="header-section-number">7.2</span> The expenditure approach</a></li>
+  <li><a href="#household-consumption-spending" id="toc-household-consumption-spending" class="nav-link" data-scroll-target="#household-consumption-spending"><span class="header-section-number">7.3</span> Household consumption spending</a>
+  <ul class="collapse">
+  <li><a href="#the-consumption-function" id="toc-the-consumption-function" class="nav-link" data-scroll-target="#the-consumption-function"><span class="header-section-number">7.3.1</span> The consumption function</a></li>
+  </ul></li>
+  <li><a href="#investment-spending" id="toc-investment-spending" class="nav-link" data-scroll-target="#investment-spending"><span class="header-section-number">7.4</span> Investment spending</a>
+  <ul class="collapse">
+  <li><a href="#determinants-of-investment" id="toc-determinants-of-investment" class="nav-link" data-scroll-target="#determinants-of-investment"><span class="header-section-number">7.4.1</span> Determinants of investment</a></li>
+  </ul></li>
+  <li><a href="#net-exports" id="toc-net-exports" class="nav-link" data-scroll-target="#net-exports"><span class="header-section-number">7.5</span> Net Exports</a>
+  <ul class="collapse">
+  <li><a href="#exports" id="toc-exports" class="nav-link" data-scroll-target="#exports"><span class="header-section-number">7.5.1</span> Exports</a></li>
+  <li><a href="#imports" id="toc-imports" class="nav-link" data-scroll-target="#imports"><span class="header-section-number">7.5.2</span> Imports</a></li>
+  </ul></li>
+  <li><a href="#government-spending" id="toc-government-spending" class="nav-link" data-scroll-target="#government-spending"><span class="header-section-number">7.6</span> Government spending</a>
+  <ul class="collapse">
+  <li><a href="#federal-spending" id="toc-federal-spending" class="nav-link" data-scroll-target="#federal-spending"><span class="header-section-number">7.6.1</span> Federal spending</a></li>
+  <li><a href="#state-and-local" id="toc-state-and-local" class="nav-link" data-scroll-target="#state-and-local"><span class="header-section-number">7.6.2</span> State and local</a></li>
+  </ul></li>
+  <li><a href="#the-data" id="toc-the-data" class="nav-link" data-scroll-target="#the-data"><span class="header-section-number">7.7</span> The data</a>
+  <ul class="collapse">
+  <li><a href="#how-does-expenditure-in-the-us-compare-with-other-countries" id="toc-how-does-expenditure-in-the-us-compare-with-other-countries" class="nav-link" data-scroll-target="#how-does-expenditure-in-the-us-compare-with-other-countries"><span class="header-section-number">7.7.1</span> How does expenditure in the US compare with other countries?</a></li>
+  </ul></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">7.8</span> Exercises</a>
+  <ul class="collapse">
+  <li><a href="#interpret-the-data" id="toc-interpret-the-data" class="nav-link" data-scroll-target="#interpret-the-data"><span class="header-section-number">7.8.1</span> Interpret the data</a></li>
+  <li><a href="#think-about-it" id="toc-think-about-it" class="nav-link" data-scroll-target="#think-about-it"><span class="header-section-number">7.8.2</span> Think about it</a></li>
+  <li><a href="#try-it-yourself" id="toc-try-it-yourself" class="nav-link" data-scroll-target="#try-it-yourself"><span class="header-section-number">7.8.3</span> Try it yourself</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">The Economy</a></li><li class="breadcrumb-item"><a href="./07-AggregateExpenditure.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate Expenditure</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">The Economy</a></li><li class="breadcrumb-item"><a href="./07-AggregateExpenditure.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate Expenditure</span></h1>
+<h1 class="title"><span id="sec-AggregateExpenditure" class="quarto-section-identifier"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></span></h1>
 </div>
 
 
@@ -350,18 +420,246 @@ window.Quarto = {
 </header>
 
 
-<p>We can use expenditure on final goods as another way of measuring production. If someone buys a thing, that thing must have been produced. And if someone spends $10 on something, that tells you that its market value was $10.</p>
-<p>We are focusing on how much was spent on final goods. “Final” means that it was purchased by its final user: the person or organization that will use it for its intended purpose. For example,</p>
-<p>A family buys flour. A bakery buys an oven. A government hires census workers. A foreign tourist buys a ticket for a theme park. Again, our “measuring stick” is market value – the prices paid for goods and services in the market. This means that goods and services not bought or sold in the market don’t get counted as part of GDP.</p>
-<section id="expenditure-approach" class="level2" data-number="7.1">
-<h2 data-number="7.1" class="anchored" data-anchor-id="expenditure-approach"><span class="header-section-number">7.1</span> Expenditure Approach</h2>
-<p>Expenditure is a fancy word for “spending.” Who spends? Who buys goods and services in an economy? Households (individuals and families), firms (for-profit businesses and not-for-profit organizations), governments (federal, state, and local), and foreigners. People, business, and governments spend when they purchase goods and services that have been produced. This means that if we sum all of expenditure on domestic goods, we have to get the number for total production, Gross Domestic Product. Because sum of expenditure must equal sum of production, we don’t just put a regular <span class="math inline">\(=\)</span> sign in this formula: we put an identity (<span class="math inline">\(\equiv\)</span>) sign. You should memorize this formula, and you should be able to explain why it is true.</p>
+<p>Expenditure on final goods is another way of measuring production. This should make intuitive sense: if someone buys a thing, that thing must have been produced. And if someone spends $10 on something, that tells you that its market value was $10. Remember that our “measuring stick” is market value – the prices paid for goods and services in the market. This means that goods and services not bought or sold in the market don’t get counted as part of GDP.</p>
+<p>Recall that our focus is spending on final goods. “Final” means that it was purchased by its final user: the person or organization that will use it for its intended purpose. For example: a family buys flour, a bakery buys an oven, a government hires census workers, a foreign tourist buys a ticket for a theme park.</p>
+<p>Adding up all of the value added in production, as we did in <a href="06-MeasuringGDP.html" class="quarto-xref"><span>Chapter 6</span></a> or adding up all of the spending on that production, as we will do in this chapter, should give exactly the same answer. Why, then, spend our time with another way of getting the same answer? Because (a) it is fun, (b) sometimes the data for one way are not available, and the second way helps us get there, and (c) because understanding the kinds of expenditure helps us understand the human motivations behind them, which (d) allows us to predict events and address problems.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="07-AggregateExpenditure_files/figure-html/unnamed-chunk-1-1.png" class="img-fluid figure-img" width="576"></p>
+</figure>
+</div>
+</div>
+</div>
+<section id="readings" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="readings"><span class="header-section-number">7.1</span> Readings</h2>
+<ol type="1">
+<li><p>Planet Money, NPR (2025). <a href="https://www.npr.org/2025/03/21/1239865438/change-gross-domestic-product-gdp">“Can We Just Change How We Measure GDP?”</a> What four categories of spending are added together to get GDP, and why are government transfers like Social Security left out?</p></li>
+<li><p>FRED Blog, Federal Reserve Bank of St.&nbsp;Louis (2018). <a href="https://fred.stlouisfed.org/blog/2018/09/do-imports-subtract-from-gdp">“Do Imports Subtract from GDP?”</a> If GDP measures domestic production, why does the formula subtract imports?</p></li>
+<li><p>U.S. Bureau of Economic Analysis (2025). <a href="https://www.bea.gov/news/blog/2025-06-03/expenditures-approach-measuring-gdp">“The Expenditures Approach to Measuring GDP”</a> What does each letter in C + I + G + X − M stand for, and why is the expenditures approach called a demand-based approach?</p></li>
+</ol>
+</section>
+<section id="the-expenditure-approach" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="the-expenditure-approach"><span class="header-section-number">7.2</span> The expenditure approach</h2>
+<p>Expenditure means spending. Who spends? Who buys goods and services in an economy?</p>
+<ul>
+<li><p>Households (individuals and families)</p></li>
+<li><p>Firms (for-profit businesses and not-for-profit organizations)</p></li>
+<li><p>Governments (federal, state, and local), and</p></li>
+<li><p>Foreigners.</p></li>
+</ul>
+<p>We say that people, business, and governments spend when they purchase goods and services that have been produced (I hope that is very obvious). Therefore, if we sum all of expenditure on domestic goods, <em>necessarily</em> we obtain total domestic production, Gross Domestic Product.</p>
+<p>Spending on <span class="math inline">\(Y\)</span>, Gross Domestic Product (also known as output, income, and production), is divided into</p>
+<ul>
+<li><p>Consumption expenditure, <span class="math inline">\(C\)</span>, the spending by households (that is, families or individuals).</p></li>
+<li><p>Private Investment Expenditure, <span class="math inline">\(I\)</span>, purchases (by firms) of new capital goods. Investment is not purchases of stocks or bonds in the financial market (that’s just a form of saving).</p></li>
+<li><p>Government Purchases of goods and services, labeled <span class="math inline">\(G\)</span>, from paper clips to airplanes.</p></li>
+<li><p>Net Exports, <span class="math inline">\(NX\)</span>, the difference between what foreigners purchase from us (exports, <span class="math inline">\(X\)</span>) and what we purchase from them (imports, <span class="math inline">\(IM\)</span>).<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p></li>
+</ul>
+<p>Because the sum of expenditure <strong>must</strong> equal the sum of production, we don’t just put a regular <span class="math inline">\(=\)</span> sign in this formula: we put an identity (<span class="math inline">\(\equiv\)</span>) sign. You should memorize this formula, and you should be able to explain why it is true.</p>
+<p><span class="math display">\[ Y \equiv C + I + G + NX \]</span></p>
+<p>Now, let us get into more detail into each category of spending.</p>
+</section>
+<section id="household-consumption-spending" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="household-consumption-spending"><span class="header-section-number">7.3</span> Household consumption spending</h2>
+<p>“Consumption” is spending by households (families or individuals) on</p>
+<ul>
+<li><p>Durable goods: cars and refrigerators, and so on (but <em>not</em> purchases of real estate). Because these purchases can be postponed, they tend to be very volatile, as show in <a href="#fig-AExp-Consumption" class="quarto-xref">Figure&nbsp;<span>7.1</span></a>. Because they are relatively big, they are typically financed by borrowing, so they are sensitive to changes in interest rates. Approximately 13 percent of all consumer spending is on durables.</p></li>
+<li><p>Nondurable goods, such as food, gasoline or clothing, denoted by the green dashed line in <a href="#fig-AExp-Consumption" class="quarto-xref">Figure&nbsp;<span>7.1</span></a>. These (mostly) necessities amount to about 21 percent of all consumer spending.</p></li>
+<li><p>Services. The biggest category is rent and “own-housing services” and it includes medical care, restaurant meals, hotel stays and rental cars, travel and tourism, and home maintenance. This is approximately 66 percent of all consumer spending and (as you can see from the red dotted line in <a href="#fig-AExp-Consumption" class="quarto-xref">Figure&nbsp;<span>7.1</span></a>) it is the most stable category of consumer spending.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<ul>
+<li>“Own-housing services” deserves a little more explanation. Renting an apartment is a service in the same way that renting a hotel room or a car are services. But what are “own-housing services”? Think about Alfred, a renter, who lives in a house and enjoys shelter: the monthly rent payment to the landlord is part of GDP. His twin sister, Anastasia, lives in an identical house, which she owns, and enjoys exactly the same shelter. We want to account for the “own-housing services” that Anastasia receives, so we “impute” the value of the housing services she receives from her owner-occupied house. About 23 percent of all consumer service spending (or 15 percent of total consumer spending) goes to all categories of housing services.</li>
+</ul></li>
+</ul>
+<div id="fig-AExp-Consumption" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-AExp-Consumption-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22a2n&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-AExp-Consumption-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.1
+</figcaption>
+</figure>
+</div>
+<p>Generally speaking, people with more <strong>disposable income</strong> (income after taxes) spend more on consumer goods. How, exactly, are disposable income and consumer spending related?</p>
 <p><span class="math display">\[
-Y \equiv C + I + G + NX
+\begin{align}
+\text{marginal propensity to consume}&amp;=\frac{\text{change in consumption}}{\text{change in disposable income}} \\
+mpc&amp;=\frac{\Delta C}{\Delta (Y-T)} \\
+mpc&amp;=\frac{$340}{$1000}=0.34
+\end{align}
 \]</span></p>
-<p>Y is Gross Domestic Product, also known as output, income, and production. Consumption expenditure, C, is spending by households (that is, families or individuals). I, Private Investment Expenditure, is not purchases of stocks or bonds in the financial market (that’s just a form of saving). I represents purchases, by firms, of machines, buildings, or software; and also residential investment (purchase or construction of new homes or apartments); and the accumulation of goods for sale (called “inventory investment”). Governments also purchase goods and services, from paper clips to airplanes. These expenditures are accounted as part of “Government Purchases.” Finally, foreigners also purchase some of our products. This is called “exports.” Some of the things that businesses, governments, or households buy were not produced in this country (domestic purchases of foreign goods are called “imports”). Since we want to measure domestic production, we need to subtract goods produced abroad that were purchased by this country’s residents.</p>
-<p>The most important letter in GDP is the P. We are summing expenditure to measure domestic production, so we need to remove imports from the calculation. We do that by subtracting imports from the sum of consumption, investment, government purchases, and exports. Put differently, we add C+I+G+NX, and NX is “Net Exports,” the difference between Exports and Imports, <span class="math inline">\(NX=X - IM\)</span>. Some people think we subtract imports because they are bad or because they reduce domestic GDP. That’s not correct. The point is much simpler: if an import is produced, there is no domestic production. Domestic production is unchanged.</p>
-<p>The confusion comes from noticing that domestic spending has changed although domestic production has not. How do you reconcile these two things?</p>
+<div class="deeper">
+<p>The <strong>marginal propensity to consume</strong> is the change in consumer spending that is associated with a given change in disposable income, and it depends on (a) the kind of consumer expenditure, (b) the temporariness of the income change, and (c) the time horizon. Looking at United States data since 1990 (and taking account the 2020 Pandemic), we can make some estimates.</p>
+<ul>
+<li>There are changes to disposable income all the time: every quarter, income after taxes might go up or down by one percentage point. Such short-term changes barely affect durable (e.g., refrigerators) and nondurable goods (e.g., food) consumption. Spending on nonhousing services (e.g., travel) changes by about $257 (and spending on housing services changes by $76) for every $1000 short-term change in disposable income, so that total consumer spending might rise by approximately $333 for every $1000 of additional temporary disposable income.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> From that we can say</li>
+</ul>
+<p><span class="math display">\[
+mpc=0.333=1/3
+\]</span></p>
+<ul>
+<li><p>Consider a big but temporary change in disposable income (e.g., a one-time bonus or a one-time government tax rebate). Spending on consumer durable goods tends to rise quite a bit (“we finally can change the refrigerator”); spending on nondurable goods and on nonhousing services changes some (maybe 10 cents for every additional dollar for each category); spending on housing services barely changes (people don’t move to a different house after just a bonus). People save most of these temporary income changes (or use them to pay off credit cards rather than buy new things). The <span class="math inline">\(mpc\)</span> for temporary income shocks has been estimated to be somewhere between 0 and 0.2.</p></li>
+<li><p>Patterns in long-term income (for example, a permanent salary raise) are a different matter. In this case, it is not really an issue of <em>marginal</em> but a question of <em>average</em>, covering a longer period of time, maybe a year to four years.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> People tend to spend the vast majority of such long-term changes in income: for every $1000, $86 on durable goods, $120 on nondurables, $157 on housing services, and $595 on nonhousing services. The average propensity to consume is approximately 0.96.</p></li>
+</ul>
+<p>You can see how closely personal consumption expenditures tracks disposable personal income. The gap between disposable personal income and overall income is personal current taxes.</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22agK&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</div>
+<p>There are non-income determinants of consumption, evidently. People buy refrigerators or go on trips or live in houses for many reasons. Some of those reasons may include:</p>
+<ul>
+<li><p>Physical necessity</p></li>
+<li><p>Social expectations</p></li>
+<li><p>Confidence about the future</p></li>
+<li><p>Changes in wealth (if your stock market portfolio gains in value or the value of your house increases, you may increase your spending)</p></li>
+<li><p>Interest rates, to a very small extent</p></li>
+</ul>
+<p>We will lump all of the consumption spending that depends on non-income factors into <strong>autonomous consumption</strong>, and denote it as <span class="math inline">\(\bar{C}\)</span>. <a href="11-SavingInvestment.html" class="quarto-xref"><span>Chapter 11</span></a> discusses these determinants in a bit more detail, from the point of view the reverse behavior: saving.</p>
+<section id="the-consumption-function" class="level3" data-number="7.3.1">
+<h3 data-number="7.3.1" class="anchored" data-anchor-id="the-consumption-function"><span class="header-section-number">7.3.1</span> The consumption function</h3>
+<p>With all of this information, we can write an equation, the Consumption Function:</p>
+<p><span id="eq-consumptionfn"><span class="math display">\[
+\underbrace{C}_{\substack{\text{household}\\ \text{consumption spending}}}
+=\underbrace{\bar{C}}_{\substack{\text{autonomous}\\ \text{consumption}}}
++\underbrace{\underbrace{mpc}_{\substack{\text{marginal propensity}\\ \text{to consume}}}\times
+\underbrace{(Y-T)}_{\substack{\text{disposable}\\ \text{income}}}}_{\text{induced consumption}}
+\tag{7.1}\]</span></span></p>
+<p>It says something remarkably simple: (a) some consumption does not depend on income, but on other factors, and we call it autonomous consumption while (b) some consumption depends on disposable income, and we call it <strong>induced consumption</strong>. The exact dependence of induced consumption on disposable income is governed by the <span class="math inline">\(mpc\)</span>.</p>
+</section>
+</section>
+<section id="investment-spending" class="level2" data-number="7.4">
+<h2 data-number="7.4" class="anchored" data-anchor-id="investment-spending"><span class="header-section-number">7.4</span> Investment spending</h2>
+<p>Investment spending, as we defined it in <a href="03-SteadyState.html" class="quarto-xref"><span>Chapter 3</span></a> is purchases of new capital goods, that is, produced, durable goods that are used to produce other goods. Investment is divided into big XXXX categories.</p>
+<ol type="1">
+<li><strong>Inventory investment</strong>, or inventory accumulation (also known as change in private inventories). If a business produces more than they can sell (or if a supermarket buys more products for sale than they are able to sell), their goods for sale, or <strong>inventory</strong>, will rise. Because these goods were, in effect, bought by the business itself, they are part of business spending; because they are intended for resale, they are part of investment.</li>
+</ol>
+<p><span class="math display">\[
+\text{inventory accumulation}=\text{end of period inventory}-\text{beginning of period inventory}
+\]</span></p>
+<ol start="2" type="1">
+<li><strong>Fixed investment</strong>, which is in turn divided into
+<ol type="a">
+<li><strong>Residential investment</strong>, the building of private single- and multi-family homes and apartment buildings, or improvements to existing housing. Housing is a long lived asset that produces a multi-year stream of housing services (as would be evident if you built the house to rent it). Therefore, the construction of a new house counts as part of investment while the services count as part of consumption. Naturally, sale and resale of <em>existing</em> homes does not count as part of investment (but the broker’s commissions or legal transfer fees do).</li>
+<li><strong>Nonresidential investment</strong>, which is subdivided into investment in
+<ol type="i">
+<li>Structures, such as buildings (factories, commercial real estate, etc.).</li>
+<li>Equipment, such as machines.</li>
+<li>Intellectual property products, such as software licenses and research &amp; development at private universities or corporations.</li>
+</ol></li>
+</ol></li>
+</ol>
+<p>What determines investment spending? Keeping it simple,</p>
+<p><span class="math display">\[
+\underbrace{I}_{\substack{\text{business}\\ \text{investment spending}}}
+=
+\underbrace{\bar{I}}_{\substack{\text{autonomous}\\ \text{investment}}}
+-
+\underbrace{b}_{\substack{\text{investment sensitivity}\\ \text{to interest rates}}}
+\times
+\underbrace{r}_{\text{interest rate}}
+\]</span></p>
+<p>This just says that some portion of investment <span class="math inline">\((b\times r)\)</span> depends negatively on the interest rate, while another portion <span class="math inline">\(\bar{I}\)</span> does not depend on the interest rate.</p>
+<section id="why-does-buying-stocks-and-bonds-not-count-as-part-of-investment-in-gdp" class="level4" data-number="7.4.0.1">
+<h4 data-number="7.4.0.1" class="anchored" data-anchor-id="why-does-buying-stocks-and-bonds-not-count-as-part-of-investment-in-gdp"><span class="header-section-number">7.4.0.1</span> Why does buying stocks and bonds not count as part of Investment in GDP?</h4>
+<p>Steve owns a company and uses his funds to buy a machine for it: he has invested in the machine. Darryl becomes Steve’s business partner and buys a quarter of the company, giving Steve funds with which to buy a new building: has he invested in the building? Not quite, but sort of, in an indirect way.</p>
+<p>Annabelle buys some of Darryl’s shares through the New York Stock Exchange, allowing Darryl to get some of his cash back while Annabelle now becomes a part-owner. In what sense has Annabelle “invested” in the company? In reality, she has <em>not</em> invested in the company: there is no new machine, no new building, no new software. For that reason, we do <em>not</em> use the word “investment” to refer to buying stocks or bonds.</p>
+<p>But you can see why we use the word this way. One of the reasons Darryl was comfortable with becoming Steve’s business partner is that he thought he could reduce his exposure to the company by selling stock in the stock exchange. Also, Darryl knew that he could get his hands on cash if he needed, by selling stock. So, while Annabelle has not really invested in the company, her purchase of Darryl’s stock will encourage other people like Darryl to give Steve funds with which to invest. We will see more of this connection in <a href="09-FinancialSystem.html" class="quarto-xref"><span>Chapter 9</span></a>.</p>
+<p>In this book, “investment” means purchases of capital goods, not purchases of financial instruments. So, what happens when Annabelle buys some stocks? She mere transfers part of her wealth from one mode of saving to another mode of saving, just like you would if you transferred part of your wealth from your checking to yours savings account.</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart LR
+    A[Checking account] --&gt; B[Savings account] --&gt; C[Stock portfolio]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>In none of these transfers do you see a good or a service being produced in exchange. (Of course, the brokerage fee that you pay your broker is in exchange for the broker’s service, just like the real estate broker gets paid a commission in exchange for her services). Because GDP only counts production, these transfers do not enter into the calculation of GDP.</p>
+</section>
+<section id="determinants-of-investment" class="level3 deeper" data-number="7.4.1">
+<h3 data-number="7.4.1" class="anchored" data-anchor-id="determinants-of-investment"><span class="header-section-number">7.4.1</span> Determinants of investment</h3>
+<section id="the-cost-of-capital" class="level4" data-number="7.4.1.1">
+<h4 data-number="7.4.1.1" class="anchored" data-anchor-id="the-cost-of-capital"><span class="header-section-number">7.4.1.1</span> 1. The cost of capital</h4>
+<p>Funds for investment are not provided for free: businesses have to pay the owners of loanable funds for the privilege of using them. The cost of capital is mainly the real interest rate, but it also includes the depreciation rate and the price of the capital goods (e.g., the machines). Think of the real interest rate as inflation-adjusted interest rates.</p>
+<ul>
+<li><p>Purchases that are large, long-lived, and financed with debt (for example, residential structures or machinery) are likely to be highly sensitive to the interest rate. This is about 60 percent of all investment spending.</p></li>
+<li><p>Purchases of capital like intellectual property (software, research &amp; development, high-tech equipment) tend to be much less sensitive to interest rates.</p></li>
+</ul>
+</section>
+<section id="expected-sales" class="level4" data-number="7.4.1.2">
+<h4 data-number="7.4.1.2" class="anchored" data-anchor-id="expected-sales"><span class="header-section-number">7.4.1.2</span> 2. Expected sales</h4>
+<p>Capital goods are “produced, durable goods used to produce other goods.” Business buy capital when they expect to be able to sell those “other goods.” Thus, the expected future state of the economy helps determine business’s willingness to invest. Business confidence matters hugely investment is a bet on conditions decades ahead, so confidence can swing from depressed to delirious.</p>
+</section>
+<section id="financing-conditions" class="level4" data-number="7.4.1.3">
+<h4 data-number="7.4.1.3" class="anchored" data-anchor-id="financing-conditions"><span class="header-section-number">7.4.1.3</span> 3. Financing conditions</h4>
+<p>Moreover, changes in the (expected future) state in the economy have a magnified effect on investment: a better economy means businesses appear more creditworthy, which increases the funds available to them, which leads to more investment and a better economy, and so on. Conversely, in recessions firms find it harder to raise capital, because they look less creditworthy, and thus cut investment.</p>
+</section>
+<section id="uncertainty" class="level4" data-number="7.4.1.4">
+<h4 data-number="7.4.1.4" class="anchored" data-anchor-id="uncertainty"><span class="header-section-number">7.4.1.4</span> 4. Uncertainty</h4>
+<p>Businesses are less willing to commit billions of dollars into capital goods if they are more uncertain of the results. Here is a small illustration. The growth rate of Investment (dashed red line) became negative each time that the “Econonomic Policy Uncertainty Index” (solid blue line).</p>
+<p>The reason is that investment in capital goods is very difficult to reverse, so that waiting has value. Uncertainty also means that any positive news (e.g., an expected future increase in sales) is partly discounted</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=228CJ&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</section>
+<section id="taxes-and-regulations" class="level4" data-number="7.4.1.5">
+<h4 data-number="7.4.1.5" class="anchored" data-anchor-id="taxes-and-regulations"><span class="header-section-number">7.4.1.5</span> 5. Taxes and regulations</h4>
+<p>For example, if the government allows a capital good that is expected to last 10 years to be counted against income right away, capital becomes cheaper.</p>
+</section>
+<section id="technology-and-the-composition-of-capital" class="level4" data-number="7.4.1.6">
+<h4 data-number="7.4.1.6" class="anchored" data-anchor-id="technology-and-the-composition-of-capital"><span class="header-section-number">7.4.1.6</span> 6. Technology and the composition of capital</h4>
+<p>New technology that raises the productivity of capital raises the expected return and moves I right.</p>
+<p>The mix of capital matters for how steep I is. Intangibles are less rate-sensitive, as covered earlier.</p>
+</section>
+</section>
+</section>
+<section id="net-exports" class="level2" data-number="7.5">
+<h2 data-number="7.5" class="anchored" data-anchor-id="net-exports"><span class="header-section-number">7.5</span> Net Exports</h2>
+<p><strong>Net exports</strong> is the difference between exports and imports.</p>
+<p><span class="math display">\[
+NX=X-IM
+\]</span></p>
+<section id="exports" class="level3" data-number="7.5.1">
+<h3 data-number="7.5.1" class="anchored" data-anchor-id="exports"><span class="header-section-number">7.5.1</span> Exports</h3>
+<p><strong>Exports</strong> are goods or services produced in this country and purchased by foreign residents. Why do foreign residents want to buy our goods and services?</p>
+<ul>
+<li><p>They prefer our domestic goods over other country’s goods and services.</p></li>
+<li><p>Their incomes have risen: an increase in foreign GDP leads to higher exports for us.</p></li>
+<li><p>Our goods are cheaper than theirs: the prices of our domestic goods are low relative to the prices of their goods, once the currency conversion is done. This last factor means that we need to consider a third variable: the nominal exchange rate (for example, it take 100 Japanese Yen to buy one US dollar). A <em>depreciation</em> of our currency makes our goods relatively cheap, increasing the demand for them and thus increasing our exports.</p></li>
+<li><p>Tariffs, quotas (quantitative restrictions), or other barriers to selling goods across borders.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p></li>
+</ul>
+</section>
+<section id="imports" class="level3" data-number="7.5.2">
+<h3 data-number="7.5.2" class="anchored" data-anchor-id="imports"><span class="header-section-number">7.5.2</span> Imports</h3>
+<p><strong>Imports</strong> are goods or services produced in a foreign country that are purchased by domestic residents. This is very important: spending on imports is spending by domestic residents, but <em>not</em> on domestic production. So this spending is not part of GDP. Why do domestic residents want to buy foreign goods or services?</p>
+<ul>
+<li><p>We prefer foreign goods over domestic goods.</p></li>
+<li><p>Our incomes have risen: higher domestic GDP leads to more spending in general, and also more spending on foreign goods, leading to rising imports.</p></li>
+<li><p>Their goods are cheaper than ours. An <em>appreciation</em> of our currency increases its purchasing power, encouraging our purchases of foreign goods.</p></li>
+<li><p>Tariffs, quotas, and so on, which increase the cost of foreign goods.</p></li>
+</ul>
+<section id="why-we-subtract-imports" class="level4" data-number="7.5.2.1">
+<h4 data-number="7.5.2.1" class="anchored" data-anchor-id="why-we-subtract-imports"><span class="header-section-number">7.5.2.1</span> Why we subtract imports</h4>
+<p>Do we subtract imports because they are bad or because they reduce domestic GDP? Of course not. The point is much simpler: it is merely not a domestic product.</p>
+<p>Remember that the most important letter in GDP is the P. Now, some of what domestic residents buy is not produced domestically:</p>
+<p><span class="math display">\[
+\begin{align}
+Imports=IM&amp;=\text{imported goods bought by consumers}\\
+&amp;+\text{imported goods bought by businesses}\\
+&amp;+\text{imported goods bought by governments}
+\end{align}
+\]</span></p>
+<p>We are summing expenditure to measure domestic production, so we need to remove imports from the calculation. We could do that buy subtracting “imported consumer goods” from consumption, imported business goods from business investment, and imported government purchases from government purchases. Or we can simply take the total of imports and subtract it from the sum of consumption, investment, government purchases.</p>
+<p><span class="math display">\[
+\text{spending on domestic goods by domestic residents}=C+I+G-IM
+\]</span></p>
+<p>From that starting point, if we want to calculate spending on domestic goods by anyone, we add exports</p>
+<p><span class="math display">\[
+\text{spending on domestic goods by domestic and foreign residents}=C+I+G-IM+X
+\]</span></p>
+<p>As a result <span class="math inline">\(Y\equiv C+I+G+NX\)</span>.</p>
 <div class="example">
 <p>Suppose $100 billion dollars’ worth of goods and services have been bought from England by domestic firms. Because these are business purchases, they contribute to domestic spending as Private Investment Expenditures. But because they do not contribute to GDP, they are cancelled out by subtracting $100 billion under the category of Imports. I rises by $100 billion, NX falls by $100 billion.</p>
 <table class="caption-top table">
@@ -381,7 +679,50 @@ Y \equiv C + I + G + NX
 </tbody>
 </table>
 </div>
-<p>These are the most updated GDP numbers. Some people are surprised to hear that Government Purchases is not the biggest contributor to spending. What is the biggest component of total spending?</p>
+<p>In the United States, the sum of <span class="math inline">\(C+I+G\)</span> is greater than the total value added of domestic US production. Why? Part of <span class="math inline">\(C+I+G\)</span> goes to goods produced abroad, <span class="math inline">\(IM\)</span>, and Exports are not large enough to compensate for it. The graph is drawn so that <span class="math inline">\(C+I+G+NX=117\)</span>, while the height of the <span class="math inline">\(IM\)</span> box is 17, hanging below the line to indicate a negative value. Subtracting 17 from 117 gives 100, which equals value added.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="07-AggregateExpenditure_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid figure-img" width="576"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+</section>
+<section id="government-spending" class="level2" data-number="7.6">
+<h2 data-number="7.6" class="anchored" data-anchor-id="government-spending"><span class="header-section-number">7.6</span> Government spending</h2>
+<section id="federal-spending" class="level3" data-number="7.6.1">
+<h3 data-number="7.6.1" class="anchored" data-anchor-id="federal-spending"><span class="header-section-number">7.6.1</span> Federal spending</h3>
+<p>In the United States, approximately 36 percent of all government spending is due to the Federal government. Approximately 60 percent of federal spending is defense. Three quarters of federal spending is goes to investment items like military hardware and intellectual property. The other quarter includes consumption items like military pay, civilian agency staff, fuel, and supplies.</p>
+<p>Total federal outlays were $7,010 trillion in fiscal 2025. Of those outlays, most are not spending! Therefore, they are not part of <span class="math inline">\(G\)</span>, but are <strong>transfers</strong>, a payment from one party to another that is <em>not</em> made in exchange for a good or a service that the payer receives.</p>
+<ul>
+<li><p>About 60 percent of outlays were transfers such as Social Security ($1.6 trillion), Medicare, Medicaid, and other health programs ($1.9 trillion), Supplemental Nutrition Assistance and other income security programs ($702 billion), and veterans benefits ($377 billion).</p></li>
+<li><p>Approximately 14 percent were interest payments on the federal debt.</p></li>
+</ul>
+<p>Why is this? Remember that GDP measures <em>production</em>. If a retiree receives a Social Security check and uses the money to buy food at the grocery store, the spending on the food is counted as part of GDP (because there is a good or service at the other side of the transaction). But the transfer of money from the government to the retiree does not have a good or a service on the other side. Likewise for food stamps (the recipient getting the funds does not have any good or service on the other side of the transaction: this only happens when the SNAP recipient goes to the grocer store). Health programs pay for medical care, but health spending by the program recipients is recorded as consumption by the recipient (not government spending, since the government does not get the care), just like it would if private insurance paid for it.</p>
+<p>To make this clear, see what happens when the government provides a medical service at a Veterans Administration hospital: the government pays for the doctor’s services and runs the facility, so these outlays are counted as government purchases and are part of <span class="math inline">\(G\)</span>.</p>
+<p>Likewise, when the government pays interest on its debt, there is no good or service that flows back to the government in exchange. Simply put, “paying interest” is not the same as purchasing. (It is not considered a transfer, either: interest on debt is its own category.)</p>
+</section>
+<section id="state-and-local" class="level3" data-number="7.6.2">
+<h3 data-number="7.6.2" class="anchored" data-anchor-id="state-and-local"><span class="header-section-number">7.6.2</span> State and local</h3>
+<p>Approximately 81 percent of what states, counties, and cities spend on is consumption: salaries for public school teachers and bus drivers; police, firefighters, and emergency dispatchers, road maintenance crews and parks employees. State and local investment includes new highways and bridges; firetrucks, police cars, and public school buses; software, and research and development at public universities.</p>
+<p>To take an example: the salary for a school teacher is consumption because it pays for a service delivered that period. But a new school building is investment because it will provide a stream of services for many decades.</p>
+<section id="why-do-taxes-not-count-in-gdp" class="level4" data-number="7.6.2.1">
+<h4 data-number="7.6.2.1" class="anchored" data-anchor-id="why-do-taxes-not-count-in-gdp"><span class="header-section-number">7.6.2.1</span> Why do taxes not count in GDP?</h4>
+<p>When you pay your taxes, what good or service do you receive from the government in exchange? You get an email confirmation from the Internal Revenue Service. Not unlike what happens when you send a gift to your friend or a donation to your favorite charity: you do not receive a good or a service, but (hopefully) a thank-you note.</p>
+<p>When you pay taxes, you have transferred part of your income to the government, and now the government will decide what to do with it: provide you with roads, or provide someone else with public schooling, or provide everyone with national defense. Likewise, when you make a donation to a non-profit, the organization will decide what to do with the money, and is not likely to send back an equivalent value of goods and services.</p>
+<p>Once again, GDP counts production. There is no good or service produced in exchange for the tax payment or for any other transfer.</p>
+<p>“Wait,” you might say. “With taxes, I buy national security, roads, public education, and so on.” Oliver Wendell Holmes, Jr., the U.S. Supreme Court Justice, said in a dissent in a 1927 case, “<em>Taxes are what we pay for civilized society.</em>” But a moment’s reflection should make it clear that you are not buying a road or a public school when you pay your taxes. If you pay a grocery store, you expect to get a particular jug of milk and walk away with it. When you pay your taxes, you cannot point to a square foot of road and take it.</p>
+<p>In that sense, taxes are like gifts or donations, a required contribution to the common good. My donation the orphanage does not purchase goods or services: I could not walk away with the baby crib that my money helped buy, even if I can complain to the management for not using my donation properly. Taxes, gifts, donations, and government assistance are all <em>transfers</em> and do not count as part of GDP.</p>
+</section>
+</section>
+</section>
+<section id="the-data" class="level2" data-number="7.7">
+<h2 data-number="7.7" class="anchored" data-anchor-id="the-data"><span class="header-section-number">7.7</span> The data</h2>
+<p>Here are the most updated GDP numbers. Are you surprised to find out the biggest component of total spending?</p>
 <div class="cell">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
@@ -538,6 +879,35 @@ Y \equiv C + I + G + NX
 </table>
 </div>
 </div>
+<section id="how-does-expenditure-in-the-us-compare-with-other-countries" class="level3" data-number="7.7.1">
+<h3 data-number="7.7.1" class="anchored" data-anchor-id="how-does-expenditure-in-the-us-compare-with-other-countries"><span class="header-section-number">7.7.1</span> How does expenditure in the US compare with other countries?</h3>
+<p>Consumption spending in the United States is relatively high. Why? Explanations go from the relatively dynamic financial system (that makes credit available) to a culture of consumerism. China is the opposite: its leaders are ideologically opposed to supporting consumption.</p>
+<p>Investment in China is a remarkably high proportion of GDP, consistent with a focus on capital accumulation that we studied in <a href="03-SteadyState.html" class="quarto-xref"><span>Chapter 3</span></a>, while US investment is relatively low.</p>
+<p>Government purchases are not very large in the United States (remember that this does not include transfer spending): the US tends to rely much more on its private sector than Sweden France, or even South Africa.</p>
+<p>Of these six countries, the US has the largest trade deficit (negative net exports) with the rest of the world; Sweden and China have trade surpluses. For a look at the entire world, <a href="https://data.worldbank.org/indicator/NE.RSB.GNFS.ZS?end=2025&amp;most_recent_value_desc=false&amp;start=1960&amp;view=chart#:~:text=All%20Countries%20and%20Economies">here are the data</a> from the World Development Indicators.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-shares" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-shares-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="07-AggregateExpenditure_files/figure-html/fig-shares-1.png" class="img-fluid figure-img" width="864">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-shares-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.2: Average expenditure shares of GDP, 2000 to latest available year. Source: World Bank WDI.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="exercises" class="level2" data-number="7.8">
+<h2 data-number="7.8" class="anchored" data-anchor-id="exercises"><span class="header-section-number">7.8</span> Exercises</h2>
+<section id="interpret-the-data" class="level3" data-number="7.8.1">
+<h3 data-number="7.8.1" class="anchored" data-anchor-id="interpret-the-data"><span class="header-section-number">7.8.1</span> Interpret the data</h3>
+</section>
+<section id="think-about-it" class="level3" data-number="7.8.2">
+<h3 data-number="7.8.2" class="anchored" data-anchor-id="think-about-it"><span class="header-section-number">7.8.2</span> Think about it</h3>
 <p>All of these statements are false. What is wrong with them? Explain in detail.</p>
 <ul>
 <li><p>My “investments” into the stock market count as part of GDP.</p></li>
@@ -552,22 +922,22 @@ Y \equiv C + I + G + NX
 <li><p>To calculate inventory accumulation, subtract beginning-of-year inventory minus end-of-year inventory.</p></li>
 </ul>
 <p>Here are the four main components of the expenditure approach, for six representative countries.</p>
-<div class="cell">
-<div class="cell-output-display">
-<div id="fig-shares" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-shares-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="07-AggregateExpenditure_files/figure-html/fig-shares-1.png" class="img-fluid figure-img" width="864">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-shares-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;7.1: Average expenditure shares of GDP, 2000 to latest available year. Source: World Bank WDI.
-</figcaption>
-</figure>
-</div>
-</div>
-</div>
+</section>
+<section id="try-it-yourself" class="level3" data-number="7.8.3">
+<h3 data-number="7.8.3" class="anchored" data-anchor-id="try-it-yourself"><span class="header-section-number">7.8.3</span> Try it yourself</h3>
 
 
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Since we want to measure domestic production, we need to subtract foreign goods and services that were purchased by this country’s residents. More on this below.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Families’ spending on private K-12 or college are part of “education services.” Most private schools cost more to run than tuition revenue, which is covered by donations accounted as “consumption spending by nonprofits serving households.” In the case of public schools, the portion not covered by tuition is accounted as government spending. Notice something curious: even though education spending is investment in human capital, it is not counted as part of investment spending.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>These estimates are the result of running a regression of the change of each kind of consumption on the change of disposable income.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>We can get this estimate using a statistical technique called “dynamic ordinary least squares.” It is essentially a regression that includes values of variables over many periods. The numbers above are obtained using a sixteen-quarter horizon.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>It is against the US Constitution for the US government to impose export tariffs (taxes on exports) on our own goods, but other countries can impose tariffs on them when they arrive there.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->
