@@ -27,7 +27,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -78,6 +97,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -90,7 +138,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./11-SavingInvestment.html">The International Financial System</a></li><li class="breadcrumb-item"><a href="./15-FinancialCrises.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./11-SavingInvestment.html">The Financial System</a></li><li class="breadcrumb-item"><a href="./15-FinancialCrises.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -176,7 +224,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-3-label">The Economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Measuring the Economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -214,7 +262,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-4-label">The International Financial System</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-4-label">The Financial System</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -252,7 +300,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-5-label">Money, Banking, and Inflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Money and Inflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
@@ -289,8 +337,14 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./22-ShocksAmplification.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Shocks and Amplification</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
   </div>
 </li>
       </ul>
@@ -327,14 +381,40 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#six-of-the-best-films-about-the-2008-global-financial-crisis" id="toc-six-of-the-best-films-about-the-2008-global-financial-crisis" class="nav-link active" data-scroll-target="#six-of-the-best-films-about-the-2008-global-financial-crisis"><span class="header-section-number">15.0.1</span> Six of the best films about the 2008 Global Financial Crisis</a></li>
+  <li><a href="#reading" id="toc-reading" class="nav-link active" data-scroll-target="#reading"><span class="header-section-number">15.1</span> Reading</a></li>
+  <li><a href="#the-main-features-of-financial-crises" id="toc-the-main-features-of-financial-crises" class="nav-link" data-scroll-target="#the-main-features-of-financial-crises"><span class="header-section-number">15.2</span> The main features of financial crises</a></li>
+  <li><a href="#sec-unstableprosperity" id="toc-sec-unstableprosperity" class="nav-link" data-scroll-target="#sec-unstableprosperity"><span class="header-section-number">15.3</span> Unstable prosperity</a></li>
+  <li><a href="#anatomy-of-a-crisis" id="toc-anatomy-of-a-crisis" class="nav-link" data-scroll-target="#anatomy-of-a-crisis"><span class="header-section-number">15.4</span> Anatomy of a crisis</a>
+  <ul class="collapse">
+  <li><a href="#how-do-falling-prices-make-things-worse" id="toc-how-do-falling-prices-make-things-worse" class="nav-link" data-scroll-target="#how-do-falling-prices-make-things-worse"><span class="header-section-number">15.4.1</span> How do falling prices make things worse?</a></li>
+  </ul></li>
+  <li><a href="#sec-government" id="toc-sec-government" class="nav-link" data-scroll-target="#sec-government"><span class="header-section-number">15.5</span> The role of government</a>
+  <ul class="collapse">
+  <li><a href="#the-central-bank" id="toc-the-central-bank" class="nav-link" data-scroll-target="#the-central-bank"><span class="header-section-number">15.5.1</span> The Central Bank</a></li>
+  </ul></li>
+  <li><a href="#means-motive-and-opportunity" id="toc-means-motive-and-opportunity" class="nav-link" data-scroll-target="#means-motive-and-opportunity"><span class="header-section-number">15.6</span> 2008: Means, Motive, and Opportunity</a>
+  <ul class="collapse">
+  <li><a href="#means" id="toc-means" class="nav-link" data-scroll-target="#means"><span class="header-section-number">15.6.1</span> 1. Means</a></li>
+  <li><a href="#motive" id="toc-motive" class="nav-link" data-scroll-target="#motive"><span class="header-section-number">15.6.2</span> 2. Motive</a></li>
+  <li><a href="#opportunity" id="toc-opportunity" class="nav-link" data-scroll-target="#opportunity"><span class="header-section-number">15.6.3</span> 3. Opportunity</a></li>
+  <li><a href="#the-verdict" id="toc-the-verdict" class="nav-link" data-scroll-target="#the-verdict"><span class="header-section-number">15.6.4</span> The verdict</a></li>
+  </ul></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">15.7</span> Summary</a>
+  <ul class="collapse">
+  <li><a href="#five-of-the-best-films-about-the-2008-global-financial-crisis" id="toc-five-of-the-best-films-about-the-2008-global-financial-crisis" class="nav-link" data-scroll-target="#five-of-the-best-films-about-the-2008-global-financial-crisis"><span class="header-section-number">15.7.1</span> Five of the best films about the 2008 Global Financial Crisis</a></li>
+  </ul></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">15.8</span> Exercises</a>
+  <ul class="collapse">
+  <li><a href="#try-it-yourself" id="toc-try-it-yourself" class="nav-link" data-scroll-target="#try-it-yourself"><span class="header-section-number">15.8.1</span> Try it yourself</a></li>
+  </ul></li>
+  <li><a href="#step-3-find-the-bankruptcy-point" id="toc-step-3-find-the-bankruptcy-point" class="nav-link" data-scroll-target="#step-3-find-the-bankruptcy-point"><span class="header-section-number">15.9</span> Step 3: Find the bankruptcy point</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./11-SavingInvestment.html">The International Financial System</a></li><li class="breadcrumb-item"><a href="./15-FinancialCrises.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./11-SavingInvestment.html">The Financial System</a></li><li class="breadcrumb-item"><a href="./15-FinancialCrises.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span id="sec-FinancialCrises" class="quarto-section-identifier"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></h1>
 </div>
@@ -359,19 +439,597 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="six-of-the-best-films-about-the-2008-global-financial-crisis" class="level3" data-number="15.0.1">
-<h3 data-number="15.0.1" class="anchored" data-anchor-id="six-of-the-best-films-about-the-2008-global-financial-crisis"><span class="header-section-number">15.0.1</span> Six of the best films about the 2008 Global Financial Crisis</h3>
-<p>Taken from <a href="https://www.icaew.com/insights/features/archive/six-of-the-best-films-about-the-financial-crash">the internet</a>:</p>
+<p>On September 15, 2008, a 158-year old investment bank went bankrupt. That day, the failure of Lehman Brothers caused a stock market sell-off that destroyed $700 billion in value. The next day, the American International Group (AIG, an insurance conglomerate with $1 trillion in assets) had to be rescued by the Federal Reserve before its bankruptcy brought down the financial system with it.</p>
+<p>Some 489 financial institutions failed between 2008 and 2013. Nine major firms representing $572 billion in stock-market value, including commercial banks, investment banks, government-sponsored mortgage intermediaries, and mortgage finance firms (AIG, Wachovia, Merril Lynch, Fannie Mae, Freddie Mac, Lehman Brothers, Washington Mutual, Countrywide, and Bear Sterns) went bankrupt, had to be rescued by the government, or had to be forcibly merged with a larger institution. Citigroup and Bank of America needed government guarantees.</p>
+<p><img src="images/Bank Failures per Month (FDIC).svg" class="img-fluid"></p>
+<p>As a result, 8.7 million jobs were lost between December 2007 and February 2010. Employment would take years to recover; four percent of the population left the labor force permanently. In April of 2010, more than 7 million people had been looking for a job for more than six months. Real GDP fell by four percent between 2008Q2 and 2009Q2.</p>
+<p>A <strong>financial crisis</strong> is a breakdown in the system’s ability to move funds from savers to productive borrowers. That is, it is a (typically sudden) inability of the financial system to perform its basic function. In <a href="09-FinancialSystem.html" class="quarto-xref"><span>Chapter 9</span></a>, we discussed five major functions and suggested that acquiring information and monitoring borrowers were both the most crucial and the most difficult. Many if not all financial crises are, at their heart, a result of a failure to deal with asymmetric information, as all borrowers look equally bad. Most crises are preceded by a boom period of rising expectations: during this euphoric period, asymmetric information gets worse for the opposite reason: all borrowers look equally good.</p>
+<p>In this chapter, we will go deeper into what asymmetric information means and why it creates problems in the financial market</p>
+<section id="reading" class="level2" data-number="15.1">
+<h2 data-number="15.1" class="anchored" data-anchor-id="reading"><span class="header-section-number">15.1</span> Reading</h2>
+<p>Read these short articles before going on.</p>
 <ul>
-<li><p><strong>The Big Short</strong> Based on the book by journalist Michael Lewis, the film is likely the most well-known of the events leading to the financial crash, examining conflicts of interest between several characters who foresaw the crash, including hedge fund managers, a Deutsche Bank salesman, and the investors who benefited from it.</p></li>
-<li><p><strong>Queen of Versailles</strong> The documentary by Lauren Greenfield follows mega-rich couple Mr.&nbsp;and Mrs.&nbsp;Siegel and their seven children as they build an ambitious dream home – a wildly ostentatious Versailles replica, predicted to be largest private residence in the US. Halfway through shooting the market crashes and a flood of financial problems hit the family. Greenfield was there to capture it all on film.</p></li>
-<li><p><strong>Margin Call</strong> takes place in a Manhattan bank over the 36 hours during the financial crash. It starts when a risk analyst informs a new employee of the bank’s imminent failure due to dodgy dealings in mortgage packages. As the problem works its way up the chain to the boss and people scramble to cover their own backs, it becomes increasingly obvious that regard for the public’s wellbeing is not at the top of the bank’s interests.</p></li>
-<li><p><strong>Inside Job</strong>, a 2010 academy-award winning documentary feature, narrated by Matt Damon, is an in depth look at what caused the crash and who was impacted. Across five parts it unpacks everything from the deregulation of Iceland, the housing boom and the credit default swap, to the collapse of the Lehman Brothers. Finally it looks at arguments for who should be held accountable and what options the country has for the future under the then-current Obama administration.</p></li>
-<li><p><strong>Too Big To Fail</strong> Adapted from Andrew Ross Sorkin’s book, the 2011 film chronicles the tense weeks leading up to the crash, from the government’s point of view. The narrative centers on treasury secretary Henry Paulson and Federal Reserve chair Ben Bernanke as they try and secure the future of the country’s financial sector. It becomes obvious that while the banks are not large enough to avoid collapse, they are too big for the government to allow them to do so.</p></li>
-<li><p><strong>Wall Street: Money Never Sleeps</strong> Wall Street’s most notorious banker Gordon Gekko makes his return to the Big Apple after a stint in jail for insider trading – just in time to watch the economy plummet. Gekko finds himself caught up in a mission to reconnect with his estranged daughter, help her young stockbroker boyfriend and get revenge on a heartless banker who is using the crash to destroy firms for personal profit. (It’s a sequel of the more famous 1980s film <em>Wall Street</em>.)</p></li>
+<li><p>Davidson, A., &amp; Blumberg, A. (2008). <a href="https://www.thisamericanlife.org/355/the-giant-pool-of-money">The Giant Pool of Money</a>. <em>This American Life</em>, Episode 355. Why would investors around the world pour their savings into the mortgages of people they would never meet?</p></li>
+<li><p>Weinberg, J. (2013). <a href="https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath">The Great Recession and Its Aftermath</a>. <em>Federal Reserve History</em>. U.S. home prices more than doubled between 1998 and 2006. Was that a bubble that someone should have seen, or only something that looks obvious in hindsight?</p></li>
+<li><p>The Economist (2013). <a href="https://www.economist.com/schools-brief/2013/09/07/crash-course">Crash course</a>. <em>The Economist</em>, Schools Brief. If banks bundled thousands of mortgages to spread out the risk, why did the bundles fail all at once?</p></li>
 </ul>
+</section>
+<section id="the-main-features-of-financial-crises" class="level2" data-number="15.2">
+<h2 data-number="15.2" class="anchored" data-anchor-id="the-main-features-of-financial-crises"><span class="header-section-number">15.2</span> The main features of financial crises</h2>
+<p>There are three main traditions in financial-crisis theory.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> The first tradition emphasizes the internal dynamics of the economy that generate financial fragility, mainly centered on the ideas of Minsky <span class="citation" data-cites="minsky1975 minsky1986">(<a href="43-references.html#ref-minsky1975" role="doc-biblioref">1975</a>, <a href="43-references.html#ref-minsky1986" role="doc-biblioref">1986</a>)</span> , <span class="citation" data-cites="kindleberger1996">Kindleberger (<a href="43-references.html#ref-kindleberger1996" role="doc-biblioref">1996</a>)</span>, and <span class="citation" data-cites="fisher1933">Fisher (<a href="43-references.html#ref-fisher1933" role="doc-biblioref">1933</a>)</span>. <span class="citation" data-cites="mendoza2026">Mendoza and Quadrini (<a href="43-references.html#ref-mendoza2026" role="doc-biblioref">2026</a>)</span> is a recent example.</p>
+<p>The financial crisis typically is noticed as a <em>crash</em> or a bank run. Starting with <span class="citation" data-cites="diamond1983">Diamond and Dybvig (<a href="43-references.html#ref-diamond1983" role="doc-biblioref">1983</a>)</span>, <span class="citation" data-cites="diamond1984">Diamond (<a href="43-references.html#ref-diamond1984" role="doc-biblioref">1984</a>)</span> and updated in <span class="citation" data-cites="gorton2012">Gorton (<a href="43-references.html#ref-gorton2012" role="doc-biblioref">2012</a>)</span>, a second tradition highlights the inherent fragility of a system that turns short-term liabilities (like demand deposits) into long-term assets (like mortgages): depositors’ incentives to withdraw rises when others withdraw, leading to self-fulfilling bank runs.</p>
+<p>The third tradition emphasizes credit frictions and amplification mechanisms, which we will discuss in greater detail in <a href="22-ShocksAmplification.html" class="quarto-xref"><span>Chapter 20</span></a>. <span class="citation" data-cites="stiglitz1981">Stiglitz and Weiss (<a href="43-references.html#ref-stiglitz1981" role="doc-biblioref">1981</a>)</span>, <span class="citation" data-cites="holmstrom1997">Holmstrom and Tirole (<a href="43-references.html#ref-holmstrom1997" role="doc-biblioref">1997</a>)</span>, <span class="citation" data-cites="kiyotaki1997">Kiyotaki and Moore (<a href="43-references.html#ref-kiyotaki1997" role="doc-biblioref">1997</a>)</span>, and <span class="citation" data-cites="bernanke1999">Bernanke et al. (<a href="43-references.html#ref-bernanke1999" role="doc-biblioref">1999</a>)</span> show that comparatively small frictions, especially asymmetric information, amplify shocks, making a crack in a small sector into a worldwide earthquake.</p>
+</section>
+<section id="sec-unstableprosperity" class="level2" data-number="15.3">
+<h2 data-number="15.3" class="anchored" data-anchor-id="sec-unstableprosperity"><span class="header-section-number">15.3</span> Unstable prosperity</h2>
+<p><em>After years without a flood, people build closer to the river.</em></p>
+<p>Hyman Minsky’s Financial Instability Hypothesis <span class="citation" data-cites="minsky1992">(<a href="43-references.html#ref-minsky1992" role="doc-biblioref">Minsky 1992</a>)</span> claims that the market system is inherently unstable. That is, crises are a feature, not a bug: they are not the result of policy mistakes or outside shocks, but of the inner workings of the system. It is build on two main ideas: some financial structures are stable, others are unstable; and prosperity encourages people to move into unstable arrangements.</p>
+<p>Focusing on interaction between financial complexity and the centrality of expectations, you could divide all financial relations into three kinds:</p>
+<ul>
+<li><p>You engage in <strong>hedge finance</strong> if the principal and interest on your debt can be paid directly out of actual cash flows. You borrow because it is convenient, or as a precaution against the unexpected (hence the term “hedge”). For example, your family only uses its credit card to buy things when it actually has the cash in the bank account; your firm has a large amount of equity relative to its debt. They have a large margin of safety against shocks and surprises.</p></li>
+<li><p>You are into <strong>speculative finance</strong> if you are only able to pay the interest on your debt out of your regular income. You do not have enough income to pay the principal on your debt: only selling assets (or refinancing your debt, rolling it over) would allow you to do so. There is a bit of gambling, of hoping for the best, involved in these arrangements - a fall in income or a rise in interest rates might make you incapable of meeting your obligations. A family with a mortgage falls into this category, as do banks and the US Federal Government.</p></li>
+<li><p>You have fallen into <strong>Ponzi finance</strong> (named after conman Charles Ponzi) if your principal-and-interest debt obligations are so large relative to your income that you are not able to meet either principal or interest. You can only pay the interest by taking on more debt, which every period lowers your margin of safety. This might describe a family with such a large mortgage relative to their income that they can only keep up if prices keep rising.</p></li>
+</ul>
+<p>An economy in which most finance is hedge finance will be relatively stable. If the economy is dominated by speculative (and, even more, Ponzi) finance, it will be unstable. The key contribution of the financial instability hypothesis is to suggest that “over periods of prolonged prosperity, the economy transits from financial relations that make for a stable system to financial relations that make for an unstable system” <span class="citation" data-cites="minsky1992">(<a href="43-references.html#ref-minsky1992" role="doc-biblioref">Minsky 1992, 9</a>)</span>.</p>
+<p>During good times, optimism about future profits rises. <span class="citation" data-cites="kindleberger1996">Kindleberger (<a href="43-references.html#ref-kindleberger1996" role="doc-biblioref">1996</a>)</span> traces the origins of many crises to some large, widespread positive shock or displacement that raises expectations. This may include the end of a war or of a dictatorship, pro-free market reforms, a new invention (e.g., the internet or artificial intelligence), a political event, etc. The shock opens up new profit opportunities as it closes others, and investment and profits rise.</p>
+<p>Lenders take more risks and loosen standards to beat the competition. Credit booms and interest rates fall as new forms of finance are invented. Speculative demand (for goods like houses or for financial assets like bitcoin) increases prices, self-validating optimistic expectations. New investment raises income, which stimulates more investment and income. The result may be what Minsky called euphoria: people buy more because prices are rising, for resale rather than for production and income.</p>
+<p>“There is nothing so disturbing to one’s well-being and judgment as to see a friend get rich” <span class="citation" data-cites="kindleberger1996">(<a href="43-references.html#ref-kindleberger1996" role="doc-biblioref">Kindleberger 1996, 15</a>)</span>. More lending and buying drives up asset prices, improving borrowers’ net worth as collateral gains value. As everyone feels safe, the screening and monitoring set up to deal with asymmetric information lose effectiveness. At the late stages, speculation detaches from valuable objects and turns to delusive ones, and swindlers flourish.</p>
+</section>
+<section id="anatomy-of-a-crisis" class="level2" data-number="15.4">
+<h2 data-number="15.4" class="anchored" data-anchor-id="anatomy-of-a-crisis"><span class="header-section-number">15.4</span> Anatomy of a crisis</h2>
+<p>Eventually, there is a Minsky Moment.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> A big firm fails, a swindle is discovered, an important asset falls in price. When interest rates rise or asset prices suddenly fall, it becomes harder for people to meet their interest obligations. To meet them, they might sell their assets: if everyone does it at the same time, asset prices will fall and borrowers’ net worth will further contract, generating a vicious cycle. Banks stop lending against previously-sought after collateral.</p>
+<div id="sec-debtdeflation" class="example">
+<section id="how-do-falling-prices-make-things-worse" class="level3" data-number="15.4.1">
+<h3 data-number="15.4.1" class="anchored" data-anchor-id="how-do-falling-prices-make-things-worse"><span class="header-section-number">15.4.1</span> How do falling prices make things worse?</h3>
+<p>Irving Fisher’s <span class="citation" data-cites="fisher1933">Fisher (<a href="43-references.html#ref-fisher1933" role="doc-biblioref">1933</a>)</span> theory of debt deflations centers on too much debt combined with falling prices. Falling prices hurt in two ways. First, they reduce business income and profits, making it harder for them to meet debt obligations. Second, lower prices increase the real burden of debt, that is, they increase the purchasing power needed to pay off the debt. Larger real-debt burdens reduce borrower net worth, narrow margins of safety, and worsen problems of asymmetric information.</p>
+<p>Farmer Mike owes $100,000. Because a bushel of corn sells for $4, his debt is equivalent to 25,000 bushels of corn, which he produces with his land, his machines, and his workers.</p>
+<p>As a result of the economic crisis, prices have fallen to $2 per bushel, so that now it would take 50,000 bushels of corn to pay off his debt. Farmer Mike increases his production. Because the fall in prices is widespread across the economy, all other farmers do the same.</p>
+<p>As all farmers increase their production, prices fall further.</p>
+<p>The vicious cycle of falling prices ⟶ rising real burden of debt ⟶ more production ⟶ falling prices prevents the economy from recovering on its own.</p>
+</section>
+</div>
+<p>As market participants go through a Minsky Moment, they realize there is a rush for liquidity (from other assets into money). Realizing that there is not enough liquidity to meet everyone’s obligations, the exit from illiquid assets turns into a stampede.</p>
+<p>Chuck Prince, then CEO of Citigroup, told the Financial Times in July 2007: “When the music stops, in terms of liquidity, things will be complicated. But as long as the music is playing, you’ve got to get up and dance. We’re still dancing.”</p>
+<p><img src="images/clipboard-1125795432.png" class="img-fluid"></p>
+<p>Source: <span class="citation" data-cites="mishkin1992">Mishkin (<a href="43-references.html#ref-mishkin1992" role="doc-biblioref">1992</a>)</span>, p.&nbsp;123.</p>
+</section>
+<section id="sec-government" class="level2" data-number="15.5">
+<h2 data-number="15.5" class="anchored" data-anchor-id="sec-government"><span class="header-section-number">15.5</span> The role of government</h2>
+<p>Finance deals in promises. “A bird in hand is better than two in the bush,” but what if a bit of clever financial engineering – or if a timely loan to an entrepreneurial borrower – could turn a bird into two? The government gets involved in the gambling industry because the opportunities for cheating are tremendous. There is plenty of gambling in finance, too, and the government gets involved for the same reason.</p>
+<p>In addition, financial institutions typically gamble with someone else’s money (the depositors’), which gives them an incentive to misrepresent their risk level. Because depositors rarely have the sophistication and almost never have the access to private information, governments get involved through prudential supervision (e.g., enforcing requirements to avoid concentrating loan portfolios into a single sector), capital requirements (to make sure bank owners have enough of their own money at risk, “skin in the game,” and as a cushion).</p>
+<p>Two identical-looking banks, GTH and HYI, are rumored to have made bad loans. Depositors have no real way of telling the difference: they both have impressive buildings and nice websites. How can tell which one is the “bad bank” and which one the good. They will take all of their money out of both, indiscriminately.</p>
+<div id="fig-WonderfulRun" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-WonderfulRun-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/iPkJH6BT7dM?si=3LExaoCCdIj2u00h" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-WonderfulRun-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;15.1: Bank Runs, the business of banking, and how Mary plays the lender of last resort
+</figcaption>
+</figure>
+</div>
+<p>To protect banks (and the other depositors) from some depositor’s unjustified fears, most countries have <strong>deposit insurance</strong>, a government guarantee that depositors (at least up to a certain minimum amount) will get their funds back. The downside is that this creates moral hazard: now depositors have even less reason to investigate the quality of the banks to which they lend. Governments counterbalance this misaligned incentive with more prudential regulation.</p>
+<section id="the-central-bank" class="level3" data-number="15.5.1">
+<h3 data-number="15.5.1" class="anchored" data-anchor-id="the-central-bank"><span class="header-section-number">15.5.1</span> The Central Bank</h3>
+<p>Because the central bank stands at the center of the payments system (see <a href="09-FinancialSystem.html#sec-FinSysCentralBank" class="quarto-xref"><span>Section 9.4.3</span></a>) and has the ability to create reserves by lending to banks (and through open-market operations, see <a href="16-MoneyBanking.html#sec-OpenMktOps" class="quarto-xref"><span>Section 16.6.1</span></a>), it is the key institution for dealing with financial panics and ensuring financial stability. Indeed, in the United States, the central bank, known as the Federal Reserve System, came into being because, after the 1907 Panic, private banks felt that they were no longer able to deal with financial crises. Central banks monitor, supervise, and regulate to promote stability. When all fails, commercial banks that cannot meet deposit withdrawals can turn to the central bank as the lender of last resort.</p>
+<p><span class="citation" data-cites="bagehot1873">Bagehot (<a href="43-references.html#ref-bagehot1873" role="doc-biblioref">1873</a>)</span> (founder of <em>The Economist</em> newspaper) famously described what a lender of last resort should do. In a crisis, he wrote, should lend to all who apply for loans and offer good security (for example, government bonds) “quickly, freely, and readily.” If a bank finds it hard to meet deposit withdrawals and asks the central bank for help, the central bank should be ready to buy securities from banks and provide liquidity. But it should buy these securities at a discount, perhaps at a very heavy discount (which implies “a very high rate of interest”), as a precaution against borrowing from the lender of last resort for no good reason.</p>
+<p>In the 2008 crisis, the Federal Reserve set up “swap lines” with other central banks. The concern was similar to a bank run: other countries might find themselves in urgent need of US dollars, so they agree to buy them from the Fed and sell them back at a later date, at the same exchange rate. Swaps outstanding peaked at more than $580 billion at the end of 2008.</p>
+<p>Government rescues or bailouts reduce the actual downside risk from a crisis, but add an inflationary bias, as people bet on higher prices. Put differently, bailouts tend to generate the complacency that eventually fuels a larger crisis.</p>
+</section>
+</section>
+<section id="means-motive-and-opportunity" class="level2" data-number="15.6">
+<h2 data-number="15.6" class="anchored" data-anchor-id="means-motive-and-opportunity"><span class="header-section-number">15.6</span> 2008: Means, Motive, and Opportunity</h2>
+<p>The average house price skyrocketed between 2003 and 2006 in Las Vegas, Nevada and Miami, Florida and many other cities<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> … and then collapsed. If you had bought your Miami house in December 2006, by late 2011 it would have lost 51 percent of your investment.</p>
+<div id="fig-HousingPrices2000s" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-HousingPrices2000s-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22mFY&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-HousingPrices2000s-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;15.2: Index of house prices in three cities, and nationwide, as a proportion of January 2000 prices.
+</figcaption>
+</figure>
+</div>
+<p>Housing is an important part of the economy, but residential investment is only 3 percent of GDP. How does a housing crash become a global financial crisis? Think of it like a crime scene: how did the financial sector take on too much risk in housing? Why did they do it? What gave them the opportunity?</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 81%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Main examples</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Means</td>
+<td>Low interest rates and securitization</td>
+</tr>
+<tr class="even">
+<td>Motive</td>
+<td>Greed, homeownership policy, and asymmetric information</td>
+</tr>
+<tr class="odd">
+<td>Opportunity</td>
+<td>Regulation and deregulation</td>
+</tr>
+</tbody>
+</table>
+<p><span class="citation" data-cites="kindleberger1996">Kindleberger (<a href="43-references.html#ref-kindleberger1996" role="doc-biblioref">1996</a>)</span> and <span class="citation" data-cites="reinhart2009">Reinhart and Rogoff (<a href="43-references.html#ref-reinhart2009" role="doc-biblioref">2009</a>)</span> (and more recently <span class="citation" data-cites="dalio2025">Dalio (<a href="43-references.html#ref-dalio2025" role="doc-biblioref">2025</a>)</span>) argue that, while every crisis differs in details, they are all follow very similar patterns of boom and crash. Why is something so perennial so hard to predict?</p>
+<section id="means" class="level3" data-number="15.6.1">
+<h3 data-number="15.6.1" class="anchored" data-anchor-id="means"><span class="header-section-number">15.6.1</span> 1. Means</h3>
+<p>Nearly all financial crises are preceded by a lending boom <span class="citation" data-cites="claessens2014">(<a href="43-references.html#ref-claessens2014" role="doc-biblioref">Claessens et al. 2014</a>)</span> (although not every lending boom leads to a financial crisis). The money and credit available for speculation keeps expanding through new instruments and institutions, beyond the control of any single regulator. In 2008, this took three forms:</p>
+<ul>
+<li><p>Long-term interest rates fell worldwide (Bernanke’s <span class="citation" data-cites="bernanke2005">(<a href="43-references.html#ref-bernanke2005" role="doc-biblioref">2005</a>)</span> global savings glut studied in <a href="11-SavingInvestment.html" class="quarto-xref"><span>Chapter 11</span></a>).</p></li>
+<li><p>Short-term interest rates fell in the United States (from 6 percent in 2000 to 1 percent in 2004) as the Federal Reserve dealt with the jobless recovery from the 2001 recession. Recall that <span class="citation" data-cites="kindleberger1996">Kindleberger (<a href="43-references.html#ref-kindleberger1996" role="doc-biblioref">1996</a>)</span> identifies a “displacement,” such as a fall in interest rates, as a typical trigger that starts a boom.</p></li>
+<li><p>Mortgage-backed securities (MBS) became wildly popular in the financial market, growing from less than 16 percent of GDP in 1990 to 44 percent in early 2007. The biggest players were the “government-sponsored enterprises” Fannie Mae and Freddie Mac.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p></li>
+<li><p>The main effect of lower interest rates and financial innovation was to (a) increase the liquidity available for risk taking and (b) hide the risks.</p></li>
+</ul>
+<p>Here is a famous explanation of what a mortgage-backed security is</p>
+<div id="fig-MBSorigin" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-MBSorigin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-video"><iframe data-external="1" src="https://www.youtube.com/embed/v66i-KQkYM8?si=STpz6MYO2fnszpjK&amp;end=64" width="400" height="300" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-MBSorigin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;15.3: How Mortgage-Backed Securities got started
+</figcaption>
+</figure>
+</div>
+<p>and here is an explanation of how it contributed to the crisis. Mortgage-backed securities were often themselves packaged into Collateralized Debt Obligations (CDOs), which increased opacity by increasing complexity, and allowed more investors to think they were buying something safe.</p>
+<div id="fig-MBSJenga" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-MBSJenga-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-video"><iframe data-external="1" src="https://www.youtube.com/embed/YgF98vyn2fY?si=8s1j7nVucmGvN8cM" width="400" height="300" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-MBSJenga-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;15.4: MBSs are a Jenga tower
+</figcaption>
+</figure>
+</div>
+<p>Lehman Brothers became a key player by shifting from securitization to holding mortgage assets, using tricks to hide its growing leverage. In effect, in Minsky’s terms, it became the example of a firms that funds long-term assets with overnight borrowing. As a Ponzi unit, it had to keep rolling over debt to survive.</p>
+</section>
+<section id="motive" class="level3" data-number="15.6.2">
+<h3 data-number="15.6.2" class="anchored" data-anchor-id="motive"><span class="header-section-number">15.6.2</span> 2. Motive</h3>
+<p>The desire for profits and the urge to innovate, envy at other people’s quick riches and euphoria from one’ own quick gains: worried about losing relevance and profits (in the face of a rapidly growing private-label MBS issuance), Fannie Mae and Freddie Mac moved into securitizing riskier loans. Most financial firms, including Fannie Mae, Freddie Mac, and Lehman Brothers rewarded their executives for their short-term results.</p>
+<p>Housing had historically been a good inflation hedge, but nothing more. House prices mainly kept up with inflation through 1998. At the same time, fast riches were being made in the internet-booming stock market. The initial public offering of the first commercial browser, Netscape, touched off a mania for investing by people who would previously have stayed away. Then the East Asian financial crisis and the end of the dot-come boom scared people away from the stock market: itching for fast profits, but wanting something safer, they turned to housing.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/twodecadesofspeculation-01.png" class="img-fluid figure-img" alt="Housing prices mainly kept up with inflation through 1998 while fast riches were being made in the internet-booming stock market. When the East Asian financial crisis scared people away from the flatlining stock market, they turned to housing."></p>
+<figcaption>Two Decades of Speculation. Sources: homeprice.standardandpoors.com; finance.yahoo.com</figcaption>
+</figure>
+</div>
+<p>A desire to do good played a large role as well: successive administrations wanted housing to be within the reach of those who could not afford it. This laudable goal contained an intrinsic contradiction: if a person cannot afford a loan, is it safe to make the loan? The process is described in more detail below.</p>
+<p>Asymmetric information abounded. The homeowner knew more about his financial situation than the mortgage broker who arranged his loan. The mortgage broker collected fees from the borrower and knew the borrower, but the bank that actually lent the money did not. The bank collected fees from the hedge funds and Fannie Mae, and knew the local economy, but the New York hedge fund that bought the bank’s loan and packaged it into a private-label MBS did not. The hedge fund thought it could diversify risk away by packaging large numbers of low-quality mortgages, and collected fees as it sold the securities to investors who trusted the ratings agencies. The ratings agencies competed with each other for business – and because they earn their income by collected fees from the issuer, they had an incentive to give AAA assessments to default-risk prone MBSs. Risk managers were sidelined or overruled.</p>
+</section>
+<section id="opportunity" class="level3" data-number="15.6.3">
+<h3 data-number="15.6.3" class="anchored" data-anchor-id="opportunity"><span class="header-section-number">15.6.3</span> 3. Opportunity</h3>
+<p><span class="citation" data-cites="minsky1992">Minsky (<a href="43-references.html#ref-minsky1992" role="doc-biblioref">1992</a>)</span> wrote that prolonged prosperity moves an economy from stable hedge finance toward fragile speculative and Ponzi finance. Normally, there are safeguards to prevent this: people’s common sense, lenders’ desire to avoid losing money, and regulators’ concerns for the stability of the whole system.</p>
+<p>Historically, Fannie Mae and Freddie Mac had been prevented from lending to <strong>subprime borrowers</strong>, people with a significantly higher risk of default than a traditional (“prime”) borrower, marked by weak credit histories (with delinquencies and bankruptcies), debt-to-income ratios above 50 percent, or a FICO score below 660. Such a borrower would often be offered a low-documentation or no-documentation (“liar”) loan in which borrowers simply stated their income and assets, with no need for verification. The worst were called “ninja loans:” no income, no job or assets.</p>
+<p>But affordable housing for the poor and the middle class was a goal shared by Democrats and Republicans, who passed laws, developed regulations, and pushed national campaigns for homeownership, including and especially by low-income households.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> More demand for subprime loans raised their prices, thereby lowering the interest rate.</p>
+<p>There is an alternative, but complementary, explanation. The Financial Crisis Inquiry Commission (FCIC) majority report <span class="citation" data-cites="financialcrisisinquirycommission2011">(<a href="43-references.html#ref-financialcrisisinquirycommission2011" role="doc-biblioref">2011</a>)</span> pointed out that three decades of deregulation had stripped away safeguards and opened gaps in oversight. Financial institutions were expected to self-regulate. Mortgage-backed securities needed less of a capital cushion than consumer loans, promoting higher-risk taking, and financial institutions could pick among a number of regulators.</p>
+<p>Over-the-counter derivatives were unregulated. The famous Credit Default Swaps (CDSs, bets that the price of an asset will fall) and Synthetic Collateralized Debt Obligations (packaged CDSs, which brought AIG down) were not regulated. In the late 1990s, Congress passed laws<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> essentially banning regulation on the hedge funds that bought, produced, and sold them. Unregulated or poorly regulated areas of finance, collectively called the “shadow banking” system, are highly leveraged and complex institutions and instruments, including repo (repurchase) markets, special investment vehicles, hedge funds, and money market funds.</p>
+</section>
+<section id="the-verdict" class="level3" data-number="15.6.4">
+<h3 data-number="15.6.4" class="anchored" data-anchor-id="the-verdict"><span class="header-section-number">15.6.4</span> The verdict</h3>
+<p>The FCIC was itself divided: the majority blamed deregulation, one commissioner blamed regulation, and three others pointed at similar crises in Europe and Australia, which had very different regulatory regimes. A deeper and more complex explanation brings all of these factors together, some of which we have discussed in this chapter:</p>
+<ol type="1">
+<li><p>a global savings glut and easy monetary policy that pushed interest rates down;</p></li>
+<li><p>vast numbers of high-risk nontraditional mortgages, encouraged by over-optimistic price assumptions, heavy competition, and flaws in mortgage markets including mortgage fraud;</p></li>
+<li><p>poor assessment of creditworthiness of securitized mortgages from credit-rating agencies, and from investors who did not perform due diligence;</p></li>
+<li><p>huge concentrations of highly correlated risk in local, regional, national, and global markets.</p></li>
+</ol>
+<p>In 2007, Citibank’s Chuck Prince had likened the financial sector to a game of musical chairs. When the music stopped, lenders withdrew funding, and money market funds and commercial paper markets (previously thought to be extremely liquid and very safe) came under strain. A run followed – rapid withdrawals, not from banks but from the shadow banking sector. This cut off funding to regular firms choked the economy:</p>
+<div id="fig-fincris3minexplainer" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-fincris3minexplainer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-video"><iframe data-external="1" src="https://www.youtube.com/embed/OqYTQB6lrQQ?si=wSUNG-GRi3Na7-HN" width="400" height="300" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-fincris3minexplainer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;15.5: The financial crisis explained in 3 minutes
+</figcaption>
+</figure>
+</div>
+<p>In early September 2008, one of the biggest players in securitized mortgages, Lehman Brothers, found that its $111 billion book of real-estate assets had lost a quarter of its value, making the firm’s assets worth less than its liabilities. After trying to be bought out by private banks, it turned to the government. The government thought no reasonable amount of money could save Lehman. Fearing that trying to save a reckless lender from its mistakes would just encourage other lenders to be irresponsible, they allowed Lehman to fail.</p>
+<p>But Lehman’s failure put AIG at the edge of bankruptcy, because AIG had sold half a trillion dollars of credit default swaps (including $78 billion of CDSs on real estate that it was 99.85 percent sure would never suffer losses). The counterparties (other financial firms, banks, insurance companies) on that $500 billion would have then suffered staggering losses. The Federal Reserve authorized the New York Fed to lend up to $85 billion on September 16, 2008, one day after Lehman filed for bankruptcy: eventually, support came to $182 billion. The government ended up making a profit on the rescue, as it did on most other rescues of financial institutions.</p>
+<p>What about homeowners? The 2009 Home Affordable Modification Program (HAMP) was the Obama administration’s main foreclosure-prevention program. It paid mortgage servicers and investors to cut borrowers’ monthly payments to an affordable level. It, and associated programs, eventually helped a little less than four hundred thousand homeowners.</p>
+<table class="caption-top table">
+<caption>Major U.S. financial-crisis rescue programs, 2008–2010. Sources: CBO, <em>Final Report on the Troubled Asset Relief Program</em> (2024), <a href="https://www.cbo.gov/publication/60220" class="uri">https://www.cbo.gov/publication/60220</a>; CRS, <em>Federal Reserve: Emergency Lending</em>, <a href="https://www.congress.gov/crs-product/R44185" class="uri">https://www.congress.gov/crs-product/R44185</a>; ProPublica Bailout Tracker, <a href="https://projects.propublica.org/bailout/list/simple" class="uri">https://projects.propublica.org/bailout/list/simple</a>. Gains and costs are in nominal dollars.</caption>
+<thead>
+<tr class="header">
+<th>Program</th>
+<th>Date announced</th>
+<th>Main recipients</th>
+<th>Amount</th>
+<th>Gain (+) or cost (–) to government</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Term Securities Lending Facility (Fed)</td>
+<td>Mar.&nbsp;11, 2008</td>
+<td>Primary dealers (18)</td>
+<td>$235.5B peak loans</td>
+<td>+$0.8B income</td>
+</tr>
+<tr class="even">
+<td>Primary Dealer Credit Facility (Fed)</td>
+<td>Mar.&nbsp;16, 2008</td>
+<td>Primary dealers (18)</td>
+<td>$146.6B peak loans</td>
+<td>+$0.6B income</td>
+</tr>
+<tr class="odd">
+<td>Fannie Mae and Freddie Mac support (Treasury)</td>
+<td>Sept.&nbsp;2008</td>
+<td>Fannie Mae, Freddie Mac</td>
+<td>$191.5B invested ($119.8B Fannie, $71.6B Freddie)</td>
+<td>+$109.5B net of dividends, principal unrepaid (Fannie +$61.5B, Freddie +$48.0B)</td>
+</tr>
+<tr class="even">
+<td>AIG loan and Maiden Lane vehicles (Fed)</td>
+<td>Sept.&nbsp;16, 2008</td>
+<td>AIG and its counterparties</td>
+<td>Up to $85B initial loan</td>
+<td>+$17.7B</td>
+</tr>
+<tr class="odd">
+<td>AMLF (Fed)</td>
+<td>Sept.&nbsp;19, 2008</td>
+<td>Money market funds, through banks</td>
+<td>$152.1B peak loans</td>
+<td>+$0.5B income</td>
+</tr>
+<tr class="even">
+<td>Commercial Paper Funding Facility (Fed)</td>
+<td>Oct.&nbsp;7, 2008</td>
+<td>Commercial paper issuers (120)</td>
+<td>$348.2B peak loans</td>
+<td>+$6.1B income</td>
+</tr>
+<tr class="odd">
+<td>Temporary Assistance Relief Program (TARP): capital purchases and other support for financial institutions</td>
+<td>Oct.&nbsp;2008</td>
+<td>Banks, Citigroup, Bank of America, others</td>
+<td>About 70% of $444B disbursed</td>
+<td>+$9B</td>
+</tr>
+<tr class="even">
+<td>TARP: AIG</td>
+<td>Nov.&nbsp;2008</td>
+<td>AIG</td>
+<td>$67.8B</td>
+<td>+$5.0B</td>
+</tr>
+<tr class="odd">
+<td>TARP: automotive industry</td>
+<td>Dec.&nbsp;2008</td>
+<td>GM, Chrysler, GMAC/Ally</td>
+<td>Not broken out here</td>
+<td>–$12B</td>
+</tr>
+<tr class="even">
+<td>TALF (Fed with TARP backing)</td>
+<td>Nov.&nbsp;25, 2008</td>
+<td>Investors in asset-backed securities (177)</td>
+<td>$48.2B peak loans</td>
+<td>+$1.6B Fed, +$0.7B Treasury</td>
+</tr>
+<tr class="odd">
+<td>TARP: mortgage modification programs (HAMP and others)</td>
+<td>2009</td>
+<td>Homeowners, servicers, state housing agencies</td>
+<td>$31B disbursed of $50B committed</td>
+<td>–$31B (grants to homeowners)</td>
+</tr>
+<tr class="even">
+<td>TARP: investment partnerships (PPIP)</td>
+<td>2009</td>
+<td>Private investment funds</td>
+<td>Not broken out here</td>
+<td>+$3B</td>
+</tr>
+<tr class="odd">
+<td><strong>TARP total</strong></td>
+<td>Oct.&nbsp;3, 2008</td>
+<td></td>
+<td>$444B disbursed of $700B authorized</td>
+<td><strong>–$31B</strong></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="summary" class="level2" data-number="15.7">
+<h2 data-number="15.7" class="anchored" data-anchor-id="summary"><span class="header-section-number">15.7</span> Summary</h2>
+<p>The classic Greek tragedy portrays a highly admired man who is neither inherently good or evil, merely human, yet responsible for his own downfall. For example, Oedipus could have chosen not to kill the man in the road. A tragic flaw (<em>hamartia</em>) – such as the excess of some (possibly good) personal quality (perhaps a strength or a victory that leads them to push past appropriate limits), or the ignorance of crucial facts (e.g., Oedipus did not know who was the man he met) – prepares the scene. <em>Hubris</em>, uncontrolled pride, or ambition, or greed lead the hero to ignore warnings from unheeded Cassandras and attempt to exceed human limits.</p>
+<p>A reversal of fortune (<em>peripeteia</em>) is not an accident. It follows directly from the previous events: the hero brings about precisely the opposite of what he intended, but it is his actions that bring it about (Oedipus search for the king’s murderer leads directly to the crisis). Good fortune turns to catastrophe. In hindsight, the reversal seems inevitable, but not so at the time. And recognition comes too late: the guilty are punished, but the audience identifies with this ordinary man, broken by relatable flaws.</p>
+<p>Recall how <span class="citation" data-cites="minsky1992">Minsky (<a href="43-references.html#ref-minsky1992" role="doc-biblioref">1992</a>)</span> warns that prolonged prosperity – together with greed and recklessness – are what leads from stability to instability. The flaw was structural: from compensation structures to laws and regulations, to the very nature of debt finance.</p>
+<p>At the time, many economists warned that the housing boom would lead to a crisis (including the famous Nouriel Roubini, whom the press nickednamed Dr.&nbsp;Doom).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-3081822245.png" class="img-fluid figure-img" alt="Nouriel Roubini, Dr. Doom" width="200"></p>
+<figcaption>Nouriel Roubini, Dr.&nbsp;Doom</figcaption>
+</figure>
+</div>
+<p>Regulators (as well as market participants) had the ability to change course. But people were making too much money to stop.</p>
+<p>When the reversal came, and there was a rush for liquidity, it was a direct consequence of previous actions. But, unlike in a story, the previous actions interacted so extensively that it would be hard to point to any single flaw. For this reason, the catastrophe befell the innocent more often than those who had benefited from the boom (such as AIG’s counterparties, which got paid in full).</p>
+<p>And recognition came too late<strong>:</strong> Bernanke told the FCIC <span class="citation" data-cites="financialcrisisinquirycommission2011">(<a href="43-references.html#ref-financialcrisisinquirycommission2011" role="doc-biblioref">2011</a>)</span>: “What I did not recognize was the extent to which the system had flaws and weaknesses in it that were going to amplify the initial shock from subprime.”</p>
+<section id="five-of-the-best-films-about-the-2008-global-financial-crisis" class="level3" data-number="15.7.1">
+<h3 data-number="15.7.1" class="anchored" data-anchor-id="five-of-the-best-films-about-the-2008-global-financial-crisis"><span class="header-section-number">15.7.1</span> Five of the best films about the 2008 Global Financial Crisis</h3>
+<ul>
+<li><p><a href="https://www.imdb.com/title/tt1596363/">The Big Short</a> (2015): Investors bet against the US mortgage market and uncover how corrupt it is.</p></li>
+<li><p><a href="https://www.imdb.com/title/tt1615147/">Margin Call</a> (2011): A 24-hour drama inside an investment bank at the start of the crisis.</p></li>
+<li><p><a href="https://www.imdb.com/find/?q=Inside+Job+2010">Inside Job</a> (2010): The Oscar-winning documentary on what caused the meltdown.</p></li>
+<li><p><a href="https://www.imdb.com/find/?q=Too+Big+to+Fail+2011">Too Big to Fail</a> (2011): An HBO dramatization centered on Treasury Secretary Henry Paulson.</p></li>
+<li><p><a href="https://www.imdb.com/find/?q=The+Queen+of+Versailles">The Queen of Versailles</a> (2012): A billionaire couple’s empire falters as the real estate bubble bursts.</p></li>
+</ul>
+</section>
+</section>
+<section id="exercises" class="level2" data-number="15.8">
+<h2 data-number="15.8" class="anchored" data-anchor-id="exercises"><span class="header-section-number">15.8</span> Exercises</h2>
+<section id="try-it-yourself" class="level3" data-number="15.8.1">
+<h3 data-number="15.8.1" class="anchored" data-anchor-id="try-it-yourself"><span class="header-section-number">15.8.1</span> Try it yourself</h3>
+<p>A bank buys <strong>$1,000</strong> of mortgage-backed securities. It can fund them three ways. Ignore interest on borrowed money.</p>
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Three funding structures</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Funding</th>
+<th style="text-align: right;">Equity</th>
+<th style="text-align: right;">Debt</th>
+<th style="text-align: right;">Leverage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A: No debt</td>
+<td style="text-align: right;">1000</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B: Moderate</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">900</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">C: High</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">960</td>
+<td style="text-align: right;">25</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<section id="step-1-assets-rise-4" class="level4" data-number="15.8.1.1">
+<h4 data-number="15.8.1.1" class="anchored" data-anchor-id="step-1-assets-rise-4"><span class="header-section-number">15.8.1.1</span> Step 1: Assets rise 4%</h4>
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Assets +4%</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Funding</th>
+<th style="text-align: right;">AssetChange</th>
+<th style="text-align: right;">EquityLeft</th>
+<th style="text-align: right;">ROE_pct</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A: No debt</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">1040</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B: Moderate</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">C: High</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">100</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The $40 gain goes entirely to equity holders, because the debt is fixed.</p>
+</section>
+<section id="step-2-assets-fall-4" class="level4" data-number="15.8.1.2">
+<h4 data-number="15.8.1.2" class="anchored" data-anchor-id="step-2-assets-fall-4"><span class="header-section-number">15.8.1.2</span> Step 2: Assets fall 4%</h4>
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Assets -4%</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Funding</th>
+<th style="text-align: right;">AssetChange</th>
+<th style="text-align: right;">EquityLeft</th>
+<th style="text-align: right;">ROE_pct</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A: No debt</td>
+<td style="text-align: right;">-40</td>
+<td style="text-align: right;">960</td>
+<td style="text-align: right;">-4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B: Moderate</td>
+<td style="text-align: right;">-40</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">-40</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">C: High</td>
+<td style="text-align: right;">-40</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">-100</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The same 4% move earns Firm C a 100% return in good times and wipes out its equity in bad times.</p>
+</section>
+</section>
+</section>
+<section id="step-3-find-the-bankruptcy-point" class="level2" data-number="15.9">
+<h2 data-number="15.9" class="anchored" data-anchor-id="step-3-find-the-bankruptcy-point"><span class="header-section-number">15.9</span> Step 3: Find the bankruptcy point</h2>
+<p>A firm becomes insolvent when assets fall by <span class="math inline">\((1 / leverage)\)</span>. Why? A firm loses all of its equity if its assets fall so much that they equal liabilities. Because leverage multiply your losses, a percentage loss of X% gets multiplied into <span class="math inline">\(X\%\ loss \times leverage\)</span>. If that loss is equal to <span class="math inline">\((1/leverage)\%\)</span>, equity goes to zero.</p>
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Funding</th>
+<th style="text-align: right;">Leverage</th>
+<th style="text-align: right;">InsolventIfAssetsFallBy_pct</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A: No debt</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B: Moderate</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">C: High</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">4</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<section id="step-4-return-on-equity-across-asset-moves" class="level4" data-number="15.9.0.1">
+<h4 data-number="15.9.0.1" class="anchored" data-anchor-id="step-4-return-on-equity-across-asset-moves"><span class="header-section-number">15.9.0.1</span> Step 4: Return on equity across asset moves</h4>
+<p>Suppose a firm enjoys an increase in its asset values. Let us begin with a 5 percent increase. What will be its return on equity of it holds no debt? Simple: 5 percent.</p>
+<ul>
+<li><p>What if it has a moderate amount of leverage? A large amount of leverage?</p></li>
+<li><p>If asset prices rise by 10 percent, how will profits in different leverage scenarios differ?</p></li>
+</ul>
+<p>Now, for a fall in asset prices: how much could a firm lose if its assets lose 5 percent of its value, and it holds no debt? Again, just 5 percent.</p>
+<ul>
+<li>What will losses be with moderate leverage? What will happen to its equity with high leverage? (100 percent <em>negative</em> return on equity means the firm is bankrupt.)</li>
+</ul>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="15-FinancialCrises_files/figure-html/plot-1.png" class="img-fluid figure-img" width="672"></p>
+<figcaption>Return on equity vs.&nbsp;change in asset value</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="step-5-add-short-term-funding" class="level4" data-number="15.9.0.2">
+<h4 data-number="15.9.0.2" class="anchored" data-anchor-id="step-5-add-short-term-funding"><span class="header-section-number">15.9.0.2</span> Step 5: Add short-term funding</h4>
+<p>Suppose the debt must be rolled over every night. In Case C, lenders see $40 of equity against $1,000 of assets. They worry that a few more points of decline would erase it, so they refuse to roll the debt. The bank sells assets quickly at fire-sale prices. That pushes prices down further, which hurts every other holder of the same assets.</p>
+</section>
+<section id="discussion-questions" class="level4" data-number="15.9.0.3">
+<h4 data-number="15.9.0.3" class="anchored" data-anchor-id="discussion-questions"><span class="header-section-number">15.9.0.3</span> Discussion questions</h4>
+<ol type="1">
+<li>Why would a manager choose Case C when times are good?</li>
+<li>If many firms hold the same asset, what happens when one is forced to sell?</li>
+<li>What kind of rule would stop firms from drifting toward Case C, and who would resist it?</li>
+</ol>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-bagehot1873" class="csl-entry" role="listitem">
+Bagehot, William. 1873. <em>Lombard Street: A Description of the Money Market</em>. H. S. King.
+</div>
+<div id="ref-bernanke2005" class="csl-entry" role="listitem">
+Bernanke, Ben S. 2005. <em>Govenor Bernanke Speech on the Global Saving Glut and the US Current Account Deficit</em>.
+</div>
+<div id="ref-bernanke1999" class="csl-entry" role="listitem">
+Bernanke, Ben S, Mark Gertler, and Simon Gilchrist. 1999. <span>“The Financial Accelerator in a Quantitative Business Cycle Framework.”</span> <em>Handbook of Macroeconomics</em> 1: 1341–93.
+</div>
+<div id="ref-claessens2014" class="csl-entry" role="listitem">
+Claessens, Stijn, Ayhan Kose, Luc Laeven, and Fabian Valencia. 2014. <em>Financial Crises : Causes, Consequences, and Policy Responses</em>. International Monetary Fund. <a href="https://www.imf.org/en/Publications/Books/Issues/2016/12/31/Financial-Crises-Causes-Consequences-and-Policy-Responses-40301">https://www.imf.org/en/Publications/Books/Issues/2016/12/31/Financial-Crises-Causes-Consequences-and-Policy-Responses-40301</a>.
+</div>
+<div id="ref-dalio2025" class="csl-entry" role="listitem">
+Dalio, Ray. 2025. <em>How Countries Go Broke: Principles for Navigating the Big Debt Cycle, Where We Are Headed, and What We Should Do</em>. Simon; Schuster.
+</div>
+<div id="ref-diamond1984" class="csl-entry" role="listitem">
+Diamond, Douglas W. 1984. <span>“Financial Intermediation and Delegated Monitoring.”</span> <em>Review of Economic Studies</em> 51: 393–414.
+</div>
+<div id="ref-diamond1983" class="csl-entry" role="listitem">
+Diamond, Douglas W., and Philip H. Dybvig. 1983. <span>“Bank Runs, Deposit Insurance, and Liquidity.”</span> <em>Journal of Political Economy</em> 91 (31): 401–19.
+</div>
+<div id="ref-financialcrisisinquirycommission2011" class="csl-entry" role="listitem">
+Financial Crisis Inquiry Commission. 2011. <em>The Financial Crisis Inquiry Report: The Final Report of the National Commission on the Causes of the Financial and Economic Crisis in the United States, Including Dissenting Views</em>. Cosimo, Inc.
+</div>
+<div id="ref-fisher1933" class="csl-entry" role="listitem">
+Fisher, Irving. 1933. <span>“The Debt-Deflation Theory of Great Depressions.”</span> <em>Econometrica</em> 1 (4): 337–57.
+</div>
+<div id="ref-gorton2012" class="csl-entry" role="listitem">
+Gorton, Gary. 2012. <em>Misunderstanding Financial Crises: Why We Don’t See Them Coming</em>. Oxford University Press.
+</div>
+<div id="ref-holmstrom1997" class="csl-entry" role="listitem">
+Holmstrom, Bengt, and Jean Tirole. 1997. <span>“Financial Intermediation, Loanable Funds, and the Real Sector.”</span> <em>The Quarterly Journal of Economics</em>, 663–91.
+</div>
+<div id="ref-kindleberger1996" class="csl-entry" role="listitem">
+Kindleberger, Charles P. 1996. <em>Manias, Panics, and Crashes: A History of Financial Crises</em>. 3rd ed. John Wiley; Sons.
+</div>
+<div id="ref-kiyotaki1997" class="csl-entry" role="listitem">
+Kiyotaki, Nobuhiro, and John Moore. 1997. <span>“Credit Cycles.”</span> <em>Journal of Political Economy</em> 105 (April): 211–48.
+</div>
+<div id="ref-mendoza2026" class="csl-entry" role="listitem">
+Mendoza, Enrique G, and Vincenzo Quadrini. 2026. <span>“Unstable Prosperity: How Globalization Made the World Economy More Volatile.”</span> <em>Journal of Monetary Economics</em>, 103945.
+</div>
+<div id="ref-minsky1992" class="csl-entry" role="listitem">
+Minsky, Hyman P. 1992. <em>The Financial Instability Hypothesis</em>.
+</div>
+<div id="ref-minsky1975" class="csl-entry" role="listitem">
+Minsky, Hyman P. 1975. <em>John Maynard Keynes</em>. Columbia University Press.
+</div>
+<div id="ref-minsky1986" class="csl-entry" role="listitem">
+Minsky, Hyman P. 1986. <em>Stabilizing an Unstable Economy</em>. Yale University Press.
+</div>
+<div id="ref-mishkin1992" class="csl-entry" role="listitem">
+Mishkin, Frederic S. 1992. <span>“Anatomy of a Financial Crisis.”</span> <em>Journal of Evolutionary Economics</em> 2: 115–30.
+</div>
+<div id="ref-reinhart2009" class="csl-entry" role="listitem">
+Reinhart, Carmen, and Kenneth S Rogoff. 2009. <em>This Time Is Different: Eight Centuries of Financial Folly</em>. Princeton University Press.
+</div>
+<div id="ref-stiglitz1981" class="csl-entry" role="listitem">
+Stiglitz, Joseph E., and Andrew Weiss. 1981. <span>“Credit Rationing in Markets with Imperfect Information.”</span> <em>American Economic Review</em> 71 (3): 393–410.
+</div>
+</div>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>To these three traditions, one must add the separate issues involved in currency and balance-of-payments crises. Some such crises are the result of government policies that are inconsistent with a fixed exchange rate. Some happen when a government is forced to choose between a fixed exchange rate and employment. And some are the result of the interaction between over-leveraged or currency-mismatched balance sheets and fixed exchange rates.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>The term seems to be due to economist Paul McCulley (from hedge fund PIMCO) regarding the 1998 Russian financial crisis. He is not sure – it may have been the 1997 Asian financial crisis.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Dallas, which had experienced a huge housing bust a couple decades earlier, did not experience a boom in the early 2000s. Sometimes humans do learn from experience.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Federal National Mortgage Association and Federal Home Loan Mortgage Corporation, both of which buy mortgages from lenders (to give them cash so that they can make new loans) and either hold them or package them into mortgage-backed securities and sell them to investors.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>A 1992 law (the Housing and Community Development Act) required Fannie Mae and Freddie Mac to purchase a government-determined percentage of loans from low- and moderate-income borrowers. In 1995 the Clinton administration raised the requirement from 30 to 42 percent, and then to 50 percent in 2000; the Bush administration raised it to 56 percent in 2008. The agencies often satisfied this requirement by purchasing loans to low-income borrowers from banks that had pledged to make them to satisfy regulators when merging across states. A 2007 report by the National Community Reinvestment Coalition put these pledges at over $4.5 trillion. George W. Bush’s 2004 Presidential campaign had the “ownership society” at its core.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>During the Clinton administration, the National Securities Markets Improvement Act of 1996 modified existing law exempting from regulation if all securities are owned by individuals who have more than $5 million in investments or institutions with more than $25 million in investments. A hedge fund could grow without limit if its investors were all wealthy. A few weeks after the failure of a fund with more than $1 trillion in OTC derivatives (Long-Term Capital Management), Congress approved a moratorium on regulation of the very same derivatives; and deregulation was made permanent in 2000<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->
