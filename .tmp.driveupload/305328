@@ -1,0 +1,85 @@
+project:
+  type: book
+  
+lang: en
+
+book:
+  site-url: https://gxmartinez-economics.github.io/aMindLikeARazor/
+  title: "aMindLikeARazor"
+  author: "Gabriel X. Martinez"
+  date: today
+  date-format: "MMMM D, YYYY"
+  chapters:
+    - href: index.qmd
+      text: "Home"
+    - part: "Introduction"
+      chapters:
+        - 00-Preface.qmd
+        - 01-MacroPerspective.qmd
+    - part: "Economic Growth"
+      chapters:
+        - 02-LivingStandards.qmd
+        - 03-SteadyState.qmd
+        - 04-Technology.qmd    # incomplete
+        - 05-Institutions.qmd   # very incomplete
+    - part: "Measuring the Economy"
+      chapters:
+        - 06-MeasuringGDP.qmd
+        - 07-AggregateExpenditure.qmd
+        - 08-GDPWellbeing.qmd
+        - 09-FinancialSystem.qmd
+        - 10-GlobalEconomy.qmd
+    - part: "The Financial System"
+      chapters:
+        - 11-SavingInvestment.qmd
+        - 12-ExchangeRates.qmd
+        - 13-ExRateDetermination.qmd
+        - 14-CapitalFlows.qmd
+        - 15-FinancialCrises.qmd  # not started
+    - part: "Money and Inflation"
+      chapters:
+        - 16-MoneyBanking.qmd
+        - 17-MoneyAndInflation.qmd  # not started
+        - 18-PurchasingPower.qmd  # not started
+#        - 19-MeasuringInflation.qmd
+        - 20-RealExchangeRate.qmd  # not started
+    - part: "Business Cycles, Unemployment, and Demand"
+      chapters:
+#        - 21-BusinessCycles.qmd
+        - 22-ShocksAmplification.qmd
+#        - 23-MeasuringUnemployment.qmd
+#        - 24-ExplainingUnemployment.qmd
+        - 25-AggregateDemand.qmd  # not started
+#        - 26-DemandShocks.qmd
+    - part: "Stabilization and supply"
+#      chapters:
+#        - 27-FiscalStabilization.qmd
+#        - 28-MonetaryStabilization.qmd
+#        - 29-SRASLRAS.qmd
+#        - 30-SupplyShocks.qmd
+#        - 31-StabilizationConstraints.qmd
+    - part: "Inflation and deficits"
+#      chapters:
+#        - 32-MonetaryPolicy.qmd
+#        - 33-ExpectationsDisinflation.qmd
+#        - 34-DeficitsDebt.qmd
+#        - 35-DebtSustainability.qmd
+    - part: "Summing Up"
+      chapters:
+#        - 36-MacroeconomicChallenge.qmd
+        - 43-references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - custom.scss
+      - brand
+    link-external-icon: true
+    link-external-newwindow: true
+
+editor: source
+engine: markdown
+

@@ -17,7 +17,7 @@ h1#home {
 </style>
 ```
 
-:::::::: {.columns .cover-block}
+::::::: {.columns .cover-block}
 ::: {.column width="38%"}
 ![](images/martinez-headshot.jpg){.cover-img fig-alt="Cover of A Mind Like a Razor"}
 :::
@@ -25,7 +25,7 @@ h1#home {
 ::: {.column width="4%"}
 :::
 
-::::: {.column width="58%"}
+:::: {.column width="58%"}
 ::: eyebrow
 FIRST EDITION · FREE TO READ ONLINE
 :::
@@ -38,10 +38,12 @@ Full of examples, interactive graphs and applications.
 
 [Start Reading](01-MacroPerspective.qmd){.btn .btn-primary}
 
-[Gabriel X. Martinez, Ph.D.](https://sites.google.com/view/gabriel-x-martinez/home), Professor of Economics, Honors College Faculty, Ave Maria University
+[Gabriel X. Martinez, Ph.D.](https://sites.google.com/view/gabriel-x-martinez/home), Professor of Economics, Honors College Faculty, [Ave Maria University](https://www.avemaria.edu/)
 
-::: updated
-Last updated: {{< meta date >}}
-:::
-:::::
-::::::::
+[Contact information](https://www.avemaria.edu/about/faculty/gabriel-martinez-ph-d)
+
+\::: updated Last updated: {{< meta date >}}
+::::
+:::::::
+
+\::::::::\:::::::

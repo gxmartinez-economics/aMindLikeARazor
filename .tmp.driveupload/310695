@@ -1,0 +1,145 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
+# Money growth and long-run inflation {#sec-MoneyAndInflation}
+
+## The Equation of Exchange and Velocity
+
+**Money** is something that everyone accepts in exchange for goods and services. **Prices** are the quantity of money you need in order to buy a good or a service. They are the ratio of money to stuff. What is the relation between the total quantity of money in a country, the price level, and GDP? If you don’t think about it too much, it might seem like the relation between the price level and the money supply should be something like "Price Level = Money supply divided by GDP"
+
+That was what a Frenchman named Jean Bodin thought in 1568. He noticed that prices in France had risen a great deal over the previews few decades and he found the explanation in the rise of the money supply. The Spanish conquest of South America had produced enormous amounts of silver and gold that were made into money. Since the productive capacity of Europe did not rise nearly as fast as gold and silver were discovered, the increase in the money supply merely led to higher prices. If you think that Bodin’s theory is true you think that the total amount of money in the economy is equal to the dollar value of all the goods and services we need to buy, "Money needed = price level times GDP."
+
+But that can’t be right. We use our money more than one time every year. We probably use our money many times every year. The frequency with which we use our money is known as velocity.
+
+**Velocity** is the average amount of times the total money supply circulates through the economy every year. The correct equation (due to philosopher John Locke) is called the **Equation of Exchange** and it is
+
+$$
+\begin{aligned}
+\text{total quantity of money}\times velocity&=price level×GDP\\
+M×V&=P×Y 
+\end{aligned}
+$$
+
+This equation is always true and must always be true from the definition of $V$. It’s not a theory, it is a definition. Velocity depends on many factors:
+
+- Financial innovations that change the need for M1 relative to M2. ATMs meant you did not have to carry that much cash on you “just in case,” so people kept more of their wealth in relatively illiquid assets.
+
+- Demand for currency as a store of value. If people (perhaps foreigners) like to store their wealth in your currency (not for transactions, but for safety), currency will not move much during the year.
+
+## The Quantity Theory of Money: the Long-Run Relation between Money and Prices
+
+In the very long run, there is an almost one-to-one relation between the quantity of money and the price level. Why?
+
+- Output is not determined by the money supply in the long run. Output is determined by capital accumulation, population growth, and technological progress. So put a bar on top of it, $Y ̅$ .
+
+- Velocity is determined by institutional and technological factors (not money supply) and by transitory factors that even themselves out. So put a bar on top of it, $V ̅$ .
+
+If $Y = Y ̅$ and $V = V ̅$ , the
+
+$$
+M×V ̅=P×Y ̅ 
+$$
+
+The “if” is very important. Making these two assumptions turns the equation of exchange (which must be true by definition) into a theory called
+
+**the Quantity Theory of Money**, a theoretical relation between money and prices that assumes output and velocity are not affected by the money supply. The conclusion is that changes in the money supply change prices one for one.
+
+It’s a theory because it assumes that $V$ and $Y$ are constant when $M$ changes.
+
+$$
+\begin{aligned}
+\text{the growth rate of the Price Level}&\approx \text{the growth rate of the Money Supply}\\ 
+\frac{ΔP}{P}&\approx \frac{ΔM}{M}\\ 
+π&\approx ΔM/M
+\end{aligned}
+$$
+
+A first, simple pass would be to say that, all other things equal, as the Money Supply doubles, the Price Level will approximately double. The relation is not exactly 1:1 because, well $V$ and $Y$ are not actually constant. But, at a first pass, at very high rates of growth of money supply, and in the long run, inflation is purely a monetary phenomenon.
+
+::: {#fig-LRmoneyInflation}
+```{r}
+#| label: fig-LR-money-inflation
+#| fig-cap: "Average money growth and average inflation across countries, all available years since 1960 (log scales). The dashed line marks equal rates. Source: World Bank, World Development Indicators."
+#| echo: false
+#| warning: false
+#| message: false
+library(WDI); library(dplyr); library(ggplot2)
+
+raw <- WDI(country = "all",
+           indicator = c(infl  = "FP.CPI.TOTL.ZG",
+                         money = "FM.LBL.BMNY.ZG"),
+           start = 1960, end = as.integer(format(Sys.Date(), "%Y")),
+           extra = TRUE)
+
+avg <- raw |>
+  filter(region != "Aggregates") |>
+  group_by(country, iso3c) |>
+  summarise(infl  = mean(infl,  na.rm = TRUE),
+            money = mean(money, na.rm = TRUE),
+            .groups = "drop") |>
+  filter(is.finite(infl), is.finite(money), infl > 0, money > 0)
+
+ggplot(avg, aes(money, infl)) +
+  geom_abline(slope = 1, intercept = 0, linetype = "dashed", color = "grey50") +
+  geom_point(color = "#1f2a6b", alpha = 0.7, size = 2) +
+  scale_x_log10(labels = scales::label_number(suffix = "%")) +
+  scale_y_log10(labels = scales::label_number(suffix = "%")) +
+  labs(x = "Average long-run money growth (broad money, % per year)",
+       y = "Average long-run inflation (consumer prices, % per year)") +
+  theme_minimal(base_size = 13)
+```
+
+Source: World Bank Development Indicators, average 1960-2016
+:::
+
+What do I mean by “the long run”? Something like “many decades.” For example, take the average of inflation and the average of money growth between 1960 and 2016. 56 years counts as “many decades.” In the long run, at extremely high rates of money supply growth, the relation between money growth and inflation is very clear.
+
+By way of contrast, a single year is not the long run. It’s more like the short run.\
+So let’s look at the data in 2015. In the short run many things determine prices. Higher prices may be the result of more money, but also of greater velocity (or of lower GDP if money supply and velocity are constant). You can imagine situations of high money growth with fast rising prices or low inflation (at least for that one year).\
+The reason is that, in the short run, the Quantity Theory of Money is not true: the basic assumption (that money does not affect output or velocity) is false. Money indeed interacts with Velocity and Output in the short run. The upshot is that, in the short run, there is no tight connection with the Price Level … especially when we zoom into countries with low-to-moderate money growth. There is barely any relation.
+
+::: {#fig-SRmoneyInflation}
+```{r}
+#| label: fig-money-inflation-year
+#| fig-cap: "Money growth and inflation across countries in the most recent year with broad data coverage, countries with money growth of 20 percent or less (log scales). Source: World Bank, World Development Indicators."
+#| echo: false
+#| warning: false
+#| message: false
+library(WDI); library(dplyr); library(ggplot2)
+
+raw <- WDI(country = "all",
+           indicator = c(infl  = "FP.CPI.TOTL.ZG",
+                         money = "FM.LBL.BMNY.ZG"),
+           start = 2000, end = as.integer(format(Sys.Date(), "%Y")),
+           extra = TRUE) |>
+  filter(region != "Aggregates", !is.na(infl), !is.na(money))
+
+coverage <- raw |> count(year, name = "n")
+target_year <- coverage |>
+  filter(n >= 0.75 * max(n)) |>
+  summarise(y = max(year)) |>
+  pull(y)
+
+d <- raw |>
+  filter(year == target_year, money <= 20, money > 0, infl > 0)
+
+ggplot(d, aes(money, infl)) +
+  geom_abline(slope = 1, intercept = 0, linetype = "dashed", color = "grey50") +
+  geom_point(color = "#1f2a6b", alpha = 0.7, size = 2) +
+  scale_x_log10(labels = scales::label_number(suffix = "%")) +
+  scale_y_log10(labels = scales::label_number(suffix = "%")) +
+  labs(x = "Money growth (broad money, % per year)",
+       y = "Inflation (consumer prices, % per year)",
+       subtitle = paste0(target_year, " (", nrow(d), " countries)")) +
+  theme_minimal(base_size = 13)
+```
+
+Source: World Bank Development Indicators, 2015
+:::
+
+## Conclusion
+
+In the short run, changes in the money supply growth rate will probably have very modest effects on your country’s rate of inflation. There are other important variables (changes in velocity and output) that may affect the relation between inflation and money growth. Velocity and Output are affected by the money supply in the short run. While MV=PY always, the quantity theory of money does not apply in the short run. But in the long run, if you increase the money supply too fast (much faster than GDP growth), you will have to pay the consequences of higher inflation. The Quantity Theory of Money is true in the long run.
+

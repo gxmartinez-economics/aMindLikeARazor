@@ -1,0 +1,4 @@
+[1,"==> quarto preview 15-FinancialCrises.qmd --to html --no-watch-inputs --no-browse\n\n"]
+[1,"\nStarting python3 kernel..."]
+[1,"Traceback (most recent call last):\r\n  File \"C:\\Users\\GABRIE~1.MAR\\AppData\\Local\\Programs\\Quarto\\share\\jupyter\\jupyter.py\", line 20, in <module>\r\n    from notebook import notebook_execute, RestartKernel\r\n  File \"C:\\Users\\GABRIE~1.MAR\\AppData\\Local\\Programs\\Quarto\\share\\jupyter\\notebook.py\", line 15, in <module>\r\n    from yaml import safe_load as parse_string\r\nModuleNotFoundError: No module named 'yaml'\r\n"]
+[1,"Python 3 installation:\n{}\n\nJupyter is not available in this Python installation.\nInstall with py -m pip install jupyter\n\nWARN: Error encountered when rendering files\n"]

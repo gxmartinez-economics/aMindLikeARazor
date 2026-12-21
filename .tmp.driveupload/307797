@@ -1,0 +1,301 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+engine: knitr
+---
+
+# Financial Crises {#sec-FinancialCrises}
+
+On September 15, 2008, a 158-year old investment bank went bankrupt. The failure of Lehman Brothers caused a stock market sell-off that destroyed \$700 billion in value. The next day, the American International Group (an insurance conglomerate with \$1 trillion in assets) had to be rescued by the Federal Reserve before its bankruptcy brought down the financial system with it.
+
+Some 489 financial institutions failed between 2008 and 2013. Nine major firms representing \$572 billion in stock-market value, including commercial banks, investment banks, government-sponsored mortgage intermediaries, and mortgage finance firms (AIG, Wachovia, Merril Lynch, Fannie Mae, Freddie Mac, Lehman Brothers, Washington Mutual, Countrywide, and Bear Sterns) went bankrupt, had to be rescued by the government, or had to be forcibly merged with a larger institution. Citigroup and Bank of America needed government guarantees.
+
+![](images/Bank Failures per Month (FDIC).svg)
+
+As a result, 8.7 million jobs were lost between December 2007 and February 2010. Employment would take years to recover; four percent of the population left the labor force permanently. In April of 2010, more than 7 million people had been looking for a job for more than six months. Real GDP fell by four percent between 2008Q2 and 2009Q2.
+
+A **financial crisis** is a breakdown in the system's ability to move funds from savers to productive borrowers. That is, it is a (typically sudden) inability of the financial system to perform its basic function. In @sec-FinancialSystem, we discussed five major functions and suggested that acquiring information and monitoring borrowers were both the most crucial and the most difficult. Many if not all financial crises are, at their heart, a result of a failure to deal with asymmetric information, as all borrowers look equally bad.
+
+Most crises are preceded by a boom period of rising expectations: during this euphoric period, asymmetric information gets worse for the opposite reason: all borrowers look equally good.
+
+## The information problem: asymmetric information {#sec-asymmetric}
+
+### Why information is the central problem
+
+The financial market is the market for promises: GTH Bank promises to provide financing for Bear’s when needed. Bear’s promises to pay GTH Bank back. The Nelsons rely on GTH’s promise to give bank the money they deposited.
+
+The ability to keep a promise depends on the person’s character and circumstances. But in all of these transactions, one party knows more than the other. Bear’s knows more about the competence of its managers and the effectiveness of its salesforce. It also knows more about its honesty and effort level. GTH Bank knows a lot about the business in general and has a big-picture view that Bear’s may lack, while Bear’s knows more about its products and customers. GTH Bank has a pretty clear idea about its financial solvency and liquidity – the Nelsons have no clear idea of whether their bank is likely to survive the month. But the Nelsons know their own plans and when they will withdraw their money (and they have not told the bank).
+
+Lack of information, to put it simply, is a problem in two places: before the transaction and after the transaction.
+
+### Adverse selection (before signing the loan contract)
+
+@akerlof1970 won a Nobel prize for his insight that, if participants in a market cannot tell the difference in quality between two sellers, they will offer an average price, which will be too low for high-quality sellers. The same can happen in the equity market. Suppose a firm is offering new shares in the market (either as an initial public offering or as an additional share offering). The firm knows its own internal situation, but the market does not. Firm A is an excellent firm with wonderful prospects; Firm B sells the same kind of product but its salesforce is not very good. The market will offer a share price that is the average of A’s and B’s true value. That means that Firm A will be selling part of itself for too low a price and will hold off; the Firm B’s of the world will be more than happy to offer stock. The conclusion is that, in the absence of enough information, only low-prospect firms offer stock [@myers1984].
+
+In the bond market, prices and interest rates are inversely related. If a saver cannot tell the difference in creditworthiness between two bond issuers, it will offer an average price and an average yield. This price will be too low (and the yield too high) for the more creditworthy borrowers. Safer borrowers will withdraw from the market: the borrowers most likely to pay that high interest rates are those with the riskiest projects. We call this **adverse selection** because the borrowers who self-select are the least desirable.
+
+Normally, banks might want to raise interest rates to compensate against this risk. But higher interest rates will do more damage than good: by pushing safer borrowers away, it will worsen the pool of applicants. When faced with an increase in adverse selection due to a worse pool of applicants, lenders might simply ration credit (that is, offer fewer loans) rather than charge higher interest rates [@stiglitz1981].
+
+### Moral hazard (after the loan)
+
+Rufus was on his best behavior before the wedding, to impress the in-laws. After the wedding, he stopped trying. Likewise, an applicant for a job or a loan might do everything right before the contract is signed; after the loan is granted, they now have incentive to work less hard, take on more risk, or even misuse or steal funds, knowing that the lender will bear part of the costs \[\@jensen2019\].
+
+We call this moral hazard because the borrowers’ immoral behavior presents a risk to the lender. Limited liability (borrowers are only responsible for what they put into the business) makes the problem worse. While this is present in equity markets as well, it is particularly clear in debt markets and loans. Suppose the borrower takes a risk that, if successful, will double the money; if unsuccessful, it will lead to bankruptcy. The lender does not get any additional reward if the case of success, but loses the whole loan in the case of a failure.
+
+### Partial and expensive solutions
+
+Much of the structure of modern finance, both private arrangements and government regulations, are attempts to deal with problems arising from asymmetric information.
+
++-------------------+---------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| Problem           | Typical remedy                                                      | Limits                                                                                                                |
++===================+=====================================================================+=======================================================================================================================+
+| Adverse selection | - Screening to reject low-quality borrowers.                        | - Costly: the process of screening is expensive, acquiring credit information requires a massive infrastructure.      |
+|                   |                                                                     |                                                                                                                       |
+|                   | - Credit bureaus and credit scores.                                 | - New borrowers have no history and little collateral.                                                                |
+|                   |                                                                     |                                                                                                                       |
+|                   | - Collateral (borrower's assets that can be used to pay of a loan). | - The value of net worth rises during economic booms and contracts during recessions, amplifying the cycle.           |
+|                   |                                                                     |                                                                                                                       |
+|                   | - Borrower net worth (as a cushion against losses.                  |                                                                                                                       |
++-------------------+---------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| Moral hazard      | - Covenants (restrictions on borrower actions).                     | - Costly: loan documents become more complicated, auditing requires staff, frequent renewals strain lender resources. |
+|                   |                                                                     |                                                                                                                       |
+|                   | - Monitoring and auditing.                                          | - It is hard to observe effort: was it bad luck or lack of trying?                                                    |
+|                   |                                                                     |                                                                                                                       |
+|                   | - Requiring the owner to have a stake, "skin in the game"           | - Limits participation from low-net worth individuals.                                                                |
+|                   |                                                                     |                                                                                                                       |
+|                   | - Shorter-term loans.                                               |                                                                                                                       |
++-------------------+---------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| Both              | Long-term relationships; reputation                                 | Slow to build; can fail when relationships end; discrimination or social exclusion.                                   |
++-------------------+---------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+
+Collateral and net worth matter because they align incentives: a borrower with something to lose will act like the lender will want him to act. In normal times, requiring more collateral reduces adverse selection (the borrowers who can post more collateral are demonstrating by it that they have more of a history of financial progress) and moral hazard (if the borrower's assets are on the line, not just the lender's, the borrower is more likely to avoid actions that are injurious to financial prospects of the firm.
+
+During crises, collateral values will drop faster, and the information problems get worse. For example, borrowers who have already lost a great deal will have an incentive to gamble. Relying on collateral to assess creditworthiness can make things worse on the upswing: if the economy is booming and all asset prices (including the values of collateral) are rising, borrower can appear to be more creditworthy than they are, leading to worse credit decisions.
+
+### Intermediaries and asymmetric information
+
+The financial system, based on promises, depends on information. Information is a *public good*. It is non-rival (if a bondholder gets information that a bank produced, the bank does not lose the information) and non-excludable (secrets can be kept but, once a secret is out, it is impossible to take it back). If a bondholder pays to investigate a firm, other bondholders can free-ride on that effort by buying or selling the bonds in the same way, making the bonds more expensive for me. The incentive to acquire information, therefore, is diminished, and too little information is produced.
+
+Bank information, on the other hand, is (somewhat) more private. While others can see me buying Bear's bonds, a bank does not need to publicize the loan. If the bank holds the loan to maturity, it keeps all of the benefit of the acquisition of information. (That said, because of the extra effort a bank puts into acquiring information, it serves as a "seal of approval" for other loans or bond issues.)
+
+It would be prohibitively expensive for thousands of small, unsophisticated savers to monitor every possible borrower. Delegated monitoring [@diamond1984] means that many small savers rely on a bank to monitor borrowers at scale. Savers must now trust the bank. Who monitors the monitor? Saving in a bank is essentially lending to a bank, which also involves problems of adverse selection and moral hazard. To guard against these, regulations limit what banks can do and demand appropriate levels of liquidity and bank capital. If all else fails, governments offer deposit insurance.
+
+For this reason, banks are at the heart of a well-functioning financial system.
+
+## Booms contain the seeds of their own demise
+
+After years without a flood, people build closer to the river.
+
+Hyman Minsky's Financial Instability Hypothesis [@minsky1992] claims that the market system is inherently unstable. That is, crises are a feature, not a bug: they are not the result of policy mistakes or outside shocks, but of the inner workings of the system.
+
+It begins by noting how crucial debt finance is to the economy. A capitalist, free-market economy is characterized by expensive capital assets and a financial system that is complex and sophisticated. Being entrepreneurial, bankers and all financiers are aware that profits often come from innovation. Thus, they try to innovate in their assets (loans, for example) and liabilities (their sources of funds), which leads to complexity that they and their clients struggle to understand.
+
+Financial promises of money tomorrow are given in exchange for money today: a firm's financial statements have its history of payment commitments made in the past, balanced against hopes that its assets will produce future money inflows from profits made in the future. In order to buy real assets, firms borrow: so the real owners of wealth own a veil of bank-intermediated intertemporal exchanges of money, not real assets [cf. @keynes1963]. Profit expectations determine the flow of money to businesses and the price (or interest rate) on those flows. Actual profits determine whether those commitments are met.
+
+And it is not just businesses that borrow: consumers and governments borrow, and the lenders and borrowers must generate some reasonable expectation of the source of funds for repayment. Consumers do not earn profits on the consumer goods they borrow for, so there must be expectation of higher income in the future. It must be expected that the government will generate enough tax revenue in the future.
+
+One way to think about the interaction of financial complexity and the centrality of expectations is to divide all financial relations into three kinds:
+
+- You engage in **hedge finance** if the principal and interest on your debt can be paid directly out of actual cash flows. You borrow because it is convenient, or as a precaution against the unexpected (hence the term "hedge"). For example, your family only uses its credit card to buy things when it actually has the cash in the bank account (and uses the credit card out of mere convenience); or your firm has a large amount of equity relative to its debt. At any moment, such a family or business could pay off all of its debts out of the income cash flow it receives. They have a large margin of safety against shocks and surprises.
+
+- You are into **speculative finance** if you are only able to pay the interest on your debt out of your regular income. You do not have enough income to pay the principal on your debt: only selling assets (or refinancing your debt, rolling it over) would allow you to do so. There is a bit of gambling, of hoping for the best, involved in these arrangements - a fall in income or a rise in interest rates might make you incapable of meeting your obligations. A family with a mortgage falls into this category, as do banks and the US Federal Government.
+
+- You have fallen into **Ponzi finance** (named after conman Charles Ponzi) if your principal-and-interest debt obligations are so large relative to your income that you are not able to meet either principal or interest. You can only pay the interest by taking on more debt, which lowers your margin of safety. This might describe a family with such a large mortgage relative to their income that they can only keep up if prices keep rising.
+
+An economy in which most finance is hedge finance will be relatively stable. If the economy is dominated by speculative (and, even more, Ponzi) finance, it will be unstable. The key contribution of the financial instability hypothesis is to suggest that "over periods of prolonged prosperity, the economy transits from financial relations that make for a stable system to financial relations that make for an unstable system" [@minsky1992, p. 9].
+
+During good times, optimism about future profits rises. Kindleberger @kindleberger1996 traces the origins of many crises to some large, widespread positive shock or displacement that raises expectations: the end of a war or of a dictatorship, pro-free market reforms, a new invention (e.g., the internet or artificial intelligence), a political event, etc. The shock opens up new profit opportunities as it closes others, and investment and profits rise.
+
+Lenders – seeking profits through innovation – take more risks and loosen standards to beat the competition. Credit booms and interest rates fall as new forms of finance are invented. Speculative demand (for goods like houses or for financial assets like bitcoin) increases prices, self-validating optimistic expectations. New investment raises income, which stimulates more investment and income. The result may be what Minsky called euphoria: people buy more because prices are rising, for resale rather than for production and income.
+
+"There is nothing so disturbing to one's well-being and judgment as to see a friend get rich" [@kindleberger1996, p. 15]. More lending and buying drives up asset prices, improving borrowers' net worth as collateral gains value. As everyone feels safe, the screening and monitoring set up to deal with asymmetric information lose effectiveness. At the late stages, speculation detaches from valuable objects and turns to delusive ones, and swindlers flourish.
+
+## Anatomy of a crisis
+
+In the best of times, the financial system is working hard to reduce problems of asymmetric information. What happens when asymmetric information suddenly worsens?
+
+Eventually, there is a "Minsky Moment."[^15-financialcrises-1] A big firm fails, a swindle is discovered, an important asset falls in price. When interest rates rise or asset prices suddenly fall, it becomes harder for people to meet their interest obligations. To meet them, they might sell their assets: if everyone does it at the same time, asset prices will fall and borrowers' net worth will further contract, generating a vicious cycle. Banks stop lending against previously-sought after collateral.
+
+[^15-financialcrises-1]: A term apparently due to economist Paul McCulley from hedge fund PIMCO regarding the 1998 Russian financial crisis (although he is not sure – it may have been the 1997 Asian financial crisis).
+
+Irving Fisher's @fisher1933 theory of debt deflations centers on too much debt combined with falling prices. Falling prices hurt in two ways. First, they reduce business income and profits, making it harder for them to meet debt obligations. Second, lower prices increase the real burden of debt, that is, they increase the purchasing power needed to pay off the debt. Larger real-debt burdens reduce borrower net worth, narrow margins of safety, and worsen problems of asymmetric information.
+
+::: example
+Farmer Mike owes \$100,000. Because a bushel of corn sells for \$4, his debt is equivalent to 25,000 bushels of corn, which he produces with his land, his machines, and his workers.
+
+As a result of the economic crisis, prices have fallen to \$2 per bushel, so that now it would take 50,000 bushels of corn to pay off his debt. Farmer Mike increases his production. Because the fall in prices is widespread across the economy, all other farmers do the same.
+
+As all farmers increase their production, prices fall further.
+
+The vicious cycle of falling prices ⟶ rising real burden of debt ⟶ more production ⟶ falling prices prevents the economy from recovering on its own.
+:::
+
+As market participants go through a Minsky Moment, they realize there is a rush for liquidity (from other assets into money). Realizing that there is not enough liquidity to meet everyone's obligations, the exit from illiquid assets turns into a stampede.
+
+Chuck Prince, then CEO of Citigroup, told the Financial Times in July 2007: "When the music stops, in terms of liquidity, things will be complicated. But as long as the music is playing, you've got to get up and dance. We're still dancing."
+
+Frederic Mishkin @mishkin1992 suggested four triggers that might create a Minsky Moment:
+
+- Rising interest rates that push the best borrowers out
+
+- Rising uncertainty that makes it hard for lenders to tell good borrowers from bad
+
+- f
+
+![](images/clipboard-1125795432.png)
+
+Source: @mishkin1992, p. 123.
+
+```{r}
+library(readxl)
+library(dplyr)
+
+# --- Settings ---------------------------------------------------------------
+fig_url   <- "https://img1.wsimg.com/blobby/go/e5e77e0b-59d1-44d9-ab25-4763ac982e53/downloads/542667ff-7ccf-4063-9b81-710da366c3a7/Fig3-1%20(1).xls?ver=1796408277969"                 # paste the link behind "Fig3-1 (1) (xls)"
+ie_url    <- "https://img1.wsimg.com/blobby/go/e5e77e0b-59d1-44d9-ab25-4763ac982e53/downloads/0d0587e6-7cac-4f90-aca1-314aab25f4ae/ie_data.xls?ver=1796408277969"                 # paste the link behind "ie_data (xls)"
+fig_local <- "Fig3-1 (1).xls"     # fallback files, in the same folder as this .qmd
+ie_local  <- "ie_data.xls"
+
+# --- Parsers (fixed cell positions) -----------------------------------------
+# Fig3-1: sheet "Data"; col A = date, col B = Real Home Price Index; data from row 8
+parse_hp <- function(path) {
+  x <- read_excel(path, sheet = "Data", col_names = FALSE, skip = 7,
+                  .name_repair = "minimal")
+  out <- tibble(
+    yr_dec          = suppressWarnings(as.numeric(pull(x, 1))),
+    real_home_price = suppressWarnings(as.numeric(pull(x, 2)))
+  ) |>
+    filter(!is.na(yr_dec), !is.na(real_home_price)) |>
+    mutate(
+      yr   = floor(yr_dec),
+      mon  = pmin(floor((yr_dec - yr) * 12) + 1, 12),
+      date = as.Date(sprintf("%d-%02d-01", as.integer(yr), as.integer(mon)))
+    ) |>
+    select(date, real_home_price)
+  stopifnot(nrow(out) > 100)
+  out
+}
+
+parse_ie <- function(path) {
+  x <- read_excel(path, sheet = "Data", col_names = FALSE, skip = 8,
+                  .name_repair = "minimal")
+  out <- tibble(
+    d    = suppressWarnings(as.numeric(pull(x, 1))),
+    GS10 = suppressWarnings(as.numeric(pull(x, 7))),
+    CAPE = suppressWarnings(as.numeric(pull(x, 13)))
+  ) |>
+    filter(!is.na(d)) |>
+    mutate(
+      yr   = floor(d),
+      mon  = round((d - yr) * 100),
+      date = as.Date(sprintf("%d-%02d-01", as.integer(yr), as.integer(mon)))
+    ) |>
+    select(date, GS10, CAPE)
+  stopifnot(nrow(out) > 100, sum(!is.na(out$CAPE)) > 100)
+  out
+}
+
+# --- Try URL first; fall back to the local file -----------------------------
+load_data <- function(url, local, parser, label) {
+  if (nzchar(url)) {
+    tmp <- tempfile(fileext = ".xls")
+    res <- tryCatch({
+      old <- options(timeout = 60); on.exit(options(old), add = TRUE)
+      download.file(url, tmp, mode = "wb", quiet = TRUE,
+                    headers = c("User-Agent" = "Mozilla/5.0"))
+      parser(tmp)                    # errors if not a valid Excel file or layout
+    }, error = function(e) NULL)
+    if (!is.null(res)) {
+      message(label, ": loaded from URL")
+      return(list(data = res, source = "downloaded from URL"))
+    }
+    message(label, ": URL failed; trying local file")
+  }
+  if (!file.exists(local)) stop(label, ": URL failed and local file '", local, "' not found")
+  list(data = parser(local), source = paste0("local file (", local, ")"))
+}
+
+hp_res <- load_data(fig_url, fig_local, parse_hp, "Fig3-1 (1).xls")
+ie_res <- load_data(ie_url,  ie_local,  parse_ie, "ie_data.xls")
+hp <- hp_res$data
+ie <- ie_res$data
+```
+
+```{r}
+#| fig-width: 10
+#| fig-height: 6
+#| fig-cap: "Real home prices, CAPE, and the 10-year Treasury yield. Source: Robert Shiller, shillerdata.com."
+
+start <- max(min(hp$date), min(ie$date[!is.na(ie$CAPE)]))
+hp_p  <- filter(hp, date >= start)
+ie_p  <- filter(ie, date >= start)
+xlim  <- range(c(hp_p$date, ie_p$date))
+
+c1 <- "steelblue"; c2 <- "firebrick"; c3 <- "forestgreen"
+op <- par(mar = c(4, 4.5, 3, 9))
+
+plot(hp_p$date, hp_p$real_home_price, type = "l", col = c1, lwd = 2,
+     xlim = xlim, axes = FALSE, xlab = "", ylab = "")
+axis(2, col = c1, col.axis = c1)
+mtext("Real Home Price Index", side = 2, line = 3, col = c1)
+axis.Date(1, at = seq(as.Date("1890-01-01"), as.Date("2030-01-01"), by = "10 years"),
+          format = "%Y")
+box(); grid(col = "grey90")
+
+par(new = TRUE)
+plot(ie_p$date, ie_p$CAPE, type = "l", col = c2, lwd = 1.5,
+     xlim = xlim, axes = FALSE, xlab = "", ylab = "")
+axis(4, col = c2, col.axis = c2)
+mtext("CAPE (P/E10)", side = 4, line = 2.5, col = c2)
+
+par(new = TRUE)
+plot(ie_p$date, ie_p$GS10, type = "l", col = c3, lwd = 1.3,
+     xlim = xlim, axes = FALSE, xlab = "", ylab = "")
+axis(4, line = 5, col = c3, col.axis = c3)
+mtext("10-year Treasury yield, GS10 (%)", side = 4, line = 7.5, col = c3)
+
+title("Real Home Prices, CAPE, and 10-Year Treasury Yield")
+legend("topleft", bty = "n", lwd = 2, col = c(c1, c2, c3),
+       legend = c("Real Home Price Index (left)", "CAPE (right)",
+                  "GS10 yield (far right)"))
+par(op)
+```
+
+*Data sources:* Fig3-1 `r hp_res$source`; ie_data `r ie_res$source`.
+
+## The role of government {#sec-government}
+
+Finance deals in promises. “A bird in hand is better than two in the bush,” but what if a bit of clever financial engineering – or if a timely loan to an entrepreneurial borrower – could turn a bird into two? The government gets involved in the gambling industry because the opportunities for cheating are tremendous. There is plenty of gambling in finance, too, and the government gets involved for the same reason.
+
+In addition, financial institutions typically gamble with someone else’s money (the depositors’), which gives them an incentive to misrepresent their risk level. Because depositors rarely have the sophistication and almost never have the access to private information, governments get involved through prudential supervision (e.g., enforcing requirements to avoid concentrating loan portfolios into a single sector), capital requirements (to make sure bank owners have enough of their own money at risk, “skin in the game,” and as a cushion).
+
+Suppose two identical-looking banks, GTH and HYI, are rumored to have made bad loans. Depositors have no real way of telling the difference: they both have impressive buildings and nice websites. How can tell which one is the “bad bank” and which one the good. They will take all of their money out of both, indiscriminately.
+
+```{=html}
+<iframe width="560" height="315" src="https://www.youtube.com/embed/iPkJH6BT7dM?si=3LExaoCCdIj2u00h" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+To protect banks (and the other depositors) from some depositor’s unjustified fears, most countries have **deposit insurance**, a government guarantee that depositors (at least up to a certain minimum amount) will get their funds back. The downside is that this creates moral hazard: now depositors have even less reason to investigate the quality of the banks to which they lend. Governments counterbalance this misaligned incentive with more prudential regulation.
+
+### The Central Bank
+
+Because the central bank stands at the center of the payments system (see @sec-FinSysCentralBank) and has the ability to create reserves by lending to banks (and through open-market operations, see @sec-OpenMktOps), it is the key institution for dealing with financial panics and ensuring financial stability. Indeed, in the United States, the central bank, known as the Federal Reserve System, came into being because, after the 1907 Panic, private banks felt that they were no longer able to deal with financial crises. Central banks monitor, supervise, and regulate to promote stability. When all fails, commercial banks that cannot meet deposit withdrawals can turn to the central bank as the lender of last resort.
+
+@bagehot1873 (founder of *The Economist* newspaper) famously described what a lender of last resort should do. In a crisis, he wrote, should lend to all who apply for loans and offer good security (for example, government bonds) "quickly, freely, and readily." If a bank finds it hard to meet deposit withdrawals and asks the central bank for help, the central bank should be ready to buy securities from banks and provide liquidity. But it should buy these securities at a discount, perhaps at a very heavy discount (which implies "a very high rate of interest"), as a precaution against borrowing from the lender of last resort for no good reason.
+
+In the 2008 crisis, the Federal Reserve set up "swap lines" with other central banks. The concern was similar to a bank run: other countries might find themselves in urgent need of US dollars, so they agree to buy them from the Fed and sell them back at a later date, at the same exchange rate. Swaps outstanding peaked at more than \$580 billion at the end of 2008.
+
+Government rescues or bailouts reduce the actual downside risk from a crisis, but add an inflationary bias, as people bet on higher prices. Put differently, bailouts tend to generate the complacency that eventually fuels a larger crisis.
+
+### Five of the best films about the 2008 Global Financial Crisis
+
+- [The Big Short](https://www.imdb.com/title/tt1596363/) (2015): Investors bet against the US mortgage market and uncover how corrupt it is.
+
+- [Margin Call](https://www.imdb.com/title/tt1615147/) (2011): A 24-hour drama inside an investment bank at the start of the crisis.
+
+- [Inside Job](https://www.imdb.com/find/?q=Inside+Job+2010) (2010): The Oscar-winning documentary on what caused the meltdown.
+
+- [Too Big to Fail](https://www.imdb.com/find/?q=Too+Big+to+Fail+2011) (2011): An HBO dramatization centered on Treasury Secretary Henry Paulson.
+
+- [The Queen of Versailles](https://www.imdb.com/find/?q=The+Queen+of+Versailles) (2012): A billionaire couple's empire falters as the real estate bubble bursts.
+

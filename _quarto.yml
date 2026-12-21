@@ -20,36 +20,36 @@ book:
       chapters:
         - 02-LivingStandards.qmd
         - 03-SteadyState.qmd
-        - 04-Technology.qmd
-        - 05-Institutions.qmd
-    - part: "The Economy"
+        - 04-Technology.qmd    # incomplete
+        - 05-Institutions.qmd   # very incomplete
+    - part: "Measuring the Economy"
       chapters:
         - 06-MeasuringGDP.qmd
         - 07-AggregateExpenditure.qmd
         - 08-GDPWellbeing.qmd
         - 09-FinancialSystem.qmd
         - 10-GlobalEconomy.qmd
-    - part: "The International Financial System"
+    - part: "The Financial System"
       chapters:
         - 11-SavingInvestment.qmd
         - 12-ExchangeRates.qmd
         - 13-ExRateDetermination.qmd
         - 14-CapitalFlows.qmd
-        - 15-FinancialCrises.qmd
-    - part: "Money, Banking, and Inflation"
+        - 15-FinancialCrises.qmd  # not started
+    - part: "Money and Inflation"
       chapters:
         - 16-MoneyBanking.qmd
-        - 17-MoneyAndInflation.qmd
-        - 18-PurchasingPower.qmd
+        - 17-MoneyAndInflation.qmd  # not started
+        - 18-PurchasingPower.qmd  # not started
 #        - 19-MeasuringInflation.qmd
-        - 20-RealExchangeRate.qmd
+        - 20-RealExchangeRate.qmd  # not started
     - part: "Business Cycles, Unemployment, and Demand"
       chapters:
 #        - 21-BusinessCycles.qmd
 #        - 22-Shocks.qmd
 #        - 23-MeasuringUnemployment.qmd
 #        - 24-ExplainingUnemployment.qmd
-        - 25-AggregateDemand.qmd
+        - 25-AggregateDemand.qmd  # not started
 #        - 26-DemandShocks.qmd
     - part: "Stabilization and supply"
 #      chapters:

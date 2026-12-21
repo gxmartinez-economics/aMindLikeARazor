@@ -1,0 +1,1075 @@
+{
+    "sources": [
+        {
+            "DOI": "10.1093/comjnl/27.2.97",
+            "ISSN": "0010-4620",
+            "URL": "https://doi.org/10.1093/comjnl/27.2.97",
+            "author": [
+                {
+                    "family": "Knuth",
+                    "given": "Donald E."
+                }
+            ],
+            "container-title": "Comput. J.",
+            "id": "knuth84",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        1984,
+                        5
+                    ]
+                ]
+            },
+            "page": "97-111",
+            "publisher": "Oxford University Press, Inc.",
+            "publisher-place": "USA",
+            "title": "Literate programming",
+            "type": "article-journal",
+            "volume": "27"
+        },
+        {
+            "author": [
+                {
+                    "family": "Lucas",
+                    "given": "Robert E."
+                }
+            ],
+            "container-title": "Journal of Monetary Economics",
+            "id": "lucas1988",
+            "issued": {
+                "date-parts": [
+                    [
+                        1988
+                    ]
+                ]
+            },
+            "page": "3-42",
+            "title": "On the mechanics of economic development",
+            "type": "article-journal",
+            "volume": "22"
+        },
+        {
+            "URL": "https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_26031967_populorum.html",
+            "author": [
+                {
+                    "family": "Paul VI"
+                }
+            ],
+            "id": "paulvi1967",
+            "issued": {
+                "date-parts": [
+                    [
+                        1967
+                    ]
+                ]
+            },
+            "title": "Populorum progressio on the development of peoples",
+            "type": "book"
+        },
+        {
+            "URL": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html",
+            "author": [
+                {
+                    "family": "John Paul II"
+                }
+            ],
+            "container-title": "Roma: Libreria Editrice Vaticana",
+            "id": "johnpaulii1991",
+            "issued": {
+                "date-parts": [
+                    [
+                        1991
+                    ]
+                ]
+            },
+            "title": "Centesimus annus",
+            "type": "article-journal"
+        },
+        {
+            "author": [
+                {
+                    "family": "Bessen",
+                    "given": "James"
+                }
+            ],
+            "id": "bessen2015",
+            "issued": {
+                "date-parts": [
+                    [
+                        2015
+                    ]
+                ]
+            },
+            "publisher": "Yale University Press",
+            "title": "Learning by doing: The real connection between innovation, wages, and wealth",
+            "title-short": "Learning by doing",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Young",
+                    "given": "Alwyn"
+                }
+            ],
+            "container-title": "The quarterly journal of economics",
+            "id": "young1995",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        1995
+                    ]
+                ]
+            },
+            "page": "641-680",
+            "title": "The tyranny of numbers: Confronting the statistical realities of the east asian growth experience",
+            "title-short": "The tyranny of numbers",
+            "type": "article-journal",
+            "volume": "110"
+        },
+        {
+            "author": [
+                {
+                    "family": "Krugman",
+                    "given": "Paul"
+                }
+            ],
+            "container-title": "Foreign Affairs",
+            "id": "krugman1994",
+            "issued": {
+                "date-parts": [
+                    [
+                        1994
+                    ]
+                ]
+            },
+            "title": "The myth of asia’s miracle",
+            "type": "article-journal",
+            "volume": "November/December"
+        },
+        {
+            "author": [
+                {
+                    "family": "Tolkien",
+                    "given": "John Ronald Reuel"
+                }
+            ],
+            "id": "tolkien1954",
+            "issued": {
+                "date-parts": [
+                    [
+                        1954
+                    ]
+                ]
+            },
+            "publisher": "Allen & Unwin, London",
+            "title": "The lord of the rings trilogy",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Solow",
+                    "given": "Robert M"
+                }
+            ],
+            "container-title": "The quarterly journal of economics",
+            "id": "solow1956",
+            "issue": "1",
+            "issued": {
+                "date-parts": [
+                    [
+                        1956
+                    ]
+                ]
+            },
+            "page": "65-94",
+            "title": "A contribution to the theory of economic growth",
+            "type": "article-journal",
+            "volume": "70"
+        },
+        {
+            "author": [
+                {
+                    "family": "Swan",
+                    "given": "Trevor Winchester"
+                }
+            ],
+            "container-title": "Economic record",
+            "id": "swan1956",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        1956
+                    ]
+                ]
+            },
+            "page": "334-361",
+            "title": "Economic growth and capital accumulation",
+            "type": "article-journal",
+            "volume": "32"
+        },
+        {
+            "author": [
+                {
+                    "family": "Feenstra",
+                    "given": "Robert C"
+                },
+                {
+                    "family": "Inklaar",
+                    "given": "Robert"
+                },
+                {
+                    "family": "Timmer",
+                    "given": "Marcel P"
+                }
+            ],
+            "container-title": "American economic review",
+            "id": "feenstra2015",
+            "issue": "10",
+            "issued": {
+                "date-parts": [
+                    [
+                        2015
+                    ]
+                ]
+            },
+            "page": "3150-3182",
+            "title": "The next generation of the penn world table",
+            "type": "article-journal",
+            "volume": "105"
+        },
+        {
+            "author": [
+                {
+                    "family": "Psacharopoulos",
+                    "given": "George"
+                },
+                {
+                    "family": "Patrinos",
+                    "given": "Harry Anthony"
+                }
+            ],
+            "container-title": "Education Economics",
+            "id": "psacharopoulos2018",
+            "issue": "5",
+            "issued": {
+                "date-parts": [
+                    [
+                        2018
+                    ]
+                ]
+            },
+            "page": "445-458",
+            "title": "Returns to investment in education: A decennial review of the global literature",
+            "title-short": "Returns to investment in education",
+            "type": "article-journal",
+            "volume": "26"
+        },
+        {
+            "author": [
+                {
+                    "family": "Mankiw",
+                    "given": "N Gregory"
+                },
+                {
+                    "family": "Romer",
+                    "given": "David"
+                },
+                {
+                    "family": "Weil",
+                    "given": "David N"
+                }
+            ],
+            "container-title": "The quarterly journal of economics",
+            "id": "mankiw1992",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        1992
+                    ]
+                ]
+            },
+            "page": "407-437",
+            "title": "A contribution to the empirics of economic growth",
+            "type": "article-journal",
+            "volume": "107"
+        },
+        {
+            "author": [
+                {
+                    "family": "Akerlof",
+                    "given": "George A."
+                }
+            ],
+            "container-title": "Quarterly Journal of Economics",
+            "id": "akerlof1970",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        1970
+                    ]
+                ]
+            },
+            "page": "488-500",
+            "title": "The market for \"lemons\": Quality uncertainty and the market mechanism",
+            "title-short": "The market for \"lemons\"",
+            "type": "article-journal",
+            "volume": "84"
+        },
+        {
+            "author": [
+                {
+                    "family": "Stiglitz",
+                    "given": "Joseph E."
+                },
+                {
+                    "family": "Weiss",
+                    "given": "Andrew"
+                }
+            ],
+            "container-title": "American Economic Review",
+            "id": "stiglitz1981",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        1981
+                    ]
+                ]
+            },
+            "page": "393-410",
+            "title": "Credit rationing in markets with imperfect information",
+            "type": "article-journal",
+            "volume": "71"
+        },
+        {
+            "author": [
+                {
+                    "family": "Arcand",
+                    "given": "Jean Louis"
+                },
+                {
+                    "family": "Berkes",
+                    "given": "Enrico"
+                },
+                {
+                    "family": "Panizza",
+                    "given": "Ugo"
+                }
+            ],
+            "container-title": "Journal of economic growth",
+            "id": "arcand2015",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        2015
+                    ]
+                ]
+            },
+            "page": "105-148",
+            "title": "Too much finance?",
+            "type": "article-journal",
+            "volume": "20"
+        },
+        {
+            "author": [
+                {
+                    "family": "Bernanke",
+                    "given": "Ben S."
+                }
+            ],
+            "container-title": "American Economic Review",
+            "id": "bernanke1983",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        1983
+                    ]
+                ]
+            },
+            "page": "257-76",
+            "title": "Nonmonetary effects of the financial crisis in the propagation of the great depression",
+            "type": "article-journal",
+            "volume": "73"
+        },
+        {
+            "author": [
+                {
+                    "family": "Cline",
+                    "given": "William R"
+                }
+            ],
+            "container-title": "Peterson Institute for International Economics. Policy Brief",
+            "id": "cline2015",
+            "issued": {
+                "date-parts": [
+                    [
+                        2015
+                    ]
+                ]
+            },
+            "page": "15-9",
+            "title": "Too much finance, or statistical illusion?",
+            "type": "article-journal"
+        },
+        {
+            "author": [
+                {
+                    "family": "Diamond",
+                    "given": "Douglas W."
+                }
+            ],
+            "container-title": "Review of Economic Studies",
+            "id": "diamond1984",
+            "issued": {
+                "date-parts": [
+                    [
+                        1984
+                    ]
+                ]
+            },
+            "page": "393-414",
+            "title": "Financial intermediation and delegated monitoring",
+            "type": "article-journal",
+            "volume": "51"
+        },
+        {
+            "author": [
+                {
+                    "family": "Hsu",
+                    "given": "Po-Hsuan"
+                },
+                {
+                    "family": "Tian",
+                    "given": "Xuan"
+                },
+                {
+                    "family": "Xu",
+                    "given": "Yan"
+                }
+            ],
+            "container-title": "Journal of financial economics",
+            "id": "hsu2014",
+            "issue": "1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2014
+                    ]
+                ]
+            },
+            "page": "116-135",
+            "title": "Financial development and innovation: Cross-country evidence",
+            "title-short": "Financial development and innovation",
+            "type": "article-journal",
+            "volume": "112"
+        },
+        {
+            "author": [
+                {
+                    "family": "Cevik",
+                    "given": "Serhan"
+                }
+            ],
+            "container-title": "Economics of Innovation and New Technology",
+            "id": "cevik2025",
+            "issue": "7",
+            "issued": {
+                "date-parts": [
+                    [
+                        2025
+                    ]
+                ]
+            },
+            "page": "1095-1106",
+            "title": "Is schumpeter right? Fintech and economic growth",
+            "type": "article-journal",
+            "volume": "34"
+        },
+        {
+            "author": [
+                {
+                    "family": "Jensen",
+                    "given": "Michael C"
+                },
+                {
+                    "family": "Meckling",
+                    "given": "William H"
+                }
+            ],
+            "id": "jensen2019",
+            "issued": {
+                "date-parts": [
+                    [
+                        2019
+                    ]
+                ]
+            },
+            "page": "77-132",
+            "publisher": "Gower",
+            "title": "Theory of the firm: Managerial behavior, agency costs and ownership structure",
+            "title-short": "Theory of the firm",
+            "type": "chapter"
+        },
+        {
+            "author": [
+                {
+                    "family": "King",
+                    "given": "Robert G"
+                },
+                {
+                    "family": "Levine",
+                    "given": "Ross"
+                }
+            ],
+            "container-title": "The quarterly journal of economics",
+            "id": "king1993",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        1993
+                    ]
+                ]
+            },
+            "page": "717-737",
+            "title": "Finance and growth: Schumpeter might be right",
+            "title-short": "Finance and growth",
+            "type": "article-journal",
+            "volume": "108"
+        },
+        {
+            "author": [
+                {
+                    "family": "Levine",
+                    "given": "Ross"
+                }
+            ],
+            "id": "levine2011",
+            "issued": {
+                "date-parts": [
+                    [
+                        2011
+                    ]
+                ]
+            },
+            "publisher": "R. Levine",
+            "title": "Regulating finance and regulators to promote growth",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Myers",
+                    "given": "Stewart C."
+                },
+                {
+                    "family": "Majluf",
+                    "given": "Nicholas S."
+                }
+            ],
+            "container-title": "Journal of Financial Economics",
+            "id": "myers1984",
+            "issued": {
+                "date-parts": [
+                    [
+                        1984
+                    ]
+                ]
+            },
+            "page": "187-221",
+            "title": "Corporate financing and investment decisions when firms have information that investors do not have",
+            "type": "article-journal",
+            "volume": "13"
+        },
+        {
+            "author": [
+                {
+                    "family": "Schumpeter",
+                    "given": "Joseph A."
+                }
+            ],
+            "id": "schumpeter1912",
+            "issued": {
+                "date-parts": [
+                    [
+                        1912
+                    ]
+                ]
+            },
+            "publisher": "Harvard University Press",
+            "publisher-place": "Cambridge, MA",
+            "title": "The theory of economic development",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Bagehot",
+                    "given": "William"
+                }
+            ],
+            "id": "bagehot1873",
+            "issued": {
+                "date-parts": [
+                    [
+                        1873
+                    ]
+                ]
+            },
+            "publisher": "H. S. King",
+            "publisher-place": "London",
+            "title": "Lombard street: A description of the money market",
+            "title-short": "Lombard street",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Minsky",
+                    "given": "Hyman P"
+                }
+            ],
+            "id": "minsky1992",
+            "issued": {
+                "date-parts": [
+                    [
+                        1992
+                    ]
+                ]
+            },
+            "title": "The financial instability hypothesis",
+            "type": "report"
+        },
+        {
+            "author": [
+                {
+                    "family": "Keynes",
+                    "given": "John Maynard"
+                }
+            ],
+            "id": "keynes1963",
+            "issued": {
+                "date-parts": [
+                    [
+                        1963
+                    ]
+                ]
+            },
+            "note": "Issue: 190",
+            "publisher": "WW Norton & Company",
+            "title": "Essays in persuasion",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Kindleberger",
+                    "given": "Charles P."
+                }
+            ],
+            "edition": "3rd",
+            "id": "kindleberger1996",
+            "issued": {
+                "date-parts": [
+                    [
+                        1996
+                    ]
+                ]
+            },
+            "publisher": "John Wiley; Sons",
+            "publisher-place": "New York",
+            "title": "Manias, panics, and crashes: A history of financial crises",
+            "title-short": "Manias, panics, and crashes",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Mishkin",
+                    "given": "Frederic S."
+                }
+            ],
+            "container-title": "Journal of Evolutionary Economics",
+            "id": "mishkin1992",
+            "issued": {
+                "date-parts": [
+                    [
+                        1992
+                    ]
+                ]
+            },
+            "page": "115-130",
+            "title": "Anatomy of a financial crisis",
+            "type": "article-journal",
+            "volume": "2"
+        },
+        {
+            "author": [
+                {
+                    "family": "Fisher",
+                    "given": "Irving"
+                }
+            ],
+            "container-title": "Econometrica",
+            "id": "fisher1933",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        1933
+                    ]
+                ]
+            },
+            "page": "337-357",
+            "title": "The debt-deflation theory of great depressions",
+            "type": "article-journal",
+            "volume": "1"
+        },
+        {
+            "author": [
+                {
+                    "family": "Dalio",
+                    "given": "Ray"
+                }
+            ],
+            "id": "dalio2025",
+            "issued": {
+                "date-parts": [
+                    [
+                        2025
+                    ]
+                ]
+            },
+            "publisher": "Simon; Schuster",
+            "title": "How countries go broke: Principles for navigating the big debt cycle, where we are headed, and what we should do",
+            "title-short": "How countries go broke",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Reinhart",
+                    "given": "Carmen"
+                },
+                {
+                    "family": "Rogoff",
+                    "given": "Kenneth S"
+                }
+            ],
+            "id": "reinhart2009",
+            "issued": {
+                "date-parts": [
+                    [
+                        2009
+                    ]
+                ]
+            },
+            "publisher": "Princeton University Press",
+            "title": "This time is different: Eight centuries of financial folly",
+            "title-short": "This time is different",
+            "type": "book"
+        },
+        {
+            "URL": "https://www.imf.org/en/Publications/Books/Issues/2016/12/31/Financial-Crises-Causes-Consequences-and-Policy-Responses-40301",
+            "author": [
+                {
+                    "family": "Claessens",
+                    "given": "Stijn"
+                },
+                {
+                    "family": "Kose",
+                    "given": "Ayhan"
+                },
+                {
+                    "family": "Laeven",
+                    "given": "Luc"
+                },
+                {
+                    "family": "Valencia",
+                    "given": "Fabian"
+                }
+            ],
+            "id": "claessens2014",
+            "issued": {
+                "date-parts": [
+                    [
+                        2014
+                    ]
+                ]
+            },
+            "language": "eng",
+            "publisher": "International Monetary Fund",
+            "publisher-place": "Washington D.C.",
+            "title": "Financial Crises : Causes, Consequences, and Policy Responses",
+            "title-short": "Financial Crises ",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Financial Crisis Inquiry Commission"
+                }
+            ],
+            "id": "financialcrisisinquirycommission2011",
+            "issued": {
+                "date-parts": [
+                    [
+                        2011
+                    ]
+                ]
+            },
+            "publisher": "Cosimo, Inc.",
+            "title": "The financial crisis inquiry report: The final report of the national commission on the causes of the financial and economic crisis in the united states, including dissenting views",
+            "title-short": "The financial crisis inquiry report",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Diamond",
+                    "given": "Douglas W."
+                },
+                {
+                    "family": "Dybvig",
+                    "given": "Philip H."
+                }
+            ],
+            "container-title": "Journal of Political Economy",
+            "id": "diamond1983",
+            "issue": "31",
+            "issued": {
+                "date-parts": [
+                    [
+                        1983
+                    ]
+                ]
+            },
+            "page": "401-419",
+            "title": "Bank runs, deposit insurance, and liquidity",
+            "type": "article-journal",
+            "volume": "91"
+        },
+        {
+            "author": [
+                {
+                    "family": "Gorton",
+                    "given": "Gary"
+                }
+            ],
+            "id": "gorton2012",
+            "issued": {
+                "date-parts": [
+                    [
+                        2012
+                    ]
+                ]
+            },
+            "publisher": "Oxford University Press",
+            "title": "Misunderstanding financial crises: Why we don’t see them coming",
+            "title-short": "Misunderstanding financial crises",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Holmstrom",
+                    "given": "Bengt"
+                },
+                {
+                    "family": "Tirole",
+                    "given": "Jean"
+                }
+            ],
+            "container-title": "the Quarterly Journal of economics",
+            "id": "holmstrom1997",
+            "issued": {
+                "date-parts": [
+                    [
+                        1997
+                    ]
+                ]
+            },
+            "page": "663-691",
+            "title": "Financial intermediation, loanable funds, and the real sector",
+            "type": "article-journal"
+        },
+        {
+            "author": [
+                {
+                    "family": "Kiyotaki",
+                    "given": "Nobuhiro"
+                },
+                {
+                    "family": "Moore",
+                    "given": "John"
+                }
+            ],
+            "container-title": "Journal of Political Economy",
+            "id": "kiyotaki1997",
+            "issue": "April",
+            "issued": {
+                "date-parts": [
+                    [
+                        1997
+                    ]
+                ]
+            },
+            "page": "211-248",
+            "title": "Credit cycles",
+            "type": "article-journal",
+            "volume": "105"
+        },
+        {
+            "author": [
+                {
+                    "family": "Bernanke",
+                    "given": "Ben S."
+                },
+                {
+                    "family": "Gertler",
+                    "given": "Mark"
+                },
+                {
+                    "family": "Gilchrist",
+                    "given": "Simon"
+                }
+            ],
+            "id": "bernanke1998",
+            "issued": {
+                "date-parts": [
+                    [
+                        1998,
+                        3
+                    ]
+                ]
+            },
+            "note": "Place: National Bureau of Economic Research",
+            "title": "The financial accelerator in a quantitative business cycle framework",
+            "type": "article-journal"
+        },
+        {
+            "author": [
+                {
+                    "family": "Bernanke",
+                    "given": "Ben S"
+                },
+                {
+                    "family": "Gertler",
+                    "given": "Mark"
+                },
+                {
+                    "family": "Gilchrist",
+                    "given": "Simon"
+                }
+            ],
+            "container-title": "Handbook of macroeconomics",
+            "id": "bernanke1999",
+            "issued": {
+                "date-parts": [
+                    [
+                        1999
+                    ]
+                ]
+            },
+            "page": "1341-1393",
+            "title": "The financial accelerator in a quantitative business cycle framework",
+            "type": "article-journal",
+            "volume": "1"
+        },
+        {
+            "author": [
+                {
+                    "family": "Minsky",
+                    "given": "Hyman P."
+                }
+            ],
+            "id": "minsky1975",
+            "issued": {
+                "date-parts": [
+                    [
+                        1975
+                    ]
+                ]
+            },
+            "publisher": "Columbia University Press",
+            "publisher-place": "New York",
+            "title": "John maynard keynes",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Minsky",
+                    "given": "Hyman P."
+                }
+            ],
+            "id": "minsky1986",
+            "issued": {
+                "date-parts": [
+                    [
+                        1986
+                    ]
+                ]
+            },
+            "publisher": "Yale University Press",
+            "publisher-place": "New Haven",
+            "title": "Stabilizing an unstable economy",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Mendoza",
+                    "given": "Enrique G"
+                },
+                {
+                    "family": "Quadrini",
+                    "given": "Vincenzo"
+                }
+            ],
+            "container-title": "Journal of Monetary Economics",
+            "id": "mendoza2026",
+            "issued": {
+                "date-parts": [
+                    [
+                        2026
+                    ]
+                ]
+            },
+            "page": "103945",
+            "title": "Unstable prosperity: How globalization made the world economy more volatile",
+            "title-short": "Unstable prosperity",
+            "type": "article-journal"
+        },
+        {
+            "author": [
+                {
+                    "family": "Bernanke",
+                    "given": "Ben S"
+                }
+            ],
+            "id": "bernanke2005",
+            "issued": {
+                "date-parts": [
+                    [
+                        2005
+                    ]
+                ]
+            },
+            "title": "Govenor bernanke speech on the global saving glut and the US current account deficit",
+            "type": "article-journal"
+        }
+    ],
+    "project_biblios": [
+        "references.bib"
+    ]
+}

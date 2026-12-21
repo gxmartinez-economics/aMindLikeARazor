@@ -1,0 +1,172 @@
+
+# Optional: paste the direct download links from shillerdata.com
+FIG_URL = ""   # link behind "Fig3-1 (1) (xls)"
+IE_URL  = ""   # link behind "ie_data (xls)"
+
+
+
+
+---
+  title: "Home Prices, CAPE, and Long-Term Interest Rates"
+format: html
+engine: knitr
+execute:
+  echo: true
+warning: false
+message: false
+---
+  
+  ## Setup
+  
+  Download the two files from <https://shillerdata.com/> and save them next to this
+`.qmd` file as `Fig3-1.xls` and `ie_data.xls`. Alternatively, paste the direct
+links below and the code will download them.
+
+```{r}
+library(readxl)
+library(dplyr)
+library(stringr)
+
+fig_file <- "Fig3-1.xls"
+ie_file  <- "ie_data.xls"
+
+# Optional: paste the direct links from shillerdata.com
+fig_url <- "https://img1.wsimg.com/blobby/go/e5e77e0b-59d1-44d9-ab25-4763ac982e53/downloads/542667ff-7ccf-4063-9b81-710da366c3a7/Fig3-1%20(1).xls?ver=1796408277969"   # link behind "Fig3-1 (1) (xls)"
+ie_url  <- "https://img1.wsimg.com/blobby/go/e5e77e0b-59d1-44d9-ab25-4763ac982e53/downloads/0d0587e6-7cac-4f90-aca1-314aab25f4ae/ie_data.xls?ver=1796408277969"   # link behind "ie_data (xls)"
+
+fetch <- function(url, path) {
+  if (nzchar(url) && !file.exists(path)) {
+    download.file(url, path, mode = "wb", quiet = TRUE,
+                  headers = c("User-Agent" = "Mozilla/5.0"))
+  }
+}
+fetch(fig_url, fig_file)
+fetch(ie_url,  ie_file)
+```
+
+## Helper functions
+
+```{r}
+# Find the header row containing all `must_have` strings, then read from there
+read_with_header <- function(path, sheet, must_have, max_scan = 30) {
+  raw <- read_excel(path, sheet = sheet, col_names = FALSE,
+                    n_max = max_scan, .name_repair = "minimal")
+  for (i in seq_len(nrow(raw))) {
+    cells <- tolower(paste(unlist(raw[i, ]), collapse = " | "))
+    if (all(str_detect(cells, fixed(tolower(must_have))))) {
+      df <- read_excel(path, sheet = sheet, skip = i - 1,
+                       .name_repair = "minimal")
+      names(df) <- str_squish(as.character(names(df)))
+      return(df)
+    }
+  }
+  stop("Header with ", paste(must_have, collapse = ", "), " not found in ", path)
+}
+
+find_col <- function(df, ..., exclude = character()) {
+  keys <- tolower(c(...))
+  nm   <- names(df)
+  ok   <- vapply(tolower(nm), function(x) {
+    all(str_detect(x, fixed(keys))) &&
+      !any(vapply(tolower(exclude), function(e) str_detect(x, fixed(e)), logical(1)))
+  }, logical(1))
+  if (!any(ok)) stop("No column matching ", paste(keys, collapse = ", "),
+                     "; columns are: ", paste(nm, collapse = ", "))
+  nm[which(ok)][1]
+}
+
+decimal_year_to_date <- function(x) {
+  yr  <- floor(x)
+  mon <- pmin(pmax(round((x - yr) * 12) + 1, 1), 12)
+  as.Date(sprintf("%d-%02d-01", as.integer(yr), as.integer(mon)))
+}
+```
+
+## Real Home Price Index (Fig3-1, "Data" sheet)
+
+```{r}
+hp_raw  <- read_with_header(fig_file, "Data", "real home price")
+hp_date <- names(hp_raw)[1]
+hp_col  <- find_col(hp_raw, "real home price")
+
+hp <- tibble(
+  yr_dec          = suppressWarnings(as.numeric(hp_raw[[hp_date]])),
+  real_home_price = suppressWarnings(as.numeric(hp_raw[[hp_col]]))
+) |>
+  filter(!is.na(yr_dec), !is.na(real_home_price)) |>
+  mutate(date = decimal_year_to_date(yr_dec)) |>
+  select(date, real_home_price)
+
+tail(hp)
+```
+
+## CAPE and GS10 (ie_data, "Data" sheet)
+
+The date column is stored as `YYYY.MM` (for example, 2023.01 for January 2023 and 2023.1 for October).
+
+```{r}
+ie_raw   <- read_with_header(ie_file, "Data", c("Date", "CAPE"))
+date_col <- find_col(ie_raw, "date", exclude = "fraction")
+cape_col <- find_col(ie_raw, "cape", exclude = c("tr", "excess", "yield", "10"))
+gs10_col <- find_col(ie_raw, "gs10")
+
+ie <- tibble(
+  d    = suppressWarnings(as.numeric(ie_raw[[date_col]])),
+  CAPE = suppressWarnings(as.numeric(ie_raw[[cape_col]])),
+  GS10 = suppressWarnings(as.numeric(ie_raw[[gs10_col]]))
+) |>
+  filter(!is.na(d)) |>
+  mutate(yr  = floor(d),
+         mon = round((d - yr) * 100)) |>
+  filter(mon >= 1, mon <= 12) |>
+  mutate(date = as.Date(sprintf("%d-%02d-01", as.integer(yr), as.integer(mon)))) |>
+  select(date, CAPE, GS10)
+
+tail(ie)
+```
+
+## Combined plot
+
+```{r}
+#| fig-width: 10
+#| fig-height: 6
+#| fig-cap: "Real home prices, CAPE, and the 10-year Treasury yield. Source: Robert Shiller, shillerdata.com."
+
+start <- max(min(hp$date), min(ie$date[!is.na(ie$CAPE)]))
+hp_p  <- filter(hp, date >= start)
+ie_p  <- filter(ie, date >= start)
+xlim  <- range(c(hp_p$date, ie_p$date))
+
+c1 <- "steelblue"; c2 <- "firebrick"; c3 <- "forestgreen"
+
+op <- par(mar = c(4, 4.5, 3, 8))
+
+# Axis 1: Real home price index (left)
+plot(hp_p$date, hp_p$real_home_price, type = "l", col = c1, lwd = 2,
+     xlim = xlim, xlab = "", ylab = "", axes = FALSE)
+axis(2, col.axis = c1, col = c1)
+mtext("Real Home Price Index", side = 2, line = 3, col = c1)
+axis.Date(1, at = seq(as.Date("1890-01-01"), as.Date("2030-01-01"), by = "10 years"),
+          format = "%Y")
+box(); grid(col = "grey90")
+
+# Axis 2: CAPE (right)
+par(new = TRUE)
+plot(ie_p$date, ie_p$CAPE, type = "l", col = c2, lwd = 1.5,
+     xlim = xlim, axes = FALSE, xlab = "", ylab = "")
+axis(4, col.axis = c2, col = c2)
+mtext("CAPE ratio", side = 4, line = 2.5, col = c2)
+
+# Axis 3: GS10 (far right)
+par(new = TRUE)
+plot(ie_p$date, ie_p$GS10, type = "l", col = c3, lwd = 1.3,
+     xlim = xlim, axes = FALSE, xlab = "", ylab = "")
+axis(4, line = 5, col.axis = c3, col = c3)
+mtext("10-year Treasury yield (%)", side = 4, line = 7.5, col = c3)
+
+title("Real Home Prices, CAPE, and 10-Year Treasury Yield")
+legend("topleft", bty = "n", lwd = 2, col = c(c1, c2, c3),
+       legend = c("Real Home Price Index (left)", "CAPE (right)",
+                  "GS10 yield, % (far right)"))
+par(op)
+```

@@ -1,0 +1,60 @@
+{
+    "entries": [
+        {
+            "file": "16-MoneyBanking.qmd",
+            "type": "sec",
+            "id": "OpenMktOps",
+            "suffix": "",
+            "title": "The central bank, open-market operations, and the monetary base"
+        },
+        {
+            "file": "16-MoneyBanking.qmd",
+            "type": "fig",
+            "id": "moneyredefined",
+            "suffix": "",
+            "title": ""
+        },
+        {
+            "file": "16-MoneyBanking.qmd",
+            "type": "eq",
+            "id": "MSCD",
+            "suffix": "",
+            "title": ""
+        },
+        {
+            "file": "16-MoneyBanking.qmd",
+            "type": "eq",
+            "id": "moneymultiplier",
+            "suffix": "",
+            "title": ""
+        },
+        {
+            "file": "16-MoneyBanking.qmd",
+            "type": "sec",
+            "id": "MoneyBanking",
+            "suffix": "",
+            "title": "Money and Commercial Banking"
+        },
+        {
+            "file": "16-MoneyBanking.qmd",
+            "type": "fig",
+            "id": "moneymultiplier",
+            "suffix": "",
+            "title": ""
+        },
+        {
+            "file": "16-MoneyBanking.qmd",
+            "type": "fig",
+            "id": "MoneySupplyRealNominal",
+            "suffix": "",
+            "title": ""
+        },
+        {
+            "file": "16-MoneyBanking.qmd",
+            "type": "eq",
+            "id": "rDratio",
+            "suffix": "",
+            "title": ""
+        }
+    ]
+}

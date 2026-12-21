@@ -1,0 +1,81 @@
+{
+    "entries": [
+        {
+            "file": "09-FinancialSystem.qmd",
+            "type": "sec",
+            "id": "functions",
+            "suffix": "",
+            "title": "What the financial system does"
+        },
+        {
+            "file": "09-FinancialSystem.qmd",
+            "type": "sec",
+            "id": "markets-institutions",
+            "suffix": "",
+            "title": "Markets and institutions"
+        },
+        {
+            "file": "09-FinancialSystem.qmd",
+            "type": "sec",
+            "id": "wrapup",
+            "suffix": "",
+            "title": "Summary"
+        },
+        {
+            "file": "09-FinancialSystem.qmd",
+            "type": "sec",
+            "id": "research",
+            "suffix": "",
+            "title": "Finance, growth, and innovation"
+        },
+        {
+            "file": "09-FinancialSystem.qmd",
+            "type": "sec",
+            "id": "asymmetric",
+            "suffix": "",
+            "title": "Asymmetric information"
+        },
+        {
+            "file": "09-FinancialSystem.qmd",
+            "type": "sec",
+            "id": "government",
+            "suffix": "",
+            "title": "The role of government"
+        },
+        {
+            "file": "09-FinancialSystem.qmd",
+            "type": "sec",
+            "id": "FinancialSystem",
+            "suffix": "",
+            "title": "The Financial System"
+        },
+        {
+            "file": "09-FinancialSystem.qmd",
+            "type": "sec",
+            "id": "FinSysCentralBank",
+            "suffix": "",
+            "title": "The Central Bank"
+        },
+        {
+            "file": "09-FinancialSystem.qmd",
+            "type": "sec",
+            "id": "instruments",
+            "suffix": "",
+            "title": "Bonds, equities, and loans"
+        },
+        {
+            "file": "09-FinancialSystem.qmd",
+            "type": "fig",
+            "id": "bondLoan",
+            "suffix": "",
+            "title": ""
+        },
+        {
+            "file": "09-FinancialSystem.qmd",
+            "type": "sec",
+            "id": "interest",
+            "suffix": "",
+            "title": "Interest rates: the price of consuming today"
+        }
+    ]
+}

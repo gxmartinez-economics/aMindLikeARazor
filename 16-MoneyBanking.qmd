@@ -119,7 +119,7 @@ Money is whatever we say it is. If we want money to be pieces of shiny metal, or
 
 How does “money” come to exist? How do we get it? Who creates it? Here’s the short version of the answer. The Central Bank issues monetary base. This monetary base gets lent and deposited, re-lent and re-deposited, re-lent and re-deposited again. Each one of those deposits is part of the money supply. The total money supply, therefore, is much larger than the monetary base; changes in the monetary base get multiplied into larger changes to the money supply.
 
-### The central bank, open-market operations, and the monetary base
+### The central bank, open-market operations, and the monetary base {#sec-OpenMktOps}
 
 Let’s begin with a definition: the **Monetary Base** is made up of two parts: **Currency** (dollar bills and coins that people hold in their pockets or cash registers), which is part of the money supply (because we can use it to buy things); and **Reserves** (cash in banks' vaults or deposits that banks hold at the central bank) which are *not* part of the money supply
 

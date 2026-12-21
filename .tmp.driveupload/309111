@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Gabriel X. Martinez">
+
+<title>15&nbsp; Financial Crises – aMindLikeARazor</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./16-MoneyBanking.html" rel="next">
+<link href="./14-CapitalFlows.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-b154b0d4ec1a6df114faa5bfa54b9690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./11-SavingInvestment.html">The Financial System</a></li><li class="breadcrumb-item"><a href="./15-FinancialCrises.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">aMindLikeARazor</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Introduction</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-Preface.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-MacroPerspective.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">The Macroeconomic Perspective</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Economic Growth</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-LivingStandards.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">The Worldwide Growth in Living Standards</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-SteadyState.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Capital Accumulation and the Steady State</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-Technology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Technology and Entrepreneurship</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-Institutions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Institutions and Culture for Economic Growth</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Measuring the Economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-MeasuringGDP.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Measuring GDP: Nominal and Real</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-AggregateExpenditure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-GDPWellbeing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">National income and well-being</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-FinancialSystem.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-GlobalEconomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Global Economy</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">The Financial System</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-SavingInvestment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-ExchangeRates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-ExRateDetermination.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">The Determination of the Exchange Rate in the Short Run</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-CapitalFlows.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-FinancialCrises.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Money and Inflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-MoneyBanking.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Money and Commercial Banking</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-MoneyAndInflation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Money growth and long-run inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-PurchasingPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-RealExchangeRate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Business Cycles, Unemployment, and Demand</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <span class="sidebar-item-text sidebar-link text-start">
+ <span class="menu-text">Stabilization and supply</span></span>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <span class="sidebar-item-text sidebar-link text-start">
+ <span class="menu-text">Inflation and deficits</span></span>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Summing Up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./43-references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#reading" id="toc-reading" class="nav-link active" data-scroll-target="#reading"><span class="header-section-number">15.1</span> Reading</a></li>
+  <li><a href="#sec-asymmetric" id="toc-sec-asymmetric" class="nav-link" data-scroll-target="#sec-asymmetric"><span class="header-section-number">15.2</span> The information problem: asymmetric information</a>
+  <ul class="collapse">
+  <li><a href="#why-information-is-the-central-problem" id="toc-why-information-is-the-central-problem" class="nav-link" data-scroll-target="#why-information-is-the-central-problem"><span class="header-section-number">15.2.1</span> Why information is the central problem</a></li>
+  <li><a href="#adverse-selection-before-signing-the-loan-contract" id="toc-adverse-selection-before-signing-the-loan-contract" class="nav-link" data-scroll-target="#adverse-selection-before-signing-the-loan-contract"><span class="header-section-number">15.2.2</span> Adverse selection (before signing the loan contract)</a></li>
+  <li><a href="#moral-hazard-after-the-loan" id="toc-moral-hazard-after-the-loan" class="nav-link" data-scroll-target="#moral-hazard-after-the-loan"><span class="header-section-number">15.2.3</span> Moral hazard (after the loan)</a></li>
+  <li><a href="#partial-and-expensive-solutions" id="toc-partial-and-expensive-solutions" class="nav-link" data-scroll-target="#partial-and-expensive-solutions"><span class="header-section-number">15.2.4</span> Partial and expensive solutions</a></li>
+  <li><a href="#intermediaries-and-asymmetric-information" id="toc-intermediaries-and-asymmetric-information" class="nav-link" data-scroll-target="#intermediaries-and-asymmetric-information"><span class="header-section-number">15.2.5</span> Intermediaries and asymmetric information</a></li>
+  </ul></li>
+  <li><a href="#booms-contain-the-seeds-of-their-own-demise" id="toc-booms-contain-the-seeds-of-their-own-demise" class="nav-link" data-scroll-target="#booms-contain-the-seeds-of-their-own-demise"><span class="header-section-number">15.3</span> Booms contain the seeds of their own demise</a></li>
+  <li><a href="#anatomy-of-a-crisis" id="toc-anatomy-of-a-crisis" class="nav-link" data-scroll-target="#anatomy-of-a-crisis"><span class="header-section-number">15.4</span> Anatomy of a crisis</a></li>
+  <li><a href="#sec-government" id="toc-sec-government" class="nav-link" data-scroll-target="#sec-government"><span class="header-section-number">15.5</span> The role of government</a>
+  <ul class="collapse">
+  <li><a href="#the-central-bank" id="toc-the-central-bank" class="nav-link" data-scroll-target="#the-central-bank"><span class="header-section-number">15.5.1</span> The Central Bank</a></li>
+  </ul></li>
+  <li><a href="#means-motive-and-opportunity" id="toc-means-motive-and-opportunity" class="nav-link" data-scroll-target="#means-motive-and-opportunity"><span class="header-section-number">16</span> 2008: Means, Motive, and Opportunity</a>
+  <ul class="collapse">
+  <li><a href="#means" id="toc-means" class="nav-link" data-scroll-target="#means"><span class="header-section-number">16.1</span> 1. Means</a></li>
+  <li><a href="#motive" id="toc-motive" class="nav-link" data-scroll-target="#motive"><span class="header-section-number">16.2</span> 2. Motive</a></li>
+  <li><a href="#opportunity" id="toc-opportunity" class="nav-link" data-scroll-target="#opportunity"><span class="header-section-number">16.3</span> 3. Opportunity</a></li>
+  <li><a href="#the-verdict" id="toc-the-verdict" class="nav-link" data-scroll-target="#the-verdict"><span class="header-section-number">16.4</span> 5. The verdict</a>
+  <ul class="collapse">
+  <li><a href="#five-of-the-best-films-about-the-2008-global-financial-crisis" id="toc-five-of-the-best-films-about-the-2008-global-financial-crisis" class="nav-link" data-scroll-target="#five-of-the-best-films-about-the-2008-global-financial-crisis"><span class="header-section-number">16.4.1</span> Five of the best films about the 2008 Global Financial Crisis</a></li>
+  </ul></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">16.5</span> Exercises</a>
+  <ul class="collapse">
+  <li><a href="#try-it-yourself" id="toc-try-it-yourself" class="nav-link" data-scroll-target="#try-it-yourself"><span class="header-section-number">16.5.1</span> Try it yourself</a></li>
+  </ul></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./11-SavingInvestment.html">The Financial System</a></li><li class="breadcrumb-item"><a href="./15-FinancialCrises.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-FinancialCrises" class="quarto-section-identifier"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Gabriel X. Martinez </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>On September 15, 2008, a 158-year old investment bank went bankrupt. The failure of Lehman Brothers caused a stock market sell-off that destroyed $700 billion in value. The next day, the American International Group (an insurance conglomerate with $1 trillion in assets) had to be rescued by the Federal Reserve before its bankruptcy brought down the financial system with it.</p>
+<p>Some 489 financial institutions failed between 2008 and 2013. Nine major firms representing $572 billion in stock-market value, including commercial banks, investment banks, government-sponsored mortgage intermediaries, and mortgage finance firms (AIG, Wachovia, Merril Lynch, Fannie Mae, Freddie Mac, Lehman Brothers, Washington Mutual, Countrywide, and Bear Sterns) went bankrupt, had to be rescued by the government, or had to be forcibly merged with a larger institution. Citigroup and Bank of America needed government guarantees.</p>
+<p><img src="images/Bank Failures per Month (FDIC).svg" class="img-fluid"></p>
+<p>As a result, 8.7 million jobs were lost between December 2007 and February 2010. Employment would take years to recover; four percent of the population left the labor force permanently. In April of 2010, more than 7 million people had been looking for a job for more than six months. Real GDP fell by four percent between 2008Q2 and 2009Q2.</p>
+<p>A <strong>financial crisis</strong> is a breakdown in the system’s ability to move funds from savers to productive borrowers. That is, it is a (typically sudden) inability of the financial system to perform its basic function. In <a href="09-FinancialSystem.html" class="quarto-xref"><span>Chapter 9</span></a>, we discussed five major functions and suggested that acquiring information and monitoring borrowers were both the most crucial and the most difficult. Many if not all financial crises are, at their heart, a result of a failure to deal with asymmetric information, as all borrowers look equally bad.</p>
+<p>Most crises are preceded by a boom period of rising expectations: during this euphoric period, asymmetric information gets worse for the opposite reason: all borrowers look equally good.</p>
+<section id="reading" class="level2" data-number="15.1">
+<h2 data-number="15.1" class="anchored" data-anchor-id="reading"><span class="header-section-number">15.1</span> Reading</h2>
+<p>Read these short articles before going on.</p>
+<ul>
+<li><p>Davidson, A., &amp; Blumberg, A. (2008). <a href="https://www.thisamericanlife.org/355/the-giant-pool-of-money">The Giant Pool of Money</a>. <em>This American Life</em>, Episode 355. Why would investors around the world pour their savings into the mortgages of people they would never meet?</p></li>
+<li><p>Weinberg, J. (2013). <a href="https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath">The Great Recession and Its Aftermath</a>. <em>Federal Reserve History</em>. U.S. home prices more than doubled between 1998 and 2006. Was that a bubble that someone should have seen, or only something that looks obvious in hindsight?</p></li>
+<li><p>The Economist (2013). <a href="https://www.economist.com/schools-brief/2013/09/07/crash-course">Crash course</a>. <em>The Economist</em>, Schools Brief. If banks bundled thousands of mortgages to spread out the risk, why did the bundles fail all at once?</p></li>
+</ul>
+</section>
+<section id="sec-asymmetric" class="level2" data-number="15.2">
+<h2 data-number="15.2" class="anchored" data-anchor-id="sec-asymmetric"><span class="header-section-number">15.2</span> The information problem: asymmetric information</h2>
+<section id="why-information-is-the-central-problem" class="level3" data-number="15.2.1">
+<h3 data-number="15.2.1" class="anchored" data-anchor-id="why-information-is-the-central-problem"><span class="header-section-number">15.2.1</span> Why information is the central problem</h3>
+<p>The financial market is the market for promises: GTH Bank promises to provide financing for Bear’s when needed. Bear’s promises to pay GTH Bank back. The Nelsons rely on GTH’s promise to give bank the money they deposited.</p>
+<p>The ability to keep a promise depends on the person’s character and circumstances. But in all of these transactions, one party knows more than the other. Bear’s knows more about the competence of its managers and the effectiveness of its salesforce. It also knows more about its honesty and effort level. GTH Bank knows a lot about the business in general and has a big-picture view that Bear’s may lack, while Bear’s knows more about its products and customers. GTH Bank has a pretty clear idea about its financial solvency and liquidity – the Nelsons have no clear idea of whether their bank is likely to survive the month. But the Nelsons know their own plans and when they will withdraw their money (and they have not told the bank).</p>
+<p>Lack of information, to put it simply, is a problem in two places: before the transaction and after the transaction.</p>
+</section>
+<section id="adverse-selection-before-signing-the-loan-contract" class="level3" data-number="15.2.2">
+<h3 data-number="15.2.2" class="anchored" data-anchor-id="adverse-selection-before-signing-the-loan-contract"><span class="header-section-number">15.2.2</span> Adverse selection (before signing the loan contract)</h3>
+<p><span class="citation" data-cites="akerlof1970">Akerlof (<a href="43-references.html#ref-akerlof1970" role="doc-biblioref">1970</a>)</span> won a Nobel prize for his insight that, if participants in a market cannot tell the difference in quality between two sellers, they will offer an average price, which will be too low for high-quality sellers. The same can happen in the equity market. Suppose a firm is offering new shares in the market (either as an initial public offering or as an additional share offering). The firm knows its own internal situation, but the market does not. Firm A is an excellent firm with wonderful prospects; Firm B sells the same kind of product but its salesforce is not very good. The market will offer a share price that is the average of A’s and B’s true value. That means that Firm A will be selling part of itself for too low a price and will hold off; the Firm B’s of the world will be more than happy to offer stock. The conclusion is that, in the absence of enough information, only low-prospect firms offer stock <span class="citation" data-cites="myers1984">(<a href="43-references.html#ref-myers1984" role="doc-biblioref">Myers and Majluf 1984</a>)</span>.</p>
+<p>In the bond market, prices and interest rates are inversely related. If a saver cannot tell the difference in creditworthiness between two bond issuers, it will offer an average price and an average yield. This price will be too low (and the yield too high) for the more creditworthy borrowers. Safer borrowers will withdraw from the market: the borrowers most likely to pay that high interest rates are those with the riskiest projects. We call this <strong>adverse selection</strong> because the borrowers who self-select are the least desirable.</p>
+<p>Normally, banks might want to raise interest rates to compensate against this risk. But higher interest rates will do more damage than good: by pushing safer borrowers away, it will worsen the pool of applicants. When faced with an increase in adverse selection due to a worse pool of applicants, lenders might simply ration credit (that is, offer fewer loans) rather than charge higher interest rates <span class="citation" data-cites="stiglitz1981">(<a href="43-references.html#ref-stiglitz1981" role="doc-biblioref">Stiglitz and Weiss 1981</a>)</span>.</p>
+</section>
+<section id="moral-hazard-after-the-loan" class="level3" data-number="15.2.3">
+<h3 data-number="15.2.3" class="anchored" data-anchor-id="moral-hazard-after-the-loan"><span class="header-section-number">15.2.3</span> Moral hazard (after the loan)</h3>
+<p>Rufus was on his best behavior before the wedding, to impress the in-laws. After the wedding, he stopped trying. Likewise, an applicant for a job or a loan might do everything right before the contract is signed; after the loan is granted, they now have incentive to work less hard, take on more risk, or even misuse or steal funds, knowing that the lender will bear part of the costs [@jensen2019].</p>
+<p>We call this moral hazard because the borrowers’ immoral behavior presents a risk to the lender. Limited liability (borrowers are only responsible for what they put into the business) makes the problem worse. While this is present in equity markets as well, it is particularly clear in debt markets and loans. Suppose the borrower takes a risk that, if successful, will double the money; if unsuccessful, it will lead to bankruptcy. The lender does not get any additional reward if the case of success, but loses the whole loan in the case of a failure.</p>
+</section>
+<section id="partial-and-expensive-solutions" class="level3" data-number="15.2.4">
+<h3 data-number="15.2.4" class="anchored" data-anchor-id="partial-and-expensive-solutions"><span class="header-section-number">15.2.4</span> Partial and expensive solutions</h3>
+<p>Much of the structure of modern finance, both private arrangements and government regulations, are attempts to deal with problems arising from asymmetric information.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 33%">
+<col style="width: 56%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Problem</th>
+<th>Typical remedy</th>
+<th>Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Adverse selection</td>
+<td><ul>
+<li><p>Screening to reject low-quality borrowers.</p></li>
+<li><p>Credit bureaus and credit scores.</p></li>
+<li><p>Collateral (borrower’s assets that can be used to pay of a loan).</p></li>
+<li><p>Borrower net worth (as a cushion against losses.</p></li>
+</ul></td>
+<td><ul>
+<li><p>Costly: the process of screening is expensive, acquiring credit information requires a massive infrastructure.</p></li>
+<li><p>New borrowers have no history and little collateral.</p></li>
+<li><p>The value of net worth rises during economic booms and contracts during recessions, amplifying the cycle.</p></li>
+</ul></td>
+</tr>
+<tr class="even">
+<td>Moral hazard</td>
+<td><ul>
+<li><p>Covenants (restrictions on borrower actions).</p></li>
+<li><p>Monitoring and auditing.</p></li>
+<li><p>Requiring the owner to have a stake, “skin in the game”</p></li>
+<li><p>Shorter-term loans.</p></li>
+</ul></td>
+<td><ul>
+<li><p>Costly: loan documents become more complicated, auditing requires staff, frequent renewals strain lender resources.</p></li>
+<li><p>It is hard to observe effort: was it bad luck or lack of trying?</p></li>
+<li><p>Limits participation from low-net worth individuals.</p></li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td>Both</td>
+<td>Long-term relationships; reputation</td>
+<td>Slow to build; can fail when relationships end; discrimination or social exclusion.</td>
+</tr>
+</tbody>
+</table>
+<p>Collateral and net worth matter because they align incentives: a borrower with something to lose will act like the lender will want him to act. In normal times, requiring more collateral reduces adverse selection (the borrowers who can post more collateral are demonstrating by it that they have more of a history of financial progress) and moral hazard (if the borrower’s assets are on the line, not just the lender’s, the borrower is more likely to avoid actions that are injurious to financial prospects of the firm.</p>
+<p>During crises, collateral values will drop faster, and the information problems get worse. For example, borrowers who have already lost a great deal will have an incentive to gamble. Relying on collateral to assess creditworthiness can make things worse on the upswing: if the economy is booming and all asset prices (including the values of collateral) are rising, borrower can appear to be more creditworthy than they are, leading to worse credit decisions.</p>
+</section>
+<section id="intermediaries-and-asymmetric-information" class="level3" data-number="15.2.5">
+<h3 data-number="15.2.5" class="anchored" data-anchor-id="intermediaries-and-asymmetric-information"><span class="header-section-number">15.2.5</span> Intermediaries and asymmetric information</h3>
+<p>The financial system, based on promises, depends on information. Information is a <em>public good</em>. It is non-rival (if a bondholder gets information that a bank produced, the bank does not lose the information) and non-excludable (secrets can be kept but, once a secret is out, it is impossible to take it back). If a bondholder pays to investigate a firm, other bondholders can free-ride on that effort by buying or selling the bonds in the same way, making the bonds more expensive for me. The incentive to acquire information, therefore, is diminished, and too little information is produced.</p>
+<p>Bank information, on the other hand, is (somewhat) more private. While others can see me buying Bear’s bonds, a bank does not need to publicize the loan. If the bank holds the loan to maturity, it keeps all of the benefit of the acquisition of information. (That said, because of the extra effort a bank puts into acquiring information, it serves as a “seal of approval” for other loans or bond issues.)</p>
+<p>It would be prohibitively expensive for thousands of small, unsophisticated savers to monitor every possible borrower. Delegated monitoring <span class="citation" data-cites="diamond1984">(<a href="43-references.html#ref-diamond1984" role="doc-biblioref">Diamond 1984</a>)</span> means that many small savers rely on a bank to monitor borrowers at scale. Savers must now trust the bank. Who monitors the monitor? Saving in a bank is essentially lending to a bank, which also involves problems of adverse selection and moral hazard. To guard against these, regulations limit what banks can do and demand appropriate levels of liquidity and bank capital. If all else fails, governments offer deposit insurance.</p>
+<p>For this reason, banks are at the heart of a well-functioning financial system.</p>
+</section>
+</section>
+<section id="booms-contain-the-seeds-of-their-own-demise" class="level2" data-number="15.3">
+<h2 data-number="15.3" class="anchored" data-anchor-id="booms-contain-the-seeds-of-their-own-demise"><span class="header-section-number">15.3</span> Booms contain the seeds of their own demise</h2>
+<p>After years without a flood, people build closer to the river.</p>
+<p>Hyman Minsky’s Financial Instability Hypothesis <span class="citation" data-cites="minsky1992">(<a href="43-references.html#ref-minsky1992" role="doc-biblioref">Minsky 1992</a>)</span> claims that the market system is inherently unstable. That is, crises are a feature, not a bug: they are not the result of policy mistakes or outside shocks, but of the inner workings of the system.</p>
+<p>It begins by noting how crucial debt finance is to the economy. A capitalist, free-market economy is characterized by expensive capital assets and a financial system that is complex and sophisticated. Being entrepreneurial, bankers and all financiers are aware that profits often come from innovation. Thus, they try to innovate in their assets (loans, for example) and liabilities (their sources of funds), which leads to complexity that they and their clients struggle to understand.</p>
+<p>Financial promises of money tomorrow are given in exchange for money today: a firm’s financial statements have its history of payment commitments made in the past, balanced against hopes that its assets will produce future money inflows from profits made in the future. In order to buy real assets, firms borrow: so the real owners of wealth own a veil of bank-intermediated intertemporal exchanges of money, not real assets <span class="citation" data-cites="keynes1963">(cf. <a href="43-references.html#ref-keynes1963" role="doc-biblioref">Keynes 1963</a>)</span>. Profit expectations determine the flow of money to businesses and the price (or interest rate) on those flows. Actual profits determine whether those commitments are met.</p>
+<p>And it is not just businesses that borrow: consumers and governments borrow, and the lenders and borrowers must generate some reasonable expectation of the source of funds for repayment. Consumers do not earn profits on the consumer goods they borrow for, so there must be expectation of higher income in the future. It must be expected that the government will generate enough tax revenue in the future.</p>
+<p>One way to think about the interaction of financial complexity and the centrality of expectations is to divide all financial relations into three kinds:</p>
+<ul>
+<li><p>You engage in <strong>hedge finance</strong> if the principal and interest on your debt can be paid directly out of actual cash flows. You borrow because it is convenient, or as a precaution against the unexpected (hence the term “hedge”). For example, your family only uses its credit card to buy things when it actually has the cash in the bank account (and uses the credit card out of mere convenience); or your firm has a large amount of equity relative to its debt. At any moment, such a family or business could pay off all of its debts out of the income cash flow it receives. They have a large margin of safety against shocks and surprises.</p></li>
+<li><p>You are into <strong>speculative finance</strong> if you are only able to pay the interest on your debt out of your regular income. You do not have enough income to pay the principal on your debt: only selling assets (or refinancing your debt, rolling it over) would allow you to do so. There is a bit of gambling, of hoping for the best, involved in these arrangements - a fall in income or a rise in interest rates might make you incapable of meeting your obligations. A family with a mortgage falls into this category, as do banks and the US Federal Government.</p></li>
+<li><p>You have fallen into <strong>Ponzi finance</strong> (named after conman Charles Ponzi) if your principal-and-interest debt obligations are so large relative to your income that you are not able to meet either principal or interest. You can only pay the interest by taking on more debt, which lowers your margin of safety. This might describe a family with such a large mortgage relative to their income that they can only keep up if prices keep rising.</p></li>
+</ul>
+<p>An economy in which most finance is hedge finance will be relatively stable. If the economy is dominated by speculative (and, even more, Ponzi) finance, it will be unstable. The key contribution of the financial instability hypothesis is to suggest that “over periods of prolonged prosperity, the economy transits from financial relations that make for a stable system to financial relations that make for an unstable system” <span class="citation" data-cites="minsky1992">(<a href="43-references.html#ref-minsky1992" role="doc-biblioref">Minsky 1992, 9</a>)</span>.</p>
+<p>During good times, optimism about future profits rises. Kindleberger <span class="citation" data-cites="kindleberger1996">Kindleberger (<a href="43-references.html#ref-kindleberger1996" role="doc-biblioref">1996</a>)</span> traces the origins of many crises to some large, widespread positive shock or displacement that raises expectations: the end of a war or of a dictatorship, pro-free market reforms, a new invention (e.g., the internet or artificial intelligence), a political event, etc. The shock opens up new profit opportunities as it closes others, and investment and profits rise.</p>
+<p>Lenders – seeking profits through innovation – take more risks and loosen standards to beat the competition. Credit booms and interest rates fall as new forms of finance are invented. Speculative demand (for goods like houses or for financial assets like bitcoin) increases prices, self-validating optimistic expectations. New investment raises income, which stimulates more investment and income. The result may be what Minsky called euphoria: people buy more because prices are rising, for resale rather than for production and income.</p>
+<p>“There is nothing so disturbing to one’s well-being and judgment as to see a friend get rich” <span class="citation" data-cites="kindleberger1996">(<a href="43-references.html#ref-kindleberger1996" role="doc-biblioref">Kindleberger 1996, 15</a>)</span>. More lending and buying drives up asset prices, improving borrowers’ net worth as collateral gains value. As everyone feels safe, the screening and monitoring set up to deal with asymmetric information lose effectiveness. At the late stages, speculation detaches from valuable objects and turns to delusive ones, and swindlers flourish.</p>
+</section>
+<section id="anatomy-of-a-crisis" class="level2" data-number="15.4">
+<h2 data-number="15.4" class="anchored" data-anchor-id="anatomy-of-a-crisis"><span class="header-section-number">15.4</span> Anatomy of a crisis</h2>
+<p>In the best of times, the financial system is working hard to reduce problems of asymmetric information. What happens when asymmetric information suddenly worsens?</p>
+<p>Eventually, there is a “Minsky Moment.”<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> A big firm fails, a swindle is discovered, an important asset falls in price. When interest rates rise or asset prices suddenly fall, it becomes harder for people to meet their interest obligations. To meet them, they might sell their assets: if everyone does it at the same time, asset prices will fall and borrowers’ net worth will further contract, generating a vicious cycle. Banks stop lending against previously-sought after collateral.</p>
+<p>Irving Fisher’s <span class="citation" data-cites="fisher1933">Fisher (<a href="43-references.html#ref-fisher1933" role="doc-biblioref">1933</a>)</span> theory of debt deflations centers on too much debt combined with falling prices. Falling prices hurt in two ways. First, they reduce business income and profits, making it harder for them to meet debt obligations. Second, lower prices increase the real burden of debt, that is, they increase the purchasing power needed to pay off the debt. Larger real-debt burdens reduce borrower net worth, narrow margins of safety, and worsen problems of asymmetric information.</p>
+<div class="example">
+<p>Farmer Mike owes $100,000. Because a bushel of corn sells for $4, his debt is equivalent to 25,000 bushels of corn, which he produces with his land, his machines, and his workers.</p>
+<p>As a result of the economic crisis, prices have fallen to $2 per bushel, so that now it would take 50,000 bushels of corn to pay off his debt. Farmer Mike increases his production. Because the fall in prices is widespread across the economy, all other farmers do the same.</p>
+<p>As all farmers increase their production, prices fall further.</p>
+<p>The vicious cycle of falling prices ⟶ rising real burden of debt ⟶ more production ⟶ falling prices prevents the economy from recovering on its own.</p>
+</div>
+<p>As market participants go through a Minsky Moment, they realize there is a rush for liquidity (from other assets into money). Realizing that there is not enough liquidity to meet everyone’s obligations, the exit from illiquid assets turns into a stampede.</p>
+<p>Chuck Prince, then CEO of Citigroup, told the Financial Times in July 2007: “When the music stops, in terms of liquidity, things will be complicated. But as long as the music is playing, you’ve got to get up and dance. We’re still dancing.”</p>
+<p><img src="images/clipboard-1125795432.png" class="img-fluid"></p>
+<p>Source: <span class="citation" data-cites="mishkin1992">Mishkin (<a href="43-references.html#ref-mishkin1992" role="doc-biblioref">1992</a>)</span>, p.&nbsp;123.</p>
+</section>
+<section id="sec-government" class="level2" data-number="15.5">
+<h2 data-number="15.5" class="anchored" data-anchor-id="sec-government"><span class="header-section-number">15.5</span> The role of government</h2>
+<p>Finance deals in promises. “A bird in hand is better than two in the bush,” but what if a bit of clever financial engineering – or if a timely loan to an entrepreneurial borrower – could turn a bird into two? The government gets involved in the gambling industry because the opportunities for cheating are tremendous. There is plenty of gambling in finance, too, and the government gets involved for the same reason.</p>
+<p>In addition, financial institutions typically gamble with someone else’s money (the depositors’), which gives them an incentive to misrepresent their risk level. Because depositors rarely have the sophistication and almost never have the access to private information, governments get involved through prudential supervision (e.g., enforcing requirements to avoid concentrating loan portfolios into a single sector), capital requirements (to make sure bank owners have enough of their own money at risk, “skin in the game,” and as a cushion).</p>
+<p>Suppose two identical-looking banks, GTH and HYI, are rumored to have made bad loans. Depositors have no real way of telling the difference: they both have impressive buildings and nice websites. How can tell which one is the “bad bank” and which one the good. They will take all of their money out of both, indiscriminately.</p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/iPkJH6BT7dM?si=3LExaoCCdIj2u00h" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
+<p>To protect banks (and the other depositors) from some depositor’s unjustified fears, most countries have <strong>deposit insurance</strong>, a government guarantee that depositors (at least up to a certain minimum amount) will get their funds back. The downside is that this creates moral hazard: now depositors have even less reason to investigate the quality of the banks to which they lend. Governments counterbalance this misaligned incentive with more prudential regulation.</p>
+<section id="the-central-bank" class="level3" data-number="15.5.1">
+<h3 data-number="15.5.1" class="anchored" data-anchor-id="the-central-bank"><span class="header-section-number">15.5.1</span> The Central Bank</h3>
+<p>Because the central bank stands at the center of the payments system (see <a href="09-FinancialSystem.html#sec-FinSysCentralBank" class="quarto-xref"><span>Section 9.4.1</span></a>) and has the ability to create reserves by lending to banks (and through open-market operations, see <a href="16-MoneyBanking.html#sec-OpenMktOps" class="quarto-xref"><span>Section 16.6.1</span></a>), it is the key institution for dealing with financial panics and ensuring financial stability. Indeed, in the United States, the central bank, known as the Federal Reserve System, came into being because, after the 1907 Panic, private banks felt that they were no longer able to deal with financial crises. Central banks monitor, supervise, and regulate to promote stability. When all fails, commercial banks that cannot meet deposit withdrawals can turn to the central bank as the lender of last resort.</p>
+<p><span class="citation" data-cites="bagehot1873">Bagehot (<a href="43-references.html#ref-bagehot1873" role="doc-biblioref">1873</a>)</span> (founder of <em>The Economist</em> newspaper) famously described what a lender of last resort should do. In a crisis, he wrote, should lend to all who apply for loans and offer good security (for example, government bonds) “quickly, freely, and readily.” If a bank finds it hard to meet deposit withdrawals and asks the central bank for help, the central bank should be ready to buy securities from banks and provide liquidity. But it should buy these securities at a discount, perhaps at a very heavy discount (which implies “a very high rate of interest”), as a precaution against borrowing from the lender of last resort for no good reason.</p>
+<p>In the 2008 crisis, the Federal Reserve set up “swap lines” with other central banks. The concern was similar to a bank run: other countries might find themselves in urgent need of US dollars, so they agree to buy them from the Fed and sell them back at a later date, at the same exchange rate. Swaps outstanding peaked at more than $580 billion at the end of 2008.</p>
+<p>Government rescues or bailouts reduce the actual downside risk from a crisis, but add an inflationary bias, as people bet on higher prices. Put differently, bailouts tend to generate the complacency that eventually fuels a larger crisis.</p>
+</section>
+</section>
+<section id="means-motive-and-opportunity" class="level1" data-number="16">
+<h1 data-number="16"><span class="header-section-number">16</span> 2008: Means, Motive, and Opportunity</h1>
+<p>The average house price skyrocketed across the country between 2003 and 2006. The figure below shows Las Vegas, Nevada and Miami, Florida, but it was a nationwide phenomenon<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> … and then collapsed. If you had bought your Miami house in December 2006, by late 2011 it would have lost 51 percent of your investment.</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22meO&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+<p>Housing is an important part of the economy, but residential investment is only 3 percent of GDP. How does a housing crash become a global financial crisis? Think of it like a crime scene: how did the financial sector take on too much risk in housing? Why did they do it? What gave them the opportunity?</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 78%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Main examples</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Means</td>
+<td>Low interest rates and securitization</td>
+</tr>
+<tr class="even">
+<td>Motive</td>
+<td>Greed, homeownership policy, and asymmetric information</td>
+</tr>
+<tr class="odd">
+<td>Opportunity</td>
+<td>Regulation and deregulation</td>
+</tr>
+</tbody>
+</table>
+<p><span class="citation" data-cites="kindleberger1996">Kindleberger (<a href="43-references.html#ref-kindleberger1996" role="doc-biblioref">1996</a>)</span> and <span class="citation" data-cites="reinhart2009">Reinhart and Rogoff (<a href="43-references.html#ref-reinhart2009" role="doc-biblioref">2009</a>)</span> (and more recently <span class="citation" data-cites="dalio2025">Dalio (<a href="43-references.html#ref-dalio2025" role="doc-biblioref">2025</a>)</span>) argue that, while every crisis differs in details, they are all follow very similar patterns of boom and crash. Why is something so perennial so hard to predict?</p>
+<section id="means" class="level2" data-number="16.1">
+<h2 data-number="16.1" class="anchored" data-anchor-id="means"><span class="header-section-number">16.1</span> 1. Means</h2>
+<p>Nearly all financial crises are preceded by a lending boom <span class="citation" data-cites="claessens2014">(<a href="43-references.html#ref-claessens2014" role="doc-biblioref">Claessens et al. 2014</a>)</span> (although not every lending boom leads to a financial crisis). The money and credit available for speculation keeps expanding through new instruments and institutions, beyond the control of any single regulator. In 2008, this took three forms:</p>
+<ul>
+<li><p>Long-term interest rates fell worldwide (the global savings glut studied in <a href="11-SavingInvestment.html" class="quarto-xref"><span>Chapter 11</span></a>).</p></li>
+<li><p>Short-term interest rates fell in the United States (from 6 percent in 2000 to 1 percent in 2004) as the Federal Reserve dealt with the jobless recovery from the 2001 recession. Recall that Kindleberger identifies a “displacement,” such as a fall in interest rates, as a typical trigger that starts a boom.</p></li>
+<li><p>Mortgage-backed securities (MBS) became wildly popular in the financial market, growing from less than 16 percent of GDP in 1990 to 44 percent in early 2007. The biggest players were the “government-sponsored enterprises” Fannie Mae and Freddie Mac.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p></li>
+<li><p>The main effect of lower interest rates and financial innovation was to (a) increase the liquidity available for risk taking and (b) hide the risks.</p></li>
+</ul>
+<p>Here is a famous explanation of what a mortgage-backed security is</p>
+<div class="quarto-video"><iframe data-external="1" src="https://www.youtube.com/embed/v66i-KQkYM8?si=STpz6MYO2fnszpjK&amp;end=64" width="400" height="300" title="The start of MBSs: How" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<p>and here is an explanation of how it contributed to the crisis. Mortgage-backed securities were often themselves packaged into collateralized debt obligations, which increased opacity by increasing complexity, and allowed more investors to think they were buying something safe.</p>
+<div class="quarto-video"><iframe data-external="1" src="https://www.youtube.com/embed/YgF98vyn2fY?si=8s1j7nVucmGvN8cM" width="400" height="300" title="MBSs are a Jenga tower" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<p>Lehman Brothers became a key player by shifting from securitization to holding mortgage assets, using tricks to hide its growing leverage. In effect, in Minsky’s terms, it became the example of a firms that funds long-term assets with overnight borrowing. As a Ponzi unit, it had to keep rolling over debt to survive.</p>
+</section>
+<section id="motive" class="level2" data-number="16.2">
+<h2 data-number="16.2" class="anchored" data-anchor-id="motive"><span class="header-section-number">16.2</span> 2. Motive</h2>
+<p>Minsky and Kindleberger highlight a number of factors: the desire for profits and the urge to innovate (which lowers costs and increases access but also complexity and risk), envy at other people’s quick riches and euphoria from one’ own quick gains. For example, worried about losing relevance and profits (in the face of a rapidly growing private-label MBS issuance), Fannie Mae and Freddie Mac moved into securitizing riskier loans. Most financial firms, including Fannie Mae, Freddie Mac, and Lehman Brothers rewarded their executives for their short-term results.</p>
+<p>Housing had historically been a good inflation hedge, but nothing more. House prices mainly kept up with inflation through 1998. At the same time, fast riches were being made in the internet-booming stock market. The initial public offering of the first commercial browser, Netscape, touched off a mania for investing by people who would previously have stayed away. Then the East Asian financial crisis and the end of the dot-come boom scared people away from the stock market: itching for fast profits, but wanting something safer, they turned to housing.</p>
+<p>A desire to do good played a large role as well: successive administrations wanted housing to be within the reach of those who could not afford it. This laudable goal contained an intrinsic contradiction: if a person cannot afford a loan, is it safe to make the loan? The process is described in more detail below.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/twodecadesofspeculation-01.png" class="img-fluid figure-img" alt="Housing prices mainly kept up with inflation through 1998 while fast riches were being made in the internet-booming stock market. When the East Asian financial crisis scared people away from the flatlining stock market, they turned to housing."></p>
+<figcaption>Two Decades of Speculation. Sources: homeprice.standardandpoors.com; finance.yahoo.com</figcaption>
+</figure>
+</div>
+<p>Asymmetric information abounded. The homeowner knew more about his financial situation than the mortgage broker who arranged his loan. The mortgage broker collected fees from the borrower and knew the borrower, but the bank that actually lent the money did not. The bank collected fees from the hedge funds and Fannie Mae, and knew the local economy, but the New York hedge fund that bought the bank’s loan and packaged it into a private-label MBS did not. The hedge fund thought it could diversify risk away by packaging large numbers of low-quality mortgages, and collected fees as it sold the securities to investors who trusted the ratings agencies. The ratings agencies competed with each other for business – and because they earn their income by collected fees from the issuer, they had an incentive to give AAA assessments to default-risk prone MBSs. Risk managers were sidelined or overruled.</p>
+</section>
+<section id="opportunity" class="level2" data-number="16.3">
+<h2 data-number="16.3" class="anchored" data-anchor-id="opportunity"><span class="header-section-number">16.3</span> 3. Opportunity</h2>
+<p><span class="citation" data-cites="minsky1992">Minsky (<a href="43-references.html#ref-minsky1992" role="doc-biblioref">1992</a>)</span> wrote that prolonged prosperity moves an economy from stable hedge finance toward fragile speculative and Ponzi finance. Normally, there are safeguards to prevent this: people’s common sense, lenders’ desire to avoid losing money, and regulators’ concerns for the stability of the whole system.</p>
+<p>Historically, Fannie Mae and Freddie Mac had been prevented from lending to <strong>subprime borrowers</strong>, people with a significantly higher risk of default than a traditional (“prime”) borrower, marked by weak credit histories (with delinquencies and bankruptcies), debt-to-income ratios above 50 percent, or a FICO score below 660. Such a borrower would often be offered a low-documentation or no-documentation (“liar”) loan in which borrowers simply stated their income and assets, with no need for verification. The worst were called “ninja loans:” no income, no job or assets.</p>
+<p>But affordable housing for the poor and the middle class was a goal shared by Democrats and Republicans. A 1992 law (the Housing and Community Development Act) required Fannie Mae and Freddie Mac to purchase a government-determined percentage of loans from low- and moderate-income borrowers. In 1995 the Clinton administration raised the requirement from 30 to 42 percent, and then to 50 percent in 2000; the Bush administration raised it to 56 percent in 2008. The agencies often satisfied this requirement by purchasing loans to low-income borrowers from banks that had pledged to make them to satisfy regulators when merging across states. A 2007 report by the National Community Reinvestment Coalition put these pledges at over $4.5 trillion. More demand for subprime loans raised their prices, thereby lowering the interest rate.</p>
+<p>There is an alternative, but complementary, explanation. The Financial Crisis Inquiry Commission (FCIC) majority report <span class="citation" data-cites="financialcrisisinquirycommission2011">(<a href="43-references.html#ref-financialcrisisinquirycommission2011" role="doc-biblioref">2011</a>)</span> put the blame on three decades of deregulation that stripped away safeguards and opened gaps in oversight. Financial institutions were expected to self-regulate. Mortgage-backed securities needed less of a capital cushion than consumer loans, promoting higher-risk taking, and financial institutions could pick among a number of regulators.</p>
+<p>The over-the-counter derivatives market was essentially unregulated. The famous Credit Default Swaps (CDSs, bets that the price of an asset will fall) and synthetic Collateralized Debt Obligations (packaged CDSs) that brought AIG down were not regulated. In the late 1990s, Congress passed laws<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> essentially banning regulation on the hedge funds that bought them, produced them, and sold them.</p>
+<p>Unregulated or poorly regulated areas of finance are collectively called the “shadow banking” system: highly leveraged and complex institutions and instruments, including repo markets, special investment vehicles, Fannie Mae and Freddie Mac, CDSs, hedge funds, and money market funds.</p>
+</section>
+<section id="the-verdict" class="level2" data-number="16.4">
+<h2 data-number="16.4" class="anchored" data-anchor-id="the-verdict"><span class="header-section-number">16.4</span> 5. The verdict</h2>
+<p>The FCIC was itself divided: the majority blamed deregulation, one commissioner blamed regulation, and three others pointed at similar crises in Europe and Australia, which had very different regulatory regimes. A deeper and more complex explanation brings all of these factors together, some of which we have discussed in this chapter:</p>
+<ol type="1">
+<li><p>a global savings glut and easy monetary policy that pushed interest rates down;</p></li>
+<li><p>vast numbers of high-risk nontraditional mortgages, encouraged by over-optimistic price assumptions, heavy competition, and flaws in mortgage markets including mortgage fraud;</p></li>
+<li><p>poor assessment of creditworthiness of securitized mortgages from credit-rating agencies, and from investors who did not perform due diligence;</p></li>
+<li><p>huge concentrations of highly correlated risk in local, regional, national, and global markets.</p></li>
+</ol>
+<p>In 2007, Citibank’s Chuck Prince had likened the financial sector to a game of musical chairs. When the music stopped, lenders withdrew funding, and money market funds and commercial paper markets (previously thought to be extremely liquid and very safe) came under strain. A run followed – rapid withdrawals, not from banks but from the shadow banking sector. This cut off funding to regular firms choked the economy</p>
+<div class="quarto-video"><iframe data-external="1" src="https://www.youtube.com/embed/OqYTQB6lrQQ?si=wSUNG-GRi3Na7-HN" width="400" height="300" title="The financial crisis explained in 3 minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<p>In early September 2008, one of the biggest players in securitized mortgages, Lehman Brothers, found that its $111 billion book of real-estate assets had lost a quarter of its value, making the firm’s assets worth less than its liabilities. After trying to be bought out by private banks, it turned to the government. The government thought no reasonable amount of money could save Lehman, and it feared that trying to save a reckless lender from its mistakes would just encourage other lenders to be irresponsible. So they allowed Lehman to fail.</p>
+<p>But Lehman’s failure put AIG at the edge of bankruptcy, because AIG had sold half a trillion dollars of credit default swaps (including $78 billion of CDOs that it was 99.85 percent sure would never default). The counterparties (other financial firms, banks, insurance companies) on that $500 billion would have then suffered staggering losses. The Federal Reserve authorized the New York Fed to lend up to $85 billion on September 16, 2008, one day after Lehman filed for bankruptcy: eventually, support came to $182 billion. The government ended up making a profit on the rescue, as it did on most other rescues of financial institutions.</p>
+<p>The 2009 Home Affordable Modification Program (HAMP) was the Obama administration’s main foreclosure-prevention program. It paid mortgage servicers and investors to cut borrowers’ monthly payments to an affordable level. It, and associated programs, eventually helped a little less than four hundred thousand homeowners.</p>
+<table class="caption-top table">
+<caption>Major U.S. financial-crisis rescue programs, 2008–2010</caption>
+<colgroup>
+<col style="width: 34%">
+<col style="width: 5%">
+<col style="width: 15%">
+<col style="width: 17%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Program</th>
+<th>Date announced</th>
+<th>Main recipients</th>
+<th>Amount</th>
+<th>Gain (+) or cost (–) to government</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Term Securities Lending Facility (Fed)</td>
+<td>Mar.&nbsp;11, 2008</td>
+<td>Primary dealers (18)</td>
+<td>$235.5B peak loans</td>
+<td>+$0.8B income</td>
+</tr>
+<tr class="even">
+<td>Primary Dealer Credit Facility (Fed)</td>
+<td>Mar.&nbsp;16, 2008</td>
+<td>Primary dealers (18)</td>
+<td>$146.6B peak loans</td>
+<td>+$0.6B income</td>
+</tr>
+<tr class="odd">
+<td>Fannie Mae and Freddie Mac support (Treasury)</td>
+<td>Sept.&nbsp;2008</td>
+<td>Fannie Mae, Freddie Mac</td>
+<td>$191.5B invested ($119.8B Fannie, $71.6B Freddie)</td>
+<td>+$109.5B net of dividends, principal unrepaid (Fannie +$61.5B, Freddie +$48.0B)</td>
+</tr>
+<tr class="even">
+<td>AIG loan and Maiden Lane vehicles (Fed)</td>
+<td>Sept.&nbsp;16, 2008</td>
+<td>AIG and its counterparties</td>
+<td>Up to $85B initial loan</td>
+<td>+$17.7B</td>
+</tr>
+<tr class="odd">
+<td>AMLF (Fed)</td>
+<td>Sept.&nbsp;19, 2008</td>
+<td>Money market funds, through banks</td>
+<td>$152.1B peak loans</td>
+<td>+$0.5B income</td>
+</tr>
+<tr class="even">
+<td>Commercial Paper Funding Facility (Fed)</td>
+<td>Oct.&nbsp;7, 2008</td>
+<td>Commercial paper issuers (120)</td>
+<td>$348.2B peak loans</td>
+<td>+$6.1B income</td>
+</tr>
+<tr class="odd">
+<td>Temporary Assistance Relief Program (TARP): capital purchases and other support for financial institutions</td>
+<td>Oct.&nbsp;2008</td>
+<td>Banks, Citigroup, Bank of America, others</td>
+<td>About 70% of $444B disbursed</td>
+<td>+$9B</td>
+</tr>
+<tr class="even">
+<td>TARP: AIG</td>
+<td>Nov.&nbsp;2008</td>
+<td>AIG</td>
+<td>$67.8B</td>
+<td>+$5.0B</td>
+</tr>
+<tr class="odd">
+<td>TARP: automotive industry</td>
+<td>Dec.&nbsp;2008</td>
+<td>GM, Chrysler, GMAC/Ally</td>
+<td>Not broken out here</td>
+<td>–$12B</td>
+</tr>
+<tr class="even">
+<td>TALF (Fed with TARP backing)</td>
+<td>Nov.&nbsp;25, 2008</td>
+<td>Investors in asset-backed securities (177)</td>
+<td>$48.2B peak loans</td>
+<td>+$1.6B Fed, +$0.7B Treasury</td>
+</tr>
+<tr class="odd">
+<td>TARP: mortgage modification programs (HAMP and others)</td>
+<td>2009</td>
+<td>Homeowners, servicers, state housing agencies</td>
+<td>$31B disbursed of $50B committed</td>
+<td>–$31B (grants to homeowners)</td>
+</tr>
+<tr class="even">
+<td>TARP: investment partnerships (PPIP)</td>
+<td>2009</td>
+<td>Private investment funds</td>
+<td>Not broken out here</td>
+<td>+$3B</td>
+</tr>
+<tr class="odd">
+<td><strong>TARP total</strong></td>
+<td>Oct.&nbsp;3, 2008</td>
+<td></td>
+<td>$444B disbursed of $700B authorized</td>
+<td><strong>–$31B</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Sources: CBO, <em>Final Report on the Troubled Asset Relief Program</em> (2024), <a href="https://www.cbo.gov/publication/60220" class="uri">https://www.cbo.gov/publication/60220</a>; CRS, <em>Federal Reserve: Emergency Lending</em>, <a href="https://www.congress.gov/crs-product/R44185" class="uri">https://www.congress.gov/crs-product/R44185</a>; ProPublica Bailout Tracker, <a href="https://projects.propublica.org/bailout/list/simple" class="uri">https://projects.propublica.org/bailout/list/simple</a>. Gains and costs are in nominal dollars.</p>
+<section id="five-of-the-best-films-about-the-2008-global-financial-crisis" class="level3" data-number="16.4.1">
+<h3 data-number="16.4.1" class="anchored" data-anchor-id="five-of-the-best-films-about-the-2008-global-financial-crisis"><span class="header-section-number">16.4.1</span> Five of the best films about the 2008 Global Financial Crisis</h3>
+<ul>
+<li><p><a href="https://www.imdb.com/title/tt1596363/">The Big Short</a> (2015): Investors bet against the US mortgage market and uncover how corrupt it is.</p></li>
+<li><p><a href="https://www.imdb.com/title/tt1615147/">Margin Call</a> (2011): A 24-hour drama inside an investment bank at the start of the crisis.</p></li>
+<li><p><a href="https://www.imdb.com/find/?q=Inside+Job+2010">Inside Job</a> (2010): The Oscar-winning documentary on what caused the meltdown.</p></li>
+<li><p><a href="https://www.imdb.com/find/?q=Too+Big+to+Fail+2011">Too Big to Fail</a> (2011): An HBO dramatization centered on Treasury Secretary Henry Paulson.</p></li>
+<li><p><a href="https://www.imdb.com/find/?q=The+Queen+of+Versailles">The Queen of Versailles</a> (2012): A billionaire couple’s empire falters as the real estate bubble bursts.</p></li>
+</ul>
+</section>
+</section>
+<section id="exercises" class="level2" data-number="16.5">
+<h2 data-number="16.5" class="anchored" data-anchor-id="exercises"><span class="header-section-number">16.5</span> Exercises</h2>
+<section id="try-it-yourself" class="level3" data-number="16.5.1">
+<h3 data-number="16.5.1" class="anchored" data-anchor-id="try-it-yourself"><span class="header-section-number">16.5.1</span> Try it yourself</h3>
+<p>A bank buys a pile of mortgage-backed securities. Firm A funds it entirely with equity. Firms B and C borrow part of the purchase price. Ignore interest on borrowed money. Change the inputs below.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="330" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 329;"><span id="cb1-330"><a href="#cb1-330" aria-hidden="true" tabindex="-1"></a>viewof assets <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">number</span>([<span class="dv">100000</span>]<span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="dv">1000</span><span class="op">,</span> <span class="dt">step</span><span class="op">:</span> <span class="dv">100</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Assets ($)"</span>})[<span class="dv">100</span>]</span>
+<span id="cb1-331"><a href="#cb1-331" aria-hidden="true" tabindex="-1"></a>viewof equityB <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>([<span class="dv">1000</span>]<span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="dv">100</span><span class="op">,</span> <span class="dt">step</span><span class="op">:</span> <span class="dv">5</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Firm B equity ($)"</span>})[<span class="dv">10</span>]</span>
+<span id="cb1-332"><a href="#cb1-332" aria-hidden="true" tabindex="-1"></a>viewof equityC <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>([<span class="dv">1000</span>]<span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="dv">40</span><span class="op">,</span> <span class="dt">step</span><span class="op">:</span> <span class="dv">5</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Firm C equity ($)"</span>})[<span class="dv">10</span>]</span>
+<span id="cb1-333"><a href="#cb1-333" aria-hidden="true" tabindex="-1"></a>viewof change <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>([<span class="op">-</span><span class="dv">20</span><span class="op">,</span> <span class="dv">20</span>]<span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="op">-</span><span class="dv">4</span><span class="op">,</span> <span class="dt">step</span><span class="op">:</span> <span class="fl">0.5</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Change in asset value (%)"</span>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-4" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<section id="results" class="level4" data-number="16.5.1.1">
+<h4 data-number="16.5.1.1" class="anchored" data-anchor-id="results"><span class="header-section-number">16.5.1.1</span> Results</h4>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="338" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 337;"><span id="cb2-338"><a href="#cb2-338" aria-hidden="true" tabindex="-1"></a>firms <span class="op">=</span> {</span>
+<span id="cb2-339"><a href="#cb2-339" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> eq <span class="op">=</span> [assets<span class="op">,</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">min</span>(equityB<span class="op">,</span> assets)<span class="op">,</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">min</span>(equityC<span class="op">,</span> assets)]<span class="op">;</span></span>
+<span id="cb2-340"><a href="#cb2-340" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> names <span class="op">=</span> [<span class="st">"A: No debt"</span><span class="op">,</span> <span class="st">"B"</span><span class="op">,</span> <span class="st">"C"</span>]<span class="op">;</span></span>
+<span id="cb2-341"><a href="#cb2-341" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> chg <span class="op">=</span> assets <span class="op">*</span> change <span class="op">/</span> <span class="dv">100</span><span class="op">;</span></span>
+<span id="cb2-342"><a href="#cb2-342" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> names<span class="op">.</span><span class="fu">map</span>((n<span class="op">,</span> i) <span class="kw">=&gt;</span> ({</span>
+<span id="cb2-343"><a href="#cb2-343" aria-hidden="true" tabindex="-1"></a>    <span class="dt">Funding</span><span class="op">:</span> n<span class="op">,</span></span>
+<span id="cb2-344"><a href="#cb2-344" aria-hidden="true" tabindex="-1"></a>    <span class="dt">Equity</span><span class="op">:</span> eq[i]<span class="op">,</span></span>
+<span id="cb2-345"><a href="#cb2-345" aria-hidden="true" tabindex="-1"></a>    <span class="dt">Debt</span><span class="op">:</span> assets <span class="op">-</span> eq[i]<span class="op">,</span></span>
+<span id="cb2-346"><a href="#cb2-346" aria-hidden="true" tabindex="-1"></a>    <span class="dt">Leverage</span><span class="op">:</span> <span class="op">+</span>(assets <span class="op">/</span> eq[i])<span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">1</span>)<span class="op">,</span></span>
+<span id="cb2-347"><a href="#cb2-347" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Equity change ($)"</span><span class="op">:</span> <span class="op">+</span>chg<span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">2</span>)<span class="op">,</span></span>
+<span id="cb2-348"><a href="#cb2-348" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Equity left ($)"</span><span class="op">:</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">max</span>(eq[i] <span class="op">+</span> chg<span class="op">,</span> <span class="dv">0</span>)<span class="op">,</span></span>
+<span id="cb2-349"><a href="#cb2-349" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Return on equity (%)"</span><span class="op">:</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">max</span>(<span class="op">+</span>(<span class="dv">100</span> <span class="op">*</span> chg <span class="op">/</span> eq[i])<span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">1</span>)<span class="op">,</span> <span class="op">-</span><span class="dv">100</span>)<span class="op">,</span></span>
+<span id="cb2-350"><a href="#cb2-350" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Insolvent if assets fall by (%)"</span><span class="op">:</span> <span class="op">+</span>(<span class="dv">100</span> <span class="op">*</span> eq[i] <span class="op">/</span> assets)<span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">1</span>)<span class="op">,</span></span>
+<span id="cb2-351"><a href="#cb2-351" aria-hidden="true" tabindex="-1"></a>    <span class="dt">Status</span><span class="op">:</span> (eq[i] <span class="op">+</span> chg <span class="op">&lt;=</span> <span class="dv">0</span>) <span class="op">?</span> <span class="st">"Insolvent"</span> <span class="op">:</span> <span class="st">"Solvent"</span></span>
+<span id="cb2-352"><a href="#cb2-352" aria-hidden="true" tabindex="-1"></a>  }))<span class="op">;</span></span>
+<span id="cb2-353"><a href="#cb2-353" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb3" data-startfrom="357" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 356;"><span id="cb3-357"><a href="#cb3-357" aria-hidden="true" tabindex="-1"></a>Inputs<span class="op">.</span><span class="fu">table</span>(firms)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-3" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+</section>
+<section id="return-on-equity-across-asset-moves" class="level4" data-number="16.5.1.2">
+<h4 data-number="16.5.1.2" class="anchored" data-anchor-id="return-on-equity-across-asset-moves"><span class="header-section-number">16.5.1.2</span> Return on equity across asset moves</h4>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb4" data-startfrom="364" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 363;"><span id="cb4-364"><a href="#cb4-364" aria-hidden="true" tabindex="-1"></a>moves <span class="op">=</span> d3<span class="op">.</span><span class="fu">range</span>(<span class="op">-</span><span class="dv">12</span><span class="op">,</span> <span class="fl">12.01</span><span class="op">,</span> <span class="fl">0.5</span>)</span>
+<span id="cb4-365"><a href="#cb4-365" aria-hidden="true" tabindex="-1"></a>curves <span class="op">=</span> firms<span class="op">.</span><span class="fu">flatMap</span>(f <span class="kw">=&gt;</span> moves<span class="op">.</span><span class="fu">map</span>(m <span class="kw">=&gt;</span> ({</span>
+<span id="cb4-366"><a href="#cb4-366" aria-hidden="true" tabindex="-1"></a>  <span class="dt">Funding</span><span class="op">:</span> f<span class="op">.</span><span class="at">Funding</span><span class="op">,</span></span>
+<span id="cb4-367"><a href="#cb4-367" aria-hidden="true" tabindex="-1"></a>  <span class="dt">move</span><span class="op">:</span> m<span class="op">,</span></span>
+<span id="cb4-368"><a href="#cb4-368" aria-hidden="true" tabindex="-1"></a>  <span class="dt">roe</span><span class="op">:</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">max</span>(<span class="dv">100</span> <span class="op">*</span> (assets <span class="op">*</span> m <span class="op">/</span> <span class="dv">100</span>) <span class="op">/</span> f<span class="op">.</span><span class="at">Equity</span><span class="op">,</span> <span class="op">-</span><span class="dv">100</span>)</span>
+<span id="cb4-369"><a href="#cb4-369" aria-hidden="true" tabindex="-1"></a>})))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-4-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-4-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<p>The three firms enjoy an increase in its asset values. Let us begin with a 5 percent increase. What will be its return on equity of it holds no debt? Simple: 5 percent.</p>
+<ul>
+<li><p>What if it has a moderate amount of leverage? A large amount of leverage?</p></li>
+<li><p>If asset prices rise by 10 percent, how will profits in different leverage scenarios differ?</p></li>
+<li><p>Now, for a fall in asset prices: how much could a firm lose if its assets lose 5 percent of its value, and it holds no debt? Again, just 5 percent.</p></li>
+<li><p>What will losses be with moderate leverage? What will happen to its equity with a 5 percent loss in asset values and high leverage? (100 percent negative return on equity means the firm is bankrupt.)</p></li>
+</ul>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb5" data-startfrom="383" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 382;"><span id="cb5-383"><a href="#cb5-383" aria-hidden="true" tabindex="-1"></a>zero <span class="op">=</span> d3<span class="op">.</span><span class="fu">range</span>(<span class="dv">1</span>)</span>
+<span id="cb5-384"><a href="#cb5-384" aria-hidden="true" tabindex="-1"></a>chosen <span class="op">=</span> zero<span class="op">.</span><span class="fu">map</span>(() <span class="kw">=&gt;</span> change)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-5-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-5-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb6" data-startfrom="387" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 386;"><span id="cb6-387"><a href="#cb6-387" aria-hidden="true" tabindex="-1"></a>Plot<span class="op">.</span><span class="fu">plot</span>({</span>
+<span id="cb6-388"><a href="#cb6-388" aria-hidden="true" tabindex="-1"></a>  <span class="dt">x</span><span class="op">:</span> {<span class="dt">label</span><span class="op">:</span> <span class="st">"Change in asset value (%)"</span>}<span class="op">,</span></span>
+<span id="cb6-389"><a href="#cb6-389" aria-hidden="true" tabindex="-1"></a>  <span class="dt">y</span><span class="op">:</span> {<span class="dt">label</span><span class="op">:</span> <span class="st">"Return on equity (%)"</span><span class="op">,</span> <span class="dt">domain</span><span class="op">:</span> [<span class="op">-</span><span class="dv">100</span><span class="op">,</span> <span class="dv">300</span>]}<span class="op">,</span></span>
+<span id="cb6-390"><a href="#cb6-390" aria-hidden="true" tabindex="-1"></a>  <span class="dt">color</span><span class="op">:</span> {<span class="dt">legend</span><span class="op">:</span> <span class="kw">true</span>}<span class="op">,</span></span>
+<span id="cb6-391"><a href="#cb6-391" aria-hidden="true" tabindex="-1"></a>  <span class="dt">marks</span><span class="op">:</span> [</span>
+<span id="cb6-392"><a href="#cb6-392" aria-hidden="true" tabindex="-1"></a>    Plot<span class="op">.</span><span class="fu">ruleY</span>(zero)<span class="op">,</span></span>
+<span id="cb6-393"><a href="#cb6-393" aria-hidden="true" tabindex="-1"></a>    Plot<span class="op">.</span><span class="fu">ruleX</span>(zero)<span class="op">,</span></span>
+<span id="cb6-394"><a href="#cb6-394" aria-hidden="true" tabindex="-1"></a>    Plot<span class="op">.</span><span class="fu">ruleX</span>(chosen<span class="op">,</span> {<span class="dt">stroke</span><span class="op">:</span> <span class="st">"gray"</span><span class="op">,</span> <span class="dt">strokeDasharray</span><span class="op">:</span> <span class="st">"4"</span>})<span class="op">,</span></span>
+<span id="cb6-395"><a href="#cb6-395" aria-hidden="true" tabindex="-1"></a>    Plot<span class="op">.</span><span class="fu">line</span>(curves<span class="op">,</span> {<span class="dt">x</span><span class="op">:</span> <span class="st">"move"</span><span class="op">,</span> <span class="dt">y</span><span class="op">:</span> <span class="st">"roe"</span><span class="op">,</span> <span class="dt">stroke</span><span class="op">:</span> <span class="st">"Funding"</span>})</span>
+<span id="cb6-396"><a href="#cb6-396" aria-hidden="true" tabindex="-1"></a>  ]</span>
+<span id="cb6-397"><a href="#cb6-397" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-6" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+</section>
+<section id="discussion-questions" class="level4" data-number="16.5.1.3">
+<h4 data-number="16.5.1.3" class="anchored" data-anchor-id="discussion-questions"><span class="header-section-number">16.5.1.3</span> Discussion questions</h4>
+<ol type="1">
+<li>Why would a manager choose Firm C’s structure when times are good?</li>
+<li>If many firms hold the same asset, what happens when one is forced to sell?</li>
+<li>What kind of rule would stop firms from drifting toward Firm C, and who would resist it?</li>
+</ol>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-akerlof1970" class="csl-entry" role="listitem">
+Akerlof, George A. 1970. <span>“The Market for <span>"</span>Lemons<span>"</span>: Quality Uncertainty and the Market Mechanism.”</span> <em>Quarterly Journal of Economics</em> 84 (3): 488–500.
+</div>
+<div id="ref-bagehot1873" class="csl-entry" role="listitem">
+Bagehot, William. 1873. <em>Lombard Street: A Description of the Money Market</em>. H. S. King.
+</div>
+<div id="ref-claessens2014" class="csl-entry" role="listitem">
+Claessens, Stijn, Ayhan Kose, Luc Laeven, and Fabian Valencia. 2014. <em>Financial Crises : Causes, Consequences, and Policy Responses</em>. International Monetary Fund. <a href="https://www.imf.org/en/Publications/Books/Issues/2016/12/31/Financial-Crises-Causes-Consequences-and-Policy-Responses-40301">https://www.imf.org/en/Publications/Books/Issues/2016/12/31/Financial-Crises-Causes-Consequences-and-Policy-Responses-40301</a>.
+</div>
+<div id="ref-dalio2025" class="csl-entry" role="listitem">
+Dalio, Ray. 2025. <em>How Countries Go Broke: Principles for Navigating the Big Debt Cycle, Where We Are Headed, and What We Should Do</em>. Simon; Schuster.
+</div>
+<div id="ref-diamond1984" class="csl-entry" role="listitem">
+Diamond, Douglas W. 1984. <span>“Financial Intermediation and Delegated Monitoring.”</span> <em>Review of Economic Studies</em> 51: 393–414.
+</div>
+<div id="ref-financialcrisisinquirycommission2011" class="csl-entry" role="listitem">
+Financial Crisis Inquiry Commission. 2011. <em>The Financial Crisis Inquiry Report: The Final Report of the National Commission on the Causes of the Financial and Economic Crisis in the United States, Including Dissenting Views</em>. Cosimo, Inc.
+</div>
+<div id="ref-fisher1933" class="csl-entry" role="listitem">
+Fisher, Irving. 1933. <span>“The Debt-Deflation Theory of Great Depressions.”</span> <em>Econometrica</em> 1 (4): 337–57.
+</div>
+<div id="ref-keynes1963" class="csl-entry" role="listitem">
+Keynes, John Maynard. 1963. <em>Essays in Persuasion</em>. WW Norton &amp; Company.
+</div>
+<div id="ref-kindleberger1996" class="csl-entry" role="listitem">
+Kindleberger, Charles P. 1996. <em>Manias, Panics, and Crashes: A History of Financial Crises</em>. 3rd ed. John Wiley; Sons.
+</div>
+<div id="ref-minsky1992" class="csl-entry" role="listitem">
+Minsky, Hyman P. 1992. <em>The Financial Instability Hypothesis</em>.
+</div>
+<div id="ref-mishkin1992" class="csl-entry" role="listitem">
+Mishkin, Frederic S. 1992. <span>“Anatomy of a Financial Crisis.”</span> <em>Journal of Evolutionary Economics</em> 2: 115–30.
+</div>
+<div id="ref-myers1984" class="csl-entry" role="listitem">
+Myers, Stewart C., and Nicholas S. Majluf. 1984. <span>“Corporate Financing and Investment Decisions When Firms Have Information That Investors Do Not Have.”</span> <em>Journal of Financial Economics</em> 13: 187–221.
+</div>
+<div id="ref-reinhart2009" class="csl-entry" role="listitem">
+Reinhart, Carmen, and Kenneth S Rogoff. 2009. <em>This Time Is Different: Eight Centuries of Financial Folly</em>. Princeton University Press.
+</div>
+<div id="ref-stiglitz1981" class="csl-entry" role="listitem">
+Stiglitz, Joseph E., and Andrew Weiss. 1981. <span>“Credit Rationing in Markets with Imperfect Information.”</span> <em>American Economic Review</em> 71 (3): 393–410.
+</div>
+</div>
+</section>
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>A term apparently due to economist Paul McCulley from hedge fund PIMCO regarding the 1998 Russian financial crisis (although he is not sure – it may have been the 1997 Asian financial crisis).<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Except in Texas, which had experienced a huge housing bust a couple decades earlier.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Federal National Mortgage Association and Federal Home Loan Mortgage Corporation, both of which buy mortgages from lenders (to give them cash so that they can make new loans) and either hold them or package them into mortgage-backed securities and sell them to investors.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>During the Clinton administration, the National Securities Markets Improvement Act of 1996 modified existing law exempting from regulation if all securities are owned by individuals who have more than $5 million in investments or institutions with more than $25 million in investments. A hedge fund could grow without limit if its investors were all wealthy. A few weeks after the failure of a fund with more than $1 trillion in OTC derivatives (Long-Term Capital Management), Congress approved a moratorium on regulation of the very same derivatives; and deregulation was made permanent in 2000<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InZpZXdvZiBhc3NldHMgPSBJbnB1dHMubnVtYmVyKFsxMDAwMDBdLCB7dmFsdWU6IDEwMDAsIHN0ZXA6IDEwMCwgbGFiZWw6IFwiQXNzZXRzICgkKVwifSlbMTAwXVxudmlld29mIGVxdWl0eUIgPSBJbnB1dHMucmFuZ2UoWzEwMDBdLCB7dmFsdWU6IDEwMCwgc3RlcDogNSwgbGFiZWw6IFwiRmlybSBCIGVxdWl0eSAoJClcIn0pWzEwXVxudmlld29mIGVxdWl0eUMgPSBJbnB1dHMucmFuZ2UoWzEwMDBdLCB7dmFsdWU6IDQwLCBzdGVwOiA1LCBsYWJlbDogXCJGaXJtIEMgZXF1aXR5ICgkKVwifSlbMTBdXG52aWV3b2YgY2hhbmdlID0gSW5wdXRzLnJhbmdlKFstMjAsIDIwXSwge3ZhbHVlOiAtNCwgc3RlcDogMC41LCBsYWJlbDogXCJDaGFuZ2UgaW4gYXNzZXQgdmFsdWUgKCUpXCJ9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0yIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiZmlybXMgPSB7XG4gIGNvbnN0IGVxID0gW2Fzc2V0cywgTWF0aC5taW4oZXF1aXR5QiwgYXNzZXRzKSwgTWF0aC5taW4oZXF1aXR5QywgYXNzZXRzKV07XG4gIGNvbnN0IG5hbWVzID0gW1wiQTogTm8gZGVidFwiLCBcIkJcIiwgXCJDXCJdO1xuICBjb25zdCBjaGcgPSBhc3NldHMgKiBjaGFuZ2UgLyAxMDA7XG4gIHJldHVybiBuYW1lcy5tYXAoKG4sIGkpID0+ICh7XG4gICAgRnVuZGluZzogbixcbiAgICBFcXVpdHk6IGVxW2ldLFxuICAgIERlYnQ6IGFzc2V0cyAtIGVxW2ldLFxuICAgIExldmVyYWdlOiArKGFzc2V0cyAvIGVxW2ldKS50b0ZpeGVkKDEpLFxuICAgIFwiRXF1aXR5IGNoYW5nZSAoJClcIjogK2NoZy50b0ZpeGVkKDIpLFxuICAgIFwiRXF1aXR5IGxlZnQgKCQpXCI6IE1hdGgubWF4KGVxW2ldICsgY2hnLCAwKSxcbiAgICBcIlJldHVybiBvbiBlcXVpdHkgKCUpXCI6IE1hdGgubWF4KCsoMTAwICogY2hnIC8gZXFbaV0pLnRvRml4ZWQoMSksIC0xMDApLFxuICAgIFwiSW5zb2x2ZW50IGlmIGFzc2V0cyBmYWxsIGJ5ICglKVwiOiArKDEwMCAqIGVxW2ldIC8gYXNzZXRzKS50b0ZpeGVkKDEpLFxuICAgIFN0YXR1czogKGVxW2ldICsgY2hnIDw9IDApID8gXCJJbnNvbHZlbnRcIiA6IFwiU29sdmVudFwiXG4gIH0pKTtcbn1cbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMyIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6IklucHV0cy50YWJsZShmaXJtcylcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNCIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6Im1vdmVzID0gZDMucmFuZ2UoLTEyLCAxMi4wMSwgMC41KVxuY3VydmVzID0gZmlybXMuZmxhdE1hcChmID0+IG1vdmVzLm1hcChtID0+ICh7XG4gIEZ1bmRpbmc6IGYuRnVuZGluZyxcbiAgbW92ZTogbSxcbiAgcm9lOiBNYXRoLm1heCgxMDAgKiAoYXNzZXRzICogbSAvIDEwMCkgLyBmLkVxdWl0eSwgLTEwMClcbn0pKSlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6Inplcm8gPSBkMy5yYW5nZSgxKVxuY2hvc2VuID0gemVyby5tYXAoKCkgPT4gY2hhbmdlKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC02IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiUGxvdC5wbG90KHtcbiAgeDoge2xhYmVsOiBcIkNoYW5nZSBpbiBhc3NldCB2YWx1ZSAoJSlcIn0sXG4gIHk6IHtsYWJlbDogXCJSZXR1cm4gb24gZXF1aXR5ICglKVwiLCBkb21haW46IFstMTAwLCAzMDBdfSxcbiAgY29sb3I6IHtsZWdlbmQ6IHRydWV9LFxuICBtYXJrczogW1xuICAgIFBsb3QucnVsZVkoemVybyksXG4gICAgUGxvdC5ydWxlWCh6ZXJvKSxcbiAgICBQbG90LnJ1bGVYKGNob3Nlbiwge3N0cm9rZTogXCJncmF5XCIsIHN0cm9rZURhc2hhcnJheTogXCI0XCJ9KSxcbiAgICBQbG90LmxpbmUoY3VydmVzLCB7eDogXCJtb3ZlXCIsIHk6IFwicm9lXCIsIHN0cm9rZTogXCJGdW5kaW5nXCJ9KVxuICBdXG59KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdhc3NldHMnKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgnZXF1aXR5QicpIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdlcXVpdHlDJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ2NoYW5nZScpIn1dfQ==
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../..";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/gxmartinez-economics\.github\.io\/aMindLikeARazor\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+            // default icon
+            link.classList.add("external");
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./14-CapitalFlows.html" class="pagination-link" aria-label="Capital Flows and Trade Imbalances">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./16-MoneyBanking.html" class="pagination-link" aria-label="Money and Commercial Banking">
+        <span class="nav-page-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Money and Commercial Banking</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

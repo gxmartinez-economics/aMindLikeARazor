@@ -1,0 +1,11 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+engine: knitr
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+# Shocks and Amplification {#sec-shocksAmplification}
