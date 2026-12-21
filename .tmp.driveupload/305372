@@ -3,9 +3,9 @@
     "path": "C:/Users/gabriel.martinez/aMindLikeARazor/_quarto.yml",
     "project_path": "_quarto.yml",
     "type": "yaml",
-    "hash": "0",
+    "hash": "2054712131",
     "contents": "",
-    "dirty": true,
+    "dirty": false,
     "created": 1797346859553.0,
     "source_on_save": false,
     "relative_order": 4,
@@ -16,11 +16,11 @@
         "scrollLine": "23"
     },
     "folds": "",
-    "lastKnownWriteTime": 1797633783,
+    "lastKnownWriteTime": 1797892279,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1797882522021,
+    "last_content_update": 1797892279219,
     "read_only": false,
     "read_only_alternatives": []
 }

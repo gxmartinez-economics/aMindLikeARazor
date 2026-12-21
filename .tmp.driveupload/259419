@@ -1,0 +1,29 @@
+0000000000000000000000000000000000000000 9286a8873e8bf9a718ceab20e8ac9bbd79464dc3 Gabriel X Martinez <gxm9393@gmail.com> 1795291204 -0500	commit (initial): Initial commit of Macro book
+9286a8873e8bf9a718ceab20e8ac9bbd79464dc3 9286a8873e8bf9a718ceab20e8ac9bbd79464dc3 Gabriel X Martinez <gxm9393@gmail.com> 1795291541 -0500	Branch: renamed refs/heads/master to refs/heads/main
+9286a8873e8bf9a718ceab20e8ac9bbd79464dc3 9286a8873e8bf9a718ceab20e8ac9bbd79464dc3 Gabriel X Martinez <gxm9393@gmail.com> 1795291656 -0500	Branch: renamed refs/heads/main to refs/heads/main
+9286a8873e8bf9a718ceab20e8ac9bbd79464dc3 122c2cfdcb2fd5d0c841836ae6c18ec0b64c7b85 Gabriel X Martinez <gxm9393@gmail.com> 1795291742 -0500	pull origin main --no-rebase --allow-unrelated-histories --no-edit: Merge made by the 'ort' strategy.
+122c2cfdcb2fd5d0c841836ae6c18ec0b64c7b85 1a3d9336dee8151a6020e0eabe12986c2386097b Gabriel X Martinez <gxm9393@gmail.com> 1795292089 -0500	commit: Ignore rendered Quarto output
+1a3d9336dee8151a6020e0eabe12986c2386097b 6b86cf325c1abfca45ac19f3a112c7f352a0cfd1 Gabriel X Martinez <gxm9393@gmail.com> 1795298968 -0500	commit: Update book
+6b86cf325c1abfca45ac19f3a112c7f352a0cfd1 3b8f0976f907d8dc7e8ccae23e4ee470328b4adc Gabriel X Martinez <gxm9393@gmail.com> 1795299414 -0500	commit: Publish book as HTML only
+3b8f0976f907d8dc7e8ccae23e4ee470328b4adc b599b4b5d40c8abf4e08df849fa6133775a7e1fd Gabriel X Martinez <gxm9393@gmail.com> 1795300043 -0500	commit: Update links after GitHub username change
+b599b4b5d40c8abf4e08df849fa6133775a7e1fd 80e8612239680367d16d256766b3d611f36f65e4 Gabriel X Martinez <gxm9393@gmail.com> 1795663247 -0500	commit: Chapter 2
+80e8612239680367d16d256766b3d611f36f65e4 013d3c23fd6cab059d478bae8f734e924f787ed0 Gabriel X Martinez <gxm9393@gmail.com> 1796335132 -0500	commit: Update book
+013d3c23fd6cab059d478bae8f734e924f787ed0 7bcae93c8f27094cac1b149194aaaf4cb7561fd9 Gabriel X Martinez <gxm9393@gmail.com> 1796335290 -0500	commit: Initial commit~
+7bcae93c8f27094cac1b149194aaaf4cb7561fd9 4adf4fb7020033896b3ea4f56ee21a85a1726751 Gabriel X Martinez <gxm9393@gmail.com> 1796337305 -0500	commit: Update book
+4adf4fb7020033896b3ea4f56ee21a85a1726751 4d1e81defaacc00a74a0625f46877c6d80f96309 Gabriel X Martinez <gxm9393@gmail.com> 1796754486 -0500	commit: Update book
+4d1e81defaacc00a74a0625f46877c6d80f96309 32dcc2ddd1663afbf5633d21bfe8ba50b59b7fb9 Gabriel X Martinez <gxm9393@gmail.com> 1796767235 -0500	commit: Update book
+32dcc2ddd1663afbf5633d21bfe8ba50b59b7fb9 908c1e2a9b253f548182445491e87bd76953980a Gabriel X Martinez <gxm9393@gmail.com> 1796767389 -0500	commit: Update book
+908c1e2a9b253f548182445491e87bd76953980a 59134c3e70f746e704dc1c9268f80606cc97aac9 Gabriel X Martinez <gxm9393@gmail.com> 1796767779 -0500	commit: Update book
+59134c3e70f746e704dc1c9268f80606cc97aac9 eeb7161c33f1975c5ecc4f14bb5997dbaa8f6af6 Gabriel X Martinez <gxm9393@gmail.com> 1796768261 -0500	commit: Update book
+eeb7161c33f1975c5ecc4f14bb5997dbaa8f6af6 2395977145082f3269a99bb6c9cd5338fec415b3 Gabriel X Martinez <gxm9393@gmail.com> 1796768303 -0500	commit: Update book
+2395977145082f3269a99bb6c9cd5338fec415b3 510424424c9abad9376898f03b282d0a246792bc Gabriel X Martinez <gxm9393@gmail.com> 1796768369 -0500	commit: Update book
+510424424c9abad9376898f03b282d0a246792bc a83273f34e6e2c60e537732af270e6882e924ece Gabriel X Martinez <gxm9393@gmail.com> 1796768820 -0500	commit: Update book
+a83273f34e6e2c60e537732af270e6882e924ece a8ec6581753bf57ed73fcb7637bca7f123073cc8 Gabriel X Martinez <gxm9393@gmail.com> 1796769314 -0500	commit: Update book
+a8ec6581753bf57ed73fcb7637bca7f123073cc8 a81423fdcb66753d67492460bd86e5c1c9f6b2be Gabriel X Martinez <gxm9393@gmail.com> 1796910778 -0500	commit: Update book
+a81423fdcb66753d67492460bd86e5c1c9f6b2be 39064bd87e1a6d92cc69c0a4a82101a49a7fe2a2 Gabriel X Martinez <gxm9393@gmail.com> 1796912973 -0500	commit: Update book
+39064bd87e1a6d92cc69c0a4a82101a49a7fe2a2 1e79425845a7630d8b660e8b9ef92aa065ef9634 Gabriel X Martinez <gxm9393@gmail.com> 1796913783 -0500	commit: Update book
+1e79425845a7630d8b660e8b9ef92aa065ef9634 1abf1f43e422a28566241e93147b0e14bd6bf242 Gabriel X Martinez <gxm9393@gmail.com> 1796913914 -0500	commit: Update book
+1abf1f43e422a28566241e93147b0e14bd6bf242 5721d359def897dd35c7149967f19449649b6700 Gabriel X Martinez <gxm9393@gmail.com> 1796991450 -0500	commit: Update book
+5721d359def897dd35c7149967f19449649b6700 13e236b54659a4a1331e3d5ad9f1e62e2ad8a0f9 Gabriel X Martinez <gxm9393@gmail.com> 1797632290 -0500	commit: Update book
+13e236b54659a4a1331e3d5ad9f1e62e2ad8a0f9 0ae7d9c5d4996e43a26dffcb525da33e14e8911a Gabriel X Martinez <gxm9393@gmail.com> 1797633327 -0500	commit: Update book
+0ae7d9c5d4996e43a26dffcb525da33e14e8911a 96e18e89a0dc727b75761a1435087a0092914ddd Gabriel X Martinez <gxm9393@gmail.com> 1797892012 -0500	commit: Update book

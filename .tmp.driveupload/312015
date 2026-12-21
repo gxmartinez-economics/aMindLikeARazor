@@ -1,0 +1,168 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
+# Purchasing Power, contracts, and inflation {#sec-PurchasingPower}
+
+Inflation is the rate of change of prices: the rate at which life gets more expensive.  Why is inflation such a bad thing?  Why do we pay so much attention to it?  Briefly, because it eats into the value of your money.
+Suppose that in September of 1913 your great-grandpa got a gift of a $1000 US Savings Bond.  Because of the high inflation right after World War I, his gift would have lost half of its value by 1920: its power to purchase goods and services would have fallen by 50 percent.  Falling prices during the Great Depression would have made the bond go up in value through 1933.  A few episodes of high inflation (1942, 1946, the late 1970s) ate into the bond’s value very quickly.  Since 1982, the rate of loss of value of the bond has been pretty steady and smooth (except for a little increase in its purchasing power around the Global Financial Crisis of 2008).
+ 
+Comparing periods of low and stable inflation (like 1980-2020) against periods of unpredictable inflation (like 1913-1950), we can say that inflation is a problem because high and volatile inflation makes it harder to know whether there are shortages in certain markets versus others, because it redistributes wealth from one group to another unintentionally, and because it makes it harder to plan for the future.
+Why is Inflation So Bad?
+Consider the worst case, a hyperinflation.   You sit down for dinner and the price was 100.  During a hyperinflation, what will happen to the price by the end of a (60-minute) meal?
+Location	Month of Highest 
+Inflation	Equivalent Annual 
+Inflation Rate	Highest Monthly Inflation Rate	Daily 
+Inflation Rate	Time for prices to double	After-dinner price
+
+Hungary	Jul-1946	2.9X10175 %	4.19X1016 %	207%	15 hours	104.79
+Zimbabwe	Nov-2008	6.5X10106 %	7.96X1010 %	98%	1 day	102.89
+Yugoslavia	Jan-1994	8.84X1077 %	3.13X108 %	65%	1.4 days	102.10
+Germany	Oct-1923	4.52X1029 %	29,500 %	21%	3.7 days	100.79
+Greece	Oct-1944	5.2X1025 %	13,800 %	18%	4.3 days	100.69
+China	Apr-1949	3.65X1020 %	5,070 %	14%	5.3 days	100.55
+By way of comparison:
+		Annualized Inflation Rate	Monthly Inflation Rate	Daily Inflation Rate	Time for prices to double	After-dinner price
+United States	February 2021	1.4 %	0.3 %	0.009%	51.43 years	$ 100.0004
+
+Although there is no official definition of hyperinflation, a common definition is 30% per month.  Hyperinflations (or even just triple-digit inflations) are very volatile.  The hyperinflationary rate may change dramatically from month to month.  In a severe inflationary episode, one-year inflation might be 80%, then next year 150%, the next year 270%, the next year 120%.  By contrast, when inflation is low, fluctuations are a lot smaller: for example, in the United States inflation has fluctuated by no more than three percentage points since 1984.
+  
+Next to the hundred-billion 1924 German mark and the hundred-trillion 2006 Zimbabwean dollar, the 2021 million Venezuelan bolivar bill looks moderate.  But this is after Venezuela “erased” five zeros from its currency (replaced its old curency with new at a rate of 100,000 old to 1 new bolivar), so it is really a hundred-billion bolivar bill.  And as of March 9, 2021 it is worth merely half a US dollar. 
+ 
+Inflation Obsession: Shoe-Leather Costs
+In a hyperinflation, prices are rising so fast that you become obsessed with money losing value and you minimize how much cash you hold to the point of real inconvenience.  With inflation at 100 percent a day, your money loses half of its value if you keep it in your pocket for 24 hours.  Suppose that the bank paid a high enough interest rate that you could protect yourself against inflation by keeping your money in your bank account.  So you keep everything in the bank.  If you need to pay for something, you run to the bank (using up the leather in your shoes), withdraw the money, and use it to pay immediately.  Why so neurotic?  Because waiting for just an hour means nearly a 3 percent price hike.
+If you are worried about inflation, you go to great lengths to keep your wealth in inflation-protected assets and not in money.   For example, you always pay for your meal before you eat it; your insist on getting paid several times a day (and you get paid in large laundry baskets) ; you rush to the supermarket immediately after getting paid.  Sometimes you read or you hear a person who is really worried about a big inflation about to happen.  That person obsesses about inflation hedges (and wants you to obsess about them, too).  An inflation hedge is an asset (something you own) that protects you against inflation … but makes little economic sense otherwise, such as bank accounts that double your money every year, gold or precious metals, or cryptocurrency. 
+What’s going on? Noise in the Price System
+In a hyperinflation, prices do not convey information at all.  If inflation is high and volatile
+In normal times, a rising price on a single good or service is a signal: it indicates a shortage of that good or that service.  This encourages people to buy less; and encourages producers to buy more.  Prices convey information.  More precisely, changes in relative prices convey information.  Conversely, an increase of prices on all goods and services does not indicate a shortage of any particular good or service.  Changes in the overall, average price level do not convey information about shortages or surpluses of particular goods or services.
+Relative price: the price of a good or a service in comparison with all other prices in the economy, particularly prices of close substitutes.
+Price level: 	the overall cost of living, the average cost of buying goods and services.
+For example, suppose that the price of a bag of apples rises from $3 to $3.03 while the price of a bag of oranges stays at $4.  This is a signal to supermarkets that they should sell more apples (and fewer oranges) and is a signal to buyers to switch from apples to oranges.  But what if the price of oranges also rises, this time from $4 to $4.04.  Because both prices rose by 1%, there is no signal to switch from one product to the other.
+It’s not hard to make this kind of comparison if prices are changing moderately and all by the same rough proportion.  But in a hyperinflation, it becomes nearly impossible for people to distinguish the signals from particular-good shortages against the noise of the whole price system.  You just can’t tell if a price is rising because that good is more in demand, or just because everything is getting more expensive.  Is this a relative-price change or an overall-price change? 
+You can’t hear a whisper if there’s a lot of background noise. 
+I Win, You Lose: Unexpected Redistribution
+Redistribution between workers and employers
+Inflation is the loss of purchasing power of money.  Employers use money to pay their workers: when inflation is positive, workers’ pay gets smaller.  So inflation redistributes purchasing power from workers to employers.  To compensate against the possibility of inflation, workers often negotiate a standard raise.  Then we have to say,
+If inflation > salary raise, purchasing power is redistributed from workers to employers.
+Purchasing power is redistributed from employers to workers if salary raise > inflation.
+Suppose my boss offered me this plan: “I will pay you $50,000 in the first year, and your wage will go up by 2% every year after that.”  I feel happy because there’s a clear plan.   Everyone agrees to this plan because it eliminates uncertainty.    Fill in the boxes in this table.
+Year	Nominal Raise	Nominal Salary
+0		$50,000
+1	2%	$51,000
+2	2%	
+3	2%	$53,060
+4	2%	
+5	2%	
+The Nominal Salary column shows what happens your boss raises the dollar amount of your salary by 2% every year.  For example, your year 1 salary is 50,000×(1+0.02)=51,000.  Using the formula New=Old×(1+growth rate), fill the table with the values for your nominal salary in years 2, 4, and 5.
+But there is inflation, so prices of goods and services are going up.  Suppose that in fact inflation is as given below.  Let’s say that the cost of living in your city is $50,000: with your salary, you could afford living in that city.  The first year, inflation was 1.78%, and 50,000×(1+0.0178)=50,890: the cost of living in your city rose to $50,890.  The table below shows what happened in the years that followed.
+Year	Inflation	
+0		$50,000
+1	1.78%	$50,890 
+2	1.64%	
+3	2.28%	$52,903.92 
+4	2.25%	
+5	2.44%	
+Using the formula New=Old×(1+growth rate), fill in the values for the cost of living for years 2, 4, and 5.  Higher prices mean that your dollar cannot buy as much as it used to.  In year 1, your raise gave you an extra $1000, but the cost of living rose by $890.  Using the numbers from the tables above, fill in the values for the Salary and Cost of living columns.  Then calculate the values for the salary/cost of living ratio column.  Then multiply each of those numbers by 50,000 to find the Real Salary.
+Year	Salary	Cost of Living	Salary / 
+Cost of Living	Real Salary = Ratio * 50,000
+0	$50,000.00 	$50,000.00 	1.000000	$50,000.00 
+1	$51,000.00 	$50,890.00 	1.002162	$50,108.08 
+2				
+3	$53,060.00 	$52,903.92 	1.002950	$50,147.52 
+4				
+5				
+In real terms, in terms of the goods and services you could buy, your salary did not rise by the full $1000.  You can figure out a ratio.  If your salary was just enough to pay for your expenses in year 0, then the ratio of your salary to your cost of living was 50000/50000 = 1.00.  The next year, your salary was $51,000 and the cost of living was $50,890, so the ratio of salary to cost of living was $51,000 / $50,890 = 1.002162.  
+Using the Real Salary numbers from the table above and the formula growth rate=(New-Old)/Old×100%, fill in the real raise column.
+Year	Real Salary	Real Raise	Who gains purchasing power?
+0	$50,000.00 		
+1	$50,108.08 	0.216%	Worker
+2			
+3	$50,147.52 	-0.275%	Boss
+4			
+5			
+If the worker’s real raise is positive, the worker gains purchasing power.  If the real raise is negative, the boss gains purchasing power.  Fill in the last column with that information.
+Nominal raise is the increase in the number of dollars you get paid.
+Real raise is the increase in the amount of goods and services you can buy.
+Does this mean inflation is unfair?  Most economists would agree that unpredictable inflation is unfair.  If inflation is pretty predictable, then you can arrange for the annual raises to be adjusted to the predictable rate of inflation, and everyone knows exactly what will happen to wages.  For example, if you know inflation will be around 2% and you want 1% real raises, you can write the contract so that nominal raises are 3%: everyone will probably agree that is fair.  But if inflation is unpredictable (and could be 10% one year, -3% the following year) real purchasing power will be redistributed randomly between workers and employers in a way that does not follow any economic rationality.
+Redistribution from tax payers to the government
+Year	Low Income	High Income
+0	$9,500 	$950,000 
+1	$9,785 	$978,500 
+2		
+ Suppose inflation is 3% and your income is going up every year by 3%, just to cover inflation.  This means that you don’t get any more purchasing power (any more goods or services): your nominal income is rising, but not your real income.  Fill in the numbers to the right: make Year 2 values 3% higher than Year 1 values.
+Suppose that your country is a little weird.  In your country, the tax law says that if you make less than $10,000 a year, you don’t have to pay taxes.  Every dollar of taxable income between $10,000 and $1 million, gets taxed at 20%  (so, if you make $50,000, you pay 0.2×40,000).  And if you make more than $1,000,000 a year, you have to pay a special tax.   Importantly, these tax thresholds are not “real” thresholds, but “nominal” thresholds: your tax liability changes when your income exceeds a particular dollar amount, irrespective of how many goods and services you can buy.
+The point is that as your income rises because of inflation, you are not any richer … but you fall into the higher tax bracket and you have to pay more in taxes.  In the United States, to avoid “bracket creep”, the government has indexed most tax laws: the tax thresholds grow at the rate of inflation so that they represent the same quantity of goods and services.
+Indexation means adjusting a nominal quantity so that it grows with inflation.
+Redistribution between borrowers and lenders
+I am thinking about my kids’ college fund.  I know college tuition rises faster than inflation, so I figure I need a 3% real return on my wealth.  Suppose my bank offered me this plan: “Deposit your $10,000 now, and we will pay you 5% every year.  Since inflation is expected to be 2%, that will protect you against inflation and give you a 3% real return.”  That’s good, right?  It seems to eliminate the uncertainty.
+Year	Nominal Interest Rate	Nominal Bank Balance	Inflation Rate	Real Bank Balance	Real Interest Rate
+i-π	Who wins?
+0		$10,000 		$10,000 		
+1	5%	$10,500 	2.29%	$10,265 	2.61%	Bank
+2	5%	$11,025 	1.98%	$10,569 	3.02%	
+3	5%	$11,576 	1.76%	$10,906 		
+
+Every time inflation rises above expected inflation, people on fixed incomes lose; people on variable incomes win.
+The problem here is that the bank has promised you a nominal interest rate of 5% but what you really care about is the real interest rate.  If inflation is what you expected, that gives you a 3% real return.  But what if inflation is more than expected?  What if it is less than expected?
+Nominal interest rate: increase in the dollar value of your asset.
+Real interest rate: real increase in the purchasing power of your asset.
+What is the relation between real interest rates and nominal interest rates? 
+real interest rate=nominal interest rate-inflation
+r≈i-π
+For this reason, people pay a great deal of attention to forecasts of inflation and try to develop very rational, very well-informed expectations of inflation.  If you only have $150 in the bank and live mostly by working, you may not care so much, but if you are in charge of a $100,0000,000 portfolio and you make a living by generating income out of that portfolio, you are obsessed with expected future inflation.  This is a popular measure of the market’s expectation of inflation over the next ten years.  
+ 
+Notice that in the United States people have expected inflation to be close to 2 percent for a long time.   
+Some consequences of being obsessed with expected future inflation:
+Expected Inflation	Real Interest Rate	Nominal Interest Rate
+1%	2%	
+2%		4%
+	2%	5%
+	Inflation expectations don’t change often.  But when they do change, financial institutions quickly adjust the nominal interest rate.  The idea is that they will change the nominal interest rate so that i=r+π^e
+
+	In the long run, changes in expected inflation are fully reflected in changes in the nominal interest rate.
+	In the short run, real interest rates may very well be affected by monetary policy.  Monetary policy changes nominal interest rates; if expected inflation barely changes => real interest rates change.
+	In the long run, real interest rates tend to be fairly unaffected by monetary policy, and determined by other things such as the productivity of capital goods and people’s willingness to save and invest.  This means that, in the long run, changes in inflation rates will be fully reflected in changes in nominal interest rates, which is called the Fisher Effect.
+
+	Unexpected inflation can be so devastating that the government created a special kind of financial instrument that guarantees a particular real interest rate. In the graph below, the interest rate on a US government bond that guarantees a nominal interest rate is in blue; the interest rate on an “inflation-indexed” government bond (that is, the one that guarantees a real interest rate) is in red.
+ 
+The Problem of Deflation
+Deflation a generalized and sustained fall in the price level.  A negative rate of growth of prices.  Life gets cheaper.
+Look at this graph: when did the United States have periods of deflation?  Do you see any pattern?
+ 
+Deflation typically happens when the economy is in seriously bad shape, like the Great Depression in the graph above.  If inflation falls below expected inflation, people on variable incomes suffer; people on fixed incomes gain.  If you are a small business owner or a borrower, deflation is bad for you.
+Suppose I borrow $100,000 to buy a house.  The interest rate is 5%, and I have to pay the house back in 10 years.  Excel quickly tells you that the nominal payment is $12,950.  How much is that worth in real dollars?
+	Year	Nominal Payment	CPI	Real Payment 
+= Nominal Payment / CPI	
+	0		100		
+A period of inflation 	1	$12,950	102	$12,697 	Inflation makes debt get lighter
+	2	$12,950	100		
+	3	$12,950	106		
+	4	$12,950	108		
+
+A period of deflation	5	$12,950	102	$12,697 	Deflation makes the debt burden get heavier
+	6	$12,950	96		
+	7	$12,950	90		
+	8	$12,950	84		
+A famous American economist, Irving Fisher, suggested that the Great Depression was so bad because as prices fell, debt burdens got heavier, causing bankruptcies and foreclosures. 
+How can I plan like this? Interference with Long-Run Planning
+In hyperinflations, you cannot plan for the future.  For example, I will retire someday.  When I am retired, I will continue buying food and paying for electricity, but my income will be severely limited, and mostly dependent on how much I have saved.  How much should I save today?
+Go here https://www.marketwatch.com/retirement/tools/retirement-planning-calculator, or google “retirement planner” and look for the MarketWatch tool.
+	Suppose you start saving for retirement when you graduate from college at age 22 (move the slider at the top to 22).  Suppose you are responsible and you save 10% of your salary.
+	What’s your major?  Go here https://www.payscale.com/college-salary-report/majors-that-pay-you-back/bachelors and search your major.  (Search for economics first.)  Enter your “early career pay” in the retirement planner.
+	Under Retirement Spending, click the “or estimate this” button and select the assumption you are most comfortable with.
+	Under Advanced Settings, you are asked to decide how long you think you will live, what raises you think you will get, what your taxes and investment returns are likely to be.
+	Also under Advanced Settings, make some Inflation Assumptions: guesses as to how much things will cost in the future.
+Some people do not think too much about the future (and get in serious trouble).  Others think about the future, but more or less conventionally: they just follow what everyone else does and assume that it will work out.  Others do so explicitly.  The richer you are (or if you are a large corporation with a finance staff) the more explicit you are about your assumptions.  And assumptions about future inflation are key to making these plans.
+But when inflation is high and volatile, you can’t come up with any estimate of what things might cost.  You live much more day-to-day, running from one inflation shelter to another.
+The Core Rate of Inflation
+Any modern Central Bank is going to take the control of inflation as its primary obligation.  Often this requires imposing painful recessions and high unemployment (to bring inflation down) or lowering interest rates (to bring inflation back to target).  But, as important as it is for the CB not to let inflation go without getting it on track, it is important for the CB not to overreact.
+Short lived inflation bursts often happen due to one-time shocks to the price of oil.  This is significant because oil prices change often due to financial speculation and geopolitical considerations; oil-price shocks are typically quickly reversed; oil prices are important for gasoline prices … which are in turn important for food prices.  The conclusion is that food-and-energy prices are far more volatile than the prices of nearly everything else.  Shocks to these prices tend to be short lived and quickly reversed.
+
+ 
+
+The press often makes a distinction between the core rate of inflation and the headline rate of inflation.
+
+Headline inflation: appears in the top line of the BLS table.  It’s the rate of growth of the CPI that includes prices on all goods bought by the typical urban consumer, and it shows up in blue in the graph above.
+
+Core inflation: The rate of growth of the CPI that includes prices on all goods bought by the typical urban consumer… except for prices of food and energy, and it shows up in red in the graph above.

@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Gabriel X. Martinez">
+
+<title>7&nbsp; Aggregate expenditure: the expenditure approach to measuring GDP – aMindLikeARazor</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./08-GDPWellbeing.html" rel="next">
+<link href="./06-MeasuringGDP.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-b154b0d4ec1a6df114faa5bfa54b9690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">Measuring the Economy</a></li><li class="breadcrumb-item"><a href="./07-AggregateExpenditure.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">aMindLikeARazor</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Introduction</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-Preface.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-MacroPerspective.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">The Macroeconomic Perspective</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Economic Growth</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-LivingStandards.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">The Worldwide Growth in Living Standards</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-SteadyState.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Capital Accumulation and the Steady State</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-Technology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Technology and Entrepreneurship</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-Institutions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Institutions and Culture for Economic Growth</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Measuring the Economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-MeasuringGDP.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Measuring GDP: Nominal and Real</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-AggregateExpenditure.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-GDPWellbeing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">National income and well-being</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-FinancialSystem.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-GlobalEconomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Global Economy</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">The Financial System</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-SavingInvestment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-ExchangeRates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-ExRateDetermination.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">The Determination of the Exchange Rate in the Short Run</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-CapitalFlows.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-FinancialCrises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Money and Inflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-MoneyBanking.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Money and Commercial Banking</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-MoneyAndInflation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Money growth and long-run inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-PurchasingPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-RealExchangeRate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Business Cycles, Unemployment, and Demand</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <span class="sidebar-item-text sidebar-link text-start">
+ <span class="menu-text">Stabilization and supply</span></span>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <span class="sidebar-item-text sidebar-link text-start">
+ <span class="menu-text">Inflation and deficits</span></span>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Summing Up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./43-references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#readings" id="toc-readings" class="nav-link active" data-scroll-target="#readings"><span class="header-section-number">7.1</span> Readings</a></li>
+  <li><a href="#the-expenditure-approach" id="toc-the-expenditure-approach" class="nav-link" data-scroll-target="#the-expenditure-approach"><span class="header-section-number">7.2</span> The expenditure approach</a></li>
+  <li><a href="#household-consumption-spending" id="toc-household-consumption-spending" class="nav-link" data-scroll-target="#household-consumption-spending"><span class="header-section-number">7.3</span> Household consumption spending</a>
+  <ul class="collapse">
+  <li><a href="#the-consumption-function" id="toc-the-consumption-function" class="nav-link" data-scroll-target="#the-consumption-function"><span class="header-section-number">7.3.1</span> The consumption function</a></li>
+  </ul></li>
+  <li><a href="#investment-spending" id="toc-investment-spending" class="nav-link" data-scroll-target="#investment-spending"><span class="header-section-number">7.4</span> Investment spending</a>
+  <ul class="collapse">
+  <li><a href="#determinants-of-investment" id="toc-determinants-of-investment" class="nav-link" data-scroll-target="#determinants-of-investment"><span class="header-section-number">7.4.1</span> Determinants of investment</a></li>
+  </ul></li>
+  <li><a href="#net-exports" id="toc-net-exports" class="nav-link" data-scroll-target="#net-exports"><span class="header-section-number">7.5</span> Net Exports</a>
+  <ul class="collapse">
+  <li><a href="#exports" id="toc-exports" class="nav-link" data-scroll-target="#exports"><span class="header-section-number">7.5.1</span> Exports</a></li>
+  <li><a href="#imports" id="toc-imports" class="nav-link" data-scroll-target="#imports"><span class="header-section-number">7.5.2</span> Imports</a></li>
+  </ul></li>
+  <li><a href="#government-spending" id="toc-government-spending" class="nav-link" data-scroll-target="#government-spending"><span class="header-section-number">7.6</span> Government spending</a>
+  <ul class="collapse">
+  <li><a href="#federal-spending" id="toc-federal-spending" class="nav-link" data-scroll-target="#federal-spending"><span class="header-section-number">7.6.1</span> Federal spending</a></li>
+  <li><a href="#state-and-local" id="toc-state-and-local" class="nav-link" data-scroll-target="#state-and-local"><span class="header-section-number">7.6.2</span> State and local</a></li>
+  </ul></li>
+  <li><a href="#the-data" id="toc-the-data" class="nav-link" data-scroll-target="#the-data"><span class="header-section-number">7.7</span> The data</a>
+  <ul class="collapse">
+  <li><a href="#how-does-expenditure-in-the-us-compare-with-other-countries" id="toc-how-does-expenditure-in-the-us-compare-with-other-countries" class="nav-link" data-scroll-target="#how-does-expenditure-in-the-us-compare-with-other-countries"><span class="header-section-number">7.7.1</span> How does expenditure in the US compare with other countries?</a></li>
+  </ul></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">7.8</span> Exercises</a>
+  <ul class="collapse">
+  <li><a href="#interpret-the-data" id="toc-interpret-the-data" class="nav-link" data-scroll-target="#interpret-the-data"><span class="header-section-number">7.8.1</span> Interpret the data</a></li>
+  <li><a href="#think-about-it" id="toc-think-about-it" class="nav-link" data-scroll-target="#think-about-it"><span class="header-section-number">7.8.2</span> Think about it</a></li>
+  <li><a href="#try-it-yourself" id="toc-try-it-yourself" class="nav-link" data-scroll-target="#try-it-yourself"><span class="header-section-number">7.8.3</span> Try it yourself</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06-MeasuringGDP.html">Measuring the Economy</a></li><li class="breadcrumb-item"><a href="./07-AggregateExpenditure.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-AggregateExpenditure" class="quarto-section-identifier"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Gabriel X. Martinez </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Expenditure on final goods is another way of measuring production. This should make intuitive sense: if someone buys a thing, that thing must have been produced. And if someone spends $10 on something, that tells you that its market value was $10. Remember that our “measuring stick” is market value – the prices paid for goods and services in the market. This means that goods and services not bought or sold in the market don’t get counted as part of GDP.</p>
+<p>Recall that our focus is spending on final goods. “Final” means that it was purchased by its final user: the person or organization that will use it for its intended purpose. For example: a family buys flour, a bakery buys an oven, a government hires census workers, a foreign tourist buys a ticket for a theme park.</p>
+<p>Adding up all of the value added in production, as we did in <a href="#sec-MeasuringGDP" class="quarto-xref"><span class="quarto-unresolved-ref">sec-MeasuringGDP</span></a> or adding up all of the spending on that production, as we will do in this chapter, should give exactly the same answer. Why, then, spend our time with another way of getting the same answer? Because (a) it is fun, (b) sometimes the data for one way are not available, and the second way helps us get there, and (c) because understanding the kinds of expenditure helps us understand the human motivations behind them, which (d) allows us to predict events and address problems.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="07-AggregateExpenditure_files/figure-html/unnamed-chunk-1-1.png" class="img-fluid figure-img" width="576"></p>
+</figure>
+</div>
+</div>
+</div>
+<section id="readings" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="readings"><span class="header-section-number">7.1</span> Readings</h2>
+<ol type="1">
+<li><p>Planet Money, NPR (2025). <a href="https://www.npr.org/2025/03/21/1239865438/change-gross-domestic-product-gdp">“Can We Just Change How We Measure GDP?”</a> What four categories of spending are added together to get GDP, and why are government transfers like Social Security left out?</p></li>
+<li><p>FRED Blog, Federal Reserve Bank of St.&nbsp;Louis (2018). <a href="https://fred.stlouisfed.org/blog/2018/09/do-imports-subtract-from-gdp">“Do Imports Subtract from GDP?”</a> If GDP measures domestic production, why does the formula subtract imports?</p></li>
+<li><p>U.S. Bureau of Economic Analysis (2025). <a href="https://www.bea.gov/news/blog/2025-06-03/expenditures-approach-measuring-gdp">“The Expenditures Approach to Measuring GDP”</a> What does each letter in C + I + G + X − M stand for, and why is the expenditures approach called a demand-based approach?</p></li>
+</ol>
+</section>
+<section id="the-expenditure-approach" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="the-expenditure-approach"><span class="header-section-number">7.2</span> The expenditure approach</h2>
+<p>Expenditure means spending. Who spends? Who buys goods and services in an economy?</p>
+<ul>
+<li><p>Households (individuals and families)</p></li>
+<li><p>Firms (for-profit businesses and not-for-profit organizations)</p></li>
+<li><p>Governments (federal, state, and local), and</p></li>
+<li><p>Foreigners.</p></li>
+</ul>
+<p>We say that people, business, and governments spend when they purchase goods and services that have been produced (I hope that is very obvious). Therefore, if we sum all of expenditure on domestic goods, <em>necessarily</em> we obtain total domestic production, Gross Domestic Product.</p>
+<p>Spending on <span class="math inline">\(Y\)</span>, Gross Domestic Product (also known as output, income, and production), is divided into</p>
+<ul>
+<li><p>Consumption expenditure, <span class="math inline">\(C\)</span>, the spending by households (that is, families or individuals).</p></li>
+<li><p>Private Investment Expenditure, <span class="math inline">\(I\)</span>, purchases (by firms) of new capital goods. Investment is not purchases of stocks or bonds in the financial market (that’s just a form of saving).</p></li>
+<li><p>Government Purchases of goods and services, labeled <span class="math inline">\(G\)</span>, from paper clips to airplanes.</p></li>
+<li><p>Net Exports, <span class="math inline">\(NX\)</span>, the difference between what foreigners purchase from us (exports, <span class="math inline">\(X\)</span>) and what we purchase from them (imports, <span class="math inline">\(IM\)</span>).<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p></li>
+</ul>
+<p>Because the sum of expenditure <strong>must</strong> equal the sum of production, we don’t just put a regular <span class="math inline">\(=\)</span> sign in this formula: we put an identity (<span class="math inline">\(\equiv\)</span>) sign. You should memorize this formula, and you should be able to explain why it is true.</p>
+<p><span class="math display">\[ Y \equiv C + I + G + NX \]</span></p>
+<p>Now, let us get into more detail into each category of spending.</p>
+</section>
+<section id="household-consumption-spending" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="household-consumption-spending"><span class="header-section-number">7.3</span> Household consumption spending</h2>
+<p>“Consumption” is spending by households (families or individuals) on</p>
+<ul>
+<li><p>Durable goods: cars and refrigerators, and so on (but <em>not</em> purchases of real estate). Because these purchases can be postponed, they tend to be very volatile, as show in <a href="#fig-AExp-Consumption" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-AExp-Consumption</span></a>. Because they are relatively big, they are typically financed by borrowing, so they are sensitive to changes in interest rates. Approximately 13 percent of all consumer spending is on durables.</p></li>
+<li><p>Nondurable goods, such as food, gasoline or clothing, denoted by the green dashed line in <a href="#fig-AExp-Consumption" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-AExp-Consumption</span></a>. These (mostly) necessities amount to about 21 percent of all consumer spending.</p></li>
+<li><p>Services. The biggest category is rent and “own-housing services” and it includes medical care, restaurant meals, hotel stays and rental cars, travel and tourism, and home maintenance. This is approximately 66 percent of all consumer spending and (as you can see from the red dotted line in <a href="#fig-AExp-Consumption" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-AExp-Consumption</span></a>) it is the most stable category of consumer spending.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<ul>
+<li>“Own-housing services” deserves a little more explanation. Renting an apartment is a service in the same way that renting a hotel room or a car are services. But what are “own-housing services”? Think about Alfred, a renter, who lives in a house and enjoys shelter: the monthly rent payment to the landlord is part of GDP. His twin sister, Anastasia, lives in an identical house, which she owns, and enjoys exactly the same shelter. We want to account for the “own-housing services” that Anastasia receives, so we “impute” the value of the housing services she receives from her owner-occupied house. About 23 percent of all consumer service spending (or 15 percent of total consumer spending) goes to all categories of housing services.</li>
+</ul></li>
+</ul>
+<div id="fig-AExp-Consumption" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-AExp-Consumption-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22a2n&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-AExp-Consumption-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.1
+</figcaption>
+</figure>
+</div>
+<p>Generally speaking, people with more <strong>disposable income</strong> (income after taxes) spend more on consumer goods. How, exactly, are disposable income and consumer spending related?</p>
+<p><span class="math display">\[
+\begin{align}
+\text{marginal propensity to consume}&amp;=\frac{\text{change in consumption}}{\text{change in disposable income}} \\
+mpc&amp;=\frac{\Delta C}{\Delta (Y-T)} \\
+mpc&amp;=\frac{$340}{$1000}=0.34
+\end{align}
+\]</span></p>
+<div class="deeper">
+<p>The <strong>marginal propensity to consume</strong> is the change in consumer spending that is associated with a given change in disposable income, and it depends on (a) the kind of consumer expenditure, (b) the temporariness of the income change, and (c) the time horizon. Looking at United States data since 1990 (and taking account the 2020 Pandemic), we can make some estimates.</p>
+<ul>
+<li>There are changes to disposable income all the time: every quarter, income after taxes might go up or down by one percentage point. Such short-term changes barely affect durable (e.g., refrigerators) and nondurable goods (e.g., food) consumption. Spending on nonhousing services (e.g., travel) changes by about $257 (and spending on housing services changes by $76) for every $1000 short-term change in disposable income, so that total consumer spending might rise by approximately $333 for every $1000 of additional temporary disposable income.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> From that we can say</li>
+</ul>
+<p><span class="math display">\[
+mpc=0.333=1/3
+\]</span></p>
+<ul>
+<li><p>Consider a big but temporary change in disposable income (e.g., a one-time bonus or a one-time government tax rebate). Spending on consumer durable goods tends to rise quite a bit (“we finally can change the refrigerator”); spending on nondurable goods and on nonhousing services changes some (maybe 10 cents for every additional dollar for each category); spending on housing services barely changes (people don’t move to a different house after just a bonus). People save most of these temporary income changes (or use them to pay off credit cards rather than buy new things). The <span class="math inline">\(mpc\)</span> for temporary income shocks has been estimated to be somewhere between 0 and 0.2.</p></li>
+<li><p>Patterns in long-term income (for example, a permanent salary raise) are a different matter. In this case, it is not really an issue of <em>marginal</em> but a question of <em>average</em>, covering a longer period of time, maybe a year to four years.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> People tend to spend the vast majority of such long-term changes in income: for every $1000, $86 on durable goods, $120 on nondurables, $157 on housing services, and $595 on nonhousing services. The average propensity to consume is approximately 0.96.</p></li>
+</ul>
+<p>You can see how closely personal consumption expenditures tracks disposable personal income. The gap between disposable personal income and overall income is personal current taxes.</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22agK&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</div>
+<p>There are non-income determinants of consumption, evidently. People buy refrigerators or go on trips or live in houses for many reasons. Some of those reasons may include:</p>
+<ul>
+<li><p>Physical necessity</p></li>
+<li><p>Social expectations</p></li>
+<li><p>Confidence about the future</p></li>
+<li><p>Changes in wealth (if your stock market portfolio gains in value or the value of your house increases, you may increase your spending)</p></li>
+<li><p>Interest rates, to a very small extent</p></li>
+</ul>
+<p>We will lump all of the consumption spending that depends on non-income factors into <strong>autonomous consumption</strong>, and denote it as <span class="math inline">\(\bar{C}\)</span>. <a href="#sec-SavingInvestment" class="quarto-xref"><span class="quarto-unresolved-ref">sec-SavingInvestment</span></a> discusses these determinants in a bit more detail, from the point of view the reverse behavior: saving.</p>
+<section id="the-consumption-function" class="level3" data-number="7.3.1">
+<h3 data-number="7.3.1" class="anchored" data-anchor-id="the-consumption-function"><span class="header-section-number">7.3.1</span> The consumption function</h3>
+<p>With all of this information, we can write an equation, the Consumption Function:</p>
+<p><span id="eq-consumptionfn"><span class="math display">\[
+\underbrace{C}_{\substack{\text{household}\\ \text{consumption spending}}}
+=\underbrace{\bar{C}}_{\substack{\text{autonomous}\\ \text{consumption}}}
++\underbrace{\underbrace{mpc}_{\substack{\text{marginal propensity}\\ \text{to consume}}}\times
+\underbrace{(Y-T)}_{\substack{\text{disposable}\\ \text{income}}}}_{\text{induced consumption}}
+\tag{7.1}\]</span></span></p>
+<p>It says something remarkably simple: (a) some consumption does not depend on income, but on other factors, and we call it autonomous consumption while (b) some consumption depends on disposable income, and we call it <strong>induced consumption</strong>. The exact dependence of induced consumption on disposable income is governed by the <span class="math inline">\(mpc\)</span>.</p>
+</section>
+</section>
+<section id="investment-spending" class="level2" data-number="7.4">
+<h2 data-number="7.4" class="anchored" data-anchor-id="investment-spending"><span class="header-section-number">7.4</span> Investment spending</h2>
+<p>Investment spending, as we defined it in <a href="#sec-CapitalDiminishing" class="quarto-xref"><span class="quarto-unresolved-ref">sec-CapitalDiminishing</span></a> is purchases of new capital goods, that is, produced, durable goods that are used to produce other goods. Investment is divided into big XXXX categories.</p>
+<ol type="1">
+<li><strong>Inventory investment</strong>, or inventory accumulation (also known as change in private inventories). If a business produces more than they can sell (or if a supermarket buys more products for sale than they are able to sell), their goods for sale, or <strong>inventory</strong>, will rise. Because these goods were, in effect, bought by the business itself, they are part of business spending; because they are intended for resale, they are part of investment.</li>
+</ol>
+<p><span class="math display">\[
+\text{inventory accumulation}=\text{end of period inventory}-\text{beginning of period inventory}
+\]</span></p>
+<ol start="2" type="1">
+<li><strong>Fixed investment</strong>, which is in turn divided into
+<ol type="a">
+<li><strong>Residential investment</strong>, the building of private single- and multi-family homes and apartment buildings, or improvements to existing housing. Housing is a long lived asset that produces a multi-year stream of housing services (as would be evident if you built the house to rent it). Therefore, the construction of a new house counts as part of investment while the services count as part of consumption. Naturally, sale and resale of <em>existing</em> homes does not count as part of investment (but the broker’s commissions or legal transfer fees do).</li>
+<li><strong>Nonresidential investment</strong>, which is subdivided into investment in
+<ol type="i">
+<li>Structures, such as buildings (factories, commercial real estate, etc.).</li>
+<li>Equipment, such as machines.</li>
+<li>Intellectual property products, such as software licenses and research &amp; development at private universities or corporations.</li>
+</ol></li>
+</ol></li>
+</ol>
+<p>What determines investment spending? Keeping it simple,</p>
+<p><span class="math display">\[
+\underbrace{I}_{\substack{\text{business}\\ \text{investment spending}}}
+=
+\underbrace{\bar{I}}_{\substack{\text{autonomous}\\ \text{investment}}}
+-
+\underbrace{b}_{\substack{\text{investment sensitivity}\\ \text{to interest rates}}}
+\times
+\underbrace{r}_{\text{interest rate}}
+\]</span></p>
+<p>This just says that some portion of investment <span class="math inline">\((b\times r)\)</span> depends negatively on the interest rate, while another portion <span class="math inline">\(\bar{I}\)</span> does not depend on the interest rate.</p>
+<section id="why-does-buying-stocks-and-bonds-not-count-as-part-of-investment-in-gdp" class="level4" data-number="7.4.0.1">
+<h4 data-number="7.4.0.1" class="anchored" data-anchor-id="why-does-buying-stocks-and-bonds-not-count-as-part-of-investment-in-gdp"><span class="header-section-number">7.4.0.1</span> Why does buying stocks and bonds not count as part of Investment in GDP?</h4>
+<p>Steve owns a company and uses his funds to buy a machine for it: he has invested in the machine. Darryl becomes Steve’s business partner and buys a quarter of the company, giving Steve funds with which to buy a new building: has he invested in the building? Not quite, but sort of, in an indirect way.</p>
+<p>Annabelle buys some of Darryl’s shares through the New York Stock Exchange, allowing Darryl to get some of his cash back while Annabelle now becomes a part-owner. In what sense has Annabelle “invested” in the company? In reality, she has <em>not</em> invested in the company: there is no new machine, no new building, no new software. For that reason, we do <em>not</em> use the word “investment” to refer to buying stocks or bonds.</p>
+<p>But you can see why we use the word this way. One of the reasons Darryl was comfortable with becoming Steve’s business partner is that he thought he could reduce his exposure to the company by selling stock in the stock exchange. Also, Darryl knew that he could get his hands on cash if he needed, by selling stock. So, while Annabelle has not really invested in the company, her purchase of Darryl’s stock will encourage other people like Darryl to give Steve funds with which to invest. We will see more of this connection in <a href="#sec-FinancialSystem" class="quarto-xref"><span class="quarto-unresolved-ref">sec-FinancialSystem</span></a>.</p>
+<p>In this book, “investment” means purchases of capital goods, not purchases of financial instruments. So, what happens when Annabelle buys some stocks? She mere transfers part of her wealth from one mode of saving to another mode of saving, just like you would if you transferred part of your wealth from your checking to yours savings account.</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart LR
+    A[Checking account] --&gt; B[Savings account] --&gt; C[Stock portfolio]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>In none of these transfers do you see a good or a service being produced in exchange. (Of course, the brokerage fee that you pay your broker is in exchange for the broker’s service, just like the real estate broker gets paid a commission in exchange for her services). Because GDP only counts production, these transfers do not enter into the calculation of GDP.</p>
+</section>
+<section id="determinants-of-investment" class="level3 deeper" data-number="7.4.1">
+<h3 data-number="7.4.1" class="anchored" data-anchor-id="determinants-of-investment"><span class="header-section-number">7.4.1</span> Determinants of investment</h3>
+<section id="the-cost-of-capital" class="level4" data-number="7.4.1.1">
+<h4 data-number="7.4.1.1" class="anchored" data-anchor-id="the-cost-of-capital"><span class="header-section-number">7.4.1.1</span> 1. The cost of capital</h4>
+<p>Funds for investment are not provided for free: businesses have to pay the owners of loanable funds for the privilege of using them. The cost of capital is mainly the real interest rate, but it also includes the depreciation rate and the price of the capital goods (e.g., the machines). Think of the real interest rate as inflation-adjusted interest rates.</p>
+<ul>
+<li><p>Purchases that are large, long-lived, and financed with debt (for example, residential structures or machinery) are likely to be highly sensitive to the interest rate. This is about 60 percent of all investment spending.</p></li>
+<li><p>Purchases of capital like intellectual property (software, research &amp; development, high-tech equipment) tend to be much less sensitive to interest rates.</p></li>
+</ul>
+</section>
+<section id="expected-sales" class="level4" data-number="7.4.1.2">
+<h4 data-number="7.4.1.2" class="anchored" data-anchor-id="expected-sales"><span class="header-section-number">7.4.1.2</span> 2. Expected sales</h4>
+<p>Capital goods are “produced, durable goods used to produce other goods.” Business buy capital when they expect to be able to sell those “other goods.” Thus, the expected future state of the economy helps determine business’s willingness to invest. Business confidence matters hugely investment is a bet on conditions decades ahead, so confidence can swing from depressed to delirious.</p>
+</section>
+<section id="financing-conditions" class="level4" data-number="7.4.1.3">
+<h4 data-number="7.4.1.3" class="anchored" data-anchor-id="financing-conditions"><span class="header-section-number">7.4.1.3</span> 3. Financing conditions</h4>
+<p>Moreover, changes in the (expected future) state in the economy have a magnified effect on investment: a better economy means businesses appear more creditworthy, which increases the funds available to them, which leads to more investment and a better economy, and so on. Conversely, in recessions firms find it harder to raise capital, because they look less creditworthy, and thus cut investment.</p>
+</section>
+<section id="uncertainty" class="level4" data-number="7.4.1.4">
+<h4 data-number="7.4.1.4" class="anchored" data-anchor-id="uncertainty"><span class="header-section-number">7.4.1.4</span> 4. Uncertainty</h4>
+<p>Businesses are less willing to commit billions of dollars into capital goods if they are more uncertain of the results. Here is a small illustration. The growth rate of Investment (dashed red line) became negative each time that the “Econonomic Policy Uncertainty Index” (solid blue line).</p>
+<p>The reason is that investment in capital goods is very difficult to reverse, so that waiting has value. Uncertainty also means that any positive news (e.g., an expected future increase in sales) is partly discounted</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=228CJ&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</section>
+<section id="taxes-and-regulations" class="level4" data-number="7.4.1.5">
+<h4 data-number="7.4.1.5" class="anchored" data-anchor-id="taxes-and-regulations"><span class="header-section-number">7.4.1.5</span> 5. Taxes and regulations</h4>
+<p>For example, if the government allows a capital good that is expected to last 10 years to be counted against income right away, capital becomes cheaper.</p>
+</section>
+<section id="technology-and-the-composition-of-capital" class="level4" data-number="7.4.1.6">
+<h4 data-number="7.4.1.6" class="anchored" data-anchor-id="technology-and-the-composition-of-capital"><span class="header-section-number">7.4.1.6</span> 6. Technology and the composition of capital</h4>
+<p>New technology that raises the productivity of capital raises the expected return and moves I right.</p>
+<p>The mix of capital matters for how steep I is. Intangibles are less rate-sensitive, as covered earlier.</p>
+</section>
+</section>
+</section>
+<section id="net-exports" class="level2" data-number="7.5">
+<h2 data-number="7.5" class="anchored" data-anchor-id="net-exports"><span class="header-section-number">7.5</span> Net Exports</h2>
+<p><strong>Net exports</strong> is the difference between exports and imports.</p>
+<p><span class="math display">\[
+NX=X-IM
+\]</span></p>
+<section id="exports" class="level3" data-number="7.5.1">
+<h3 data-number="7.5.1" class="anchored" data-anchor-id="exports"><span class="header-section-number">7.5.1</span> Exports</h3>
+<p><strong>Exports</strong> are goods or services produced in this country and purchased by foreign residents. Why do foreign residents want to buy our goods and services?</p>
+<ul>
+<li><p>They prefer our domestic goods over other country’s goods and services.</p></li>
+<li><p>Their incomes have risen: an increase in foreign GDP leads to higher exports for us.</p></li>
+<li><p>Our goods are cheaper than theirs: the prices of our domestic goods are low relative to the prices of their goods, once the currency conversion is done. This last factor means that we need to consider a third variable: the nominal exchange rate (for example, it take 100 Japanese Yen to buy one US dollar). A <em>depreciation</em> of our currency makes our goods relatively cheap, increasing the demand for them and thus increasing our exports.</p></li>
+<li><p>Tariffs, quotas (quantitative restrictions), or other barriers to selling goods across borders.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p></li>
+</ul>
+</section>
+<section id="imports" class="level3" data-number="7.5.2">
+<h3 data-number="7.5.2" class="anchored" data-anchor-id="imports"><span class="header-section-number">7.5.2</span> Imports</h3>
+<p><strong>Imports</strong> are goods or services produced in a foreign country that are purchased by domestic residents. This is very important: spending on imports is spending by domestic residents, but <em>not</em> on domestic production. So this spending is not part of GDP. Why do domestic residents want to buy foreign goods or services?</p>
+<ul>
+<li><p>We prefer foreign goods over domestic goods.</p></li>
+<li><p>Our incomes have risen: higher domestic GDP leads to more spending in general, and also more spending on foreign goods, leading to rising imports.</p></li>
+<li><p>Their goods are cheaper than ours. An <em>appreciation</em> of our currency increases its purchasing power, encouraging our purchases of foreign goods.</p></li>
+<li><p>Tariffs, quotas, and so on, which increase the cost of foreign goods.</p></li>
+</ul>
+<section id="why-we-subtract-imports" class="level4" data-number="7.5.2.1">
+<h4 data-number="7.5.2.1" class="anchored" data-anchor-id="why-we-subtract-imports"><span class="header-section-number">7.5.2.1</span> Why we subtract imports</h4>
+<p>Do we subtract imports because they are bad or because they reduce domestic GDP? Of course not. The point is much simpler: it is merely not a domestic product.</p>
+<p>Remember that the most important letter in GDP is the P. Now, some of what domestic residents buy is not produced domestically:</p>
+<p><span class="math display">\[
+\begin{align}
+Imports=IM&amp;=\text{imported goods bought by consumers}\\
+&amp;+\text{imported goods bought by businesses}\\
+&amp;+\text{imported goods bought by governments}
+\end{align}
+\]</span></p>
+<p>We are summing expenditure to measure domestic production, so we need to remove imports from the calculation. We could do that buy subtracting “imported consumer goods” from consumption, imported business goods from business investment, and imported government purchases from government purchases. Or we can simply take the total of imports and subtract it from the sum of consumption, investment, government purchases.</p>
+<p><span class="math display">\[
+\text{spending on domestic goods by domestic residents}=C+I+G-IM
+\]</span></p>
+<p>From that starting point, if we want to calculate spending on domestic goods by anyone, we add exports</p>
+<p><span class="math display">\[
+\text{spending on domestic goods by domestic and foreign residents}=C+I+G-IM+X
+\]</span></p>
+<p>As a result <span class="math inline">\(Y\equiv C+I+G+NX\)</span>.</p>
+<div class="example">
+<p>Suppose $100 billion dollars’ worth of goods and services have been bought from England by domestic firms. Because these are business purchases, they contribute to domestic spending as Private Investment Expenditures. But because they do not contribute to GDP, they are cancelled out by subtracting $100 billion under the category of Imports. I rises by $100 billion, NX falls by $100 billion.</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Private Investment Expenditure goes up by</td>
+<td style="text-align: right;">+ 100</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Net Exports fall (because Imports rise) by</td>
+<td style="text-align: right;">– 100</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Change in GDP</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>In the United States, the sum of <span class="math inline">\(C+I+G\)</span> is greater than the total value added of domestic US production. Why? Part of <span class="math inline">\(C+I+G\)</span> goes to goods produced abroad, <span class="math inline">\(IM\)</span>, and Exports are not large enough to compensate for it. The graph is drawn so that <span class="math inline">\(C+I+G+NX=117\)</span>, while the height of the <span class="math inline">\(IM\)</span> box is 17, hanging below the line to indicate a negative value. Subtracting 17 from 117 gives 100, which equals value added.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="07-AggregateExpenditure_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid figure-img" width="576"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+</section>
+<section id="government-spending" class="level2" data-number="7.6">
+<h2 data-number="7.6" class="anchored" data-anchor-id="government-spending"><span class="header-section-number">7.6</span> Government spending</h2>
+<section id="federal-spending" class="level3" data-number="7.6.1">
+<h3 data-number="7.6.1" class="anchored" data-anchor-id="federal-spending"><span class="header-section-number">7.6.1</span> Federal spending</h3>
+<p>In the United States, approximately 36 percent of all government spending is due to the Federal government. Approximately 60 percent of federal spending is defense. Three quarters of federal spending is goes to investment items like military hardware and intellectual property. The other quarter includes consumption items like military pay, civilian agency staff, fuel, and supplies.</p>
+<p>Total federal outlays were $7,010 trillion in fiscal 2025. Of those outlays, most are not spending! Therefore, they are not part of <span class="math inline">\(G\)</span>, but are <strong>transfers</strong>, a payment from one party to another that is <em>not</em> made in exchange for a good or a service that the payer receives.</p>
+<ul>
+<li><p>About 60 percent of outlays were transfers such as Social Security ($1.6 trillion), Medicare, Medicaid, and other health programs ($1.9 trillion), Supplemental Nutrition Assistance and other income security programs ($702 billion), and veterans benefits ($377 billion).</p></li>
+<li><p>Approximately 14 percent were interest payments on the federal debt.</p></li>
+</ul>
+<p>Why is this? Remember that GDP measures <em>production</em>. If a retiree receives a Social Security check and uses the money to buy food at the grocery store, the spending on the food is counted as part of GDP (because there is a good or service at the other side of the transaction). But the transfer of money from the government to the retiree does not have a good or a service on the other side. Likewise for food stamps (the recipient getting the funds does not have any good or service on the other side of the transaction: this only happens when the SNAP recipient goes to the grocer store). Health programs pay for medical care, but health spending by the program recipients is recorded as consumption by the recipient (not government spending, since the government does not get the care), just like it would if private insurance paid for it.</p>
+<p>To make this clear, see what happens when the government provides a medical service at a Veterans Administration hospital: the government pays for the doctor’s services and runs the facility, so these outlays are counted as government purchases and are part of <span class="math inline">\(G\)</span>.</p>
+<p>Likewise, when the government pays interest on its debt, there is no good or service that flows back to the government in exchange. Simply put, “paying interest” is not the same as purchasing. (It is not considered a transfer, either: interest on debt is its own category.)</p>
+</section>
+<section id="state-and-local" class="level3" data-number="7.6.2">
+<h3 data-number="7.6.2" class="anchored" data-anchor-id="state-and-local"><span class="header-section-number">7.6.2</span> State and local</h3>
+<p>Approximately 81 percent of what states, counties, and cities spend on is consumption: salaries for public school teachers and bus drivers; police, firefighters, and emergency dispatchers, road maintenance crews and parks employees. State and local investment includes new highways and bridges; firetrucks, police cars, and public school buses; software, and research and development at public universities.</p>
+<p>To take an example: the salary for a school teacher is consumption because it pays for a service delivered that period. But a new school building is investment because it will provide a stream of services for many decades.</p>
+<section id="why-do-taxes-not-count-in-gdp" class="level4" data-number="7.6.2.1">
+<h4 data-number="7.6.2.1" class="anchored" data-anchor-id="why-do-taxes-not-count-in-gdp"><span class="header-section-number">7.6.2.1</span> Why do taxes not count in GDP?</h4>
+<p>When you pay your taxes, what good or service do you receive from the government in exchange? You get an email confirmation from the Internal Revenue Service. Not unlike what happens when you send a gift to your friend or a donation to your favorite charity: you do not receive a good or a service, but (hopefully) a thank-you note.</p>
+<p>When you pay taxes, you have transferred part of your income to the government, and now the government will decide what to do with it: provide you with roads, or provide someone else with public schooling, or provide everyone with national defense. Likewise, when you make a donation to a non-profit, the organization will decide what to do with the money, and is not likely to send back an equivalent value of goods and services.</p>
+<p>Once again, GDP counts production. There is no good or service produced in exchange for the tax payment or for any other transfer.</p>
+<p>“Wait,” you might say. “With taxes, I buy national security, roads, public education, and so on.” Oliver Wendell Holmes, Jr., the U.S. Supreme Court Justice, said in a dissent in a 1927 case, “<em>Taxes are what we pay for civilized society.</em>” But a moment’s reflection should make it clear that you are not buying a road or a public school when you pay your taxes. If you pay a grocery store, you expect to get a particular jug of milk and walk away with it. When you pay your taxes, you cannot point to a square foot of road and take it.</p>
+<p>In that sense, taxes are like gifts or donations, a required contribution to the common good. My donation the orphanage does not purchase goods or services: I could not walk away with the baby crib that my money helped buy, even if I can complain to the management for not using my donation properly. Taxes, gifts, donations, and government assistance are all <em>transfers</em> and do not count as part of GDP.</p>
+</section>
+</section>
+</section>
+<section id="the-data" class="level2" data-number="7.7">
+<h2 data-number="7.7" class="anchored" data-anchor-id="the-data"><span class="header-section-number">7.7</span> The data</h2>
+<p>Here are the most updated GDP numbers. Are you surprised to find out the biggest component of total spending?</p>
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Real GDP and its components, 2026Q3 - Source: BEA NIPA Table 1.1.6</caption>
+<colgroup>
+<col style="width: 56%">
+<col style="width: 35%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Component</th>
+<th style="text-align: right;">Billions chained 2017 of dollars (SAAR)</th>
+<th style="text-align: right;">% of GDP</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Gross domestic product</td>
+<td style="text-align: right;">24,665,201</td>
+<td style="text-align: right;">100.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"> Personal consumption expenditures</td>
+<td style="text-align: right;">16,960,654</td>
+<td style="text-align: right;">68.8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">  Goods</td>
+<td style="text-align: right;">5,794,122</td>
+<td style="text-align: right;">23.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">   Durable goods</td>
+<td style="text-align: right;">2,203,922</td>
+<td style="text-align: right;">8.9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">   Nondurable goods</td>
+<td style="text-align: right;">3,603,539</td>
+<td style="text-align: right;">14.6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">  Services</td>
+<td style="text-align: right;">11,191,353</td>
+<td style="text-align: right;">45.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"> Gross private domestic investment</td>
+<td style="text-align: right;">4,854,568</td>
+<td style="text-align: right;">19.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">  Fixed investment</td>
+<td style="text-align: right;">4,778,968</td>
+<td style="text-align: right;">19.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">   Nonresidential</td>
+<td style="text-align: right;">4,137,000</td>
+<td style="text-align: right;">16.8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">    Structures</td>
+<td style="text-align: right;">669,457</td>
+<td style="text-align: right;">2.7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">    Equipment</td>
+<td style="text-align: right;">1,679,059</td>
+<td style="text-align: right;">6.8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">    Intellectual property products</td>
+<td style="text-align: right;">1,817,655</td>
+<td style="text-align: right;">7.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">   Residential</td>
+<td style="text-align: right;">739,670</td>
+<td style="text-align: right;">3.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">  Change in private inventories</td>
+<td style="text-align: right;">22,230</td>
+<td style="text-align: right;">0.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"> Net exports of goods and services</td>
+<td style="text-align: right;">-1,313,373</td>
+<td style="text-align: right;">-5.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">  Exports</td>
+<td style="text-align: right;">2,776,055</td>
+<td style="text-align: right;">11.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">   Goods</td>
+<td style="text-align: right;">1,833,253</td>
+<td style="text-align: right;">7.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">   Services</td>
+<td style="text-align: right;">946,861</td>
+<td style="text-align: right;">3.8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">  Imports</td>
+<td style="text-align: right;">4,089,428</td>
+<td style="text-align: right;">16.6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">   Goods</td>
+<td style="text-align: right;">3,363,299</td>
+<td style="text-align: right;">13.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">   Services</td>
+<td style="text-align: right;">728,709</td>
+<td style="text-align: right;">3.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"> Government consumption expenditures and gross investment</td>
+<td style="text-align: right;">4,143,258</td>
+<td style="text-align: right;">16.8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">  Federal</td>
+<td style="text-align: right;">1,546,005</td>
+<td style="text-align: right;">6.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">   National defense</td>
+<td style="text-align: right;">905,174</td>
+<td style="text-align: right;">3.7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">   Nondefense</td>
+<td style="text-align: right;">640,258</td>
+<td style="text-align: right;">2.6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">  State and local</td>
+<td style="text-align: right;">2,594,950</td>
+<td style="text-align: right;">10.5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Residual</td>
+<td style="text-align: right;">-90,171</td>
+<td style="text-align: right;">-0.4</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<section id="how-does-expenditure-in-the-us-compare-with-other-countries" class="level3" data-number="7.7.1">
+<h3 data-number="7.7.1" class="anchored" data-anchor-id="how-does-expenditure-in-the-us-compare-with-other-countries"><span class="header-section-number">7.7.1</span> How does expenditure in the US compare with other countries?</h3>
+<p>Consumption spending in the United States is relatively high. Why? Explanations go from the relatively dynamic financial system (that makes credit available) to a culture of consumerism. China is the opposite: its leaders are ideologically opposed to supporting consumption.</p>
+<p>Investment in China is a remarkably high proportion of GDP, consistent with a focus on capital accumulation that we studied in <a href="#sec-CapitalDiminishing" class="quarto-xref"><span class="quarto-unresolved-ref">sec-CapitalDiminishing</span></a>, while US investment is relatively low.</p>
+<p>Government purchases are not very large in the United States (remember that this does not include transfer spending): the US tends to rely much more on its private sector than Sweden France, or even South Africa.</p>
+<p>Of these six countries, the US has the largest trade deficit (negative net exports) with the rest of the world; Sweden and China have trade surpluses. For a look at the entire world, <a href="https://data.worldbank.org/indicator/NE.RSB.GNFS.ZS?end=2025&amp;most_recent_value_desc=false&amp;start=1960&amp;view=chart#:~:text=All%20Countries%20and%20Economies">here are the data</a> from the World Development Indicators.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-shares" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-shares-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="07-AggregateExpenditure_files/figure-html/fig-shares-1.png" class="img-fluid figure-img" width="864">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-shares-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.2: Average expenditure shares of GDP, 2000 to latest available year. Source: World Bank WDI.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="exercises" class="level2" data-number="7.8">
+<h2 data-number="7.8" class="anchored" data-anchor-id="exercises"><span class="header-section-number">7.8</span> Exercises</h2>
+<section id="interpret-the-data" class="level3" data-number="7.8.1">
+<h3 data-number="7.8.1" class="anchored" data-anchor-id="interpret-the-data"><span class="header-section-number">7.8.1</span> Interpret the data</h3>
+</section>
+<section id="think-about-it" class="level3" data-number="7.8.2">
+<h3 data-number="7.8.2" class="anchored" data-anchor-id="think-about-it"><span class="header-section-number">7.8.2</span> Think about it</h3>
+<p>All of these statements are false. What is wrong with them? Explain in detail.</p>
+<ul>
+<li><p>My “investments” into the stock market count as part of GDP.</p></li>
+<li><p>The activities of governments and businesses are not part of GDP because only people buy things.</p></li>
+<li><p>Purchases of new homes are part of consumption of durable goods.</p></li>
+<li><p>Imports are subtracted from US GDP because they destroy US production.</p></li>
+<li><p>Exports never count because they are bought by foreigners.</p></li>
+<li><p>Consumption is the only kind of expenditure that counts because all production serves people’s needs.</p></li>
+<li><p>Expenditure on software and legal services are not part of GDP because they are not physical.</p></li>
+<li><p>Household purchases of durable goods, such as refrigerators, contribute to GDP as Fixed Investment.</p></li>
+<li><p>To find the contribution of inventory to GDP, add up all available inventories at the end of the year.</p></li>
+<li><p>To calculate inventory accumulation, subtract beginning-of-year inventory minus end-of-year inventory.</p></li>
+</ul>
+<p>Here are the four main components of the expenditure approach, for six representative countries.</p>
+</section>
+<section id="try-it-yourself" class="level3" data-number="7.8.3">
+<h3 data-number="7.8.3" class="anchored" data-anchor-id="try-it-yourself"><span class="header-section-number">7.8.3</span> Try it yourself</h3>
+
+
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Since we want to measure domestic production, we need to subtract foreign goods and services that were purchased by this country’s residents. More on this below.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Families’ spending on private K-12 or college are part of “education services.” Most private schools cost more to run than tuition revenue, which is covered by donations accounted as “consumption spending by nonprofits serving households.” In the case of public schools, the portion not covered by tuition is accounted as government spending. Notice something curious: even though education spending is investment in human capital, it is not counted as part of investment spending.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>These estimates are the result of running a regression of the change of each kind of consumption on the change of disposable income.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>We can get this estimate using a statistical technique called “dynamic ordinary least squares.” It is essentially a regression that includes values of variables over many periods. The numbers above are obtained using a sixteen-quarter horizon.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>It is against the US Constitution for the US government to impose export tariffs (taxes on exports) on our own goods, but other countries can impose tariffs on them when they arrive there.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/gxmartinez-economics\.github\.io\/aMindLikeARazor\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+            // default icon
+            link.classList.add("external");
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./06-MeasuringGDP.html" class="pagination-link" aria-label="Measuring GDP: Nominal and Real">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Measuring GDP: Nominal and Real</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./08-GDPWellbeing.html" class="pagination-link" aria-label="National income and well-being">
+        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">National income and well-being</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -46,7 +46,7 @@ book:
     - part: "Business Cycles, Unemployment, and Demand"
       chapters:
 #        - 21-BusinessCycles.qmd
-#        - 22-Shocks.qmd
+        - 22-ShocksAmplification.qmd
 #        - 23-MeasuringUnemployment.qmd
 #        - 24-ExplainingUnemployment.qmd
         - 25-AggregateDemand.qmd  # not started

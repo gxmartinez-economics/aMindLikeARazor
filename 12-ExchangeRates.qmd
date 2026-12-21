@@ -19,31 +19,7 @@ In the three panels in @fig-USDCADCNYMXN, when the number on these graphs rises,
 - The US dollar has been gaining value against the Mexican peso fairly consistently since 1994. The jump in December 1994 was a traumatic event for Mexico (it was the start of the Tequila crisis). The later jumps, although larger in numbers, were smaller as a proportion, even the one during the 2008 global financial crisis.
 
 ::: {#fig-USDCADCNYMXN}
-```{r}
-#| echo: false
-#| warning: false
-library(fredr); library(dplyr); library(ggplot2)
-
-ids <- c(DEXMXUS = "Mexican pesos per U.S. dollar",
-         DEXCHUS = "Chinese yuan per U.S. dollar",
-         DEXCAUS = "Canadian dollars per U.S. dollar")
-
-d <- purrr::map_dfr(names(ids), \(s)
-       fredr(series_id = s, observation_start = as.Date("1990-01-01"))) |>
-  transmute(date, price = value, label = ids[series_id]) |>
-  filter(!is.na(price))
-
-p <- ggplot(d, aes(date, price)) +
-  geom_line(color = "#1f2a6b") +
-  facet_wrap(~label, ncol = 1, scales = "free_y") +
-  labs(title = "U.S. dollar exchange rates: Mexico, China, Canada",
-       x = NULL, y = NULL,
-       caption = "Source: Federal Reserve Board via FRED. A rise = dollar appreciation.") +
-  theme_minimal()
-
-ggsave("usd_three_panels.png", plot = p, width = 9, height = 10, dpi = 150)
-p
-```
+![](images/clipboard-2000118615.png)
 :::
 
 Currencies are traded in the **Foreign Exchange Market**, the market where you buy or sell domestic currency, using foreign currency. A central bank can choose to keep very tight control over the value of its country's currency (as China's did between 1994 and 2005). The central bank can also decide to keep somewhat loose control, allowing some for some fluctuations but not too much: some CBs will allow long-term drift but very little daily volatility; others allow daily volatility but want to control the long-term drift (as China's has since 2015). Finally, the central bank can decide to essentially never intervene in the foreign exchange market and let the exchange rate go up and down a lot over long periods of time and over short periods of time (as the United States and Mexico have done).
