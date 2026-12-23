@@ -8,7 +8,7 @@
 
 <meta name="author" content="Gabriel X. Martinez">
 
-<title>18&nbsp; Asset Prices, Interest Rates, and Risk – aMindLikeARazor</title>
+<title>18&nbsp; Purchasing power, contracts, and inflation – aMindLikeARazor</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -37,7 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./20-RealExchangeRate.html" rel="next">
+<link href="./19-MeasuringInflation.html" rel="next">
 <link href="./17-MoneyAndInflation.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -78,6 +78,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -90,7 +119,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./16-MoneyBanking.html">Money and Inflation</a></li><li class="breadcrumb-item"><a href="./18-PurchasingPower.html"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./16-MoneyBanking.html">Money and Inflation</a></li><li class="breadcrumb-item"><a href="./18-PurchasingPower.html"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Purchasing power, contracts, and inflation</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -270,13 +299,19 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./18-PurchasingPower.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Purchasing power, contracts, and inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-MeasuringInflation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Measuring Inflation</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./20-RealExchangeRate.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
   </div>
 </li>
       </ul>
@@ -290,13 +325,13 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./22-ShocksAmplification.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Shocks and Amplification</span></span></a>
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Shocks and Amplification</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
   </div>
 </li>
       </ul>
@@ -328,15 +363,35 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#why-is-inflation-so-bad" id="toc-why-is-inflation-so-bad" class="nav-link active" data-scroll-target="#why-is-inflation-so-bad"><span class="header-section-number">18.1</span> Why is Inflation So Bad?</a></li>
+  <li><a href="#inflation-obsession-shoe-leather-costs" id="toc-inflation-obsession-shoe-leather-costs" class="nav-link" data-scroll-target="#inflation-obsession-shoe-leather-costs"><span class="header-section-number">18.2</span> Inflation Obsession: Shoe-Leather Costs</a></li>
+  <li><a href="#whats-going-on-noise-in-the-price-system" id="toc-whats-going-on-noise-in-the-price-system" class="nav-link" data-scroll-target="#whats-going-on-noise-in-the-price-system"><span class="header-section-number">18.3</span> What’s going on? Noise in the Price System</a></li>
+  <li><a href="#i-win-you-lose-unexpected-redistribution" id="toc-i-win-you-lose-unexpected-redistribution" class="nav-link" data-scroll-target="#i-win-you-lose-unexpected-redistribution"><span class="header-section-number">18.4</span> I Win, You Lose: Unexpected Redistribution</a></li>
+  <li><a href="#redistribution-from-tax-payers-to-the-government" id="toc-redistribution-from-tax-payers-to-the-government" class="nav-link" data-scroll-target="#redistribution-from-tax-payers-to-the-government"><span class="header-section-number">18.5</span> Redistribution from tax payers to the government</a></li>
+  <li><a href="#redistribution-between-borrowers-and-lenders" id="toc-redistribution-between-borrowers-and-lenders" class="nav-link" data-scroll-target="#redistribution-between-borrowers-and-lenders"><span class="header-section-number">18.6</span> Redistribution between borrowers and lenders</a>
+  <ul class="collapse">
+  <li><a href="#the-fisher-effect" id="toc-the-fisher-effect" class="nav-link" data-scroll-target="#the-fisher-effect"><span class="header-section-number">18.6.1</span> The Fisher Effect</a></li>
+  </ul></li>
+  <li><a href="#the-problem-of-deflation" id="toc-the-problem-of-deflation" class="nav-link" data-scroll-target="#the-problem-of-deflation"><span class="header-section-number">18.7</span> The Problem of Deflation</a></li>
+  <li><a href="#interference-with-long-run-planning" id="toc-interference-with-long-run-planning" class="nav-link" data-scroll-target="#interference-with-long-run-planning"><span class="header-section-number">18.8</span> Interference with Long-Run Planning</a>
+  <ul class="collapse">
+  <li><a href="#planning-for-retirement" id="toc-planning-for-retirement" class="nav-link" data-scroll-target="#planning-for-retirement"><span class="header-section-number">18.8.1</span> Planning for Retirement</a></li>
+  </ul></li>
+  <li><a href="#the-core-rate-of-inflation" id="toc-the-core-rate-of-inflation" class="nav-link" data-scroll-target="#the-core-rate-of-inflation"><span class="header-section-number">18.9</span> The Core Rate of Inflation</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./16-MoneyBanking.html">Money and Inflation</a></li><li class="breadcrumb-item"><a href="./18-PurchasingPower.html"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./16-MoneyBanking.html">Money and Inflation</a></li><li class="breadcrumb-item"><a href="./18-PurchasingPower.html"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Purchasing power, contracts, and inflation</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span id="sec-AssetPrices" class="quarto-section-identifier"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></h1>
+<h1 class="title"><span id="sec-PurchasingPower" class="quarto-section-identifier"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Purchasing power, contracts, and inflation</span></span></h1>
 </div>
 
 
@@ -359,8 +414,610 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p>Inflation is the rate of change of prices: the rate at which life gets more expensive.</p>
+<p>Why is inflation such a bad thing? Why do we pay so much attention to it? Briefly, because it eats into the value of your money. Suppose that in September of 1913 your great-grandpa got a gift of a $1000 US Savings Bond. Because of the high inflation right after World War I, his gift would have lost half of its value by 1920: its power to purchase goods and services would have fallen by 50 percent.</p>
+<p>Falling prices during the Great Depression would have made the bond go up in value through 1933. Would it have made you happy to live in a time of falling prices?</p>
+<p>A few episodes of high inflation (1942, 1946, the late 1970s) ate into the bond’s value very quickly. Since 1982, the rate of loss of value of the bond has been pretty steady and smooth (except for a little increase in its purchasing power around the Global Financial Crisis of 2008).</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22mNl&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+<p>Comparing periods of low and stable inflation (like 1980-2020) against periods of unpredictable inflation (like 1913-1950), we can say that inflation is a problem because high and volatile inflation makes it harder to know whether there are shortages in certain markets versus others, because it redistributes wealth from one group to another unintentionally, and because it makes it harder to plan for the future.</p>
+<section id="why-is-inflation-so-bad" class="level2" data-number="18.1">
+<h2 data-number="18.1" class="anchored" data-anchor-id="why-is-inflation-so-bad"><span class="header-section-number">18.1</span> Why is Inflation So Bad?</h2>
+<p>Consider the worst case, a hyperinflation. You sit down for dinner and the price was 100. During a hyperinflation, what will happen to the price by the end of a (60-minute) meal?</p>
+<p>This table reports numbers like <span class="math inline">\(3.65\times10^{20}\%\)</span>. That means 36,500,000,000,000,000,000 percent.</p>
+<table class="caption-top table">
+<caption>Hyperinflation episodes</caption>
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Location</th>
+<th style="text-align: left;">Month of highest inflation</th>
+<th style="text-align: right;">Equivalent annual inflation rate</th>
+<th style="text-align: right;">Highest monthly inflation rate</th>
+<th style="text-align: right;">Daily inflation rate</th>
+<th style="text-align: right;">Time for prices to double</th>
+<th style="text-align: right;">After-dinner price</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Hungary</td>
+<td style="text-align: left;">Jul-1946</td>
+<td style="text-align: right;"><span class="math inline">\(2.9\times10^{175}\%\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(4.19\times10^{16}\%\)</span></td>
+<td style="text-align: right;">207%</td>
+<td style="text-align: right;">15 hours</td>
+<td style="text-align: right;">104.79</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Zimbabwe</td>
+<td style="text-align: left;">Nov-2008</td>
+<td style="text-align: right;"><span class="math inline">\(6.5\times10^{106}\%\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(7.96\times10^{10}\%\)</span></td>
+<td style="text-align: right;">98%</td>
+<td style="text-align: right;">1 day</td>
+<td style="text-align: right;">102.89</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Yugoslavia</td>
+<td style="text-align: left;">Jan-1994</td>
+<td style="text-align: right;"><span class="math inline">\(8.84\times10^{77}\%\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(3.13\times10^{8}\%\)</span></td>
+<td style="text-align: right;">65%</td>
+<td style="text-align: right;">1.4 days</td>
+<td style="text-align: right;">102.10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Germany</td>
+<td style="text-align: left;">Oct-1923</td>
+<td style="text-align: right;"><span class="math inline">\(4.52\times10^{29}\%\)</span></td>
+<td style="text-align: right;">29,500%</td>
+<td style="text-align: right;">21%</td>
+<td style="text-align: right;">3.7 days</td>
+<td style="text-align: right;">100.79</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Greece</td>
+<td style="text-align: left;">Oct-1944</td>
+<td style="text-align: right;"><span class="math inline">\(5.2\times10^{25}\%\)</span></td>
+<td style="text-align: right;">13,800%</td>
+<td style="text-align: right;">18%</td>
+<td style="text-align: right;">4.3 days</td>
+<td style="text-align: right;">100.69</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">China</td>
+<td style="text-align: left;">Apr-1949</td>
+<td style="text-align: right;"><span class="math inline">\(3.65\times10^{20}\%\)</span></td>
+<td style="text-align: right;">5,070%</td>
+<td style="text-align: right;">14%</td>
+<td style="text-align: right;">5.3 days</td>
+<td style="text-align: right;">100.55</td>
+</tr>
+</tbody>
+</table>
+<p>Although there is no official definition of hyperinflation, a common definition is 30% per month. Hyperinflations (or even just triple-digit inflations) are very volatile. The hyperinflationary rate may change dramatically from month to month. In a severe inflationary episode, one-year inflation might be 80%, then next year 150%, the next year 270%, the next year 120%. By contrast, when inflation is low, fluctuations are a lot smaller: for example, in the United States inflation has fluctuated by no more than three percentage points since 1984.</p>
+<p><img src="images/clipboard-2527006446.png" class="img-fluid"></p>
+<p><img src="images/clipboard-3199501292.png" class="img-fluid"></p>
+<p>Next to the hundred-billion 1924 German mark and the hundred-trillion 2006 Zimbabwean dollar, the 2021 million Venezuelan bolivar bill looks moderate. But this is after Venezuela “erased” five zeros from its currency (replaced its old curency with new at a rate of 100,000 old to 1 new bolivar), so it is really a hundred-billion bolivar bill. And as of March 9, 2021 it is worth merely half a US dollar.</p>
+<p><img src="images/clipboard-1291325338.png" class="img-fluid"></p>
+</section>
+<section id="inflation-obsession-shoe-leather-costs" class="level2" data-number="18.2">
+<h2 data-number="18.2" class="anchored" data-anchor-id="inflation-obsession-shoe-leather-costs"><span class="header-section-number">18.2</span> Inflation Obsession: Shoe-Leather Costs</h2>
+<p>In a hyperinflation, prices are rising so fast that you become obsessed with money losing value and you minimize how much cash you hold to the point of real inconvenience. With inflation at 100 percent a day, your money loses half of its value if you keep it in your pocket for 24 hours. Suppose that the bank paid a high enough interest rate that you could protect yourself against inflation by keeping your money in your bank account. So you keep everything in the bank. If you need to pay for something, you run to the bank (using up the leather in your shoes), withdraw the money, and use it to pay immediately. Why so neurotic? Because waiting for just an hour means nearly a 3 percent wage cut.</p>
+<p><img src="images/clipboard-3918542358.png" class="img-fluid"></p>
+<p>If you are worried about inflation, you go to great lengths to keep your wealth in inflation-protected assets and not in money. For example, you always pay for your meal before you eat it; your insist on getting paid several times a day (and you get paid in large laundry baskets) ; you rush to the supermarket immediately after getting paid. Sometimes you read or you hear a person who is really worried about a big inflation about to happen. That person obsesses about inflation hedges (and wants you to obsess about them, too). An inflation hedge is an asset (something you own) that protects you against inflation … but makes little economic sense otherwise, such as bank accounts that double your money every year, gold or precious metals, or cryptocurrency.</p>
+</section>
+<section id="whats-going-on-noise-in-the-price-system" class="level2" data-number="18.3">
+<h2 data-number="18.3" class="anchored" data-anchor-id="whats-going-on-noise-in-the-price-system"><span class="header-section-number">18.3</span> What’s going on? Noise in the Price System</h2>
+<p>In a hyperinflation, prices do not convey information at all. If inflation is high and volatile In normal times, a rising price on a single good or service is a signal: it indicates a shortage of that good or that service. This encourages people to buy less; and encourages producers to buy more. Prices convey information. More precisely, changes in relative prices convey information. Conversely, an increase of prices on all goods and services does not indicate a shortage of any particular good or service. Changes in the overall, average price level do not convey information about shortages or surpluses of particular goods or services.</p>
+<p><strong>Relative price</strong>: the price of a good or a service in comparison with all other prices in the economy, particularly prices of close substitutes.</p>
+<p><strong>Price level</strong>: the overall cost of living, the average cost of buying goods and services.</p>
+<p>For example, suppose that the price of a bag of apples rises from $3 to $3.03 while the price of a bag of oranges stays at $4. This is a signal to supermarkets that they should sell more apples (and fewer oranges) and is a signal to buyers to switch from apples to oranges. But what if the price of oranges also rises, this time from $4 to $4.04. Because both prices rose by 1%, there is no signal to switch from one product to the other. It’s not hard to make this kind of comparison if prices are changing moderately and all by the same rough proportion. But in a hyperinflation, it becomes nearly impossible for people to distinguish the signals from particular-good shortages against the noise of the whole price system. You just can’t tell if a price is rising because that good is more in demand, or just because everything is getting more expensive. Is this a relative-price change or an overall-price change? You cannot hear a whisper if there’s a lot of background noise.</p>
+</section>
+<section id="i-win-you-lose-unexpected-redistribution" class="level2" data-number="18.4">
+<h2 data-number="18.4" class="anchored" data-anchor-id="i-win-you-lose-unexpected-redistribution"><span class="header-section-number">18.4</span> I Win, You Lose: Unexpected Redistribution</h2>
+<p>Redistribution between workers and employers Inflation is the loss of purchasing power of money. Employers use money to pay their workers: when inflation is positive, workers’ pay gets smaller. Inflation redistributes purchasing power from workers to employers. To compensate against the possibility of inflation, workers often negotiate a standard raise.</p>
+<div class="keyidea">
+<p>If inflation is greater than the salary raise, purchasing power is redistributed from workers to employers.</p>
+<p>Purchasing power is redistributed from employers to workers if salary raise is greater than inflation.</p>
+</div>
+<p>Betty’s boss offers her this plan: “I will pay you $50,000 in the first year, and your wage will go up by 2% every year after that.” Betty feels happy because there is a clear plan. Everyone agrees to this plan because it eliminates uncertainty.</p>
+<p>Fill in the boxes in this table. The <strong>Nominal Salary</strong> column shows what happens when Betty’s boss raises the dollar amount of her salary by 2 percent every year. For example, Betty’s year 1 salary is <span class="math inline">\(\$50,000×(1+0.02)=\$51,000\)</span>. Using the formula <span class="math inline">\(New=Old×(1+growth\ rate)\)</span>, fill the table with the values for her nominal salary in years 2, 4, and 5. Use years 1 and 3 to double check.</p>
+<table class="caption-top table">
+<caption>Nominal Salaries and raises</caption>
+<thead>
+<tr class="header">
+<th>Year</th>
+<th>Nominal Raise</th>
+<th>Nominal Salary</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0</td>
+<td></td>
+<td>$50,000</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>2%</td>
+<td>$51,000</td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td>2%</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>2%</td>
+<td>$53,060</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>2%</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>2%</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Betty is getting raises, but there is inflation. Prices of goods and services are going up. Suppose that in fact inflation is as given below. Let’s say that the cost of living in your city is $50,000: with your salary, you could afford living in that city. The first year, inflation was 1.78%, and 50,000×(1+0.0178)=50,890: the cost of living in your city rose to $50,890. The table below shows what happened in the years that followed. Use years 1 and 3 to double check.</p>
+<table class="caption-top table">
+<caption>Inflation and cost of living</caption>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Year</th>
+<th style="text-align: right;">Inflation</th>
+<th style="text-align: right;">Cost of living</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">$50,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1.78%</td>
+<td style="text-align: right;">$50,890</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1.64%</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2.28%</td>
+<td style="text-align: right;">$52,903.92</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2.25%</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2.44%</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>Using the formula New=Old×(1+growth rate), fill in the values for the cost of living for years 2, 4, and 5. Higher prices mean that Betty’s dollar cannot buy as much as it used to. In year 1, her raise gave her an extra $1000, but the cost of living rose by $890. Using the numbers from the tables above, fill in the values for the Salary and Cost of living columns. Then calculate the values for the salary/cost of living ratio column. Then multiply each of those numbers by 50,000 to find the Real Salary. Use years 1 and 3 to double check.</p>
+<table class="caption-top table">
+<caption>Salary, cost of living, and real salary</caption>
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Year</th>
+<th style="text-align: right;">Salary</th>
+<th style="text-align: right;">Cost of living</th>
+<th style="text-align: right;">Salary / cost of living</th>
+<th style="text-align: right;">Real salary = ratio × 50,000</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">$50,000.00</td>
+<td style="text-align: right;">$50,000.00</td>
+<td style="text-align: right;">1.000000</td>
+<td style="text-align: right;">$50,000.00</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$51,000.00</td>
+<td style="text-align: right;">$50,890.00</td>
+<td style="text-align: right;">1.002162</td>
+<td style="text-align: right;">$50,108.08</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">$53,060.00</td>
+<td style="text-align: right;">$52,903.92</td>
+<td style="text-align: right;">1.002950</td>
+<td style="text-align: right;">$50,147.52</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>In real terms, in terms of the goods and services you could buy, your salary did not rise by the full $1000. You can figure out a ratio. If your salary was just enough to pay for your expenses in year 0, then the ratio of your salary to your cost of living was 50000/50000 = 1.00. The next year, your salary was $51,000 and the cost of living was $50,890, so the ratio of salary to cost of living was $51,000 / $50,890 = 1.002162.<br>
+Using the Real Salary numbers from the table above and the formula growth rate=(New-Old)/Old×100%, fill in the real raise column. Use years 1 and 3 to double check.</p>
+<table class="caption-top table">
+<caption>Real salary and real raise</caption>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Year</th>
+<th style="text-align: right;">Real salary</th>
+<th style="text-align: right;">Real raise</th>
+<th style="text-align: left;">Who gains purchasing power?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">$50,000.00</td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$50,108.08</td>
+<td style="text-align: right;">0.216%</td>
+<td style="text-align: left;">Worker</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">$50,147.52</td>
+<td style="text-align: right;">−0.275%</td>
+<td style="text-align: left;">Boss</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+<p>If the worker’s real raise is positive, the worker gains purchasing power. If the real raise is negative, the boss gains purchasing power. Fill in the last column with that information.</p>
+<p><strong>Nominal raise</strong> is the increase in the number of dollars you get paid.</p>
+<p><strong>Real raise</strong> is the increase in the amount of goods and services you can buy.</p>
+<p>Does this mean inflation is unfair? Most economists would agree that unpredictable inflation is unfair. If inflation is pretty predictable, then you can arrange for the annual raises to be adjusted to the predictable rate of inflation, and everyone knows exactly what will happen to wages. For example, if you know inflation will be around 2% and you want 1% real raises, you can write the contract so that nominal raises are 3%: everyone will probably agree that is fair. But if inflation is unpredictable (and could be 10% one year, -3% the following year) real purchasing power will be redistributed randomly between workers and employers in a way that does not follow any economic rationality.</p>
+</section>
+<section id="redistribution-from-tax-payers-to-the-government" class="level2" data-number="18.5">
+<h2 data-number="18.5" class="anchored" data-anchor-id="redistribution-from-tax-payers-to-the-government"><span class="header-section-number">18.5</span> Redistribution from tax payers to the government</h2>
+<table class="caption-top table">
+<caption>Low and high income over time</caption>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Year</th>
+<th style="text-align: right;">Low income</th>
+<th style="text-align: right;">High income</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">$9,500</td>
+<td style="text-align: right;">$950,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$9,785</td>
+<td style="text-align: right;">$978,500</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>Suppose inflation is 3% and your income is going up every year by 3%, just to cover inflation. This means that you don’t get any more purchasing power (any more goods or services): your nominal income is rising, but not your real income. Fill in the numbers to the right: make Year 2 values 3% higher than Year 1 values.</p>
+<p>The United States, like many other countries, has a progressive tax system. It works something like this: the tax law might say that if you make less than $10,000 a year, you don’t have to pay taxes. Every dollar of taxable income between $10,000 and $1 million, gets taxed at 20% (so, if you make $50,000, you pay 0.2×40,000). And if you make more than $1,000,000 a year, you have to pay a special tax. Importantly, these tax thresholds are not “real” thresholds, but “nominal” thresholds: your tax liability changes when your income exceeds a particular dollar amount, irrespective of how many goods and services you can buy.</p>
+<p>The point is that as your income rises because of inflation, you are not any richer … but you fall into the higher tax bracket and you have to pay more in taxes. In the United States, to avoid “bracket creep”, the government has indexed most tax laws: the tax thresholds grow at the rate of inflation so that they represent the same quantity of goods and services. Indexation means adjusting a nominal quantity so that it grows with inflation.</p>
+</section>
+<section id="redistribution-between-borrowers-and-lenders" class="level2" data-number="18.6">
+<h2 data-number="18.6" class="anchored" data-anchor-id="redistribution-between-borrowers-and-lenders"><span class="header-section-number">18.6</span> Redistribution between borrowers and lenders</h2>
+<p>I am thinking about my kids’ college fund. I know college tuition rises faster than inflation, so I figure I need a 3% real return on my wealth. Suppose my bank offered me this plan: “Deposit your $10,000 now, and we will pay you 5% every year. Since inflation is expected to be 2%, that will protect you against inflation and give you a 3% real return.” That’s good, right? It seems to eliminate the uncertainty.</p>
+<table class="caption-top table">
+<caption>Nominal and real bank balances</caption>
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Year</th>
+<th style="text-align: right;">Nominal interest rate</th>
+<th style="text-align: right;">Nominal bank balance</th>
+<th style="text-align: right;">Inflation rate</th>
+<th style="text-align: right;">Real bank balance</th>
+<th style="text-align: right;">Real interest rate</th>
+<th style="text-align: left;">Who wins?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">$10,000</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">$10,000</td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">$10,500</td>
+<td style="text-align: right;">2.29%</td>
+<td style="text-align: right;">$10,265</td>
+<td style="text-align: right;">2.61%</td>
+<td style="text-align: left;">Bank</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">$11,025</td>
+<td style="text-align: right;">1.98%</td>
+<td style="text-align: right;">$10,569</td>
+<td style="text-align: right;">3.02%</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">$11,576</td>
+<td style="text-align: right;">1.76%</td>
+<td style="text-align: right;">$10,906</td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+<p>Every time inflation rises above expected inflation, people on fixed incomes lose; people on variable incomes win. The problem here is that the bank has promised you a nominal interest rate of 5% but what you really care about is the real interest rate. If inflation is what you expected, that gives you a 3% real return. But what if inflation is more than expected? What if it is less than expected?</p>
+<p><strong>Nominal interest rate</strong>: increase in the dollar value of your asset.</p>
+<p><strong>Real interest rate</strong>: real increase in the purchasing power of your asset.</p>
+<p>What is the relation between real interest rates and nominal interest rates?</p>
+<p><span class="math display">\[
+\begin{aligned}
+real\ interest\ rate&amp;\approx nominal\ interest\ rate-inflation\\
+r&amp;\approx i-π
+\end{aligned}
+\]</span></p>
+<p>For this reason, people pay a great deal of attention to forecasts of inflation and try to develop very rational, very well-informed expectations of inflation. If you only have $150 in the bank and live mostly by working, you may not care so much, but if you are in charge of a $100,0000,000 portfolio and you make a living by generating income out of that portfolio, you are obsessed with expected future inflation. This is a popular measure of the market’s expectation of inflation over the next ten years.</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22r5s&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+<p>Notice that in the United States people have expected inflation to be close to 2 percent for a long time.<br>
+Some consequences of being obsessed with expected future inflation:</p>
+<table class="caption-top table">
+<caption>Expected inflation, real and nominal interest rates</caption>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Expected inflation</th>
+<th style="text-align: right;">Real interest rate</th>
+<th style="text-align: right;">Nominal interest rate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1%</td>
+<td style="text-align: right;">2%</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2%</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;"></td>
+<td style="text-align: right;">2%</td>
+<td style="text-align: right;">5%</td>
+</tr>
+</tbody>
+</table>
+<p>Inflation expectations don’t change often. But when they do change, financial institutions quickly adjust the nominal interest rate. The idea is that they will change the nominal interest rate so that <span class="math inline">\(i=r+π^e\)</span></p>
+<section id="the-fisher-effect" class="level3 deeper" data-number="18.6.1">
+<h3 data-number="18.6.1" class="anchored" data-anchor-id="the-fisher-effect"><span class="header-section-number">18.6.1</span> The Fisher Effect</h3>
+<p>In the long run, changes in expected inflation are fully reflected in changes in the nominal interest rate. In the short run, real interest rates may very well be affected by monetary policy. Monetary policy changes nominal interest rates; if expected inflation barely changes =&gt; real interest rates change. In the long run, real interest rates tend to be fairly unaffected by monetary policy, and determined by other things such as the productivity of capital goods and people’s willingness to save and invest. This means that, in the long run, changes in inflation rates will be fully reflected in changes in nominal interest rates, which is called the Fisher Effect.</p>
+<p>Unexpected inflation can be so devastating that the government created a special kind of financial instrument that guarantees a particular real interest rate. In the graph below, the interest rate on a US government bond that guarantees a nominal interest rate is in blue; the interest rate on an “inflation-indexed” government bond (that is, the one that guarantees a real interest rate) is in red.</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22r5z&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</section>
+</section>
+<section id="the-problem-of-deflation" class="level2" data-number="18.7">
+<h2 data-number="18.7" class="anchored" data-anchor-id="the-problem-of-deflation"><span class="header-section-number">18.7</span> The Problem of Deflation</h2>
+<p><strong>Deflation</strong> is a generalized and sustained fall in the price level. A negative rate of growth of prices. Life gets cheaper. Look at this graph: when did the United States have periods of deflation? Do you see any pattern?</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22gHJ&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+<p>Deflation typically happens when the economy is in seriously bad shape, like the Great Depression in the graph above.</p>
+<div class="keyidea">
+<p>If inflation falls below expected inflation, people on variable incomes suffer; people on fixed incomes gain.</p>
+</div>
+<p>If you are a small business owner or a borrower, deflation is bad for you. Suppose I borrow $100,000 to buy a house. The interest rate is 5%, and I have to pay the house back in 10 years. Excel quickly tells you that the nominal payment is $12,950. How much is that worth in real dollars?</p>
+<table class="caption-top table">
+<caption>Real value of a fixed nominal debt payment</caption>
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Year</th>
+<th style="text-align: right;">Nominal payment</th>
+<th style="text-align: right;">CPI</th>
+<th style="text-align: right;">Real payment = nominal payment / CPI</th>
+<th style="text-align: left;">Comment</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">0</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>A period of inflation</em></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: right;">$12,950</td>
+<td style="text-align: right;">102</td>
+<td style="text-align: right;">$12,697</td>
+<td style="text-align: left;">Inflation makes debt get lighter</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: right;">$12,950</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: right;">$12,950</td>
+<td style="text-align: right;">106</td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: right;">$12,950</td>
+<td style="text-align: right;">108</td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>A period of deflation</em></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">5</td>
+<td style="text-align: right;">$12,950</td>
+<td style="text-align: right;">102</td>
+<td style="text-align: right;">$12,697</td>
+<td style="text-align: left;">Deflation makes the debt burden get heavier</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">6</td>
+<td style="text-align: right;">$12,950</td>
+<td style="text-align: right;">96</td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">7</td>
+<td style="text-align: right;">$12,950</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">8</td>
+<td style="text-align: right;">$12,950</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: right;"></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+<p>A famous American economist, Irving Fisher, suggested that the Great Depression was so bad because as prices fell, debt burdens got heavier, causing bankruptcies and foreclosures. How can I plan like this?</p>
+</section>
+<section id="interference-with-long-run-planning" class="level2" data-number="18.8">
+<h2 data-number="18.8" class="anchored" data-anchor-id="interference-with-long-run-planning"><span class="header-section-number">18.8</span> Interference with Long-Run Planning</h2>
+<p>In hyperinflations, you cannot plan for the future. For example, I will retire someday. When I am retired, I will continue buying food and paying for electricity, but my income will be severely limited, and mostly dependent on how much I have saved. How much should I save today?</p>
+<section id="planning-for-retirement" class="level3 deeper" data-number="18.8.1">
+<h3 data-number="18.8.1" class="anchored" data-anchor-id="planning-for-retirement"><span class="header-section-number">18.8.1</span> Planning for Retirement</h3>
+<p>Go here <a href="https://www.marketwatch.com/retirement/tools/retirement-planning-calculator" class="uri">https://www.marketwatch.com/retirement/tools/retirement-planning-calculator</a>, or google “retirement planner” and look for the MarketWatch tool.</p>
+<ul>
+<li><p>Suppose you start saving for retirement when you graduate from college at age 22 (move the slider at the top to 22). Suppose you are responsible and you save 10% of your salary.</p></li>
+<li><p>What’s your major? Go here <a href="https://www.payscale.com/college-salary-report/majors-that-pay-you-back/bachelors" class="uri">https://www.payscale.com/college-salary-report/majors-that-pay-you-back/bachelors</a> and search your major. (Search for economics first.) Enter your “early career pay” in the retirement planner.</p></li>
+<li><p>Under Retirement Spending, click the “or estimate this” button and select the assumption you are most comfortable with.</p></li>
+<li><p>Under Advanced Settings, you are asked to decide how long you think you will live, what raises you think you will get, what your taxes and investment returns are likely to be.</p></li>
+<li><p>Also under Advanced Settings, make some Inflation Assumptions: guesses as to how much things will cost in the future.</p></li>
+</ul>
+</section>
+<p>Some people do not think too much about the future (and get in serious trouble). Others think about the future, but more or less conventionally: they just follow what everyone else does and assume that it will work out. Others do so explicitly. The richer you are (or if you are a large corporation with a finance staff) the more explicit you are about your assumptions. And assumptions about future inflation are key to making these plans.</p>
+<p>But when inflation is high and volatile, you can’t come up with any estimate of what things might cost. You live much more day-to-day, running from one inflation shelter to another.</p>
+</section>
+<section id="the-core-rate-of-inflation" class="level2" data-number="18.9">
+<h2 data-number="18.9" class="anchored" data-anchor-id="the-core-rate-of-inflation"><span class="header-section-number">18.9</span> The Core Rate of Inflation</h2>
+<p>Any modern Central Bank is going to take the control of inflation as its primary obligation. Often this requires imposing painful recessions and high unemployment (to bring inflation down) or lowering interest rates (to bring inflation back to target). But, as important as it is for the CB not to let inflation go without getting it on track, it is important for the CB not to overreact. Short lived inflation bursts often happen due to one-time shocks to the price of oil. This is significant because oil prices change often due to financial speculation and geopolitical considerations; oil-price shocks are typically quickly reversed; oil prices are important for gasoline prices … which are in turn important for food prices. The conclusion is that food-and-energy prices are far more volatile than the prices of nearly everything else. Shocks to these prices tend to be short lived and quickly reversed.</p>
+<p>The press often makes a distinction between the core rate of inflation and the headline rate of inflation.</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22r6A&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+<p>Headline inflation: appears in the top line of the BLS table. It’s the rate of growth of the CPI that includes prices on all goods bought by the typical urban consumer, and it shows up in blue in the graph above.</p>
+<p>Core inflation: The rate of growth of the CPI that includes prices on all goods bought by the typical urban consumer… except for prices of food and energy, and it shows up in red in the graph above.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -872,8 +1529,8 @@ ul.task-list li input[type="checkbox"] {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./20-RealExchangeRate.html" class="pagination-link" aria-label="The real exchange rate and purchasing power parity">
-        <span class="nav-page-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./19-MeasuringInflation.html" class="pagination-link" aria-label="Measuring Inflation">
+        <span class="nav-page-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Measuring Inflation</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
