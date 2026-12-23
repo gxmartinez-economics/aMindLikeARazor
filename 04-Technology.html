@@ -27,7 +27,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -345,27 +364,13 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#where-technology-comes-from-peoples-innovation-and-knowledge" id="toc-where-technology-comes-from-peoples-innovation-and-knowledge" class="nav-link" data-scroll-target="#where-technology-comes-from-peoples-innovation-and-knowledge"><span class="header-section-number">4.4</span> Where technology comes from: people’s innovation and knowledge</a>
   <ul class="collapse">
   <li><a href="#entrepreneurs" id="toc-entrepreneurs" class="nav-link" data-scroll-target="#entrepreneurs"><span class="header-section-number">4.4.1</span> Entrepreneurs</a></li>
-  <li><a href="#a-very-brief-history-of-technology" id="toc-a-very-brief-history-of-technology" class="nav-link" data-scroll-target="#a-very-brief-history-of-technology"><span class="header-section-number">4.4.2</span> A very brief history of technology</a></li>
-  <li><a href="#catching-up-versus-advancing-the-technological-frontier" id="toc-catching-up-versus-advancing-the-technological-frontier" class="nav-link" data-scroll-target="#catching-up-versus-advancing-the-technological-frontier"><span class="header-section-number">4.4.3</span> Catching up versus advancing the technological frontier</a></li>
   </ul></li>
-  <li><a href="#new-growth-theory" id="toc-new-growth-theory" class="nav-link" data-scroll-target="#new-growth-theory"><span class="header-section-number">4.5</span> New Growth Theory</a></li>
-  <li><a href="#technology-and-population" id="toc-technology-and-population" class="nav-link" data-scroll-target="#technology-and-population"><span class="header-section-number">4.6</span> Technology and population</a>
+  <li><a href="#financing-research-and-development" id="toc-financing-research-and-development" class="nav-link" data-scroll-target="#financing-research-and-development"><span class="header-section-number">4.5</span> Financing Research and Development</a></li>
+  <li><a href="#a-very-brief-history-of-technology" id="toc-a-very-brief-history-of-technology" class="nav-link" data-scroll-target="#a-very-brief-history-of-technology"><span class="header-section-number">4.6</span> A very brief history of technology</a>
   <ul class="collapse">
-  <li><a href="#ester-boserup" id="toc-ester-boserup" class="nav-link" data-scroll-target="#ester-boserup"><span class="header-section-number">4.6.1</span> Ester Boserup</a></li>
-  <li><a href="#kremer-and-jones" id="toc-kremer-and-jones" class="nav-link" data-scroll-target="#kremer-and-jones"><span class="header-section-number">4.6.2</span> Kremer and Jones</a></li>
+  <li><a href="#catching-up-versus-advancing-the-technological-frontier" id="toc-catching-up-versus-advancing-the-technological-frontier" class="nav-link" data-scroll-target="#catching-up-versus-advancing-the-technological-frontier"><span class="header-section-number">4.6.1</span> Catching up versus advancing the technological frontier</a></li>
   </ul></li>
-  <li><a href="#does-technology-augment-or-displace-labor" id="toc-does-technology-augment-or-displace-labor" class="nav-link" data-scroll-target="#does-technology-augment-or-displace-labor"><span class="header-section-number">4.7</span> Does technology augment or displace labor?</a></li>
-  <li><a href="#artificial-intelligence" id="toc-artificial-intelligence" class="nav-link" data-scroll-target="#artificial-intelligence"><span class="header-section-number">4.8</span> Artificial Intelligence</a>
-  <ul class="collapse">
-  <li><a href="#pro-worker-ai" id="toc-pro-worker-ai" class="nav-link" data-scroll-target="#pro-worker-ai"><span class="header-section-number">4.8.1</span> Pro-Worker AI</a></li>
-  </ul></li>
-  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">4.9</span> Summary</a>
-  <ul class="collapse">
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">4.9.1</span> Exercises</a></li>
-  <li><a href="#interpret-the-data" id="toc-interpret-the-data" class="nav-link" data-scroll-target="#interpret-the-data"><span class="header-section-number">4.9.2</span> Interpret the data</a></li>
-  <li><a href="#think-about-it" id="toc-think-about-it" class="nav-link" data-scroll-target="#think-about-it"><span class="header-section-number">4.9.3</span> Think about it</a></li>
-  <li><a href="#try-it-yourself" id="toc-try-it-yourself" class="nav-link" data-scroll-target="#try-it-yourself"><span class="header-section-number">4.9.4</span> Try it yourself</a></li>
-  </ul></li>
+  <li><a href="#new-growth-theory" id="toc-new-growth-theory" class="nav-link" data-scroll-target="#new-growth-theory"><span class="header-section-number">4.7</span> New Growth Theory</a></li>
   </ul>
 </nav>
     </div>
@@ -426,11 +431,34 @@ Figure&nbsp;4.1
 </section>
 <section id="what-is-technology" class="level2" data-number="4.2">
 <h2 data-number="4.2" class="anchored" data-anchor-id="what-is-technology"><span class="header-section-number">4.2</span> What is technology</h2>
-<p>One way to understand what technology is would be to see what happens when technology changes: when we have technological innovation. Economist Joseph A. Schumpeter identified five kinds of innovation: 1. Product: The introduction of a new good or service. 2. Process: The introduction of a new method of production. 3. Business model: The opening of a new market (a new audience for your good or service). 4. Source of supply: The conquest of a new source of supply of raw materials or half-manufactured goods. 5. Mergers &amp; divestments: The carrying out of the new organization of any industry: changes in competition. Innovation depends on people willing to take the risk of sinking money and effort into an untested way of doing things. People will do so if the Expected Marginal Benefit of the innovation exceeds the Expected Marginal Cost. They ask questions such as • Will the effort actually yield the desired fruits? (The “fertility” of the effort.) o Will the research produce the new product? o Will our inventiveness result in a new way of doing things? o Will our sales efforts open up a new market? o Will our exploration help us actually find new resources (e.g., oil) there? o Will the merger produce synergies (complementarities)? Will the divestment simplify our focus? • Will we be able to be paid for our results? (The “appropriability” of the effort.) o Will someone copy our invention and deny us the competitive advantage? o Will our new way of doing things become the new standard for the industry, taking our edge? o Will others also jump into the same market? o Will others also exploit the same resource (e.g., tap the same oil deposit)? o Will other companies also merge, matching our strength? Will others also divest, matching our focus?</p>
+<p>One way to understand what technology is would be to see what happens when technology changes: when we have technological innovation. Economist Joseph A. Schumpeter identified five kinds of innovation:</p>
+<ol type="1">
+<li><p>Product: The introduction of a new good or service.</p></li>
+<li><p>Process: The introduction of a new method of production.</p></li>
+<li><p>Business model: The opening of a new market (a new audience for your good or service).</p></li>
+<li><p>Source of supply: The conquest of a new source of supply of raw materials or half-manufactured goods.</p></li>
+<li><p>Mergers &amp; divestments: The carrying out of the new organization of any industry: changes in competition.</p></li>
+</ol>
+<p>Innovation depends on people willing to take the risk of sinking money and effort into an untested way of doing things. People will do so if the Expected Marginal Benefit of the innovation exceeds the Expected Marginal Cost. They ask questions such as</p>
+<ul>
+<li><p>Will the effort actually yield the desired fruits? (The “fertility” of the effort.)</p>
+<ul>
+<li><p>Will the research produce the new product? o Will our inventiveness result in a new way of doing things?</p></li>
+<li><p>Will our sales efforts open up a new market? o Will our exploration help us actually find new resources (e.g., oil) there? o Will the merger produce synergies (complementarities)? Will the divestment simplify our focus?</p></li>
+</ul></li>
+<li><p>Will we be able to be paid for our results? (The “appropriability” of the effort.)</p>
+<ul>
+<li><p>Will someone copy our invention and deny us the competitive advantage?</p></li>
+<li><p>Will our new way of doing things become the new standard for the industry, taking our edge?</p></li>
+<li><p>Will others also jump into the same market?</p></li>
+<li><p>Will others also exploit the same resource (e.g., tap the same oil deposit)?</p></li>
+<li><p>Will other companies also merge, matching our strength? Will others also divest, matching our focus?</p></li>
+</ul></li>
+</ul>
 <div class="keyidea">
 <p><strong>Technology</strong> is the body of knowledge that a society has regarding to combine inputs to produce output. Better technology yields more output, or better output, from the same land, labor and capital.</p>
 </div>
-<p>non-rivalry</p>
+<p>Technology has some aspects of a public good. It is non-rivalrous (your using it does not prevent me from using it) and it is at least partly non-excludable (it is hard to prevent you from using a technology that you have learned, although copyright and patent lawsuits are intended to make it hard).</p>
 <div class="example">
 <p>Field rotation in agriculture is a very good example. If farmers grow exactly the same crop on the same fields year after year, the result is nutrient depletion, pests and disease, and reliance purchased inputs (especially pesticides and fertilizer), which eventually bring productivity down. Very early, Mediterranean farmers switched to a two-field system: divide the land into two arable fields. Plant barley in one, leave the other one uncultivated (“fallow”) until the next season (and hopefully use it for cattle grazing and manuring), then switch fields. Surely leaving land uncultivated must have seemed like madness for farmers living on the edge of starvation: but for those who did it, the productivity of their land increased.</p>
 <p>Around the 8th century, farmers in northern Europe switched to a three-field system, which cut the idle land from one half to one third. A field might have a winter crop (wheat, rye or barley) in one year, a spring crop (oats, peas or beans), in the next, and lay fallow in the third. The other two fields rotated. This meant that your farm always had fields producing both kinds of crops (more diversification to protect against risk of one crop failing). Peas and beans provide nitrogen, strengthening the soil and improving human diet. Oats fed horses, which (once the padded collar was introduced) could replace slow oxen.</p>
@@ -483,79 +511,88 @@ Note
 </div>
 </div>
 <p>Entrepreneurs need to be complemented by managers. A definition of a manager is “someone who solves business problems.” More precisely, you can say that managers Plan (look ahead to deal with probable events, worrying about contingencies and crossing all t’s), organize (e.g., assign tasks, provide resources), command (communicate clearly and provide motivation), coordinate (bring forth collaboration among the people in the business), control (establish standards, monitor performance, take corrective action) Many entrepreneurs are also very good managers, and many managers act entrepreneurially. But not always. These are very different – sometimes opposed – skills and talents.</p>
-<p>A key contributor to entrepreneurship that is under the control of government is regulation of business and property rights.&nbsp; Does business regulation enhance business activity, or does it constrain it?&nbsp; Does it help entrepreneurs discover new profit opportunities, or does it prevent entrepreneurs from pursuing profits?</p>
-<p>One such set of laws and regulations governs the Starting of Businesses.&nbsp; In some countries, starting a business is very hard, either because the government has a morass of rules and regulations to make it difficult or because the government doesn’t have a good system of recording the starting of a business.&nbsp; In such countries, anarchy rules.</p>
+<p>A key contributor to entrepreneurship that is under the control of government is regulation of business and property rights.Does business regulation enhance business activity, or does it constrain it?Does it help entrepreneurs discover new profit opportunities, or does it prevent entrepreneurs from pursuing profits?</p>
+<p>One such set of laws and regulations governs the Starting of Businesses.In some countries, starting a business is very hard, either because the government has a morass of rules and regulations to make it difficult or because the government doesn’t have a good system of recording the starting of a business.In such countries, anarchy rules.</p>
 <p>In countries where starting businesses is easier, starting a business</p>
-<p>is less expensive</p>
-<p>involves fewer procedures</p>
-<p>takes less time</p>
-<p>there are fewer opportunities for bribery and corruption</p>
+<ul>
+<li><p>is less expensive</p></li>
+<li><p>involves fewer procedures</p></li>
+<li><p>takes less time</p></li>
+<li><p>there are fewer opportunities for bribery and corruption</p></li>
+</ul>
 <p>Rich countries make it easier to start a business and are more business-friendly.</p>
 <p><img src="images/clipboard-505950933.png" class="img-fluid"></p>
 <p><img src="images/clipboard-1685404206.png" class="img-fluid"></p>
-<p>One reason is that countries that more business-friendly countries are more open to change (new products, new processes, new business models, new sources of supply, new organizations of industry).&nbsp; Because they are more open to change, they have less income inequality.&nbsp; This is what the data shows: in countries where starting a business is easiest, the share of income held by the richest 10% is lowest and the share of income held by the poor is highest.</p>
+<p>One reason is that countries that more business-friendly countries are more open to change (new products, new processes, new business models, new sources of supply, new organizations of industry).Because they are more open to change, they have less income inequality.This is what the data shows: in countries where starting a business is easiest, the share of income held by the richest 10% is lowest and the share of income held by the poor is highest.</p>
 <p><img src="images/clipboard-2908413658.png" class="img-fluid"></p>
 <p><img src="images/clipboard-1139474277.png" class="img-fluid"></p>
 </section>
-<section id="a-very-brief-history-of-technology" class="level3" data-number="4.4.2">
-<h3 data-number="4.4.2" class="anchored" data-anchor-id="a-very-brief-history-of-technology"><span class="header-section-number">4.4.2</span> A very brief history of technology</h3>
+</section>
+<section id="financing-research-and-development" class="level2" data-number="4.5">
+<h2 data-number="4.5" class="anchored" data-anchor-id="financing-research-and-development"><span class="header-section-number">4.5</span> Financing Research and Development</h2>
+<p>It is comparatively easy for a banker to finance trade: you can see what you are buying. It is a bit harder to finance long-term capital investment, because the profits, if they come, will come years from now. Financing takes several forms:</p>
+<ul>
+<li><p><strong>Internal funds:</strong> retained profits, the founder’s savings</p></li>
+<li><p><strong>Debt:</strong> bank loans and bonds, with fixed repayments</p></li>
+<li><p><strong>Equity:</strong> angel investors, venture capital, and stock issues, which share losses and gains</p></li>
+<li><p><strong>Public support:</strong> grants and tax credits</p></li>
+</ul>
+<p>It is even harder to finance innovation. The research-and-development activity may never, in fact, produce a viable product. But R&amp;D might involve large amounts of money, far more than the inventor has it her disposal. R&amp;D is harder to finance than machines or buildings for several reasons. Returns are highly uncertain: many projects fail, even if a few succeed spectacularly. Much of the spending pays scientists and engineers, creating knowledge that resides partly in their heads and may leave with them <span class="citation" data-cites="hall2010">(<a href="43-references.html#ref-hall2010" role="doc-biblioref">Hall and Lerner 2010</a>)</span>. That knowledge makes poor collateral, unlike a truck or warehouse, which a lender can seize and resell.</p>
+<p>In general, the financial system gathers funds, evaluates projects, and spreads risk. The job of finance is to convince potential sources of funds that their money will not be wasted: this is harder to do when the project has not even been invented yet. Thus a vibrant financial sector knows how to identify promising ideas and allocate funds to it. Without many people with deep pockets and an imaginative vision, research and innovation are largely limited to what inventors and established firms can pay for themselves.</p>
+<p>Information is also lopsided. Innovators know more than financiers about a project’s prospects, yet revealing details may help competitors. Outside investors therefore demand a higher return, or refuse to invest. The problem is especially serious for young, small firms, and venture capital only partly solves it.</p>
+</section>
+<section id="a-very-brief-history-of-technology" class="level2" data-number="4.6">
+<h2 data-number="4.6" class="anchored" data-anchor-id="a-very-brief-history-of-technology"><span class="header-section-number">4.6</span> A very brief history of technology</h2>
 <p>Metalworking, writing, irrigation, concrete, engineering, silk, tea, gunpowder, and the compass: where would we be today without them? These were all fairly advanced by the time of the Roman empire. The Middle Ages saw dramatic innovations such as the horse stirrup, the heavy plow, and water power.</p>
 <p>Consider the heavy plow, which broke through around 1000 A.D. It replaced what was essentially a stick dragged by a horse a wheeled iron blade with a curved board to turn over the soil, cutting through dense clay. At the same time, farmers began to switch from a two-field to a three-field system (so that only one-third of the land lay unused each year). The result was a increase in agricultural productivity between 33 and 50 percent.</p>
 <p>In 1968, butterfly expert Paul Ehrlich predicted a “population bomb” that would bring mass starvation in India. But, in part due to the Green Revolution, India became self-sufficient in food by 1971 and global wheat yields tripled between 1960 and 2000.</p>
 <p><img src="images/HistoryOfTechnology.png" class="img-fluid"></p>
-</section>
-<section id="catching-up-versus-advancing-the-technological-frontier" class="level3" data-number="4.4.3">
-<h3 data-number="4.4.3" class="anchored" data-anchor-id="catching-up-versus-advancing-the-technological-frontier"><span class="header-section-number">4.4.3</span> Catching up versus advancing the technological frontier</h3>
+<section id="catching-up-versus-advancing-the-technological-frontier" class="level3" data-number="4.6.1">
+<h3 data-number="4.6.1" class="anchored" data-anchor-id="catching-up-versus-advancing-the-technological-frontier"><span class="header-section-number">4.6.1</span> Catching up versus advancing the technological frontier</h3>
 <p>People will devote money and effort into Research and Development if they expect their efforts to be Fruitful of results (are there complementary inventions, infrastructure, or educated workers?) and if they expect the results to become their Property: how hard is it to copy an invention (is it technically difficult)? Is the innovation a secret?</p>
-<p>The most important way that a government can promote technological development is by having patent or copyright laws to prevent copying.&nbsp; This ensures that the profits from an innovation benefit the innovator.</p>
-<p>“<em>The Congress shall have Power … to promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries</em>.”&nbsp; U.S. Constitution, Article 1, 8, 8.</p>
+<p>The most important way that a government can promote technological development is by having patent or copyright laws to prevent copying.This ensures that the profits from an innovation benefit the innovator.</p>
+<p>“<em>The Congress shall have Power … to promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries</em>.”U.S. Constitution, Article 1, 8, 8.</p>
 <p>“Copyright is a creation of law in each country, and therefore there is no such thing as an international copyright law. Nevertheless, nearly 180 countries have ratified a treaty – the Berne Convention, administered by the World Intellectual Property Organization (WIPO) – that sets a minimum set of standards for the protection of the rights of the creators of copyrighted works around the world.”<a href="#_ftn1">[1]</a></p>
 <p><a href="#_ftnref1">[1]</a> https://www.rightsdirect.com/international-copyright-basics/</p>
 </section>
 </section>
-<section id="new-growth-theory" class="level2" data-number="4.5">
-<h2 data-number="4.5" class="anchored" data-anchor-id="new-growth-theory"><span class="header-section-number">4.5</span> New Growth Theory</h2>
-<p>Robert Solow’s 1956 paper started what is called “Neo-classical Growth Theory” (for which he got the 1987 Nobel Prize in Economics).&nbsp; Its main conclusion was to prove that (a) capital accumulation could not explain long-term growth and (b) technological progress had to be the main driver.&nbsp; But Solow’s theory did not explain where technological progress came from.</p>
-<p>New growth theory (started by Paul Romer, who got the 2018 Economics Nobel) emphasizes the role of technology rather than capital in the growth process.&nbsp; Technology is the result of investment in creating technology (research and development).&nbsp; Technology is more complicated than capital.&nbsp; When you invest in capital (say, a building) you know what you are getting: a building.&nbsp; But if you invest in research and development, by definition, you don’t know how whether you will get a large technological breakthroughs with little investment or whether a large amounts of investment will guarantee finding good ideas.&nbsp;</p>
-<p>Moreover, increases in technology often have enormous positive spillover effects: technological advances in one sector of the economy lead to advances in completely different sectors.&nbsp; For example, military research in computers led to the mainframe, the personal computer, the internet, etc.</p>
-<p>Part of the explanation is <em>learning by doing</em> – improving the methods of production through experience.&nbsp; Learning by doing increases the productivity of workers, which counteracts the law of diminishing marginal productivity.&nbsp; A different explanation is that technology is <em>non-rival</em>: your enjoyment of a superior technology does not reduce my enjoyment of it.&nbsp; Indeed, because of <em>network effects</em>, the fact that technology is more widespread might make it <em>more</em> valuable: the use of a good by one individual (e.g., a chatting app, or a money-transfer app) makes that technology more valuable to other people … and much cheaper to acquire, which counteracts diminishing returns.</p>
-<p>The surprising effect is that higher population density may be <em>good</em> for growth.&nbsp; Denser networks mean more interaction and more idea-generation.&nbsp; This is the key idea behind Michael Kremer 2019 Nobel Prize.</p>
-</section>
-<section id="technology-and-population" class="level2" data-number="4.6">
-<h2 data-number="4.6" class="anchored" data-anchor-id="technology-and-population"><span class="header-section-number">4.6</span> Technology and population</h2>
-<section id="ester-boserup" class="level3" data-number="4.6.1">
-<h3 data-number="4.6.1" class="anchored" data-anchor-id="ester-boserup"><span class="header-section-number">4.6.1</span> Ester Boserup</h3>
-</section>
-<section id="kremer-and-jones" class="level3" data-number="4.6.2">
-<h3 data-number="4.6.2" class="anchored" data-anchor-id="kremer-and-jones"><span class="header-section-number">4.6.2</span> Kremer and Jones</h3>
-</section>
-</section>
-<section id="does-technology-augment-or-displace-labor" class="level2" data-number="4.7">
-<h2 data-number="4.7" class="anchored" data-anchor-id="does-technology-augment-or-displace-labor"><span class="header-section-number">4.7</span> Does technology augment or displace labor?</h2>
-</section>
-<section id="artificial-intelligence" class="level2" data-number="4.8">
-<h2 data-number="4.8" class="anchored" data-anchor-id="artificial-intelligence"><span class="header-section-number">4.8</span> Artificial Intelligence</h2>
-<section id="pro-worker-ai" class="level3" data-number="4.8.1">
-<h3 data-number="4.8.1" class="anchored" data-anchor-id="pro-worker-ai"><span class="header-section-number">4.8.1</span> Pro-Worker AI</h3>
-</section>
-</section>
-<section id="summary" class="level2" data-number="4.9">
-<h2 data-number="4.9" class="anchored" data-anchor-id="summary"><span class="header-section-number">4.9</span> Summary</h2>
-<p>Over the last hundred years, about 33% of economic growth in the United States came from having more people. About 32% comes from the accumulation of capital (both machines and education). And about 35% comes from improvements in technology and productivity. Improvements in technology, in turn, made capital productive and supported population growth.</p>
-<section id="exercises" class="level3" data-number="4.9.1">
-<h3 data-number="4.9.1" class="anchored" data-anchor-id="exercises"><span class="header-section-number">4.9.1</span> Exercises</h3>
-</section>
-<section id="interpret-the-data" class="level3" data-number="4.9.2">
-<h3 data-number="4.9.2" class="anchored" data-anchor-id="interpret-the-data"><span class="header-section-number">4.9.2</span> Interpret the data</h3>
-</section>
-<section id="think-about-it" class="level3" data-number="4.9.3">
-<h3 data-number="4.9.3" class="anchored" data-anchor-id="think-about-it"><span class="header-section-number">4.9.3</span> Think about it</h3>
-</section>
-<section id="try-it-yourself" class="level3" data-number="4.9.4">
-<h3 data-number="4.9.4" class="anchored" data-anchor-id="try-it-yourself"><span class="header-section-number">4.9.4</span> Try it yourself</h3>
+<section id="new-growth-theory" class="level2" data-number="4.7">
+<h2 data-number="4.7" class="anchored" data-anchor-id="new-growth-theory"><span class="header-section-number">4.7</span> New Growth Theory</h2>
+<p>Robert Solow’s 1956 paper started what is called “Neo-classical Growth Theory” (for which he got the 1987 Nobel Prize in Economics).Its main conclusion was to prove that (a) capital accumulation could not explain long-term growth and (b) technological progress had to be the main driver.But Solow’s theory did not explain where technological progress came from.</p>
+<p>New growth theory (started by Paul Romer, who got the 2018 Economics Nobel) emphasizes the role of technology rather than capital in the growth process.Technology is the result of investment in creating technology (research and development).Technology is more complicated than capital.When you invest in capital (say, a building) you know what you are getting: a building.But if you invest in research and development, by definition, you don’t know how whether you will get a large technological breakthroughs with little investment or whether a large amounts of investment will guarantee finding good ideas.&nbsp;</p>
+<p>Moreover, increases in technology often have enormous positive spillover effects: technological advances in one sector of the economy lead to advances in completely different sectors.For example, military research in computers led to the mainframe, the personal computer, the internet, etc.</p>
+<p>Part of the explanation is <em>learning by doing</em> – improving the methods of production through experience.Learning by doing increases the productivity of workers, which counteracts the law of diminishing marginal productivity.A different explanation is that technology is <em>non-rival</em>: your enjoyment of a superior technology does not reduce my enjoyment of it.Indeed, because of <em>network effects</em>, the fact that technology is more widespread might make it <em>more</em> valuable: the use of a good by one individual (e.g., a chatting app, or a money-transfer app) makes that technology more valuable to other people … and much cheaper to acquire, which counteracts diminishing returns.</p>
+<p>The surprising effect is that higher population density may be <em>good</em> for growth. Denser networks mean more interaction and more idea-generation. This is the key idea behind Michael Kremer 2019 Nobel Prize.</p>
+<!--# ## Technology and population
+
+### Ester Boserup
+
+### Kremer and Jones
+
+## Does technology augment or displace labor?
+
+## Artificial Intelligence
+
+### Pro-Worker AI
+
+## Summary
+
+Over the last hundred years, about 33% of economic growth in the United States came from having more people. About 32% comes from the accumulation of capital (both machines and education). And about 35% comes from improvements in technology and productivity. Improvements in technology, in turn, made capital productive and supported population growth.
+
+## Exercises
+
+### Interpret the data
+
+### Think about it
+
+### Try it yourself  -->
 
 
-</section>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-hall2010" class="csl-entry" role="listitem">
+Hall, Bronwyn H, and Josh Lerner. 2010. <em>The Financing of r&amp;d and Innovation</em>. Vol. 1. Elsevier.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
