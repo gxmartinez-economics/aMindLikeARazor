@@ -27,6 +27,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -299,13 +334,19 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./18-PurchasingPower.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Purchasing power, contracts, and inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-MeasuringInflation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Measuring Inflation</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./20-RealExchangeRate.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
   </div>
 </li>
       </ul>
@@ -318,8 +359,14 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./22-ShocksAmplification.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Shocks and Amplification</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
   </div>
 </li>
       </ul>
@@ -358,7 +405,8 @@ window.Quarto = {
   <ul>
   <li><a href="#the-equation-of-exchange-and-velocity" id="toc-the-equation-of-exchange-and-velocity" class="nav-link active" data-scroll-target="#the-equation-of-exchange-and-velocity"><span class="header-section-number">17.1</span> The Equation of Exchange and Velocity</a></li>
   <li><a href="#the-quantity-theory-of-money-the-long-run-relation-between-money-and-prices" id="toc-the-quantity-theory-of-money-the-long-run-relation-between-money-and-prices" class="nav-link" data-scroll-target="#the-quantity-theory-of-money-the-long-run-relation-between-money-and-prices"><span class="header-section-number">17.2</span> The Quantity Theory of Money: the Long-Run Relation between Money and Prices</a></li>
-  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">17.3</span> Conclusion</a></li>
+  <li><a href="#testing-the-quantity-theory-of-money" id="toc-testing-the-quantity-theory-of-money" class="nav-link" data-scroll-target="#testing-the-quantity-theory-of-money"><span class="header-section-number">17.3</span> Testing the Quantity Theory of Money</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">17.4</span> Conclusion</a></li>
   </ul>
 </nav>
     </div>
@@ -393,13 +441,13 @@ window.Quarto = {
 <section id="the-equation-of-exchange-and-velocity" class="level2" data-number="17.1">
 <h2 data-number="17.1" class="anchored" data-anchor-id="the-equation-of-exchange-and-velocity"><span class="header-section-number">17.1</span> The Equation of Exchange and Velocity</h2>
 <p><strong>Money</strong> is something that everyone accepts in exchange for goods and services. <strong>Prices</strong> are the quantity of money you need in order to buy a good or a service. They are the ratio of money to stuff. What is the relation between the total quantity of money in a country, the price level, and GDP? If you don’t think about it too much, it might seem like the relation between the price level and the money supply should be something like “Price Level = Money supply divided by GDP”</p>
-<p>That was what a Frenchman named Jean Bodin thought in 1568. He noticed that prices in France had risen a great deal over the previews few decades and he found the explanation in the rise of the money supply. The Spanish conquest of South America had produced enormous amounts of silver and gold that were made into money. Since the productive capacity of Europe did not rise nearly as fast as gold and silver were discovered, the increase in the money supply merely led to higher prices. If you think that Bodin’s theory is true you think that the total amount of money in the economy is equal to the dollar value of all the goods and services we need to buy, “Money needed = price level times GDP.”</p>
+<p>That was what a Frenchman named <a href="https://www.hetwebsite.net/het/profiles/bodin.htm">Jean Bodin</a> thought in 1568. He noticed that prices in France had risen a great deal over the previews few decades and he found the explanation in the rise of the money supply. The Spanish conquest of South America had produced enormous amounts of silver and gold that were made into money. Since the productive capacity of Europe did not rise nearly as fast as gold and silver were discovered, the increase in the money supply merely led to higher prices. If you think that Bodin’s theory is true you think that the total amount of money in the economy is equal to the dollar value of all the goods and services we need to buy, “Money needed = price level times GDP.”</p>
 <p>But that can’t be right. We use our money more than one time every year. We probably use our money many times every year. The frequency with which we use our money is known as velocity.</p>
-<p><strong>Velocity</strong> is the average amount of times the total money supply circulates through the economy every year. The correct equation (due to philosopher John Locke) is called the <strong>Equation of Exchange</strong> and it is</p>
+<p><strong>Velocity</strong> is the average amount of times the total money supply circulates through the economy every year. The correct equation (due to philosopher <a href="https://www.hetwebsite.net/het/profiles/locke.htm">John Locke</a>) is called the <strong>Equation of Exchange</strong> and it is</p>
 <p><span class="math display">\[
 \begin{aligned}
-\text{total quantity of money}\times velocity&amp;=price level×GDP\\
-M×V&amp;=P×Y
+\text{total quantity of money}\times velocity&amp;\equiv price level×GDP\\
+M×V&amp;\equiv P×Y
 \end{aligned}
 \]</span></p>
 <p>This equation is always true and must always be true from the definition of <span class="math inline">\(V\)</span>. It’s not a theory, it is a definition. Velocity depends on many factors:</p>
@@ -412,15 +460,17 @@ M×V&amp;=P×Y
 <h2 data-number="17.2" class="anchored" data-anchor-id="the-quantity-theory-of-money-the-long-run-relation-between-money-and-prices"><span class="header-section-number">17.2</span> The Quantity Theory of Money: the Long-Run Relation between Money and Prices</h2>
 <p>In the very long run, there is an almost one-to-one relation between the quantity of money and the price level. Why?</p>
 <ul>
-<li><p>Output is not determined by the money supply in the long run. Output is determined by capital accumulation, population growth, and technological progress. So put a bar on top of it, <span class="math inline">\(Y ̅\)</span> .</p></li>
-<li><p>Velocity is determined by institutional and technological factors (not money supply) and by transitory factors that even themselves out. So put a bar on top of it, <span class="math inline">\(V ̅\)</span> .</p></li>
+<li><p>Output is not determined by the money supply in the long run. Output is determined by capital accumulation, population growth, and technological progress. So put a bar on top of it, <span class="math inline">\(\bar{Y}\)</span> .</p></li>
+<li><p>Velocity is determined by institutional and technological factors (not money supply) and by transitory factors that even themselves out. So put a bar on top of it, <span class="math inline">\(\bar{V}\)</span> .</p></li>
 </ul>
-<p>If <span class="math inline">\(Y = Y ̅\)</span> and <span class="math inline">\(V = V ̅\)</span> , the</p>
+<p>If <span class="math inline">\(Y = \bar{Y}\)</span> and <span class="math inline">\(V = \bar{V}\)</span> , the equation changes. Notice than instead of <span class="math inline">\(\equiv\)</span> we write <span class="math inline">\(=\)</span>. This means that, instead of stating that MV must equal PY by definition, we are saying that, if certain conditions apply,</p>
 <p><span class="math display">\[
-M×V ̅=P×Y ̅
+M\times \bar{V} = P\times \bar{Y}
 \]</span></p>
-<p>The “if” is very important. Making these two assumptions turns the equation of exchange (which must be true by definition) into a theory called</p>
-<p><strong>the Quantity Theory of Money</strong>, a theoretical relation between money and prices that assumes output and velocity are not affected by the money supply. The conclusion is that changes in the money supply change prices one for one.</p>
+<p>The “if” is very important: <em>if</em> velocity output is independent of the money supply, <em>if</em> output is independent of the money supply. Making these two assumptions turns the equation of exchange (which must be true by definition) into a theory called</p>
+<div class="keyidea">
+<p><strong>the Quantity Theory of Money</strong>, a theoretical relation between money and prices that assumes output and velocity are not affected by the money supply. A 10 percent increase in the money supply leads to a 10 percent increase in prices one for one.</p>
+</div>
 <p>It’s a theory because it assumes that <span class="math inline">\(V\)</span> and <span class="math inline">\(Y\)</span> are constant when <span class="math inline">\(M\)</span> changes.</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -430,7 +480,23 @@ M×V ̅=P×Y ̅
 \end{aligned}
 \]</span></p>
 <p>A first, simple pass would be to say that, all other things equal, as the Money Supply doubles, the Price Level will approximately double. The relation is not exactly 1:1 because, well <span class="math inline">\(V\)</span> and <span class="math inline">\(Y\)</span> are not actually constant. But, at a first pass, at very high rates of growth of money supply, and in the long run, inflation is purely a monetary phenomenon.</p>
-<p>What do I mean by “the long run”? Something like “many decades.” For example, take the average of inflation and the average of money growth since 1960. “Many decades” counts as long run. In the long run, at extremely high rates of money supply growth, the relation between money growth and inflation is very clear.</p>
+<p>What do I mean by “the long run”? Something like “many decades.”</p>
+</section>
+<section id="testing-the-quantity-theory-of-money" class="level2" data-number="17.3">
+<h2 data-number="17.3" class="anchored" data-anchor-id="testing-the-quantity-theory-of-money"><span class="header-section-number">17.3</span> Testing the Quantity Theory of Money</h2>
+<p>Here is the growth rate of money supply (solid blue line) and the growth rate of prices (inflation, dashed green line). From year to year, it is hard to detect a pattern. But once you start looking at long stretches of time,</p>
+<ul>
+<li><p>As money supply growth fell through 1980-1995, inflation fell.</p></li>
+<li><p>The two rates were broadly similar, on average, between the mid-1990sand 2020.</p></li>
+</ul>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode html code-with-copy"><code class="sourceCode html"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> class</span><span class="op">=</span><span class="st">"embed-container"</span><span class="dt">&gt;&lt;</span><span class="kw">iframe</span><span class="ot"> src</span><span class="op">=</span><span class="st">"https://fred.stlouisfed.org/graph/graph-landing.php?g=22mMu</span><span class="er">&amp;</span><span class="st">width=670</span><span class="er">&amp;</span><span class="st">height=475"</span><span class="ot"> scrolling</span><span class="op">=</span><span class="st">"no"</span><span class="ot"> frameborder</span><span class="op">=</span><span class="st">"0"</span><span class="ot"> style</span><span class="op">=</span><span class="st">"overflow:hidden;"</span><span class="ot"> allowTransparency</span><span class="op">=</span><span class="st">"true"</span><span class="ot"> loading</span><span class="op">=</span><span class="st">"lazy"</span><span class="dt">&gt;&lt;/</span><span class="kw">iframe</span><span class="dt">&gt;&lt;/</span><span class="kw">div</span><span class="dt">&gt;&lt;</span><span class="kw">script</span><span class="ot"> src</span><span class="op">=</span><span class="st">"https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js"</span><span class="ot"> type=</span><span class="st">"text/javascript"</span><span class="dt">&gt;&lt;/</span><span class="kw">script</span><span class="dt">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Very interestingly, a strong relation between money supply growth and inflation appears right after the Pandemic. Money supply growth rapidly increases and then collapses. Inflation follows almost exactly the same pattern 12 months later. So, broadly speaking, in the long run, and especially for high rates,</p>
+<p><span class="math display">\[
+\pi\approx \Delta M/M
+\]</span></p>
+<p>Here is another look. Take the average of inflation and the average of money growth since 1960. “Many decades” counts as long run. In the long run, and especially at extremely high rates of money supply growth, the relation between money growth and inflation is very clear.</p>
 <div id="fig-LRmoneyInflation" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-LRmoneyInflation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -442,7 +508,7 @@ M×V ̅=P×Y ̅
 <img src="17-MoneyAndInflation_files/figure-html/fig-LR-money-inflation-1.png" class="img-fluid figure-img" data-ref-parent="fig-LRmoneyInflation" width="672">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-subfloat-caption quarto-subfloat-fig" id="fig-LR-money-inflation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-(a) Average money growth and average inflation across countries, all available years since 1960 (log scales). The dashed line marks equal rates. Source: World Bank, World Development Indicators.
+(a) Average money growth and average inflation across countries, all available years since 1960 (log scales). Source: World Bank, World Development Indicators.
 </figcaption>
 </figure>
 </div>
@@ -454,11 +520,11 @@ Figure&nbsp;17.1: Source: World Bank Development Indicators, average 1960-2016
 </figcaption>
 </figure>
 </div>
-<p>By way of contrast, a single year is not the long run. It’s more like the short run. So let’s look at the data in a single year. In the short run many things determine prices. Higher prices may be the result of more money, but also of greater velocity or of lower GDP.</p>
+<p>On the other hand, a single year is not the long run. It’s more like the short run. So let’s look at the data in a single year. In the short run many things determine prices. Higher prices may be the result of more money, but also of greater velocity or of lower GDP.</p>
 <p><span class="math display">\[
 1+\pi=(1+ ΔM/M)\times \frac{(1+ ΔV/V)}{(1+ ΔY/Y)}
 \]</span></p>
-<p>The reason is that, in the short run, the Quantity Theory of Money is not true: the basic assumption (that money does not affect output or velocity) is false. Money indeed interacts with Velocity and Output in the short run. The upshot is that, in the short run, there is no tight connection with the Price Level … especially when we zoom into countries with low-to-moderate money growth. There is barely any relation.</p>
+<p>In the short run, there is no tight connection with the Price Level … especially when we zoom into countries with low-to-moderate money growth. There is barely any relation.</p>
 <div id="fig-SRmoneyInflation" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-SRmoneyInflation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -482,10 +548,12 @@ Figure&nbsp;17.2: Source: World Bank Development Indicators, 2015
 </figcaption>
 </figure>
 </div>
+<p>The reason is that, in the short run, the Quantity Theory of Money is not true: the basic assumption (that money does not affect output or velocity) is false. Money indeed interacts with Velocity and Output in the short run.</p>
 </section>
-<section id="conclusion" class="level2" data-number="17.3">
-<h2 data-number="17.3" class="anchored" data-anchor-id="conclusion"><span class="header-section-number">17.3</span> Conclusion</h2>
-<p>In the short run, changes in the money supply growth rate will probably have very modest effects on your country’s rate of inflation. There are other important variables (changes in velocity and output) that may affect the relation between inflation and money growth. Velocity and Output are affected by the money supply in the short run. While MV=PY always, the quantity theory of money does not apply in the short run. But in the long run, if you increase the money supply too fast (much faster than GDP growth), you will have to pay the consequences of higher inflation. The Quantity Theory of Money is true in the long run.</p>
+<section id="conclusion" class="level2" data-number="17.4">
+<h2 data-number="17.4" class="anchored" data-anchor-id="conclusion"><span class="header-section-number">17.4</span> Conclusion</h2>
+<p>While <span class="math inline">\(MV\equiv PY\)</span> always, the quantity theory of money <span class="math inline">\(M\bar{V}=P\bar{Y}\)</span> does not apply in the short run. In the short run, changes in the money supply growth rate will probably have very modest effects on your country’s rate of inflation. There are other important variables (changes in velocity and output) that may affect the relation between inflation and money growth. Velocity and Output are affected by the money supply in the short run.</p>
+<p>But in the long run, if you increase the money supply too fast (much faster than GDP growth), you will have to pay the consequences of higher inflation. The Quantity Theory of Money is true in the long run.</p>
 
 
 </section>
@@ -1000,8 +1068,8 @@ Figure&nbsp;17.2: Source: World Bank Development Indicators, 2015
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./18-PurchasingPower.html" class="pagination-link" aria-label="Asset Prices, Interest Rates, and Risk">
-        <span class="nav-page-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./18-PurchasingPower.html" class="pagination-link" aria-label="Purchasing power, contracts, and inflation">
+        <span class="nav-page-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Purchasing power, contracts, and inflation</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

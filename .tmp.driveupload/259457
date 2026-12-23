@@ -1067,6 +1067,31 @@
             },
             "title": "Govenor bernanke speech on the global saving glut and the US current account deficit",
             "type": "article-journal"
+        },
+        {
+            "author": [
+                {
+                    "family": "Hall",
+                    "given": "Bronwyn H"
+                },
+                {
+                    "family": "Lerner",
+                    "given": "Josh"
+                }
+            ],
+            "id": "hall2010",
+            "issued": {
+                "date-parts": [
+                    [
+                        2010
+                    ]
+                ]
+            },
+            "page": "609-639",
+            "publisher": "Elsevier",
+            "title": "The financing of r&d and innovation",
+            "type": "chapter",
+            "volume": "1"
         }
     ],
     "project_biblios": [

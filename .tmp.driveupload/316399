@@ -1,0 +1,1927 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Gabriel X. Martinez">
+
+<title>19&nbsp; Measuring Inflation – aMindLikeARazor</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./20-RealExchangeRate.html" rel="next">
+<link href="./18-PurchasingPower.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-b154b0d4ec1a6df114faa5bfa54b9690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./16-MoneyBanking.html">Money and Inflation</a></li><li class="breadcrumb-item"><a href="./19-MeasuringInflation.html"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Measuring Inflation</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">aMindLikeARazor</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Introduction</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-Preface.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-MacroPerspective.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">The Macroeconomic Perspective</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Economic Growth</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-LivingStandards.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">The Worldwide Growth in Living Standards</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-SteadyState.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Capital Accumulation and the Steady State</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-Technology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Technology and Entrepreneurship</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-Institutions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Institutions and Culture for Economic Growth</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Measuring the Economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-MeasuringGDP.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Measuring GDP: Nominal and Real</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-AggregateExpenditure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-GDPWellbeing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">National income and well-being</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-FinancialSystem.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-GlobalEconomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Global Economy</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">The Financial System</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-SavingInvestment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-ExchangeRates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-ExRateDetermination.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">The Determination of the Exchange Rate in the Short Run</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-CapitalFlows.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-FinancialCrises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Money and Inflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-MoneyBanking.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Money and Commercial Banking</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-MoneyAndInflation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Money growth and long-run inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-PurchasingPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Purchasing power, contracts, and inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-MeasuringInflation.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Measuring Inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-RealExchangeRate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Business Cycles, Unemployment, and Demand</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-ShocksAmplification.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Shocks and Amplification</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <span class="sidebar-item-text sidebar-link text-start">
+ <span class="menu-text">Stabilization and supply</span></span>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <span class="sidebar-item-text sidebar-link text-start">
+ <span class="menu-text">Inflation and deficits</span></span>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Summing Up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./43-references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#readings" id="toc-readings" class="nav-link active" data-scroll-target="#readings"><span class="header-section-number">19.1</span> Readings</a></li>
+  <li><a href="#a-first-pass-at-defining-inflation" id="toc-a-first-pass-at-defining-inflation" class="nav-link" data-scroll-target="#a-first-pass-at-defining-inflation"><span class="header-section-number">19.2</span> A first pass at defining inflation</a></li>
+  <li><a href="#the-cost-of-living-the-consumer-price-index" id="toc-the-cost-of-living-the-consumer-price-index" class="nav-link" data-scroll-target="#the-cost-of-living-the-consumer-price-index"><span class="header-section-number">19.3</span> The Cost of Living: the Consumer Price Index</a>
+  <ul class="collapse">
+  <li><a href="#a-basket-of-goods" id="toc-a-basket-of-goods" class="nav-link" data-scroll-target="#a-basket-of-goods"><span class="header-section-number">19.3.1</span> A basket of goods</a></li>
+  <li><a href="#calculating-the-cpi" id="toc-calculating-the-cpi" class="nav-link" data-scroll-target="#calculating-the-cpi"><span class="header-section-number">19.3.2</span> Calculating the CPI</a></li>
+  <li><a href="#why-is-the-average-of-1982-84-one-hundred" id="toc-why-is-the-average-of-1982-84-one-hundred" class="nav-link" data-scroll-target="#why-is-the-average-of-1982-84-one-hundred"><span class="header-section-number">19.3.3</span> Why is the average of 1982-84 one hundred?</a></li>
+  </ul></li>
+  <li><a href="#using-the-cpi-to-adjust-for-inflation" id="toc-using-the-cpi-to-adjust-for-inflation" class="nav-link" data-scroll-target="#using-the-cpi-to-adjust-for-inflation"><span class="header-section-number">19.4</span> Using the CPI to adjust for inflation</a>
+  <ul class="collapse">
+  <li><a href="#rebasing-the-cpi" id="toc-rebasing-the-cpi" class="nav-link" data-scroll-target="#rebasing-the-cpi"><span class="header-section-number">19.4.1</span> Rebasing the CPI</a></li>
+  </ul></li>
+  <li><a href="#defining-the-inflation-rate" id="toc-defining-the-inflation-rate" class="nav-link" data-scroll-target="#defining-the-inflation-rate"><span class="header-section-number">19.5</span> Defining the inflation rate</a>
+  <ul class="collapse">
+  <li><a href="#what-inflation-is-not" id="toc-what-inflation-is-not" class="nav-link" data-scroll-target="#what-inflation-is-not"><span class="header-section-number">19.5.1</span> What inflation is not</a></li>
+  </ul></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">19.6</span> Exercises</a>
+  <ul class="collapse">
+  <li><a href="#try-it-yourself" id="toc-try-it-yourself" class="nav-link" data-scroll-target="#try-it-yourself"><span class="header-section-number">19.6.1</span> Try it yourself</a></li>
+  <li><a href="#the-real-best-top-grossing-movie-of-all-times" id="toc-the-real-best-top-grossing-movie-of-all-times" class="nav-link" data-scroll-target="#the-real-best-top-grossing-movie-of-all-times"><span class="header-section-number">19.6.2</span> The real best top-grossing movie of all times</a></li>
+  <li><a href="#indexing-to-adjust-for-inflation" id="toc-indexing-to-adjust-for-inflation" class="nav-link" data-scroll-target="#indexing-to-adjust-for-inflation"><span class="header-section-number">19.6.3</span> Indexing to adjust for inflation</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./16-MoneyBanking.html">Money and Inflation</a></li><li class="breadcrumb-item"><a href="./19-MeasuringInflation.html"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Measuring Inflation</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-MeasuringInflation" class="quarto-section-identifier"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Measuring Inflation</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Gabriel X. Martinez </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>What has happened to workers’ wages since 1964? In nominal terms, that is, in that year’s dollars, wages have gone up. The typical worker got paid $2.50 / hour in 1964 and was paid $32.86 / hour in late 2026. More than 10 times more! But what about the purchasing power of these dollars? Can you buy more things? Can you buy fewer things?</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Nominal vs.&nbsp;real average hourly wages of U.S. workers since 1964.</strong></p>
+<p>Nominal wages are in current (that year’s) dollars, in a blue solid line. The red dashed line is real hourly wages (in 1982-1984 dollars).</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22sJh&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+<p>Real wages are roughly flat, with a dip starting in the mid-1970s, a low point in the mid-1990s, and a very slight rise over the last few decades.</p>
+</div>
+</div>
+<p>To answer that question: divide wages by the cost of living that year, and multiply by 100. Real hourly wages for production and nonsupervisory employees have been fairly stagnant, even as nominal wages have increased more than tenfold.</p>
+<section id="readings" class="level2" data-number="19.1">
+<h2 data-number="19.1" class="anchored" data-anchor-id="readings"><span class="header-section-number">19.1</span> Readings</h2>
+<ul>
+<li><p>Yglesias, Matthew (2014). <a href="https://www.vox.com/2014/7/22/5926079/inflation-perceptions-frequency-bias">3 reasons nobody believes the official inflation numbers</a> Prices overall rose only about 2% that year, so why did it feel like everything was getting more expensive?</p></li>
+<li><p>Planet Money, NPR (2025). <a href="https://podcasts.apple.com/podcast/id290783428?i=1000722131574">When our inflation infeelings don’t match the CPI</a> Food costs almost 30% more than five years ago, so if the official rate of inflation has slowed, why does your grocery bill still sting?</p></li>
+<li><p>Tabarrok, Alex (2009). <a href="https://marginalrevolution.com/marginalrevolution/2009/10/zimbabwe-inflation-the-end-of-the-story.html">Zimbabwe Inflation: The End of the Story</a> What would you do with your paycheck if its value was cut in half every two days?</p></li>
+</ul>
+</section>
+<section id="a-first-pass-at-defining-inflation" class="level2" data-number="19.2">
+<h2 data-number="19.2" class="anchored" data-anchor-id="a-first-pass-at-defining-inflation"><span class="header-section-number">19.2</span> A first pass at defining inflation</h2>
+<div class="keyidea">
+<p><strong>Inflation</strong> is how fast life gets more expensive = how fast your money loses value</p>
+</div>
+<p>The 1970s were a period of high inflation, worldwide, due to monetary mismanagement and oil-price shocks. Through the 1980s most countries fought a determined battle against it, developed tools, strategies, and institutions and, with fits and starts, by the 2000s the world average was lower than it had been in a very long time. With two short interruptions at the 2008 financial crisis and right after the Covid-19 Pandemic, inflation has generally stayed low. Today, the typical goal is 2 percent inflation.</p>
+<div id="fig-cpi-inflation" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-cpi-inflation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-cpi-regions" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-subfloat-fig figure">
+<div aria-describedby="fig-cpi-regions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="19-MeasuringInflation_files/figure-html/fig-cpi-regions-1.png" class="img-fluid figure-img" data-ref-parent="fig-cpi-inflation" width="768">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-subfloat-caption quarto-subfloat-fig" id="fig-cpi-regions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) Inflation, consumer prices (annual %): United States, Latin America &amp; Caribbean, and East Asia &amp; Pacific. Source: World Bank, World Development Indicators (FP.CPI.TOTL.ZG).
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cpi-inflation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;19.1: Inflation, consumer prices (annual %). Source: World Bank, <a href="https://data.worldbank.org/indicator">World Development Indicators</a>.
+</figcaption>
+</figure>
+</div>
+<p><a href="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG">On this page</a>, scroll down a little and click on “Most Recent Value.” This will sort the data from smallest to largest value. Some countries reported negative inflation, called “deflation.” During periods of deflation, the cost of living falls (which everyone appreciates) but, due to falling prices, business fail and unemployment rises. As of this writing, those countries include Afghanistan, Panama, and Chad.</p>
+<p>Some of the countries that experience deflation are rich countries, others are poor. Some are large, some are small. Pick one of the countries and look it up in <a href="https://tradingeconomics.com/countries" class="uri">Trading Economics</a> and in the <a href="https://www.cia.gov/the-world-factbook/countries/" class="uri">CIA World Factbook</a>. Why are prices falling in the country you picked? For example, it may be that your country suffered a major economic contraction due to low international oil prices and states of emergency due to terrorism.</p>
+<p>In the WDI Inflation page, click on the most recent year available again to re-sort the data from largest to smallest. As of this writing, Iran, Argentina, and Zimbabwe are at high on the list with triple-digit inflation.</p>
+<p>“High inflation” means different things in different countries. 13.5 percent per year was high inflation in the United States in 1980. It was 27 percent for India in 1974 and 75 percent for Nigeria in 1995. In 1990, inflation neared 7500 percent per year in Peru</p>
+<p>The Bureau of Labor Statistics keeps a very helpful <a href="https://data.bls.gov/cgi-bin/cpicalc.pl" class="uri">Inflation Calculator</a>. Suppose you had had $100 back in January 2000. Today, you would need $_______ to buy the same stuff. In January 1930, you would have needed merely $9.72 to get the same purchasing power as in Jan 2000.</p>
+<p>Here’s something unusual: $100 would have bought more goods and services in 1941 than in 1928: that’s because prices fell through the Great Depression. Here’s another shocking one: someone with $2.92 in 1913 could have bought the same “stuff” that it would have taken you $100 to buy in 2026. But wait … what do we mean? What stuff?</p>
+</section>
+<section id="the-cost-of-living-the-consumer-price-index" class="level2" data-number="19.3">
+<h2 data-number="19.3" class="anchored" data-anchor-id="the-cost-of-living-the-consumer-price-index"><span class="header-section-number">19.3</span> The Cost of Living: the Consumer Price Index</h2>
+<section id="a-basket-of-goods" class="level3" data-number="19.3.1">
+<h3 data-number="19.3.1" class="anchored" data-anchor-id="a-basket-of-goods"><span class="header-section-number">19.3.1</span> A basket of goods</h3>
+<p>Say that you live in Florida, Cape Coral-Fort Myers. They are offering you a job in NJ, Newark-Elizabeth. If you make $50,000 in Cape Coral, you’ll need $59,143 to have the same standard of living in Newark. Why is the cost of living different in Newark? Because of the difference in the cost of groceries, housing, utilities, transportation, and health care.</p>
+<p>How much would it take to have the same standard of living in your hometown? Go to <a href="https://www.bankrate.com/personal-finance/cost-of-living-calculator/">Bank Rate’s Cost of Living Calculator</a> and find out.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>When you compare the cost of living in different cities, you</th>
+<th>When you compare the cost of living over different years, you</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>come up with a city to be the “standard” or “base” against which to compare other cities,</td>
+<td>come up with a year to be the <strong>base year</strong> against which to compare other years,</td>
+</tr>
+<tr class="even">
+<td>come up with a standard set (or list or basket) of goods and services that people typically buy,</td>
+<td>come up with a standard set (or list or basket) of goods and services that people typically buy,</td>
+</tr>
+<tr class="odd">
+<td>calculate the cost of living (that is, the cost of buying that basket of goods and services) in the Base City,</td>
+<td>calculate the cost of living (that is, the cost of buying that basket of goods and services) in the Base Year,</td>
+</tr>
+<tr class="even">
+<td>use that basket of goods and services to calculate the cost of living in city A,</td>
+<td>use that basket of goods and services to calculate the cost of living in year A,</td>
+</tr>
+<tr class="odd">
+<td>compare the cost of living in the Base City with the cost of living in city A.</td>
+<td>compare the cost of living in the Base Year with the cost of living in year A.</td>
+</tr>
+<tr class="even">
+<td>repeat for city B, C, D, etc.</td>
+<td>repeat for year B, C, D, etc.</td>
+</tr>
+</tbody>
+</table>
+<div class="keyidea">
+<p>The <strong>base year</strong> is the reference year whose price level an index sets to 100, so other years’ index values show how prices compare with it.</p>
+<p>A <strong>basket of goods and services</strong> is the fixed list of goods and services, in set quantities, that a typical urban household buys. The BLS prices the same basket each month to see how its total cost changes. The CPI’s items are grouped into more than 200 categories, arranged into eight major groups.</p>
+</div>
+<p>For the CPI, the BLS reference base for most indexes is 1982–84=100. This means that we take the average of prices between 1982 and 1984 and divide it by itself, and then multiply it by 100. So the index indicates how far we are from mid-1983. In July 1985 the CPI stood at 107.7, which means that prices then were 7.7 percent higher than in mid-1983. In November 2026, the CPI was 337.196: late-2026 prices were 237.2 percent higher than in mid-1983.</p>
+<div class="example">
+<p>Put it like this. In mid-1983, a Big Mac cost about $1.00. If Big Mac prices had merely risen at the same pace as overall inflation, they should have behaved like this:</p>
+<div id="tbl-cpi-june" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cpi-june-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;19.1: Consumer Price Index, June of selected years (1982–84 = 100).
+</figcaption>
+<div aria-describedby="tbl-cpi-june-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Date</th>
+<th style="text-align: right;">CPI</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1983</td>
+<td style="text-align: right;">$0.99</td>
+</tr>
+<tr class="even">
+<td>1993</td>
+<td style="text-align: right;">$1.44</td>
+</tr>
+<tr class="odd">
+<td>2003</td>
+<td style="text-align: right;">$1.83</td>
+</tr>
+<tr class="even">
+<td>2013</td>
+<td style="text-align: right;">$2.32</td>
+</tr>
+<tr class="odd">
+<td>2023</td>
+<td style="text-align: right;">$3.04</td>
+</tr>
+<tr class="even">
+<td>2026</td>
+<td style="text-align: right;">$3.32</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+<p>Today, a Big Mac costs about $6.22, a 522 percent increase, far outpacing inflation.</p>
+<p>Here are the weights used by the BLS for the top ten most important goods or services</p>
+<div id="tbl-cpi-top10" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cpi-top10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;19.2: The ten largest detailed items in the CPI-U basket, December 2025 (2024 weights), amounting to about 56 percent of the basket. Source: U.S. Bureau of Labor Statistics, Relative Importance of Components in the Consumer Price Indexes.
+</figcaption>
+<div aria-describedby="tbl-cpi-top10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Rank</th>
+<th style="text-align: left;">Item</th>
+<th style="text-align: left;">CPI group</th>
+<th style="text-align: right;">Weight (% of basket)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">Owners’ equivalent rent of residences</td>
+<td style="text-align: left;">Housing (shelter)</td>
+<td style="text-align: right;">26.204</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">Rent of primary residence</td>
+<td style="text-align: left;">Housing (shelter)</td>
+<td style="text-align: right;">7.840</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">New vehicles</td>
+<td style="text-align: left;">Transportation</td>
+<td style="text-align: right;">3.838</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Gasoline (all types)</td>
+<td style="text-align: left;">Transportation</td>
+<td style="text-align: right;">2.895</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">Used cars and trucks</td>
+<td style="text-align: left;">Transportation</td>
+<td style="text-align: right;">2.759</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: left;">Motor vehicle insurance</td>
+<td style="text-align: left;">Transportation</td>
+<td style="text-align: right;">2.754</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">7</td>
+<td style="text-align: left;">Limited service meals and snacks</td>
+<td style="text-align: left;">Food and beverages</td>
+<td style="text-align: right;">2.684</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">8</td>
+<td style="text-align: left;">Electricity</td>
+<td style="text-align: left;">Housing (utilities)</td>
+<td style="text-align: right;">2.489</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">9</td>
+<td style="text-align: left;">Full service meals and snacks</td>
+<td style="text-align: left;">Food and beverages</td>
+<td style="text-align: right;">2.386</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">10</td>
+<td style="text-align: left;">Hospital services</td>
+<td style="text-align: left;">Medical care</td>
+<td style="text-align: right;">2.167</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="calculating-the-cpi" class="level3" data-number="19.3.2">
+<h3 data-number="19.3.2" class="anchored" data-anchor-id="calculating-the-cpi"><span class="header-section-number">19.3.2</span> Calculating the CPI</h3>
+<p>The formula for the Consumer Price Index is:</p>
+<p><span class="math display">\[
+\text{CPI} = \frac{\text{Cost of Living Today}}{\text{Cost of Living in the Base Year}} \times 100
+\]</span></p>
+<p>The CPI of the base year is always 100. Why? Because if you divide X by X and multiply it by 100, you get 100.</p>
+</section>
+<section id="why-is-the-average-of-1982-84-one-hundred" class="level3 deeper" data-number="19.3.3">
+<h3 data-number="19.3.3" class="anchored" data-anchor-id="why-is-the-average-of-1982-84-one-hundred"><span class="header-section-number">19.3.3</span> Why is the average of 1982-84 one hundred?</h3>
+<p>According to the Bureau of Labor Statistics, the Consumer Price Index (CPI) is published as an index number that shows the change in the price of a defined market basket of goods and services over time from a base period which is defined as 100.0. An increase of 7 percent from that base period, for example, is shown as 107.0. Alternately, that relationship can also be expressed as the price of a base period “market basket” of goods and services rising from $100 to $107. Currently, the reference base for most CPI indexes is 1982-84=100 but some indexes have other references bases. The reference base years refer to the period in which the index is set to 100.0. In addition, expenditure weights are updated every two years to keep the CPI current with changing consumer preferences.</p>
+<p>Index numbers are not dollar values, but measures of the change over time relative to their base period value of 100.0 (for example, 280.0 or 30.3). Index numbers also are commonly used to measure the size and direction of price movements between various time periods such as monthly, quarterly, semiannual, and annual percent changes.</p>
+<p>Source: <a href="https://www.bls.gov/cpi/factsheets/cpi-math-calculations.pdf" class="uri">Math calculations to better utilize CPI data</a></p>
+</section>
+<p>Suppose that the cost of living this year is $53,043. We will make the current year into the base year.</p>
+<div class="example">
+<p><span class="math display">\[
+\text{Consumer Price Index} = \frac{\text{Cost of living this year} }{\text{Cost of living base year}} \times 100
+\]</span></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th>Cost of living</th>
+<th>CPI</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Last Year</td>
+<td>$52,987</td>
+<td>$52,987/$53,043 x 100 = 99.8944</td>
+</tr>
+<tr class="even">
+<td>Base Year</td>
+<td>$53,043</td>
+<td>$53,043/$53,043 x 100 = 100</td>
+</tr>
+<tr class="odd">
+<td>Next Year</td>
+<td>$53,465</td>
+<td>$53,465/$53,043 x 100 = 100.7956</td>
+</tr>
+</tbody>
+</table>
+<p>Re-base the CPI to last year. That is, use last year as the base year, dividing every year’s cost of living by last year’s cost of living.</p>
+</div>
+<section id="the-main-categories" class="level4" data-number="19.3.3.1">
+<h4 data-number="19.3.3.1" class="anchored" data-anchor-id="the-main-categories"><span class="header-section-number">19.3.3.1</span> The main categories</h4>
+<div id="tbl-cpi-groups" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cpi-groups-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;19.3: CPI-U major groups and their relative importance, December 2025 (2024 spending weights). Source: U.S. Bureau of Labor Statistics.
+</figcaption>
+<div aria-describedby="tbl-cpi-groups-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Major group</th>
+<th style="text-align: right;">CPI-U weight (% of basket)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Housing</td>
+<td style="text-align: right;">44.469</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Transportation</td>
+<td style="text-align: right;">16.316</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Food and beverages</td>
+<td style="text-align: right;">14.539</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Medical care</td>
+<td style="text-align: right;">8.423</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Recreation</td>
+<td style="text-align: right;">5.137</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Apparel</td>
+<td style="text-align: right;">2.368</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Education and communication, and Other goods and services (combined)</td>
+<td style="text-align: right;">about 8.7</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>A <strong>price index</strong> is a summary of many prices that indicates where we are today in relation to some base point. The Bureau of Labor Statistics says that the CPI “is based on the expenditures of almost all residents of urban or metropolitan areas, including professionals, the self-employed, the poor, the unemployed, and retired people, as well as urban wage earners and clerical workers.”</p>
+<p>Here are the CPIs of 4 major categories (housing, education, health, and computers) and the overall CPI, using 2005 as the base year.</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22sKf&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</section>
+</section>
+<section id="using-the-cpi-to-adjust-for-inflation" class="level2" data-number="19.4">
+<h2 data-number="19.4" class="anchored" data-anchor-id="using-the-cpi-to-adjust-for-inflation"><span class="header-section-number">19.4</span> Using the CPI to adjust for inflation</h2>
+<p><strong>Deflate a nominal quantity</strong> means “adjust for inflation.” The procedure is this: divide the nominal quantity by the CPI and multiply by the base year CPI , which is typically 100.</p>
+<p><span class="math display">\[
+\begin{aligned}
+\text{Inflation-adjusted quantity} &amp;= \frac{\text{dollar quantity}}{\text{CPI}} \times \text{base year CPI}\\
+\text{real quantity}&amp;=\frac{\text{nominal quantity}}{\text{price level}} \times \text{base year CPI}\\
+\text{R}&amp;=\frac{\text{N}}{\text{P}} \times \text{base year CPI}
+\end{aligned}
+\]</span></p>
+<p>The CPI has the average of 1982-1984 as 100. Therefore, if you just use the BLS’s CPI and divide it into a nominal quantity, you will always deflate the nominal quantity into “1982-1984 dollars.”</p>
+<div class="example">
+<p>A US Senator made $10,000 a year in 1945. Was that poverty wages? Was that a pretty nice income? To answer that question we need to adjust the 1945 wages for inflation:</p>
+<ol type="1">
+<li>First, we find the CPI in 1945 by going to <a href="https://fred.stlouisfed.org/series/CPIAUCNS" class="uri">(Not seasonally adjusted) Consumer Price Index for All Urban Consumers: All Items in U.S. City Average</a>, and find that it was approximately 18.</li>
+<li>divide the 1945 senator’s salary by the 1945 CPI</li>
+<li>multiply by the base year CPI (always 100) to find how much he made in 1982-84 dollars, that is using 1982-1984 prices as the basis for our comparison.</li>
+</ol>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Year</th>
+<th>Nominal Senate Salary</th>
+<th>CPI</th>
+<th>(Inflation-adjusted) Real Senate Salary in 1982-84 prices</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1945</td>
+<td>$10,000</td>
+<td>18</td>
+<td>$55,555.56</td>
+</tr>
+<tr class="even">
+<td>1950</td>
+<td>$12,000</td>
+<td>24.1</td>
+<td>$49,792.53</td>
+</tr>
+<tr class="odd">
+<td>1955</td>
+<td>$22,500</td>
+<td>26.8</td>
+<td>$83,955.22</td>
+</tr>
+<tr class="even">
+<td>1960</td>
+<td>$22,500</td>
+<td>29.6</td>
+<td>$76,013.51</td>
+</tr>
+<tr class="odd">
+<td>1965</td>
+<td>$30,000</td>
+<td>31.5</td>
+<td>$95,238.10</td>
+</tr>
+<tr class="even">
+<td>1970</td>
+<td>$42,500</td>
+<td>38.8</td>
+<td>$109,536.08</td>
+</tr>
+<tr class="odd">
+<td>1975</td>
+<td>$44,600</td>
+<td>53.8</td>
+<td>$82,899.63</td>
+</tr>
+<tr class="even">
+<td>1980</td>
+<td>$60,663</td>
+<td>82.8</td>
+<td>$73,264.49</td>
+</tr>
+<tr class="odd">
+<td>1985</td>
+<td>$75,100</td>
+<td>107.6</td>
+<td>$69,795.54</td>
+</tr>
+<tr class="even">
+<td>1990</td>
+<td>$98,400</td>
+<td>130.7</td>
+<td>$75,286.92</td>
+</tr>
+<tr class="odd">
+<td>1995</td>
+<td>$133,600</td>
+<td>152.4</td>
+<td>$87,664.04</td>
+</tr>
+<tr class="even">
+<td>2000</td>
+<td>$141,300</td>
+<td>172.2</td>
+<td>$82,059.72</td>
+</tr>
+<tr class="odd">
+<td>2005</td>
+<td>$166,100</td>
+<td>193.7</td>
+<td>$83,686.11</td>
+</tr>
+<tr class="even">
+<td>2010</td>
+<td>$174,000</td>
+<td>217.2</td>
+<td>$80,110.87</td>
+</tr>
+<tr class="odd">
+<td>2015</td>
+<td>$174,000</td>
+<td>237.66</td>
+<td>$73,214.76</td>
+</tr>
+<tr class="even">
+<td>2020</td>
+<td>$174,000</td>
+<td>257.01</td>
+<td>$67,693.22</td>
+</tr>
+<tr class="odd">
+<td>2025</td>
+<td>$174,000</td>
+<td>321.44</td>
+<td>$54,132.25</td>
+</tr>
+</tbody>
+</table>
+<p>Real salaries nearly doubled between 1945 and 1970, and then collapsed through 1985, even though the senators did get raises. Why? Because prices rose faster than salaries.</p>
+</div>
+<section id="rebasing-the-cpi" class="level3 deeper" data-number="19.4.1">
+<h3 data-number="19.4.1" class="anchored" data-anchor-id="rebasing-the-cpi"><span class="header-section-number">19.4.1</span> Rebasing the CPI</h3>
+<p>The BLS uses the average cost of living of 1982-1984 as the base year. What if you want a different base year? Then calculate</p>
+<p><span class="math display">\[
+\text{Re-based CPI} = \frac{\text{original CPI}}{\text{new base year's CPI}} \times \text{original base CPI}
+\]</span></p>
+<p>So, if we want to find the CPI in January 2020, using November 2026 as the new base month, we take the original January 2020 CPI of 259, divide it by the November 2026 CPI of 337, and multiply by the original base CPI of 100:</p>
+<p><span class="math display">\[
+\text{Re-based CPI of Jan 2020} = \frac{\text{259}}{337} \times 100=76.85
+\]</span></p>
+<p>What if we want to know what a nominal quantity would have been in today’s prices? To calculate real wages using November 2026 as the base period (so that everything is measured in November 2026 prices), we look up the November 2026 CPI: 337.196. Then divide nominal wages by that month’s CPI and then multiply by the CPI of November 2026:</p>
+<p><span class="math display">\[
+\text{Real quantity of this month, base Nov 2026} = \frac{\text{Nominal quantity}}{\text{this month's CPI}} \times 337.196
+\]</span></p>
+<p>For example, the 1945 $10,000 salary for senators would have bought as much as $187,331 in late 2026.</p>
+<p><span class="math display">\[
+\text{Real Senator Salary of this month, base Nov 2026} = \frac{\text{10,000}}{\text{18}} \times 337.196=187,331
+\]</span></p>
+<p>Here are real wages for non-supervisory employees, in November 2026 dollars:</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22sKr&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</section>
+</section>
+<section id="defining-the-inflation-rate" class="level2" data-number="19.5">
+<h2 data-number="19.5" class="anchored" data-anchor-id="defining-the-inflation-rate"><span class="header-section-number">19.5</span> Defining the inflation rate</h2>
+<div class="keyidea">
+<p><strong>Inflation</strong> is the generalized and sustained increase in the price level, the rate of change of the price level.</p>
+</div>
+<p><span class="math display">\[
+\text{Inflation} = \frac{\text{change in prices this year}}{\text{price last year}} \times 100\%
+\]</span></p>
+<p>To calculate inflation from one month to the next (month-on-month, or <em>mom</em>), we would calculate:</p>
+<p><span class="math display">\[
+\begin{aligned}
+mom\ CPI\ percentage\ change &amp;=\\
+monthly\ inflation&amp;=\frac{This\ month's\ CPI – Last\ month's\ CPI}{Last\ month's\ CPI}\\
+\pi&amp;=\frac{P_{Dec}-P_{Nov}}{P_{Nov}}
+\end{aligned}
+\]</span> If we calculate a year-on-year percentage change, we compare two years, with the same month. For example,</p>
+<p><span class="math display">\[
+\begin{aligned}
+yoy\ CPI\ percentage\ change &amp;=\\
+yearly\ inflation&amp;=\frac{This\ year's\ CPI – Last\ year's\ CPI}{Last\ year's\ CPI}\\
+\pi&amp;=\frac{P_{Dec\ 2027}-P_{Dec\ 2026}}{P_{Dec\ 2026}}
+\end{aligned}
+\]</span></p>
+<p>Of special interest is “Core inflation”: which includes “‘All items less food and energy.’ Some users of CPI data use this index because food and energy prices are relatively volatile, and these users want to focus on what they perceive to be the ‘core’ or ‘underlying’ rate of inflation.” <a href="01-MacroPerspective.html#fig-ch1-pcepi-pcepilfe" class="quarto-xref">Figure&nbsp;<span>1.3</span></a> shows a related comparison (while the CPI just looks at goods bought by urban consumers, the PCE price index looks at all of consumption).</p>
+<section id="what-inflation-is-not" class="level3" data-number="19.5.1">
+<h3 data-number="19.5.1" class="anchored" data-anchor-id="what-inflation-is-not"><span class="header-section-number">19.5.1</span> What inflation is not</h3>
+<p>Inflation is not a “dramatic increase in a very important price” like the price of gasoline or milk. Inflation is the generalized and sustained increase in the price level. Milk is only about 0.2% of the total basket of goods. Gasoline is 2.8%. This means that gasoline prices can change pretty radically without much of an effect on the overall price level.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Rate of change of the CPI and of Gasoline Prices
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22sKW&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</div>
+</div>
+</section>
+</section>
+<section id="exercises" class="level2" data-number="19.6">
+<h2 data-number="19.6" class="anchored" data-anchor-id="exercises"><span class="header-section-number">19.6</span> Exercises</h2>
+<section id="try-it-yourself" class="level3" data-number="19.6.1">
+<h3 data-number="19.6.1" class="anchored" data-anchor-id="try-it-yourself"><span class="header-section-number">19.6.1</span> Try it yourself</h3>
+<ol type="1">
+<li>The average real hourly earnings of full-time employees rose by 7 percent between 2007 and 2017. The average nominal hourly wage in 2017 was $26.55 / hour. What was the nominal wage in 2007?</li>
+</ol>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th>CPI</th>
+<th>Nominal wage</th>
+<th>Real wage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2007</td>
+<td>208.547</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2017</td>
+<td>246.373</td>
+<td>26.55</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Growth rate</td>
+<td>18.14%</td>
+<td></td>
+<td>7%</td>
+</tr>
+</tbody>
+</table>
+<p>There are two ways of doing this:</p>
+<ul>
+<li><p>Find the real wage in 2017: real = nominal / prices * 100. Then find the real wage in 2007: Old = New / (1 + growth rate). Then find the nominal wage in 2007: nominal = real x prices / 100.</p></li>
+<li><p>Find the rate of growth of prices: inflation = (new – old) / old. Get the nominal rate: nominal rate = real rate + inflation. Get the nominal wage in 2007: Old = New / (1 + growth rate).</p></li>
+</ul>
+</section>
+<section id="the-real-best-top-grossing-movie-of-all-times" class="level3" data-number="19.6.2">
+<h3 data-number="19.6.2" class="anchored" data-anchor-id="the-real-best-top-grossing-movie-of-all-times"><span class="header-section-number">19.6.2</span> The real best top-grossing movie of all times</h3>
+<ol start="2" type="1">
+<li>What was the top-grossing movie of all times? In non-inflation adjusted dollars, that movie was Avengers: Endgame. But according to the Guinness Book of Records, once you take into account inflation and changing ticket prices and worldwide exchange rates and so on, and using 2026 as the base year, the highest-grossing films are very different. Divide the Nominal gross by the CPI (and multiply by 337) to get the Real Gross in 2026 dollars.</li>
+</ol>
+<div id="tbl-top20-real" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-top20-real-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;19.4: Top 20 films by real worldwide box office, in 2026 dollars (real gross = nominal gross × CPI₂₀₂₆ / CPI of release year). Nominal grosses include re-releases. Sources: CineSum; U.S. Bureau of Labor Statistics.
+</figcaption>
+<div aria-describedby="tbl-top20-real-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Rank</th>
+<th style="text-align: left;">Film</th>
+<th style="text-align: center;">Year</th>
+<th style="text-align: right;">CPI (release year)</th>
+<th style="text-align: right;">Nominal gross ($ billions)</th>
+<th style="text-align: right;">Real gross (2026 $ billions)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><em>Gone with the Wind</em></td>
+<td style="text-align: center;">1939</td>
+<td style="text-align: right;">13.9</td>
+<td style="text-align: right;">0.40</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: left;"><em>Bambi</em></td>
+<td style="text-align: center;">1942</td>
+<td style="text-align: right;">16.3</td>
+<td style="text-align: right;">0.27</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: left;"><em>Titanic</em></td>
+<td style="text-align: center;">1997</td>
+<td style="text-align: right;">160.5</td>
+<td style="text-align: right;">2.26</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: left;"><em>Avatar</em></td>
+<td style="text-align: center;">2009</td>
+<td style="text-align: right;">214.5</td>
+<td style="text-align: right;">2.92</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: left;"><em>Snow White and the Seven Dwarfs</em></td>
+<td style="text-align: center;">1938</td>
+<td style="text-align: right;">14.1</td>
+<td style="text-align: right;">0.18</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: left;"><em>Star Wars</em></td>
+<td style="text-align: center;">1977</td>
+<td style="text-align: right;">60.6</td>
+<td style="text-align: right;">0.78</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">7</td>
+<td style="text-align: left;"><em>Pinocchio</em></td>
+<td style="text-align: center;">1940</td>
+<td style="text-align: right;">14.0</td>
+<td style="text-align: right;">0.16</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">8</td>
+<td style="text-align: left;"><em>Avengers: Endgame</em></td>
+<td style="text-align: center;">2019</td>
+<td style="text-align: right;">255.7</td>
+<td style="text-align: right;">2.94</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">9</td>
+<td style="text-align: left;"><em>The Jungle Book</em></td>
+<td style="text-align: center;">1967</td>
+<td style="text-align: right;">33.4</td>
+<td style="text-align: right;">0.38</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">10</td>
+<td style="text-align: left;"><em>Cinderella</em></td>
+<td style="text-align: center;">1950</td>
+<td style="text-align: right;">24.1</td>
+<td style="text-align: right;">0.26</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">11</td>
+<td style="text-align: left;"><em>One Hundred and One Dalmatians</em></td>
+<td style="text-align: center;">1961</td>
+<td style="text-align: right;">29.9</td>
+<td style="text-align: right;">0.30</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">12</td>
+<td style="text-align: left;"><em>The Exorcist</em></td>
+<td style="text-align: center;">1973</td>
+<td style="text-align: right;">44.4</td>
+<td style="text-align: right;">0.43</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">13</td>
+<td style="text-align: left;"><em>The Sound of Music</em></td>
+<td style="text-align: center;">1965</td>
+<td style="text-align: right;">31.5</td>
+<td style="text-align: right;">0.29</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">14</td>
+<td style="text-align: left;"><em>Jaws</em></td>
+<td style="text-align: center;">1975</td>
+<td style="text-align: right;">53.8</td>
+<td style="text-align: right;">0.47</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">15</td>
+<td style="text-align: left;"><em>Star Wars: The Force Awakens</em></td>
+<td style="text-align: center;">2015</td>
+<td style="text-align: right;">237.0</td>
+<td style="text-align: right;">2.07</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">16</td>
+<td style="text-align: left;"><em>E.T. the Extra-Terrestrial</em></td>
+<td style="text-align: center;">1982</td>
+<td style="text-align: right;">96.5</td>
+<td style="text-align: right;">0.80</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">17</td>
+<td style="text-align: left;"><em>Avengers: Infinity War</em></td>
+<td style="text-align: center;">2018</td>
+<td style="text-align: right;">251.1</td>
+<td style="text-align: right;">2.05</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">18</td>
+<td style="text-align: left;"><em>Avatar: The Way of Water</em></td>
+<td style="text-align: center;">2022</td>
+<td style="text-align: right;">292.7</td>
+<td style="text-align: right;">2.33</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">19</td>
+<td style="text-align: left;"><em>Spider-Man: Brand New Day</em></td>
+<td style="text-align: center;">2026</td>
+<td style="text-align: right;">333.1</td>
+<td style="text-align: right;">2.54</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">20</td>
+<td style="text-align: left;"><em>Jurassic Park</em></td>
+<td style="text-align: center;">1993</td>
+<td style="text-align: right;">144.5</td>
+<td style="text-align: right;">1.06</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="indexing-to-adjust-for-inflation" class="level3" data-number="19.6.3">
+<h3 data-number="19.6.3" class="anchored" data-anchor-id="indexing-to-adjust-for-inflation"><span class="header-section-number">19.6.3</span> Indexing to adjust for inflation</h3>
+<ol start="3" type="1">
+<li>In the United States, Social Security benefits must be indexed for inflation: they have to rise every year to match the (previous years’) CPI, so that they keep their purchasing power.</li>
+</ol>
+<p>Suppose a law were passed that required Senate Salaries to stay the same from year to year, in real terms. That is, the law requires that salary raises should match the increase in the cost of living. In 1945 a US senator made $10,000. Let’s say that the law requires salaries to always have the same purchasing power as they did in 1945. To do this,</p>
+<ul>
+<li>Take the nominal quantity whose purchasing power you want to keep constant. Call that the “base nominal quantity.”</li>
+<li>Divide the “base nominal quantity” by the CPI of the initial year. In this case, that is the CPI of 1945.</li>
+<li>Multiply it by the current-year CPI.</li>
+</ul>
+<p><span class="math display">\[
+\text{Indexed quantity for current year} = \frac{\text{Base year nominal quantity}}{\text{Base year CPI}} \times \text{Current year CPI}
+\]</span></p>
+<p>You can check that this works out by dividing the indexed salary by the current-year CPI and multiplying it by the CPI of the original year. Many quantities in the real world are indexed automatically.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 31%">
+<col style="width: 12%">
+<col style="width: 47%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Year</th>
+<th>Indexed Senate Salary</th>
+<th>CPI</th>
+<th>Real Senate Salary in 1945 prices</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1945</td>
+<td></td>
+<td>17.8</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="even">
+<td>1950</td>
+<td></td>
+<td>23.5</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="odd">
+<td>1955</td>
+<td></td>
+<td>26.7</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="even">
+<td>1960</td>
+<td></td>
+<td>29.3</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="odd">
+<td>1965</td>
+<td></td>
+<td>31.2</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="even">
+<td>1970</td>
+<td></td>
+<td>37.8</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="odd">
+<td>1975</td>
+<td></td>
+<td>52.1</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="even">
+<td>1980</td>
+<td></td>
+<td>77.8</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="odd">
+<td>1985</td>
+<td></td>
+<td>105.5</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="even">
+<td>1990</td>
+<td></td>
+<td>127.4</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="odd">
+<td>1995</td>
+<td></td>
+<td>150.3</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="even">
+<td>2000</td>
+<td></td>
+<td>168.8</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="odd">
+<td>2005</td>
+<td></td>
+<td>190.7</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="even">
+<td>2010</td>
+<td></td>
+<td>216.687</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="odd">
+<td>2015</td>
+<td></td>
+<td>233.707</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="even">
+<td>2020</td>
+<td></td>
+<td>257.971</td>
+<td>$10,000.00</td>
+</tr>
+<tr class="odd">
+<td>2025</td>
+<td></td>
+<td>321.435</td>
+<td>$10,000.00</td>
+</tr>
+</tbody>
+</table>
+<ol start="4" type="1">
+<li>Calculate the inflation rates in four made-up countries.</li>
+</ol>
+<p><span class="math display">\[ \text{Inflation} = \frac{\text{Price this year} - \text{Price last year}}{\text{Price last year}} \times 100\% \]</span></p>
+<table class="caption-top table">
+<caption>Cost of living and inflation rates in four hypothetical countries.</caption>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Country</th>
+<th style="text-align: right;">Last Year’s Cost of Living</th>
+<th style="text-align: right;">This Year’s Cost of Living</th>
+<th style="text-align: right;">Inflation Rate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Urbania</td>
+<td style="text-align: right;">$100,000.00</td>
+<td style="text-align: right;">$102,000.00</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Middelia</td>
+<td style="text-align: right;">$100,000.00</td>
+<td style="text-align: right;">$101,300.00</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Depressia</td>
+<td style="text-align: right;">$50,000.00</td>
+<td style="text-align: right;">$49,000.00</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Chaotica</td>
+<td style="text-align: right;">$2,000.00</td>
+<td style="text-align: right;">$50,000.00</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/gxmartinez-economics\.github\.io\/aMindLikeARazor\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+            // default icon
+            link.classList.add("external");
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./18-PurchasingPower.html" class="pagination-link" aria-label="Purchasing power, contracts, and inflation">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Purchasing power, contracts, and inflation</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./20-RealExchangeRate.html" class="pagination-link" aria-label="The real exchange rate and purchasing power parity">
+        <span class="nav-page-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

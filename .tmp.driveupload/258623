@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Gabriel X. Martinez">
-<meta name="dcterms.date" content="2026-12-21">
+<meta name="dcterms.date" content="2026-12-23">
 
 <title>A Mind Like a Razor – aMindLikeARazor</title>
 <style>
@@ -270,13 +270,19 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./18-PurchasingPower.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Purchasing power, contracts, and inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-MeasuringInflation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Measuring Inflation</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./20-RealExchangeRate.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
   </div>
 </li>
       </ul>
@@ -289,8 +295,14 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./22-ShocksAmplification.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Shocks and Amplification</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
   </div>
 </li>
       </ul>
@@ -353,7 +365,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">December 21, 2026</p>
+      <p class="date">December 23, 2026</p>
     </div>
   </div>
   
@@ -390,7 +402,7 @@ h1#home {
 <p><a href="./01-MacroPerspective.html" class="btn btn-primary">Start Reading</a></p>
 <p><a href="https://sites.google.com/view/gabriel-x-martinez/home">Gabriel X. Martinez, Ph.D.</a>, Professor of Economics, Honors College Faculty, <a href="https://www.avemaria.edu/">Ave Maria University</a></p>
 <p><a href="https://www.avemaria.edu/about/faculty/gabriel-martinez-ph-d">Contact information</a></p>
-<p>::: updated Last updated: December 21, 2026</p>
+<p>::: updated Last updated: December 23, 2026</p>
 </div>
 </div>
 <p>:::::::::::::::</p>

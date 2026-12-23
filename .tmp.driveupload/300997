@@ -302,13 +302,19 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./18-PurchasingPower.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Purchasing power, contracts, and inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-MeasuringInflation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Measuring Inflation</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./20-RealExchangeRate.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
   </div>
 </li>
       </ul>
@@ -321,8 +327,14 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./22-ShocksAmplification.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Shocks and Amplification</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
   </div>
 </li>
       </ul>
@@ -422,7 +434,7 @@ window.Quarto = {
 
 <p>Expenditure on final goods is another way of measuring production. This should make intuitive sense: if someone buys a thing, that thing must have been produced. And if someone spends $10 on something, that tells you that its market value was $10. Remember that our “measuring stick” is market value – the prices paid for goods and services in the market. This means that goods and services not bought or sold in the market don’t get counted as part of GDP.</p>
 <p>Recall that our focus is spending on final goods. “Final” means that it was purchased by its final user: the person or organization that will use it for its intended purpose. For example: a family buys flour, a bakery buys an oven, a government hires census workers, a foreign tourist buys a ticket for a theme park.</p>
-<p>Adding up all of the value added in production, as we did in <a href="#sec-MeasuringGDP" class="quarto-xref"><span class="quarto-unresolved-ref">sec-MeasuringGDP</span></a> or adding up all of the spending on that production, as we will do in this chapter, should give exactly the same answer. Why, then, spend our time with another way of getting the same answer? Because (a) it is fun, (b) sometimes the data for one way are not available, and the second way helps us get there, and (c) because understanding the kinds of expenditure helps us understand the human motivations behind them, which (d) allows us to predict events and address problems.</p>
+<p>Adding up all of the value added in production, as we did in <a href="06-MeasuringGDP.html" class="quarto-xref"><span>Chapter 6</span></a> or adding up all of the spending on that production, as we will do in this chapter, should give exactly the same answer. Why, then, spend our time with another way of getting the same answer? Because (a) it is fun, (b) sometimes the data for one way are not available, and the second way helps us get there, and (c) because understanding the kinds of expenditure helps us understand the human motivations behind them, which (d) allows us to predict events and address problems.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -465,9 +477,9 @@ window.Quarto = {
 <h2 data-number="7.3" class="anchored" data-anchor-id="household-consumption-spending"><span class="header-section-number">7.3</span> Household consumption spending</h2>
 <p>“Consumption” is spending by households (families or individuals) on</p>
 <ul>
-<li><p>Durable goods: cars and refrigerators, and so on (but <em>not</em> purchases of real estate). Because these purchases can be postponed, they tend to be very volatile, as show in <a href="#fig-AExp-Consumption" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-AExp-Consumption</span></a>. Because they are relatively big, they are typically financed by borrowing, so they are sensitive to changes in interest rates. Approximately 13 percent of all consumer spending is on durables.</p></li>
-<li><p>Nondurable goods, such as food, gasoline or clothing, denoted by the green dashed line in <a href="#fig-AExp-Consumption" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-AExp-Consumption</span></a>. These (mostly) necessities amount to about 21 percent of all consumer spending.</p></li>
-<li><p>Services. The biggest category is rent and “own-housing services” and it includes medical care, restaurant meals, hotel stays and rental cars, travel and tourism, and home maintenance. This is approximately 66 percent of all consumer spending and (as you can see from the red dotted line in <a href="#fig-AExp-Consumption" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-AExp-Consumption</span></a>) it is the most stable category of consumer spending.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<li><p>Durable goods: cars and refrigerators, and so on (but <em>not</em> purchases of real estate). Because these purchases can be postponed, they tend to be very volatile, as show in <a href="#fig-AExp-Consumption" class="quarto-xref">Figure&nbsp;<span>7.1</span></a>. Because they are relatively big, they are typically financed by borrowing, so they are sensitive to changes in interest rates. Approximately 13 percent of all consumer spending is on durables.</p></li>
+<li><p>Nondurable goods, such as food, gasoline or clothing, denoted by the green dashed line in <a href="#fig-AExp-Consumption" class="quarto-xref">Figure&nbsp;<span>7.1</span></a>. These (mostly) necessities amount to about 21 percent of all consumer spending.</p></li>
+<li><p>Services. The biggest category is rent and “own-housing services” and it includes medical care, restaurant meals, hotel stays and rental cars, travel and tourism, and home maintenance. This is approximately 66 percent of all consumer spending and (as you can see from the red dotted line in <a href="#fig-AExp-Consumption" class="quarto-xref">Figure&nbsp;<span>7.1</span></a>) it is the most stable category of consumer spending.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
 <ul>
 <li>“Own-housing services” deserves a little more explanation. Renting an apartment is a service in the same way that renting a hotel room or a car are services. But what are “own-housing services”? Think about Alfred, a renter, who lives in a house and enjoys shelter: the monthly rent payment to the landlord is part of GDP. His twin sister, Anastasia, lives in an identical house, which she owns, and enjoys exactly the same shelter. We want to account for the “own-housing services” that Anastasia receives, so we “impute” the value of the housing services she receives from her owner-occupied house. About 23 percent of all consumer service spending (or 15 percent of total consumer spending) goes to all categories of housing services.</li>
 </ul></li>
@@ -513,7 +525,7 @@ mpc=0.333=1/3
 <li><p>Changes in wealth (if your stock market portfolio gains in value or the value of your house increases, you may increase your spending)</p></li>
 <li><p>Interest rates, to a very small extent</p></li>
 </ul>
-<p>We will lump all of the consumption spending that depends on non-income factors into <strong>autonomous consumption</strong>, and denote it as <span class="math inline">\(\bar{C}\)</span>. <a href="#sec-SavingInvestment" class="quarto-xref"><span class="quarto-unresolved-ref">sec-SavingInvestment</span></a> discusses these determinants in a bit more detail, from the point of view the reverse behavior: saving.</p>
+<p>We will lump all of the consumption spending that depends on non-income factors into <strong>autonomous consumption</strong>, and denote it as <span class="math inline">\(\bar{C}\)</span>. <a href="11-SavingInvestment.html" class="quarto-xref"><span>Chapter 11</span></a> discusses these determinants in a bit more detail, from the point of view the reverse behavior: saving.</p>
 <section id="the-consumption-function" class="level3" data-number="7.3.1">
 <h3 data-number="7.3.1" class="anchored" data-anchor-id="the-consumption-function"><span class="header-section-number">7.3.1</span> The consumption function</h3>
 <p>With all of this information, we can write an equation, the Consumption Function:</p>
@@ -528,7 +540,7 @@ mpc=0.333=1/3
 </section>
 <section id="investment-spending" class="level2" data-number="7.4">
 <h2 data-number="7.4" class="anchored" data-anchor-id="investment-spending"><span class="header-section-number">7.4</span> Investment spending</h2>
-<p>Investment spending, as we defined it in <a href="#sec-CapitalDiminishing" class="quarto-xref"><span class="quarto-unresolved-ref">sec-CapitalDiminishing</span></a> is purchases of new capital goods, that is, produced, durable goods that are used to produce other goods. Investment is divided into big XXXX categories.</p>
+<p>Investment spending, as we defined it in <a href="03-SteadyState.html" class="quarto-xref"><span>Chapter 3</span></a> is purchases of new capital goods, that is, produced, durable goods that are used to produce other goods. Investment is divided into big XXXX categories.</p>
 <ol type="1">
 <li><strong>Inventory investment</strong>, or inventory accumulation (also known as change in private inventories). If a business produces more than they can sell (or if a supermarket buys more products for sale than they are able to sell), their goods for sale, or <strong>inventory</strong>, will rise. Because these goods were, in effect, bought by the business itself, they are part of business spending; because they are intended for resale, they are part of investment.</li>
 </ol>
@@ -562,7 +574,7 @@ mpc=0.333=1/3
 <h4 data-number="7.4.0.1" class="anchored" data-anchor-id="why-does-buying-stocks-and-bonds-not-count-as-part-of-investment-in-gdp"><span class="header-section-number">7.4.0.1</span> Why does buying stocks and bonds not count as part of Investment in GDP?</h4>
 <p>Steve owns a company and uses his funds to buy a machine for it: he has invested in the machine. Darryl becomes Steve’s business partner and buys a quarter of the company, giving Steve funds with which to buy a new building: has he invested in the building? Not quite, but sort of, in an indirect way.</p>
 <p>Annabelle buys some of Darryl’s shares through the New York Stock Exchange, allowing Darryl to get some of his cash back while Annabelle now becomes a part-owner. In what sense has Annabelle “invested” in the company? In reality, she has <em>not</em> invested in the company: there is no new machine, no new building, no new software. For that reason, we do <em>not</em> use the word “investment” to refer to buying stocks or bonds.</p>
-<p>But you can see why we use the word this way. One of the reasons Darryl was comfortable with becoming Steve’s business partner is that he thought he could reduce his exposure to the company by selling stock in the stock exchange. Also, Darryl knew that he could get his hands on cash if he needed, by selling stock. So, while Annabelle has not really invested in the company, her purchase of Darryl’s stock will encourage other people like Darryl to give Steve funds with which to invest. We will see more of this connection in <a href="#sec-FinancialSystem" class="quarto-xref"><span class="quarto-unresolved-ref">sec-FinancialSystem</span></a>.</p>
+<p>But you can see why we use the word this way. One of the reasons Darryl was comfortable with becoming Steve’s business partner is that he thought he could reduce his exposure to the company by selling stock in the stock exchange. Also, Darryl knew that he could get his hands on cash if he needed, by selling stock. So, while Annabelle has not really invested in the company, her purchase of Darryl’s stock will encourage other people like Darryl to give Steve funds with which to invest. We will see more of this connection in <a href="09-FinancialSystem.html" class="quarto-xref"><span>Chapter 9</span></a>.</p>
 <p>In this book, “investment” means purchases of capital goods, not purchases of financial instruments. So, what happens when Annabelle buys some stocks? She mere transfers part of her wealth from one mode of saving to another mode of saving, just like you would if you transferred part of your wealth from your checking to yours savings account.</p>
 <div class="cell" data-layout-align="default">
 <div class="cell-output-display">
@@ -742,137 +754,137 @@ Imports=IM&amp;=\text{imported goods bought by consumers}\\
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">Gross domestic product</td>
-<td style="text-align: right;">24,665,201</td>
+<td style="text-align: right;">24,663,360</td>
 <td style="text-align: right;">100.0</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"> Personal consumption expenditures</td>
-<td style="text-align: right;">16,960,654</td>
-<td style="text-align: right;">68.8</td>
+<td style="text-align: right;">16,951,845</td>
+<td style="text-align: right;">68.7</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">  Goods</td>
-<td style="text-align: right;">5,794,122</td>
+<td style="text-align: right;">5,794,349</td>
 <td style="text-align: right;">23.5</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">   Durable goods</td>
-<td style="text-align: right;">2,203,922</td>
+<td style="text-align: right;">2,205,784</td>
 <td style="text-align: right;">8.9</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">   Nondurable goods</td>
-<td style="text-align: right;">3,603,539</td>
+<td style="text-align: right;">3,602,125</td>
 <td style="text-align: right;">14.6</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">  Services</td>
-<td style="text-align: right;">11,191,353</td>
-<td style="text-align: right;">45.4</td>
+<td style="text-align: right;">11,182,710</td>
+<td style="text-align: right;">45.3</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"> Gross private domestic investment</td>
-<td style="text-align: right;">4,854,568</td>
+<td style="text-align: right;">4,858,488</td>
 <td style="text-align: right;">19.7</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">  Fixed investment</td>
-<td style="text-align: right;">4,778,968</td>
-<td style="text-align: right;">19.4</td>
+<td style="text-align: right;">4,771,457</td>
+<td style="text-align: right;">19.3</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">   Nonresidential</td>
-<td style="text-align: right;">4,137,000</td>
+<td style="text-align: right;">4,131,168</td>
 <td style="text-align: right;">16.8</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">    Structures</td>
-<td style="text-align: right;">669,457</td>
+<td style="text-align: right;">670,460</td>
 <td style="text-align: right;">2.7</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">    Equipment</td>
-<td style="text-align: right;">1,679,059</td>
+<td style="text-align: right;">1,679,840</td>
 <td style="text-align: right;">6.8</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">    Intellectual property products</td>
-<td style="text-align: right;">1,817,655</td>
-<td style="text-align: right;">7.4</td>
+<td style="text-align: right;">1,808,895</td>
+<td style="text-align: right;">7.3</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">   Residential</td>
-<td style="text-align: right;">739,670</td>
+<td style="text-align: right;">737,993</td>
 <td style="text-align: right;">3.0</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">  Change in private inventories</td>
-<td style="text-align: right;">22,230</td>
+<td style="text-align: right;">32,746</td>
 <td style="text-align: right;">0.1</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"> Net exports of goods and services</td>
-<td style="text-align: right;">-1,313,373</td>
+<td style="text-align: right;">-1,309,348</td>
 <td style="text-align: right;">-5.3</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">  Exports</td>
-<td style="text-align: right;">2,776,055</td>
+<td style="text-align: right;">2,777,862</td>
 <td style="text-align: right;">11.3</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">   Goods</td>
-<td style="text-align: right;">1,833,253</td>
+<td style="text-align: right;">1,833,365</td>
 <td style="text-align: right;">7.4</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">   Services</td>
-<td style="text-align: right;">946,861</td>
+<td style="text-align: right;">948,505</td>
 <td style="text-align: right;">3.8</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">  Imports</td>
-<td style="text-align: right;">4,089,428</td>
+<td style="text-align: right;">4,087,210</td>
 <td style="text-align: right;">16.6</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">   Goods</td>
-<td style="text-align: right;">3,363,299</td>
+<td style="text-align: right;">3,363,296</td>
 <td style="text-align: right;">13.6</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">   Services</td>
-<td style="text-align: right;">728,709</td>
-<td style="text-align: right;">3.0</td>
+<td style="text-align: right;">726,676</td>
+<td style="text-align: right;">2.9</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"> Government consumption expenditures and gross investment</td>
-<td style="text-align: right;">4,143,258</td>
+<td style="text-align: right;">4,142,486</td>
 <td style="text-align: right;">16.8</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">  Federal</td>
-<td style="text-align: right;">1,546,005</td>
+<td style="text-align: right;">1,544,792</td>
 <td style="text-align: right;">6.3</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">   National defense</td>
-<td style="text-align: right;">905,174</td>
+<td style="text-align: right;">904,764</td>
 <td style="text-align: right;">3.7</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">   Nondefense</td>
-<td style="text-align: right;">640,258</td>
+<td style="text-align: right;">639,437</td>
 <td style="text-align: right;">2.6</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">  State and local</td>
-<td style="text-align: right;">2,594,950</td>
+<td style="text-align: right;">2,595,322</td>
 <td style="text-align: right;">10.5</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Residual</td>
-<td style="text-align: right;">-90,171</td>
+<td style="text-align: right;">-88,612</td>
 <td style="text-align: right;">-0.4</td>
 </tr>
 </tbody>
@@ -882,7 +894,7 @@ Imports=IM&amp;=\text{imported goods bought by consumers}\\
 <section id="how-does-expenditure-in-the-us-compare-with-other-countries" class="level3" data-number="7.7.1">
 <h3 data-number="7.7.1" class="anchored" data-anchor-id="how-does-expenditure-in-the-us-compare-with-other-countries"><span class="header-section-number">7.7.1</span> How does expenditure in the US compare with other countries?</h3>
 <p>Consumption spending in the United States is relatively high. Why? Explanations go from the relatively dynamic financial system (that makes credit available) to a culture of consumerism. China is the opposite: its leaders are ideologically opposed to supporting consumption.</p>
-<p>Investment in China is a remarkably high proportion of GDP, consistent with a focus on capital accumulation that we studied in <a href="#sec-CapitalDiminishing" class="quarto-xref"><span class="quarto-unresolved-ref">sec-CapitalDiminishing</span></a>, while US investment is relatively low.</p>
+<p>Investment in China is a remarkably high proportion of GDP, consistent with a focus on capital accumulation that we studied in <a href="03-SteadyState.html" class="quarto-xref"><span>Chapter 3</span></a>, while US investment is relatively low.</p>
 <p>Government purchases are not very large in the United States (remember that this does not include transfer spending): the US tends to rely much more on its private sector than Sweden France, or even South Africa.</p>
 <p>Of these six countries, the US has the largest trade deficit (negative net exports) with the rest of the world; Sweden and China have trade surpluses. For a look at the entire world, <a href="https://data.worldbank.org/indicator/NE.RSB.GNFS.ZS?end=2025&amp;most_recent_value_desc=false&amp;start=1960&amp;view=chart#:~:text=All%20Countries%20and%20Economies">here are the data</a> from the World Development Indicators.</p>
 <div class="cell">

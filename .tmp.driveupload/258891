@@ -25,6 +25,8 @@
 	fetch = +refs/heads/gh-pages:refs/remotes/origin/gh-pages
 	fetch = +refs/heads/gh-pages:refs/remotes/origin/gh-pages
 	fetch = +refs/heads/gh-pages:refs/remotes/origin/gh-pages
+	fetch = +refs/heads/gh-pages:refs/remotes/origin/gh-pages
+	fetch = +refs/heads/gh-pages:refs/remotes/origin/gh-pages
 [branch "main"]
 	remote = origin
 	merge = refs/heads/main

@@ -299,13 +299,19 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./18-PurchasingPower.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Purchasing power, contracts, and inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-MeasuringInflation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Measuring Inflation</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./20-RealExchangeRate.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
   </div>
 </li>
       </ul>
@@ -318,8 +324,14 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./22-ShocksAmplification.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Shocks and Amplification</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
   </div>
 </li>
       </ul>
@@ -409,13 +421,13 @@ window.Quarto = {
 
 <p>“A high Federal deficit is keeping mortgage rates high.” “Interest rates falls in the United States as the rest of the world saves more.” “The US investment boom outstrips domestic resources.”</p>
 <p>In this book, we will be looking at the financial market in many ways. Here is the first way: the interaction between the uses of funds for investment and the sources of those funds (national saving and foreign capital flows), called the Market for Loanable Funds.</p>
-<p>This is a hugely important topic. You know from <a href="#sec-CapitalDiminishing" class="quarto-xref"><span class="quarto-unresolved-ref">sec-CapitalDiminishing</span></a> that investment into capital goods is a major determinant of the level of living standards and from <a href="#sec-Technology" class="quarto-xref"><span class="quarto-unresolved-ref">sec-Technology</span></a> that funding for technological research is a major determinant of long-run economic growth. In those chapters, we simply stated that the funds come from savers, but that begs a big question. The motivations of savers are very different from the motivations of purchasers of capital goods and of inventors. While savers want to protect themselves against an uncertain future, investors want dynamism and changes. What brings together such disparate kinds of people? What is the mechanism that encourages savers and borrowers to agree to a particular quantity of funds to be lent?</p>
+<p>This is a hugely important topic. You know from <a href="03-SteadyState.html" class="quarto-xref"><span>Chapter 3</span></a> that investment into capital goods is a major determinant of the level of living standards and from <a href="04-Technology.html" class="quarto-xref"><span>Chapter 4</span></a> that funding for technological research is a major determinant of long-run economic growth. In those chapters, we simply stated that the funds come from savers, but that begs a big question. The motivations of savers are very different from the motivations of purchasers of capital goods and of inventors. While savers want to protect themselves against an uncertain future, investors want dynamism and changes. What brings together such disparate kinds of people? What is the mechanism that encourages savers and borrowers to agree to a particular quantity of funds to be lent?</p>
 <section id="reading" class="level2" data-number="11.1">
 <h2 data-number="11.1" class="anchored" data-anchor-id="reading"><span class="header-section-number">11.1</span> Reading</h2>
 <p>Read these short pieces before reading the rest of the chapter.</p>
 <ol type="1">
 <li>Khan Academy (n.d.) “<a href="https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/ap-financial-sector/the-market-for-loanable-funds/a/the-market-for-loanable-funds">Lesson Summary: The Market for Loanable Funds.</a>” Where do interest rates come from? How does the market for loanable funds clear? This will give you another angle on this chapter.</li>
-<li>Bernanke, Ben S. (2015) “<a href="https://www.brookings.edu/articles/why-are-interest-rates-so-low-part-3-the-global-savings-glut/">Why Are Interest Rates So Low, Part 3: The Global Savings Glut.</a>” What is the connection between the world’s thriftiness and our lower interest rates? Directly connected to <a href="#sec-chSavings-SavingsGlut" class="quarto-xref"><span class="quarto-unresolved-ref">sec-chSavings-SavingsGlut</span></a>.</li>
+<li>Bernanke, Ben S. (2015) “<a href="https://www.brookings.edu/articles/why-are-interest-rates-so-low-part-3-the-global-savings-glut/">Why Are Interest Rates So Low, Part 3: The Global Savings Glut.</a>” What is the connection between the world’s thriftiness and our lower interest rates? Directly connected to <a href="#sec-chSavings-SavingsGlut" class="quarto-xref"><span>Section 11.6</span></a>.</li>
 <li>Pettis, Michael (2025) “<a href="https://carnegieendowment.org/china-financial-markets/2025/07/foreign-capital-inflows-dont-lower-us-interest-rates">Foreign Capital Inflows Don’t Lower U.S. Interest Rates.</a>” A contrary view: in his view, foreign inflows don’t lower rates and may raise unemployment. Read only the opening summary and the discussion of the two scenarios (investment constrained by saving versus not).</li>
 </ol>
 </section>
@@ -427,7 +439,7 @@ window.Quarto = {
 \tag{11.1}\]</span></span></p>
 <p>A business’s use for loanable funds is to purchase capital. What are the sources of loanable funds?</p>
 <ul>
-<li><p>Foreign saving, known as net capital inflows <span class="math inline">\(KI\)</span>. In this chapter, we will take net capital inflows as a fixed number, and will say more about them in <a href="#sec-CapitalFlows" class="quarto-xref"><span class="quarto-unresolved-ref">sec-CapitalFlows</span></a>.</p></li>
+<li><p>Foreign saving, known as net capital inflows <span class="math inline">\(KI\)</span>. In this chapter, we will take net capital inflows as a fixed number, and will say more about them in <a href="14-CapitalFlows.html" class="quarto-xref"><span>Chapter 14</span></a>.</p></li>
 <li><p>National saving, <span class="math inline">\(S\)</span></p>
 <ul>
 <li><p>Private saving, <span class="math inline">\(S_{private}=Income-Consumption-Taxes=Y-C-T\)</span></p></li>
@@ -483,7 +495,7 @@ window.Quarto = {
 </section>
 <section id="determinants-of-capital-inflows" class="level3" data-number="11.3.5">
 <h3 data-number="11.3.5" class="anchored" data-anchor-id="determinants-of-capital-inflows"><span class="header-section-number">11.3.5</span> 5. Determinants of Capital Inflows</h3>
-<p>More will be said in <a href="#sec-CapitalFlows" class="quarto-xref"><span class="quarto-unresolved-ref">sec-CapitalFlows</span></a>, but for the moment we can say that a country attracts more foreign funds if other countries have abundant savings but few investment opportunities and if the country is perceived to be safer and growing faster.</p>
+<p>More will be said in <a href="14-CapitalFlows.html" class="quarto-xref"><span>Chapter 14</span></a>, but for the moment we can say that a country attracts more foreign funds if other countries have abundant savings but few investment opportunities and if the country is perceived to be safer and growing faster.</p>
 <p>Importantly, if a country’s interest rate is high relative to the foreign interest rate, it will attract foreign funds. This source of funds, therefore, is more sensitive to interest rates.</p>
 </section>
 </section>
@@ -500,7 +512,7 @@ I=25000-1000r
 <li><p>The saving equation says that if interest rates rise by 1 percentage point (0.01), the amount that the domestic and foreign residents save will rise by <span class="math inline">\(0.01\times 100=1 billion USD\)</span>, increasing the supply of loanable funds by that amount.</p></li>
 <li><p>The investment function says that if interest rates rise by 1 percentage point, the amount that businesses spend on new capital goods will fall by <span class="math inline">\(0.01\times 1000=10 billion USD\)</span>, reducing the demand for loanable funds by that amount.</p></li>
 </ul>
-<p>Clearly, investment is much more sensitive to interest rates than saving. In <a href="#sec-AggregateExpenditure" class="quarto-xref"><span class="quarto-unresolved-ref">sec-AggregateExpenditure</span></a> we discussed some of the non-interest determinants of investment: expected sales, financing conditions, uncertainty, taxes and regulations, technology, and the composition of capital.</p>
+<p>Clearly, investment is much more sensitive to interest rates than saving. In <a href="07-AggregateExpenditure.html" class="quarto-xref"><span>Chapter 7</span></a> we discussed some of the non-interest determinants of investment: expected sales, financing conditions, uncertainty, taxes and regulations, technology, and the composition of capital.</p>
 <p>The following graph illustrates the market for loanable funds as purely the interaction between the sources of funds (Saving plus Net Capital Inflows) and the uses of funds (Investment Spending).</p>
 <div id="fig-SavingInvestment" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -512,15 +524,15 @@ Figure&nbsp;11.1
 </figcaption>
 </figure>
 </div>
-<p>In <a href="#fig-SavingInvestment" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-SavingInvestment</span></a>, you could see that, if the real interest rate equals 0%, the people of the country still save and still invest in new capital. That is, the <strong>horizontal intercept</strong> (the point where each of the lines touch the horizontal axis, which is the amount at <span class="math inline">\(r=0\)</span>) is a positive number.</p>
+<p>In <a href="#fig-SavingInvestment" class="quarto-xref">Figure&nbsp;<span>11.1</span></a>, you could see that, if the real interest rate equals 0%, the people of the country still save and still invest in new capital. That is, the <strong>horizontal intercept</strong> (the point where each of the lines touch the horizontal axis, which is the amount at <span class="math inline">\(r=0\)</span>) is a positive number.</p>
 <p>This makes sense: you save for many reasons, including as a precaution against unforeseen events: think of the horizontal intercept of the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve as the amount of saving in an economy that is independent of the interest rate. Likewise, business buy capital for many reasons, including expected future profits: think of the horizontal intercept of the <span class="math inline">\(Investment\)</span> curve as the amount of investment that happens in the economy independent of the interest rate.</p>
-<p>The third element of <a href="#fig-SavingInvestment" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-SavingInvestment</span></a> you should pay attention to is the <strong>intersection</strong> between the curves: the place where the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve meets the <span class="math inline">\(Investment\)</span> curve.</p>
+<p>The third element of <a href="#fig-SavingInvestment" class="quarto-xref">Figure&nbsp;<span>11.1</span></a> you should pay attention to is the <strong>intersection</strong> between the curves: the place where the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve meets the <span class="math inline">\(Investment\)</span> curve.</p>
 <ul>
 <li><p>At the point where the curves meet, labeled “Equilibrium,” the loanable funds market is in equilibrium. Domestic and foreign savers are making available the quantity of loanable funds that businesses want to use for investment. In this graph, the number is $11,000 billion.</p></li>
 <li><p>Below the point of Equilibrium, the quantity of desired Investment is greater than the quantity of available funds. For example, at an interest rates of 5 percent, businesses want to invest $16,000 billion, but domestic and foreign savers only make $10,500 billion available. The excess demand for loanable funds will pull the interest rate up. Higher interest rates will discourage investment spending (moving up and to the left on the <span class="math inline">\(Investment\)</span> curve) and encourage saving and capital inflows (moving up and to the right on the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve).</p></li>
 <li><p>Above Equilibrium, businesses demand fewer loanable funds than are available. For example, at <span class="math inline">\(r=20\)</span> percent, domestic and foreign savers make $12,000 billion available, but businesses only want to borrow $19,000 billion. This pushes interest rates downward until they get to equilibrium.</p></li>
 </ul>
-<p>Go back to <a href="#fig-SavingInvestment" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-SavingInvestment</span></a> and determine what happens to the equilibrium interest rate when (a) the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve shifts to the right and (b) when the <span class="math inline">\(Investment\)</span> curve shifts to the left.</p>
+<p>Go back to <a href="#fig-SavingInvestment" class="quarto-xref">Figure&nbsp;<span>11.1</span></a> and determine what happens to the equilibrium interest rate when (a) the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve shifts to the right and (b) when the <span class="math inline">\(Investment\)</span> curve shifts to the left.</p>
 <section id="crowding-out" class="level2" data-number="11.4">
 <h2 data-number="11.4" class="anchored" data-anchor-id="crowding-out"><span class="header-section-number">11.4</span> Crowding Out</h2>
 <p>Suppose that the government reduces its <em>budget surplus</em> (excess of tax revenues over government spending) or increases its <em>budget deficit</em> (excess of government spending over taxes.) Either way, <span class="math inline">\(Taxes - Government\ Spending\)</span> is now smaller.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> For example, for political and national-security reasons, the government embarks on a path of tax cuts and higher military spending. How will that affect the loanable funds market?</p>
@@ -528,7 +540,7 @@ Figure&nbsp;11.1
 <li><p>Higher taxes reduce public saving because <span class="math inline">\(S_{public}=T-G\)</span>, where <span class="math inline">\(T\)</span> stands for tax revenue.</p></li>
 <li><p>Higher government spending (on the military, or on anything else) reduce public saving because <span class="math inline">\(S_{public}=T-G\)</span>, where <span class="math inline">\(G\)</span> stands for government spending.</p></li>
 </ul>
-<p>This means that, at any level of the interest rate, now there are fewer sources of loanable funds. For example, <a href="#fig-crowdingout" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-crowdingout</span></a> is drawn as if the increase in the budget deficit were equal to $6,600 billion. While at <span class="math inline">\(r=10%\)</span> there used to be $11,000 billion available from domestic and foreign savers, now at the same interest rate there are only $4,400 billion available from the same sources. We see this shock on <a href="#fig-crowdingout" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-crowdingout</span></a> as a shift to the left of the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve.</p>
+<p>This means that, at any level of the interest rate, now there are fewer sources of loanable funds. For example, <a href="#fig-crowdingout" class="quarto-xref">Figure&nbsp;<span>11.2</span></a> is drawn as if the increase in the budget deficit were equal to $6,600 billion. While at <span class="math inline">\(r=10%\)</span> there used to be $11,000 billion available from domestic and foreign savers, now at the same interest rate there are only $4,400 billion available from the same sources. We see this shock on <a href="#fig-crowdingout" class="quarto-xref">Figure&nbsp;<span>11.2</span></a> as a shift to the left of the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve.</p>
 <p>At <span class="math inline">\(r=10%\)</span>, now there is an excess demand for loanable funds: you can see that the demand for funds on the <span class="math inline">\(Investment\)</span> curve is still $11,000 billion, yielding an excess demand of $6,600 billion (equal to the increase in the budget deficit). This excess demand pushes up the interest rate. A higher interest rate will attract more loanable funds from domestic and foreign savers (moving up and to the right on the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve) and, very importantly, will discourage businesses from borrowing to finance investment projects, moving the market up and to the left on the <span class="math inline">\(Investment\)</span> curve.</p>
 <p>The $6,000 billion increase in the budget deficit has (a) resulted in higher interest rates (from 10% to 16%), which has (b) encouraged a small amount of additional private saving ($600 billion), but also (c) discouraged investment spending (which fell from $11,000 to $5,000 billion.</p>
 <div id="fig-crowdingout" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -587,7 +599,7 @@ Figure&nbsp;11.2
 <section id="try-it-yourself" class="level3" data-number="11.8.3">
 <h3 data-number="11.8.3" class="anchored" data-anchor-id="try-it-yourself"><span class="header-section-number">11.8.3</span> Try it yourself</h3>
 <ol type="1">
-<li>Using <a href="#fig-SavingInvestment" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-SavingInvestment</span></a>, determine what will happen to (a) the interest rate and (b) the equilibrium quantity of investment after each of the following events. Most of these shocks effect either the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve or the <span class="math inline">\(Investment\)</span> curve, but some shocks might affect both curves in varying degrees. Some of these headlines represent <em>movements along the curve;</em>&nbsp;others represent shifts of the curve: make sure to distinguish this carefully.
+<li>Using <a href="#fig-SavingInvestment" class="quarto-xref">Figure&nbsp;<span>11.1</span></a>, determine what will happen to (a) the interest rate and (b) the equilibrium quantity of investment after each of the following events. Most of these shocks effect either the <span class="math inline">\(Saving+Capital\ Inflows\)</span> curve or the <span class="math inline">\(Investment\)</span> curve, but some shocks might affect both curves in varying degrees. Some of these headlines represent <em>movements along the curve;</em>&nbsp;others represent shifts of the curve: make sure to distinguish this carefully.
 <ol type="1">
 <li>“Banks Ease Lending Standards, Small Firms Line Up for Equipment Loans”</li>
 <li>“Orders Pile Up as Economy Surges; Manufacturers Rush to Add Production Lines”</li>

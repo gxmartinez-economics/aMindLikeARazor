@@ -450,3 +450,13 @@
 	year = {2005},
 	date = {2005}
 }
+
+@inbook{hall2010,
+	title = {The financing of R&D and innovation},
+	author = {Hall, Bronwyn H and Lerner, Josh},
+	year = {2010},
+	date = {2010},
+	publisher = {Elsevier},
+	pages = {609--639},
+	volume = {1}
+}

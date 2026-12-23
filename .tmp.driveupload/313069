@@ -1,0 +1,1385 @@
+---
+author: "Gabriel X. Martinez"
+format: html
+---
+
+# Measuring GDP: Nominal and Real {#sec-MeasuringGDP}
+
+"The economy is doing really well," says the President. "The economy is slowing down," says the leader of the opposition. How can we tell who is right?
+
+"Most everything we buy nowadays says Made Somewhere Else," says the talk-show host. "We don't make anything any more." Can this be true? Is more manufacturing the path to being richer?
+
+The dictator got really good news today. "The economy grew by 300 percent last year, sir," says an aide. How can this be true, if everything seems to be collapsing?
+
+"The Economy" is, after all, tens of trillions of dollars of transactions. The economy's size is \$33 trillion. How big is that? If you had 33 trillion dollar bills and you counted one every second, it would take you 1.05 million years to count them all. Think 342 million residents of the United States making ten thousand \$10 transactions a year, twenty six transactions every day.
+
+\$33 trillion. We buy food, clothing, housing, transportation, home appliances, entertainment, lawn care, hair styling, streaming subscriptions, education, gifts, repair services, babysitting ... Wait! How do we add food, refrigerators, and babysitting? Are they not very different things?
+
+## Aggregation
+
+This is macroeconomics.  We **aggregate** (add up): we put together apples and oranges; refrigerators and cars; houses and boats; and legal services and medical services and national defense. The simplest way to do this is to figure out how much the production *was worth in the market*.
+
+Let us begin with a very simple example.
+
+::: example
+Svensson Fishery catches fish from the nearby lake. Some of the fish is sold fresh by the side of the lake. Some fish is sold at their restaurant, where customers get sit-down service. Some fish is packaged in a plant they own and sold to supermarkets near and far.
+
+Click the button to generate a new set of prices and quantities.
+
+<!-- This page demonstrates an interactive table for illustrating how GDP is measured as the sum of the market values of final goods and services. Click **New numbers** to draw a fresh set of prices and quantities. -->
+
+```{=html}
+<style>
+.gdp-widget {
+  margin: 1.5rem 0;
+  font-family: inherit;
+}
+.gdp-widget-scroll {
+  overflow-x: auto;
+}
+.gdp-widget table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 40rem;
+  font-size: 0.95rem;
+}
+.gdp-widget th,
+.gdp-widget td {
+  padding: 0.45rem 0.5rem;
+  border: none;
+  border-bottom: 1px solid #d9d9d9;
+  text-align: left;
+  vertical-align: baseline;
+}
+.gdp-widget thead th {
+  font-weight: 600;
+  border-bottom: 1.5px solid #333;
+}
+.gdp-widget tbody tr:last-child td {
+  border-bottom: 1.5px solid #333;
+}
+.gdp-widget tfoot td {
+  font-weight: 600;
+  border-bottom: none;
+}
+.gdp-widget th:first-child,
+.gdp-widget td:first-child {
+  padding-right: 1.25rem;
+}
+.gdp-widget td:first-child,
+.gdp-widget td.num {
+  white-space: nowrap;
+}
+.gdp-widget .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.gdp-widget-controls {
+  margin: 0.75rem 0 0;
+}
+.gdp-widget button {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.3rem 0.85rem;
+  color: #111;
+  background: #fff;
+  border: 1px solid #767676;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.gdp-widget button:hover {
+  background: #f2f2f2;
+}
+.gdp-widget button:active {
+  background: #e6e6e6;
+}
+.gdp-widget-error {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: #a00;
+}
+</style>
+
+<div class="gdp-widget">
+  <div class="gdp-widget-scroll">
+    <table aria-label="Prices, quantities, values, and shares of total value for three categories of fish">
+  <thead>
+    <tr>
+      <th scope="col">Good or service</th>
+      <th scope="col" class="num">Price per unit</th>
+      <th scope="col" class="num">Quantity</th>
+      <th scope="col" class="num">Value (price &times; quantity)</th>
+      <th scope="col" class="num">Share of total value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fresh fish</td>
+      <td class="num">$6</td>
+      <td class="num">80</td>
+      <td class="num">$480</td>
+      <td class="num">24.1%</td>
+    </tr>
+    <tr>
+      <td>Restaurant fish</td>
+      <td class="num">$22</td>
+      <td class="num">40</td>
+      <td class="num">$880</td>
+      <td class="num">44.2%</td>
+    </tr>
+    <tr>
+      <td>Packaged fish</td>
+      <td class="num">$9</td>
+      <td class="num">70</td>
+      <td class="num">$630</td>
+      <td class="num">31.7%</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td>Total</td>
+      <td class="num">&mdash;</td>
+      <td class="num">&mdash;</td>
+      <td class="num">$1,990</td>
+      <td class="num">100.0%</td>
+    </tr>
+  </tfoot>
+</table>
+  </div>
+  <p class="gdp-widget-controls">
+    <button type="button">New numbers</button>
+  </p>
+  <noscript>
+    <p class="gdp-widget-error">These figures are fixed. The <em>New numbers</em> button needs JavaScript, which this view is not running.</p>
+  </noscript>
+</div>
+
+<script>
+(function () {
+  // ---------------------------------------------------------------------
+  // PARAMETERS: edit these ranges to control the numbers that get drawn.
+  // Every price and quantity is a whole number, drawn uniformly from the
+  // inclusive range [min, max]. Prices are in dollars per unit.
+  // ---------------------------------------------------------------------
+  const CONFIG = {
+    categories: [
+      { name: "Fresh fish",      priceMin: 3,  priceMax: 9,  quantityMin: 40, quantityMax: 120 },
+      { name: "Packaged fish",   priceMin: 6,  priceMax: 15, quantityMin: 30, quantityMax: 100 },
+      { name: "Restaurant fish", priceMin: 14, priceMax: 28, quantityMin: 20, quantityMax: 80  }
+      ],
+    totalLabel: "Total"
+  };
+  // ---------------------------------------------------------------------
+
+  const dollar = new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
+    maximumFractionDigits: 0
+  });
+
+  function randInt(min, max) {
+    const lo = Math.ceil(min);
+    const hi = Math.floor(max);
+    if (!isFinite(lo) || !isFinite(hi) || hi < lo) {
+      throw new Error("Invalid range for integer draw: " + min + " to " + max);
+    }
+    return Math.floor(Math.random() * (hi - lo + 1)) + lo;
+  }
+
+  // Shares that sum exactly to 100.0, using largest-remainder rounding.
+  function sharesToTenths(values, total) {
+    const exact = values.map(function (v) { return (v / total) * 1000; });
+    const whole = exact.map(function (x) { return Math.floor(x); });
+    let leftover = 1000 - whole.reduce(function (a, b) { return a + b; }, 0);
+    const byRemainder = exact
+      .map(function (x, i) { return { frac: x - Math.floor(x), i: i }; })
+      .sort(function (a, b) { return b.frac - a.frac; });
+    for (let k = 0; k < leftover; k++) {
+      whole[byRemainder[k].i] += 1;
+    }
+    return whole.map(function (t) { return t / 10; });
+  }
+
+  function draw(widget) {
+    const rows = CONFIG.categories.map(function (c) {
+      const price = randInt(Math.max(1, c.priceMin), c.priceMax);
+      const quantity = randInt(Math.max(0, c.quantityMin), c.quantityMax);
+      return {
+        name: c.name,
+        price: price,
+        quantity: quantity,
+        value: price * quantity
+      };
+    });
+
+    const total = rows.reduce(function (s, r) { return s + r.value; }, 0);
+    const shares = sharesToTenths(rows.map(function (r) { return r.value; }), total);
+
+    const body = widget.querySelector("tbody");
+    const foot = widget.querySelector("tfoot");
+    body.textContent = "";
+    foot.textContent = "";
+
+    rows.forEach(function (r, i) {
+      const tr = document.createElement("tr");
+      tr.innerHTML =
+        "<td>" + r.name + "</td>" +
+        '<td class="num">' + dollar.format(r.price) + "</td>" +
+        '<td class="num">' + r.quantity.toLocaleString("en-US") + "</td>" +
+        '<td class="num">' + dollar.format(r.value) + "</td>" +
+        '<td class="num">' + shares[i].toFixed(1) + "%</td>";
+      body.appendChild(tr);
+    });
+
+    const totalRow = document.createElement("tr");
+    totalRow.innerHTML =
+      "<td>" + CONFIG.totalLabel + "</td>" +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">' + dollar.format(total) + "</td>" +
+      '<td class="num">100.0%</td>';
+    foot.appendChild(totalRow);
+  }
+
+  function init() {
+    document.querySelectorAll(".gdp-widget").forEach(function (widget) {
+      if (widget.dataset.ready === "true") return;
+      widget.dataset.ready = "true";
+      try {
+        const button = widget.querySelector("button");
+        if (button) {
+          button.addEventListener("click", function () { draw(widget); });
+        }
+        draw(widget);
+      } catch (err) {
+        const msg = document.createElement("p");
+        msg.className = "gdp-widget-error";
+        msg.textContent = "Table script error: " + err.message;
+        widget.appendChild(msg);
+        if (window.console && console.error) console.error(err);
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
+```
+
+<!-- ## Changing the parameters -->
+
+<!-- The block near the top of the script controls everything the table draws: -->
+
+<!-- | Field | Meaning | -->
+
+<!-- | --- | --- | -->
+
+<!-- | `name` | Row label, shown in the first column | -->
+
+<!-- | `priceMin`, `priceMax` | Inclusive range for the randomly drawn integer price, in dollars | -->
+
+<!-- | `quantityMin`, `quantityMax` | Inclusive range for the randomly drawn integer quantity | -->
+
+<!-- | `totalLabel` | Text in the first cell of the bottom row | -->
+
+<!-- Prices are held at \$1 or more so the total is never zero. Quantities may be set to a minimum of zero if you want a category that occasionally produces nothing. Percentages use largest-remainder rounding, so the row shares always add to exactly 100.0%. -->
+
+<!-- The table ships with one filled-in set of figures in the markup. A rendered page replaces them immediately with freshly drawn numbers, and the button draws new ones. If scripts do not run in a given view, those fixed figures stay visible, so the table still reads as a complete example. -->
+
+
+Let us walk through this. Take the amount of each item produced and multiply it times the price at which each item sold in the market. That will give you the total market value for each category. Then add up the market values. That will be gross domestic product.
+:::
+
+The example can be more complex. Here we are adding physical products (such as apples and cars) with services (such as lawyer hours and national defense). We add short-lived products (such as oranges) with long-lived products (such as refrigerators). We add goods produced by private organizations (such as medical care) and by the government (again, defense).
+
+| Item | Quantity | Unit Price | Total Market Value |
+|:-----------------|-----------------:|-----------------:|------------------:|
+| Apples | five million pounds | \$2/lb | \$10,000,000 |
+| Oranges | four million | \$0.75/each | \$3,000,000 |
+| Refrigerators | one hundred thousand | \$750 each | \$75,000,000 |
+| Cars | five thousand | \$20,000 each | \$100,000,000 |
+| Homes | two thousand | \$250,000 each | \$500,000,000 |
+| Boats | a thousand | \$200,000 each | \$200,000,000 |
+| Lawyer-hours | fifty thousand | \$200/hour | \$10,000,000 |
+| Billable items of medical care | three hundred thousand | \$150/item | \$45,000,000 |
+| National defense | one | \$100,000,000 | \$100,000,000 |
+| **Total** |  |  | **\$1,043,000,000** |
+
+## Defining Gross Domestic Product
+
+::: keyidea
+GDP (gross domestic product) is *the market value of final goods and services newly produced within a country’s borders during a fixed period of time.*
+:::
+
+The most important letter is "P." Keep your eye on *production* as we think through the definition.
+
+| Part of definition | Question | Answer |
+|:-----------------|:-------------------|:---------------------------------|
+| **the market value** | What does this mean? | It is the value that suppliers and demanders give to goods and services, as opposed to a government decree or an abstract rule. |
+|  | How do we measure market value? | The price at which goods and services are bought or sold, measured in units of currency. Prices change all the time, so getting the price right is important. A nominal measure of GDP uses the prices of the year of production; a real measure of GDP uses the prices of a fixed year, called the base year. |
+|  | What about services that the government produces, such as national defense? | Government production is measured at cost: the amount the government spent on producing. |
+|  | Are there goods or services that do not have a market value? What about those? | If a good or a service was not bought or sold, it does not count as part of GDP. Examples include home-cooked meals, stay-at-home parenting, and friendship. |
+| **of final goods and services** | What's included by saying "final"? What's excluded? | Only goods and services purchased by the final user are included. Intermediate goods are excluded. |
+|  | What is an **intermediate good**? Do intermediate goods count as part of GDP? | Intermediate goods are used up in the production of other goods. For example, the paper and ink that go into making a book. |
+|  | What are **capital goods**? Are capital goods final goods? | Capital goods are durable, produced goods used to produce other goods: machines, buildings, software. They are final goods: they are used, but not used up, in production. |
+|  | What is **inventory**? Do we count inventory accumulation, too? | Inventory is goods for sale, held by firms with the purpose of selling them but not yet sold. Yes, we count it, and calculate it as end-of-year inventory minus beginning-of-year inventory. |
+| **newly produced** | What is excluded? | Resold goods are excluded. Only goods or services produced during this specific period are counted. |
+|  | Why do we only count new goods? | Because previously-produced goods were already counted. |
+| **within a country's borders** | Toyota makes something in Kentucky. Ford makes something in Mexico. Which one is part of GDP? | Gross domestic product counts everything produced domestically, even if the producer was a foreign national. There is a separate measure called gross national product that counts everything produced by our citizens, wherever they live. Usually GDP and GNP are pretty close to each other. (There are exceptions: for example, Ireland's GDP is much larger than its GNP). |
+| **during a fixed period of time** | What are the two most popular time periods for measuring GDP? | Annually and quarterly (e.g., January – March). |
+
+: Unpacking the definition of GDP
+
+### Limitations of Gross Domestic Product
+
+Most of the objections to GDP as a measure is that it focuses on "market values," on the price that a good or a service gets in the market as a result of demand and supply.
+
+A first, obvious objection is that prices change: within a country we deal with this by using Real GDP rather than Nominal GDP (see @sec-RealVSNominal). Across countries, we could deal with this by converting all countries' currencies into a single one (using the exchange rate). This works, but not as well as we would like: the preferred approach is the **purchasing power parity (PPP)** approach: this converts incomes across countries using the price of the same set of goods and services, rather than the market exchange rate.
+
+Most objections are more serious because they address the inadequacy of market values at measuring value. As John Paul II said, the market works well "for those resources which are 'marketable', insofar as they are capable of obtaining a satisfactory price" @johnpaulii1991 [par. 34]. But many human resources (e.g., friendship) are not marketable.
+
+- **Non-market goods or services**: what makes a nation rich and prosperous? People, their dignity and purpose, their friendships and relationships, their creativity and their love. Gross domestic product cannot measure any of that because they are not measurable at all. GDP uses market values, that is, prices. Things that are not bought or sold in a market, and therefore are do not have a market value, cannot count. If a father hires a babysitter and plays videogames, the babysitter services and the in-game purchases count as part of GDP. If the father had taken care of his kids himself, GDP would not have reflected it. More broadly, any good or service provided out of the market does not count as part of GDP: for example, caring for family members, home cooking, cleaning and laundry (when done by family members), home repair, volunteering, homeschooling, or farming your own food. Gifts and donations, which imply a real benefit to the recipient (and often, also to the donor) are not counted.
+
+- **Market bads and disservices**: There are many products that count as part of GDP (for example, pornography, media violence, abortion, slanderous social media campaigns, and addiction-producing games or chemicals) that actively reduce welfare. Producers of these items do not pay for the costs they impose on others – in many cases, direct producers and consumers are harmed, as well. To take an example, lying on social media: the victim suffers with no compensating benefit, the liars damage their souls, the people read or repost the lies come to believe something that is not true.
+
+- **Unrecorded market values**: Some activities *should* count in GDP because they have market value but, because they are not reported, they do not enter the official accounts. *Underground activity*: illegal transactions (say, hiring someone to kill someone else) or cash jobs (such as babysitting services) that are not reported to the IRS are not included in GDP.
+
+- **Personal goods damaged by externalities** such as the health of our children or our elderly, the quality of education (not just the quantity or the value of inputs), our sense of personal safety and our freedom. Think of all of the market goods or services we need to provide to deal with a bad thing. For example, an increase in crime will necessitate more police services, county jails, ambulances, emergency rooms, courts, and prisons. A reduction in the quality of the air we breathe due to pollution requires more spending on health care. An increase in the provision of these services is hardly desirable: we would prefer not to need them. Sometimes people refer to this as "the Broken Window fallacy:" a window-breaking spree by hooligans would mean more window-repair services, and therefore more GDP. But this is hardly the way to make a country prosperous.
+
+- **Changes in the quality of goods and services**: over the last few decades, computers have been getting much cheaper and much more powerful. GDP will count the reduction in market value, but not the increase in productivity.
+
+- **Inequality and fairness**: GDP says nothing about whether incomes are distributed fairly or if there is exploitation or a rigged economic system, nothing about social solidarity or patriotism.
+
+- **Financial transactions**: GDP counts the financial service, for example, the brokerage fee or the transfer fee, but it does not count the value of the financing. For example, suppose that Mark and Marcia both face the same medical emergency. Marcia has enough money to face it, but Mark needs a \$1000 loan from her ("Blessed be the one who takes pity and lends" (Ps 112:5)). The medical goods and services bought by both will count in GDP equally, but the additional service provided by the loan will not. (The interest payment will count as income for Marcia, but nothing will be accounted as having been "produced.")
+
+Put it like this: when it comes to GDP, we would like to UNHIDE, accounting for: underground transactions; non-market transactions; health, education, safety, and freedom; inequality; damage from externalities; or environmental costs.
+
+A very different objection to Gross *Domestic* Product is that it counts all of the production by people residing in this country, whether they are citizens of this country or not; and it will not count production by our citizens who are living in a foreign country. There is a solution: Gross *National* Product counts all production by our nationals (wherever they reside), and only production by our nationals (excluding production by foreigners who reside in this country). For example, the profits from a Ford plant in Mexico count as part of US GNP, but not as part of US GDP; the profits from Toyota plant in Kentucky counts in US GDP but not in US GDP. For most countries, this distinction makes very little difference (the gaps between the two measures cancel out), although there are exceptions. For example, Ireland has so much foreign investment (concretely, manufacturing firms owned by foreigners, such as Intel) that its domestic production is much larger than its national income.
+
+```{r}
+library(WDI); library(dplyr); library(ggplot2); library(scales)
+
+ind <- c(GDP = "NY.GDP.PCAP.PP.CD",   # GDP per capita, PPP (current international $)
+         GNI = "NY.GNP.PCAP.PP.CD")   # GNI per capita, PPP (current international $)
+
+raw <- WDI(country = "all", indicator = ind,
+           start = 2000, end = as.integer(format(Sys.Date(), "%Y")),
+           extra = TRUE)
+
+# Drop regional/income aggregates; keep each country's latest year with both values
+dat <- raw |>
+  filter(region != "Aggregates", !is.na(GDP), !is.na(GNI)) |>
+  group_by(iso3c) |>
+  slice_max(year, n = 1) |>
+  ungroup()
+
+yr <- paste(range(dat$year), collapse = "–")
+
+ggplot(dat, aes(x = GDP, y = GNI, label = iso3c)) +
+  geom_abline(slope = 1, intercept = 0, colour = "grey60", linetype = "dashed") +
+  geom_text(size = 2.8, check_overlap = TRUE) +
+  scale_x_log10(labels = label_dollar()) +
+  scale_y_log10(labels = label_dollar()) +
+  labs(x = "GDP per capita, PPP (current international $, log scale)",
+       y = "GNI per capita, PPP (current international $, log scale)",
+       caption = paste("Latest available year per country,", yr, "· Source: World Bank WDI")) +
+  theme_minimal(base_size = 12)
+```
+
+Yet another kind of objection is the distinction between production and income. In practice, the numerical difference comes down to errors of recording or omissions, but in principle these are very different things. We will discuss the Income approach in @sec-IncomeWellBeing.
+
+## Value Added Approach
+
+```{r}
+#| echo: false
+#| warning: false
+#| fig-width: 3.5
+#| fig-height: 6
+library(ggplot2)
+
+parts <- data.frame(
+  sector = c("Services", "Industry", "Agriculture"),
+  share  = c(73, 22, 5)
+)
+parts$ymax <- 100 - cumsum(c(0, head(parts$share, -1)))
+parts$ymin <- parts$ymax - parts$share
+parts$mid  <- (parts$ymin + parts$ymax) / 2
+
+ggplot(parts) +
+  geom_rect(aes(xmin = 0, xmax = 1, ymin = ymin, ymax = ymax, fill = sector),
+            colour = "black", linewidth = 0.8, show.legend = FALSE) +
+  geom_text(aes(x = 0.5, y = mid, label = sector), size = 3.5) +
+  annotate("text", x = 0.5, y = 105, label = "Value added",
+           fontface = "bold", size = 5.5) +
+  scale_fill_manual(values = c(Services = "#9ecae1", Industry = "#fdd0a2",
+                               Agriculture = "#a1d99b")) +
+  coord_cartesian(xlim = c(-0.05, 1.05), ylim = c(0, 110), clip = "off") +
+  theme_void()
+```
+
+Most of what you buy was made in more than one location. Parts came from other states and other countries. Parts were produced last year. Some of it was produced by the agricultural sector, some of it by manufacturing, some of it by the service sector. The Value Added Approach allows us to distinguish between them.
+
+::: keyidea
+**Value added** is the market value of a firm's output minus the cost of the intermediate goods and services it bought from other firms to produce that output. The U.S. Bureau of Economic Analysis defines it for a specific industry as gross output minus intermediate inputs.
+:::
+
+In the United States, private industry adds about 89 percent of value, government produces the rest. ([Source](https://fred.stlouisfed.org/release/tables?rid=331&eid=211#snid=877)).
+
+Agriculture (plus fishing, etc.) adds less than one percent of GDP. Is such a small proportion for agriculture unusual – or a problem? The data suggest that, as a country grows and gets richer, it gets an increasingly smaller proportion of its value from agriculture (even as it produces exponentially larger quantities of food). *Low* agricultural productivity is associated with *high* value added from agriculture.
+
+::: {#fig-aggvalueadded}
+```{=html}
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$data$filter$dimensions$geo$/$nor@$geo$/$in@=usa;;;;;;;;&encoding$y$data$concept=agriculture_percent_of_gdp&space@=geo&=time;&source=sg;&scale$domain:null&zoomed@=0.0&=45;&type:null;;&x$data$space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&frame$value=2024;;;;;&chart-type=bubbles&url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen></iframe>
+```
+
+Agriculture as a percentage of GDP versus GDP per capita, by country, 2024. This graph does not include the United States: imagine it is placed at \$75,500 real GDP per capita, with 0.8 percent of value added from agriculture, far to the bottom right. Source: Gapminder.
+:::
+
+Manufacturing is a little less than 10 percent. Utilities and construction (about six percent) and mining (about 1.6 percent), together with manufacturing, are sometimes referred to as "industry," which is approximately 17 percent of value added.
+
+There is no straight-line relation between the proportion of GDP that comes from industry and real GDP per capita. Historically, countries start out with no industry and great poverty (such as Niger), develop a manufacturing base as they achieve middle-income status (such as China) and then, as their income expands, the proportion of income from manufacturing shrinks (such as the Netherlands) even if their manufacturing remains vibrant.
+
+How does this make sense, when (nearly) all that we buy seems to come from factories? The reason is that the machine-intensive parts of production add relatively little value. Most value comes from the human parts of production, which are concentrated in the service sector.
+
+::: {#fig-indvalueadded}
+```{=html}
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$data$filter$dimensions$geo$/$nor@$geo$/$in@=usa;;;;;;;;&encoding$y$data$concept=industry_percent_of_gdp&space@=geo&=time;&source=sg;&scale$domain:null&zoomed:null&type:null;;&x$data$space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&frame$value=2024;;;;;&chart-type=bubbles&url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen></iframe>
+```
+
+Industry (manufacturing, mining, utilities, and construction) as a percentage of GDP versus GDP per capita, by country, 2024. This graph does not include the United States: imagine it is placed at \$75,500 real GDP per capita, with 17 percent of value added from industry, far to the bottom right. Source: Gapminder.
+:::
+
+More than three quarters of the American economy comes from services. By services, we mean wholesalers, retailers, transportation, and warehousing (about 15 percent) or information (about 6 percent); finance, insurance, real estate, rental and leasing (more than 22 percent); managers, scientists, administrators, and waste managers (13 percent); health care and education (nearly 9 percent); arts and entertainment, hotels and restaurants (4 percent). The Federal government adds approximately 3.5 of value and state and local governments produce some 7.5 percent.
+
+There is a very strong correlation between the level of a country's real GDP per capita and the proportion of value added that comes from services such as trade, finance, education, health, and government. Poor countries like Ethiopia have a very small service base. Middle countries like India get approximately 50 percent of their value added from services. Rich countries like Switzerland get more than 70 percent of value added from services.
+
+::: {#fig-servicevalueadded}
+```{=html}
+<iframe src="https://www.gapminder.org/tools/?embedded=true#$model$markers$bubble$data$filter$dimensions$geo$/$nor@$geo$/$in@=usa;;;;;;;;&encoding$y$data$concept=services_percent_of_gdp&space@=geo&=time;&source=sg;&scale$domain:null&zoomed:null&type:null;;&x$data$space@=geo&=time;;&scale$domain:null&zoomed:null&type:null;;&frame$value=2024;;;;;&chart-type=bubbles&url=v2" style="width: 100%; height: 500px; margin: 0 0 0 0; border: 1px solid grey;" allowfullscreen></iframe>
+```
+
+Services as a percentage of GDP versus GDP per capita, by country, 2024. This graph does not include the United States: imagine it is placed at \$75,500 real GDP per capita, with 82 percent of value added from services, far to the top right. Source: Gapminder.
+:::
+
+How would the value added approach work, in practice?
+
+::: example
+Svensson Fishery sells its fish to its manufacturing unit, Svensson Packing, which then sells the frozen fish to the service unit, Svensson Supermarkets. The family would like to know which division contributes more.
+
+Let us walk through it.
+
+- The fish come right out of the lake, so there are no purchased inputs.[^06-measuringgdp-1] The value added by the Fishery is equal to the value of the sales. The table shows you the total value of all of the fish sold in a day to the Packing unit.
+
+- The value of the fish purchased by Packing is, obviously, the value of the fish sold by the Fishery. The manufacturing unit combines the fish with its own contribution: labor, capital, materials, ingenuity, organizational ability, adding value. The result is a bag of frozen fish that is sold for the value of the original fish, plus the value added by the manufacturing unit. The table shows you the total value of all the fish sold by the Packing unit to the supermarket.
+
+- The supermarket buys the frozen fish: the value of the inputs purchased by the supermarket is equal to the value of the output of the packing unit. The supermarket adds many services: people to stock shelves and operate the cash register, a location close to the customers, and managers to put the fish in an easy-to-find location, in addition to freezers, a building with conditioned air, and a parking lot. The value added by the service unit, plus the value of the purchased inputs, equals the sales value.
+
+<!-- This page demonstrates an interactive table for illustrating value added along a chain of production: the fisherman sells fresh fish, the packager buys it and sells packaged fish, and the supermarket buys that and sells it to households. Click **New numbers** to draw a fresh set of figures. -->
+
+```{=html}
+<style>
+.va-widget {
+  margin: 1.5rem 0;
+  font-family: inherit;
+}
+.va-widget-scroll {
+  overflow-x: auto;
+}
+.va-widget table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 44rem;
+  font-size: 0.86rem;
+}
+.va-widget th,
+.va-widget td {
+  padding: 0.42rem 0.4rem;
+  border: none;
+  border-bottom: 1px solid #d9d9d9;
+  text-align: left;
+  vertical-align: baseline;
+}
+.va-widget thead th {
+  font-weight: 600;
+  font-size: 0.8rem;
+  line-height: 1.22;
+  text-wrap: balance;
+  border-bottom: 1.5px solid #333;
+}
+.va-widget tbody tr:last-child td {
+  border-bottom: 1.5px solid #333;
+}
+.va-widget tfoot td {
+  font-weight: 600;
+  border-bottom: none;
+}
+.va-widget th:first-child,
+.va-widget td:first-child {
+  padding-right: 0.9rem;
+}
+.va-widget td:first-child,
+.va-widget td.num {
+  white-space: nowrap;
+}
+.va-widget .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.va-widget-controls {
+  margin: 0.6rem 0 0;
+}
+.va-widget button {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.28rem 0.8rem;
+  color: #111;
+  background: #fff;
+  border: 1px solid #767676;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.va-widget button:hover {
+  background: #f2f2f2;
+}
+.va-widget button:active {
+  background: #e6e6e6;
+}
+.va-widget-error {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: #a00;
+}
+</style>
+
+<div class="va-widget">
+  <div class="va-widget-scroll">
+    <table aria-label="Purchased inputs, sales value, value added, and share of total value added for three goods">
+  <thead>
+<tr>
+  <th scope="col">Good or service</th>
+  <th scope="col" class="num">Purchased inputs</th>
+  <th scope="col" class="num">Sales value</th>
+  <th scope="col" class="num">Value added</th>
+  <th scope="col" class="num">Share of total value added</th>
+</tr>
+  </thead>
+  <tbody>
+<tr>
+  <td>Fresh fish</td>
+  <td class="num">$0</td>
+  <td class="num">$60</td>
+  <td class="num">$60</td>
+  <td class="num">9.7%</td>
+</tr>
+<tr>
+  <td>Packaged fish</td>
+  <td class="num">$60</td>
+  <td class="num">$220</td>
+  <td class="num">$160</td>
+  <td class="num">25.8%</td>
+</tr>
+<tr>
+  <td>Supermarket fish</td>
+  <td class="num">$220</td>
+  <td class="num">$620</td>
+  <td class="num">$400</td>
+  <td class="num">64.5%</td>
+</tr>
+  </tbody>
+  <tfoot>
+<tr>
+  <td>Total</td>
+  <td class="num">&mdash;</td>
+  <td class="num">&mdash;</td>
+  <td class="num">$620</td>
+  <td class="num">100.0%</td>
+</tr>
+  </tfoot>
+</table>
+  </div>
+  <p class="va-widget-controls">
+    <button type="button">New numbers</button>
+  </p>
+  <noscript>
+    <p class="va-widget-error">These figures are fixed. The <em>New numbers</em> button needs JavaScript, which this view is not running.</p>
+  </noscript>
+</div>
+
+<script>
+(function () {
+  // ---------------------------------------------------------------------
+  // PARAMETERS: edit these ranges to control the figures that get drawn.
+  // Every amount is a whole number of dollars, drawn uniformly from the
+  // inclusive range [min, max].
+  //
+  // vaMin/vaMax set value added for the stage.
+  //
+  // Value added is assigned so that fresh fish is smallest, packaged fish
+  // is in the middle, and supermarket fish is largest.
+  // ---------------------------------------------------------------------
+  const CONFIG = {
+    categories: [
+      { name: "Fresh fish",       vaMin: 40,  vaMax: 80 },
+      { name: "Packaged fish",    vaMin: 120, vaMax: 200 },
+      { name: "Supermarket fish", vaMin: 320, vaMax: 520 }
+    ],
+    totalLabel: "Total"
+  };
+  // ---------------------------------------------------------------------
+
+  const dollar = new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
+    maximumFractionDigits: 0
+  });
+
+  function randInt(min, max) {
+    const lo = Math.ceil(min);
+    const hi = Math.floor(max);
+    if (!isFinite(lo) || !isFinite(hi) || hi < lo) {
+      throw new Error("Invalid range for integer draw: " + min + " to " + max);
+    }
+    return Math.floor(Math.random() * (hi - lo + 1)) + lo;
+  }
+
+  // Shares that sum exactly to 100.0, using largest-remainder rounding.
+  function sharesToTenths(values, total) {
+    const exact = values.map(function (v) { return (v / total) * 1000; });
+    const whole = exact.map(function (x) { return Math.floor(x); });
+    let leftover = 1000 - whole.reduce(function (a, b) { return a + b; }, 0);
+    const byRemainder = exact
+      .map(function (x, i) { return { frac: x - Math.floor(x), i: i }; })
+      .sort(function (a, b) { return b.frac - a.frac; });
+    for (let k = 0; k < leftover; k++) {
+      whole[byRemainder[k].i] += 1;
+    }
+    return whole.map(function (t) { return t / 10; });
+  }
+
+  function draw(widget) {
+    // Draw value added for each stage, then assign the draws in ascending
+    // order so the ranking fresh < packaged < supermarket holds.
+    const addedDraws = CONFIG.categories
+      .map(function (c) { return randInt(Math.max(0, c.vaMin), c.vaMax); })
+      .sort(function (a, b) { return a - b; });
+
+    let previousSales = 0;
+    const rows = CONFIG.categories.map(function (c, i) {
+      const added = addedDraws[i];
+      const fromPrevious = previousSales;
+      const sales = fromPrevious + added;
+      previousSales = sales;
+      return {
+        name: c.name,
+        fromPrevious: fromPrevious,
+        sales: sales,
+        added: added
+      };
+    });
+
+    const totalAdded = rows.reduce(function (s, r) { return s + r.added; }, 0);
+    const shares = totalAdded > 0
+      ? sharesToTenths(rows.map(function (r) { return r.added; }), totalAdded)
+      : rows.map(function () { return 0; });
+
+    const body = widget.querySelector("tbody");
+    const foot = widget.querySelector("tfoot");
+    body.textContent = "";
+    foot.textContent = "";
+
+    rows.forEach(function (r, i) {
+      const tr = document.createElement("tr");
+      tr.innerHTML =
+        "<td>" + r.name + "</td>" +
+        '<td class="num">' + dollar.format(r.fromPrevious) + "</td>" +
+        '<td class="num">' + dollar.format(r.sales) + "</td>" +
+        '<td class="num">' + dollar.format(r.added) + "</td>" +
+        '<td class="num">' + shares[i].toFixed(1) + "%</td>";
+      body.appendChild(tr);
+    });
+
+    // The total row reports only the sum of value added and its share.
+    const totalRow = document.createElement("tr");
+    totalRow.innerHTML =
+      "<td>" + CONFIG.totalLabel + "</td>" +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">' + dollar.format(totalAdded) + "</td>" +
+      '<td class="num">100.0%</td>';
+    foot.appendChild(totalRow);
+  }
+
+  function init() {
+    document.querySelectorAll(".va-widget").forEach(function (widget) {
+      if (widget.dataset.ready === "true") return;
+      widget.dataset.ready = "true";
+      try {
+        const button = widget.querySelector("button");
+        if (button) {
+          button.addEventListener("click", function () { draw(widget); });
+        }
+        draw(widget);
+      } catch (err) {
+        const msg = document.createElement("p");
+        msg.className = "va-widget-error";
+        msg.textContent = "Table script error: " + err.message;
+        widget.appendChild(msg);
+        if (window.console && console.error) console.error(err);
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
+```
+
+<!-- ## How the columns fit together -->
+
+<!-- Each stage sells its good for the value it paid the previous stage, plus its own value added. So sales value equals the value from the previous stage plus value added, and value added is sales value less the value from the previous stage. -->
+
+<!-- Because the value from the previous stage cancels against the earlier row's sales value, the value added of the three stages sums to the sales value of the last stage. That is the no-double-counting point the table is built to show. -->
+
+<!-- Fresh fish has no previous stage, so its value from the previous stage is zero and its value added equals its sales value. -->
+
+<!-- ## Changing the parameters -->
+
+<!-- | Field | Meaning | -->
+<!-- |------------------------------------|------------------------------------| -->
+<!-- | `name` | Row label, shown in the first column | -->
+<!-- | `vaMin`, `vaMax` | Inclusive range for the randomly drawn integer value added, in dollars | -->
+<!-- | `totalLabel` | Text in the first cell of the bottom row | -->
+
+<!-- Value added is drawn and then assigned in ascending order, so fresh fish stays smallest, packaged fish stays in the middle, and supermarket fish stays largest even if you shift the ranges. -->
+
+<!-- The table ships with one filled-in set of figures in the markup. A rendered page replaces them immediately with freshly drawn numbers, and the button draws new ones. If scripts do not run in a given view, those fixed figures stay visible, so the table still reads as a complete example. -->
+
+
+Add up the value that the Fishery added plus the value added by the Packing unit plus the value added by the Supermarket. The total value added has to be equal to the value of the final sales by the supermarket. The value of the final good *includes* all of the value added by the previous stages.
+:::
+
+[^06-measuringgdp-1]: To keep this simple, we will ignore any other purchased inputs. Adding more stages would yield exactly the same answer, but make the answering the question more complicated.
+
+### Only final goods; or value added by intermediate stages
+
+We do not add the market value of final goods plus the market value of intermediate goods. Either
+
+- sum all final goods, and only final goods, or
+
+- sum all intermediate stages.
+
+Both options give you the same answer *if* all intermediate stages were domestic and all took place in the same year. What if they were not? That is where the Value Added Approach becomes useful.
+
+Suppose that the fish were caught and packaged in late December, but were sold to consumers in the supermarket in early January. Then only the value added in January counts toward this year's GDP.
+
+Suppose that the fish were caught in a lake in this country, but the manufacturing is done across the border. The packaged fish are then brought back to a domestic supermarket. Then only the value added by the fishery and the supermarket counts as this country's GDP
+
+Here is an example based on a \$1000 iPhone, with real numbers.
+
+![](images/clipboard-4014421515.png){width="300"}
+
+[Source](https://image.slidesharecdn.com/comex2014slidenew-140407174345-phpapp01/95/mapping-global-value-chains-international-inputoutput-table-12-638.jpg?cb=1396892657)
+
+Imagine that Stages 1-3 are done in Year One. Stages 4-6 are completed in Year Two. Stages 7-8 are done in Year Three. How much value added belongs to the United States? How much value added belongs to Year Two? Your phone might say "Made in China." How much was added by China?
+
+| Stage | Activity | Country | Value added (per phone) |
+|------------------|:-----------------|:-----------------|------------------:|
+| 1 | Product design, R&D, software | United States | \$200 |
+| 2 | Chip design | United States | \$80 |
+| 3 | Chip manufacturing | Taiwan | \$150 |
+| 4 | Displays and memory | South Korea | \$90 |
+| 5 | Camera systems and precision parts | Japan | \$85 |
+| 6 | Other smaller parts | Germany, Vietnam, Malaysia | \$45 |
+| 7 | Final assembly | China, India | \$30 |
+| 8 | Distribution | United States | \$70 |
+| 9 | Marketing, brand, retail, customer service, entrepreneurship | United States | \$250 |
+
+: Where the value in a \$1,000 is added, by stage
+
+**Answers**: \$600 out of the \$1000 phone is earned by Americans. \$220 belongs to Year Two. China and India, together, contributed about 3 percent of the value of the phone.
+
+The reason is that the machine-intensive "manufacturing" part of production adds very little value compared to the intellectually-intensive parts like marketing or design.
+
+## Real versus Nominal GDP {#sec-RealVSNominal}
+
+Over time, prices change and quantity produced changes. If we just calculate total GDP and compare last year's GDP to this year's GDP, we might not know if we are seeing the effect of price changes, quantity changes, or both. We solve this by redoing the calculation but using the same set of prices for both years. If we use 2019 prices for both years, we would say that Real GDP is being expressed "in 2019 prices."
+
+GDP (gross domestic product) is the market value of final goods and services newly produced within a nation during a fixed period of time. *Market value* means that we use the *prices* of the goods and services to add them up. But prices change independently of production: one can be going up when the other is going down.
+
+As a matter of fact, prices typically rise. That means that if you see GDP going up, a large part of that "increase" is just higher prices, not higher production. Since the "P" in GDP is about production, we don’t really care about these higher prices. We only care about what happened to production.
+
+::: keyidea
+**Nominal GDP** A measure of GDP in which the quantities produced are valued at current-year prices; nominal GDP measures the current dollar value of production.
+:::
+
+::: keyidea
+**Real GDP** A measure of GDP in which the quantities produced are valued at the prices in a base year rather than at current prices; real GDP measures the actual physical volume of production.
+:::
+
+::: keyidea
+**Base Year** Is the reference year in an index.  Values from every other year are measured against the value from the base year.
+:::
+
+What is the current base year for Real GDP in the United States? Find out below. Real GDP equals Nominal GDP at the base year. Prices generally rise, so Nominal GDP is less than Real GDP in the years before the base year; Nominal GDP exceeds Real GDP after the base year.
+
+::: {#fig-nominalRealGDP}
+```{=html}
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22175&width=670&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+```
+:::
+
+Can Nominal GDP rise even though Real GDP is falling? Yes. Because rising prices “inflate” GDP so that Nominal GDP grows faster than Real GDP, it is possible for Nominal GDP to increase even when Real GDP is falling. For example, in Q1 (January-March) of 2014 Nominal GDP kept increasing even though Real GDP fell. You will see it if you click and drag your mouse over 2013-2015 in @fig-nominalRealGDP.
+
+Can Nominal GDP fall by more than Real GDP falls? Yes, if prices fall. Normally this happens when an economy is in deep recession. For example, in Q2 (April-June) of 2009, the economy had been deep in recession for over a year, and prices fell. Real GDP fell by a little but Nominal GDP fell more: notice how the solid blue line only dips a little while the dashed red line falls by more. You will see it if you click Reset Zoom, and then click and drag your mouse over 2007-2009 in @fig-nominalRealGDP.
+
+::: example
+The Svensson conglomerate is doing well: they are selling fish in different ways, making money. They calculated their production last year (by multiplying prices and quantities)
+
+<!-- The top panel shows nominal GDP. The bottom panel recomputes GDP at base-year prices, so its growth rate is real GDP growth. Use the base-year control to choose which year supplies the prices in the bottom panel, and **New numbers** to draw a fresh set of prices and quantities. -->
+
+```{=html}
+<style>
+.gva-widget {
+  margin: 1.5rem 0;
+  font-family: inherit;
+}
+.gva-controls {
+  margin: 0.6rem 0 0;
+}
+.gva-widget-scroll {
+  overflow-x: auto;
+}
+.gva-base {
+  margin: 1.75rem 0 0.55rem;
+  font-size: 0.95rem;
+}
+.gva-base button {
+  margin-left: 0.4rem;
+}
+.gva-widget table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 46rem;
+  font-size: 0.86rem;
+}
+.gva-widget th,
+.gva-widget td {
+  padding: 0.4rem 0.34rem;
+  border: none;
+  border-bottom: 1px solid #d9d9d9;
+  text-align: left;
+  vertical-align: baseline;
+}
+.gva-widget thead tr:first-child th {
+  text-align: center;
+  font-weight: 600;
+  border-bottom: 1px solid #d9d9d9;
+}
+.gva-widget thead tr:first-child th:first-child {
+  text-align: left;
+  vertical-align: bottom;
+  border-bottom: 1.5px solid #333;
+}
+.gva-widget thead tr:last-child th {
+  font-weight: 600;
+  font-size: 0.79rem;
+  line-height: 1.2;
+  text-wrap: balance;
+  border-bottom: 1.5px solid #333;
+}
+.gva-widget tbody tr:last-child td {
+  border-bottom: 1.5px solid #333;
+}
+.gva-widget tfoot tr:first-child td {
+  font-weight: 600;
+}
+.gva-widget tfoot tr.gva-growth td {
+  font-weight: 600;
+  padding-top: 0.65rem;
+  border-top: 1px solid #d9d9d9;
+  border-bottom: none;
+}
+.gva-widget .gva-growth-value {
+  text-align: center;
+}
+.gva-widget th:first-child,
+.gva-widget td:first-child {
+  padding-right: 0.85rem;
+}
+.gva-widget td:first-child,
+.gva-widget td.num {
+  white-space: nowrap;
+}
+.gva-widget .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.gva-widget .gap {
+  padding-left: 0.9rem;
+}
+.gva-widget button {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.28rem 0.8rem;
+  color: #111;
+  background: #fff;
+  border: 1px solid #767676;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.gva-widget button:hover {
+  background: #f2f2f2;
+}
+.gva-widget button:active {
+  background: #e6e6e6;
+}
+.gva-widget-error {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: #a00;
+}
+</style>
+
+<div class="gva-widget">
+  <div class="gva-widget-scroll">
+    <table data-panel="nominal" aria-label="Nominal GDP: price, quantity, and sales value for last year and this year">
+      <thead>
+        <tr>
+          <th scope="col" rowspan="2">Good or service</th>
+          <th scope="colgroup" colspan="3">Last Year&rsquo;s GDP</th>
+          <th scope="colgroup" colspan="3" class="gap">This Year&rsquo;s GDP</th>
+        </tr>
+        <tr>
+          <th scope="col" class="num">Price</th>
+          <th scope="col" class="num">Quantity</th>
+          <th scope="col" class="num">Sales value</th>
+          <th scope="col" class="num gap">Price</th>
+          <th scope="col" class="num">Quantity</th>
+          <th scope="col" class="num">Sales value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Fresh fish</td>
+          <td class="num">$5</td>
+          <td class="num">100</td>
+          <td class="num">$500</td>
+          <td class="num gap">$5</td>
+          <td class="num">102</td>
+          <td class="num">$510</td>
+        </tr>
+        <tr>
+          <td>Packaged fish</td>
+          <td class="num">$8</td>
+          <td class="num">80</td>
+          <td class="num">$640</td>
+          <td class="num gap">$8</td>
+          <td class="num">84</td>
+          <td class="num">$672</td>
+        </tr>
+        <tr>
+          <td>Restaurant fish</td>
+          <td class="num">$20</td>
+          <td class="num">40</td>
+          <td class="num">$800</td>
+          <td class="num gap">$22</td>
+          <td class="num">42</td>
+          <td class="num">$924</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td>Total</td>
+          <td class="num">&mdash;</td>
+          <td class="num">&mdash;</td>
+          <td class="num">$1,940</td>
+          <td class="num gap">&mdash;</td>
+          <td class="num">&mdash;</td>
+          <td class="num">$2,106</td>
+        </tr>
+        <tr class="gva-growth">
+          <td>Nominal GDP growth</td>
+          <td class="gva-growth-value" colspan="6">8.6%</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <p class="gva-controls">
+    <button type="button" data-action="randomize">New numbers</button>
+  </p>
+
+  <p class="gva-base">
+    Base year: <strong data-base-label>last year</strong>
+    <button type="button" data-action="base">Use this year&rsquo;s prices</button>
+  </p>
+
+  <div class="gva-widget-scroll">
+    <table data-panel="real" aria-label="Real GDP at base-year prices: price, quantity, and sales value for last year and this year">
+      <thead>
+        <tr>
+          <th scope="col" rowspan="2">Good or service</th>
+          <th scope="colgroup" colspan="3">Last Year&rsquo;s GDP (last year&rsquo;s prices)</th>
+          <th scope="colgroup" colspan="3" class="gap">This Year&rsquo;s GDP (last year&rsquo;s prices)</th>
+        </tr>
+        <tr>
+          <th scope="col" class="num">Price</th>
+          <th scope="col" class="num">Quantity</th>
+          <th scope="col" class="num">Sales value</th>
+          <th scope="col" class="num gap">Price</th>
+          <th scope="col" class="num">Quantity</th>
+          <th scope="col" class="num">Sales value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Fresh fish</td>
+          <td class="num">$5</td>
+          <td class="num">100</td>
+          <td class="num">$500</td>
+          <td class="num gap">$5</td>
+          <td class="num">102</td>
+          <td class="num">$510</td>
+        </tr>
+        <tr>
+          <td>Packaged fish</td>
+          <td class="num">$8</td>
+          <td class="num">80</td>
+          <td class="num">$640</td>
+          <td class="num gap">$8</td>
+          <td class="num">84</td>
+          <td class="num">$672</td>
+        </tr>
+        <tr>
+          <td>Restaurant fish</td>
+          <td class="num">$20</td>
+          <td class="num">40</td>
+          <td class="num">$800</td>
+          <td class="num gap">$20</td>
+          <td class="num">42</td>
+          <td class="num">$840</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td>Total</td>
+          <td class="num">&mdash;</td>
+          <td class="num">&mdash;</td>
+          <td class="num">$1,940</td>
+          <td class="num gap">&mdash;</td>
+          <td class="num">&mdash;</td>
+          <td class="num">$2,022</td>
+        </tr>
+        <tr class="gva-growth">
+          <td>Real GDP growth</td>
+          <td class="gva-growth-value" colspan="6">4.2%</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <noscript>
+    <p class="gva-widget-error">These figures are fixed. The <em>New numbers</em> button and the base-year control need JavaScript, which this view is not running.</p>
+  </noscript>
+</div>
+
+<script>
+(function () {
+  // ---------------------------------------------------------------------
+  // PARAMETERS: edit these ranges to control the figures that get drawn.
+  // Every price and quantity is a whole number, drawn uniformly from the
+  // inclusive range [min, max]. Prices are in dollars per unit.
+  //
+  // lastYear sets the prices and quantities in the last-year columns,
+  // and thisYear sets the ones in the this-year columns.
+  // ---------------------------------------------------------------------
+  const CONFIG = {
+    categories: [
+      {
+        name: "Fresh fish",
+        lastYear: { priceMin: 4, priceMax: 7, quantityMin: 90, quantityMax: 110 },
+        thisYear: { priceMin: 4, priceMax: 7, quantityMin: 90, quantityMax: 115 }
+      },
+      {
+        name: "Packaged fish",
+        lastYear: { priceMin: 7, priceMax: 10, quantityMin: 70, quantityMax: 90 },
+        thisYear: { priceMin: 7, priceMax: 11, quantityMin: 70, quantityMax: 95 }
+      },
+      {
+        name: "Restaurant fish",
+        lastYear: { priceMin: 18, priceMax: 24, quantityMin: 35, quantityMax: 45 },
+        thisYear: { priceMin: 18, priceMax: 26, quantityMin: 35, quantityMax: 48 }
+      }
+    ],
+    // Which year supplies the prices in the bottom panel when the page loads:
+    // "lastYear" or "thisYear". The base-year control switches it.
+    startingBaseYear: "lastYear"
+  };
+  // ---------------------------------------------------------------------
+
+  const dollar = new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
+    maximumFractionDigits: 0
+  });
+
+  function randInt(min, max) {
+    const lo = Math.ceil(min);
+    const hi = Math.floor(max);
+    if (!isFinite(lo) || !isFinite(hi) || hi < lo) {
+      throw new Error("Invalid range for integer draw: " + min + " to " + max);
+    }
+    return Math.floor(Math.random() * (hi - lo + 1)) + lo;
+  }
+
+  function growthRate(from, to) {
+    if (!from) return null;
+    return ((to - from) / from) * 100;
+  }
+
+  function drawRows() {
+    return CONFIG.categories.map(function (c) {
+      const pLast = randInt(Math.max(1, c.lastYear.priceMin), c.lastYear.priceMax);
+      const qLast = randInt(Math.max(0, c.lastYear.quantityMin), c.lastYear.quantityMax);
+      const pThis = randInt(Math.max(1, c.thisYear.priceMin), c.thisYear.priceMax);
+      const qThis = randInt(Math.max(0, c.thisYear.quantityMin), c.thisYear.quantityMax);
+      return {
+        name: c.name,
+        pLast: pLast,
+        qLast: qLast,
+        vLast: pLast * qLast,
+        pThis: pThis,
+        qThis: qThis,
+        vThis: pThis * qThis
+      };
+    });
+  }
+
+  // cells: [left price, left quantity, left value, right price, right quantity, right value]
+  function fillTable(table, items, growthLabel) {
+    const body = table.querySelector("tbody");
+    const foot = table.querySelector("tfoot");
+    body.textContent = "";
+    foot.textContent = "";
+
+    let leftTotal = 0;
+    let rightTotal = 0;
+
+    items.forEach(function (it) {
+      const c = it.cells;
+      leftTotal += c[2];
+      rightTotal += c[5];
+      const tr = document.createElement("tr");
+      tr.innerHTML =
+        "<td>" + it.name + "</td>" +
+        '<td class="num">' + dollar.format(c[0]) + "</td>" +
+        '<td class="num">' + c[1].toLocaleString("en-US") + "</td>" +
+        '<td class="num">' + dollar.format(c[2]) + "</td>" +
+        '<td class="num gap">' + dollar.format(c[3]) + "</td>" +
+        '<td class="num">' + c[4].toLocaleString("en-US") + "</td>" +
+        '<td class="num">' + dollar.format(c[5]) + "</td>";
+      body.appendChild(tr);
+    });
+
+    const totalRow = document.createElement("tr");
+    totalRow.innerHTML =
+      "<td>Total</td>" +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">' + dollar.format(leftTotal) + "</td>" +
+      '<td class="num gap">&mdash;</td>' +
+      '<td class="num">&mdash;</td>' +
+      '<td class="num">' + dollar.format(rightTotal) + "</td>";
+    foot.appendChild(totalRow);
+
+    const growth = growthRate(leftTotal, rightTotal);
+    const growthRow = document.createElement("tr");
+    growthRow.className = "gva-growth";
+    growthRow.innerHTML =
+      "<td>" + growthLabel + "</td>" +
+      '<td class="gva-growth-value" colspan="6">' +
+      (growth === null ? "&mdash;" : growth.toFixed(1) + "%") +
+      "</td>";
+    foot.appendChild(growthRow);
+  }
+
+  function render(widget, rows, baseYear) {
+    const nominal = widget.querySelector('[data-panel="nominal"]');
+    const real = widget.querySelector('[data-panel="real"]');
+
+    fillTable(nominal, rows.map(function (r) {
+      return {
+        name: r.name,
+        cells: [r.pLast, r.qLast, r.vLast, r.pThis, r.qThis, r.vThis]
+      };
+    }), "Nominal GDP growth");
+
+    // The bottom panel repeats this year's quantities against the base
+    // year's prices, so its two columns differ only in quantity.
+    fillTable(real, rows.map(function (r) {
+      const basePrice = baseYear === "thisYear" ? r.pThis : r.pLast;
+      return {
+        name: r.name,
+        cells: [
+          basePrice, r.qLast, basePrice * r.qLast,
+          basePrice, r.qThis, basePrice * r.qThis
+        ]
+      };
+    }), "Real GDP growth");
+
+    // The bottom panel's headers name the prices it uses.
+    const priceWords = baseYear === "thisYear" ? "this year\u2019s prices" : "last year\u2019s prices";
+    const realHeads = real.querySelectorAll('thead tr:first-child th[scope="colgroup"]');
+    if (realHeads.length === 2) {
+      realHeads[0].textContent = "Last Year\u2019s GDP (" + priceWords + ")";
+      realHeads[1].textContent = "This Year\u2019s GDP (" + priceWords + ")";
+    }
+
+    const label = widget.querySelector("[data-base-label]");
+    const button = widget.querySelector('[data-action="base"]');
+    if (label) label.textContent = baseYear === "thisYear" ? "this year" : "last year";
+    if (button) {
+      button.textContent = baseYear === "thisYear"
+        ? "Use last year\u2019s prices"
+        : "Use this year\u2019s prices";
+    }
+  }
+
+  function init() {
+    if (typeof CONFIG.startingBaseYear !== "string" ||
+        (CONFIG.startingBaseYear !== "lastYear" && CONFIG.startingBaseYear !== "thisYear")) {
+      throw new Error("startingBaseYear must be \"lastYear\" or \"thisYear\"");
+    }
+
+    document.querySelectorAll(".gva-widget").forEach(function (widget) {
+      if (widget.dataset.ready === "true") return;
+      widget.dataset.ready = "true";
+
+      try {
+        let baseYear = CONFIG.startingBaseYear;
+        let rows = drawRows();
+
+        const randomizeButton = widget.querySelector('[data-action="randomize"]');
+        const baseButton = widget.querySelector('[data-action="base"]');
+
+        if (randomizeButton) {
+          randomizeButton.addEventListener("click", function () {
+            rows = drawRows();
+            render(widget, rows, baseYear);
+          });
+        }
+
+        if (baseButton) {
+          baseButton.addEventListener("click", function () {
+            baseYear = baseYear === "thisYear" ? "lastYear" : "thisYear";
+            render(widget, rows, baseYear);
+          });
+        }
+
+        render(widget, rows, baseYear);
+      } catch (err) {
+        const msg = document.createElement("p");
+        msg.className = "gva-widget-error";
+        msg.textContent = "Table script error: " + err.message;
+        widget.appendChild(msg);
+        if (window.console && console.error) console.error(err);
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
+```
+
+<!-- ## Changing the parameters -->
+
+<!-- The block near the top of the script controls everything the tables draw: -->
+
+<!-- | Field | Meaning | -->
+<!-- | --- | --- | -->
+<!-- | `name` | Row label, shown in the first column | -->
+<!-- | `lastYear.priceMin`, `lastYear.priceMax` | Inclusive range for last year's integer price, in dollars | -->
+<!-- | `lastYear.quantityMin`, `lastYear.quantityMax` | Inclusive range for last year's integer quantity | -->
+<!-- | `thisYear.priceMin`, `thisYear.priceMax` | Same, for this year | -->
+<!-- | `thisYear.quantityMin`, `thisYear.quantityMax` | Same, for this year | -->
+<!-- | `startingBaseYear` | Which year supplies prices in the bottom panel when the page loads: `"lastYear"` or `"thisYear"` | -->
+
+<!-- Sales value in the top panel is always price times quantity, and the totals sum those values. The bottom panel takes its prices from whichever year is the base year and its quantities from the matching year in the top panel, so the two columns differ only in quantity. **New numbers** redraws all twelve prices and quantities; the base-year button only switches which prices the bottom panel uses and leaves the top panel untouched. -->
+
+<!-- The tables ship with one filled-in set of figures in the markup, with last year as base year. A rendered page replaces them immediately with freshly drawn numbers. If scripts do not run in a given view, those fixed figures stay visible, so both panels still read as complete examples. -->
+
+:::
+
+### Growth Rates: Real and Nominal
+
+In the tables above, we calculated the growth rate of Nominal GDP and of Real GDP. Growth rates are always calculated with the same formula, whether you are asking about GDP, prices, or anything else:
+
+$$
+\text{growth rate}=\left(\frac{\text{New Value - Old Value}}{\text{Old Value}}\right)\times 100\%
+$$ {#eq-GrowthRate}
+
+To calculate the growth in a stock's price, for example, we would calculated (new price - old price) / old price. We multiply by 100% to make it look nice. For example, Real GDP in the United States was \$24.665 trillion in the third quarter of 2026, which, compared to \$24.112 in the third quarter of 2025, was
+
+$$
+\begin{aligned}
+\text{growth rate of GDP}&=\left(\frac{24.665 - 24.112}{24.112}\right)\times 100\% \\
+&=0.02293\times 100\% \\
+&=2.293\%
+\end{aligned}
+$$
+
+The **nominal growth rate** is the percentage increase in dollar values. The **real growth rate** is the percentage increase in terms of goods and services: in the case of GDP, it is the percentage increase in actual production. The **inflation rate** is the percentage change in prices. The nominal growth rate, the real growth rate, and the inflation rate are related by this equation:
+
+$$
+\left(1+\text{nominal growth rate}\right)=\left(1+\text{real growth rate}\right)\left(1+\text{inflation rate}\right)
+$$ {#eq-GrowthRateExact}
+
+If the numbers are all small (say, the real growth rate is 0.02 and the inflation rate is 0.01, then you can use this approximation
+
+$$
+\text{nominal growth rate}\approx\text{real growth rate}+\text{inflation rate}
+$$ {#eq-GrowthRateApprox}
+
+to find that the nominal growth rate is approximately 0.03. Using the U.S. Real GDP growth rate calculated above, and the inflation rate of 3.72, we find that the growth rate of U.S. Nominal GDP was approximately 6 percent.
+
+The behavior of an economy during **hyperinflation** is a dramatic example of why we care about the real-versus-nominal distinction. In 2013, Venezuelan Nominal GDP (that is, the market value of production, using current prices) was 2.4 trillion Bolivares Fuertes. In 2020, nominal GDP was 14,000 trillion Bolivares Fuertes. The economy grew, in nominal terms, by 574,182 percent! Over 2013-2020, prices rose in Venezuela by 2,232,420 percent.
+
+Then, what happened to the real growth rate of Venezuelan GDP? Because the numbers are so large, we cannot use the approximation in @eq-GrowthRateApprox. We must use @eq-GrowthRateExact:
+
+$$
+\begin{aligned}
+\left(1+5741.82\right) &= \left(1+\text{real growth rate}\right)\left(1+22324.20\right) \\
+\left(1+\text{real growth rate}\right) &= \frac{\left(1+5741.82\right)}{\left(1+22324.20\right)}  \\
+&= 0.26 \\
+\text{real growth rate} &= 0.26 - 1 \\
+&= -0.74
+\end{aligned}
+$$
+
+The real change in Venezuelan GDP was a negative 74 percent.
+
+## Summary
+
+Real Gross Domestic Product is our main measure for the size of an economy. To say this, we have to make many careful definitions (including distinguishing between excluding intermediate goods and adding up values added), but we also have to make some important compromises. For example, we include all domestic production, whether or not it was produced by a citizen of this country; and we use market values, which excludes everything that has value but is not sold in a market.
+
+## Exercises
+
+### Interpret the data
+
+### Think about it
+
+### Try it yourself
+

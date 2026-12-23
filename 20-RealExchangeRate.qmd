@@ -4,3 +4,259 @@ format: html
 ---
 
 # The real exchange rate and purchasing power parity {#sec-RealExchangeRate}
+
+## Opening puzzle
+
+<!-- Target: 300 words -->
+
+- **Same product, different prices across countries**
+
+    - Identical goods often sell at different prices once converted to one currency
+    - Some gaps are small, while others are very large
+    - The pattern calls for an economic explanation
+
+- **Example: a burger, a haircut, a laptop**
+
+    - A burger combines traded ingredients with local rent and labor
+    - A haircut must be bought where it is performed
+    - A laptop can be shipped easily, so its price should differ less
+
+- **Question: what does a dollar really buy abroad?**
+
+    - The exchange rate tells us how much foreign currency a dollar gets
+    - Foreign prices tell us what that currency can buy
+    - Both pieces are needed to compare purchasing power
+
+- **Preview: nominal vs. real comparisons**
+
+    - Nominal comparisons measure one currency against another
+    - Real comparisons measure one country's goods against another's
+    - Purchasing power parity gives a benchmark for the real comparison
+
+## The nominal exchange rate
+
+<!-- Target: 450 words -->
+
+- **Price of one currency in terms of another**
+
+    - The nominal exchange rate is the rate at which currencies trade
+    - It is set in the foreign exchange market under floating regimes
+    - Governments may instead fix or manage it
+
+- **Two quoting conventions; pick one and stick with it**
+
+    - A rate can be quoted as foreign currency per dollar or dollars per unit of foreign currency
+    - Each quote is the reciprocal of the other
+    - This chapter uses \(e\) = units of foreign currency per dollar
+
+- **Appreciation and depreciation**
+
+    - A rise in \(e\) means the dollar appreciates
+    - A fall in \(e\) means the dollar depreciates
+    - When one currency appreciates, the other depreciates
+
+- **Why the nominal rate alone misleads**
+
+    - A large number for \(e\) does not mean foreign goods are cheap
+    - Prices may rise at home or abroad while \(e\) stays fixed
+    - Buyers care about what money can purchase
+
+## The real exchange rate: intuition
+
+<!-- Target: 550 words -->
+
+- **Trading baskets of goods, not currencies**
+
+    - Imagine exchanging a basket of home goods for foreign goods
+    - The terms of that trade depend on both prices and the exchange rate
+    - The real exchange rate summarizes those terms
+
+- **How many foreign baskets one home basket buys**
+
+    - Sell the home basket for dollars
+    - Convert the dollars into foreign currency
+    - Count the foreign baskets that money can buy
+
+- **Rising real rate: home goods relatively expensive**
+
+    - A higher real rate is a real appreciation
+    - Each home basket now exchanges for more foreign baskets
+    - A lower real rate is a real depreciation
+
+- **Effects on exports, imports, tourists, and firms**
+
+    - A real appreciation tends to reduce exports and raise imports
+    - Home tourists find travel abroad cheaper, while foreign visitors find the home country more expensive
+    - Firms competing with foreign producers face more pressure
+
+## The real exchange rate: formula
+
+<!-- Target: 450 words -->
+
+- **\(q = \dfrac{e \cdot P}{P^*}\)**
+
+    - The numerator is the home price expressed in foreign currency
+    - The denominator is the foreign price in the same currency
+    - The result compares goods with goods
+
+- **Each term explained**
+
+    - \(e\) is foreign currency per dollar
+    - \(P\) is the home price of a basket, in dollars
+    - \(P^*\) is the foreign price of a comparable basket, in foreign currency
+
+- **Worked numerical example**
+
+    - Suppose \(e = 20\) pesos per dollar, \(P = 6\) dollars, and \(P^* = 100\) pesos
+    - Then \(q = (20 \times 6)/100 = 1.2\)
+    - One home basket buys 1.2 foreign baskets, so the home basket is 20 percent more expensive
+
+- **Percent-change approximation: nominal change + home inflation − foreign inflation**
+
+    - In symbols, \(\%\Delta q \approx \%\Delta e + \pi - \pi^*\)
+    - With a 2 percent nominal appreciation, 3 percent home inflation, and 7 percent foreign inflation, \(q\) falls by about 2 percent
+    - The approximation works best when the changes are small
+
+## Law of one price
+
+<!-- Target: 400 words -->
+
+- **Arbitrage logic**
+
+    - Traders buy where a good is cheap and sell where it is expensive
+    - Their actions raise the low price and lower the high price
+    - Without trading costs, the two prices should converge
+
+- **Example with a traded good**
+
+    - Suppose an ounce of gold costs less in London than in New York after conversion
+    - Traders would buy in London and sell in New York
+    - The gap would shrink until it no longer covered trading costs
+
+- **Why it fails: transport costs, tariffs, nontradables, market power**
+
+    - Transport costs and tariffs let price gaps persist
+    - Nontraded goods and services cannot easily be arbitraged
+    - Firms with market power may charge different prices in different countries
+
+## Purchasing power parity
+
+<!-- Target: 550 words -->
+
+- **Absolute PPP: \(q = 1\)**
+
+    - A basket should cost the same everywhere when priced in one currency
+    - The implied exchange rate is \(e = P^*/P\)
+    - This is a strong claim that extends the law of one price to whole baskets
+
+- **Relative PPP: exchange-rate change offsets inflation difference**
+
+    - Relative PPP holds that \(q\) is constant, though not necessarily equal to 1
+    - It implies \(\%\Delta e \approx \pi^* - \pi\)
+    - The currency of the higher-inflation country depreciates
+
+- **High-inflation countries and depreciating currencies**
+
+    - Rapid inflation erodes what a currency can buy
+    - People become less willing to hold it
+    - Its exchange value tends to fall along with its domestic purchasing power
+
+- **PPP as a long-run anchor**
+
+    - Exchange rates can wander far from PPP
+    - Large gaps create pressure on trade, prices, and exchange rates
+    - PPP is better read as a long-run tendency than a daily forecast
+
+## Evidence on PPP
+
+<!-- Target: 450 words -->
+
+- **Large, persistent short-run deviations**
+
+    - Nominal exchange rates move much more quickly than most prices
+    - Real exchange rates therefore swing along with nominal rates
+    - These departures from parity can last for years
+
+- **Slow convergence; half-life of deviations**
+
+    - A half-life is the time needed for half of a gap to disappear
+    - Studies often find half-lives measured in years
+    - Sticky prices alone have difficulty explaining such slow adjustment
+
+- **Better fit over long horizons and high inflation**
+
+    - Over decades, inflation differences account for more of exchange-rate movement
+    - In very high inflation, monetary forces dominate other influences
+    - Lasting real changes can still move \(q\) permanently
+
+- **Big Mac Index as a teaching illustration**
+
+    - *The Economist* compares Big Mac prices across countries
+    - The index reports which currencies look overvalued or undervalued relative to the dollar
+    - It is a lighthearted guide, since a burger includes many nontraded costs
+
+## Why rich countries look expensive
+
+<!-- Target: 350 words -->
+
+- **Nontraded services**
+
+    - Haircuts, rents, and restaurant meals are mostly local
+    - Their prices depend heavily on local wages and land costs
+    - They tend to be cheaper in lower-income countries
+
+- **Balassa–Samuelson idea, intuitively stated**
+
+    - Rich countries are especially productive in traded goods
+    - High productivity there raises wages across the whole economy
+    - Service firms must pay those wages, so service prices rise
+
+- **Price levels rise with income**
+
+    - Higher-income countries usually have higher overall price levels
+    - This means their real exchange rates tend to be higher
+    - The relationship is a tendency with many exceptions
+
+## PPP in international comparisons
+
+<!-- Target: 300 words -->
+
+- **Market vs. PPP-adjusted GDP**
+
+    - Market-rate GDP converts output using actual exchange rates
+    - PPP-adjusted GDP values output using a common set of prices
+    - The second is better suited to comparing material living standards
+
+- **How rankings change**
+
+    - PPP adjustment usually raises the measured GDP of lower-income countries
+    - China's economy, for example, looks larger relative to the U.S. economy at PPP
+    - Market rates remain useful for measuring international purchasing and financial weight
+
+- **Implications for living-standard and poverty comparisons**
+
+    - The same dollar income buys different amounts in different places
+    - International poverty lines are therefore stated in PPP dollars
+    - PPP estimates depend on comparable baskets and carry measurement error
+
+## Summary and review
+
+<!-- Target: 200 words -->
+
+- **Key ideas**
+
+    - The real exchange rate compares the prices of goods across countries
+    - PPP predicts a constant real exchange rate, and its absolute form sets it at 1
+    - PPP works poorly in the short run and better as a long-run guide
+
+- **Key terms**
+
+    - Nominal exchange rate, appreciation, depreciation, and real exchange rate
+    - Law of one price, arbitrage, absolute PPP, and relative PPP
+    - Nontraded goods, Balassa–Samuelson effect, and PPP-adjusted GDP
+
+- **Review questions**
+
+    - If home inflation exceeds foreign inflation and \(e\) is unchanged, what happens to \(q\)?
+    - Why is the law of one price more likely to hold for gold than for haircuts?
+    - Why might a country's GDP be larger at PPP than at market exchange rates?

@@ -1,0 +1,164 @@
+{
+  "index.qmd": {
+    "index.html": "faf3bba0"
+  },
+  "intro.qmd": {
+    "intro.html": "19cbd529"
+  },
+  "summary.qmd": {
+    "summary.html": "2400dada"
+  },
+  "references.qmd": {
+    "references.html": "ea9a2e7d"
+  },
+  "MacroPerspective.qmd": {
+    "MacroPerspective.html": "c38f77e1"
+  },
+  "LivingStandards.qmd": {
+    "LivingStandards.html": "a4ea258e"
+  },
+  "CapitalDiminishing.qmd": {
+    "CapitalDiminishing.html": "de6664c7"
+  },
+  "Technology.qmd": {
+    "Technology.html": "5acc5c5c"
+  },
+  "Institutions.qmd": {
+    "Institutions.html": "17788eec"
+  },
+  "AssetPrices.qmd": {
+    "AssetPrices.html": "29fe8f7b"
+  },
+  "FinancialCrises.qmd": {
+    "FinancialCrises.html": "d1934a6e"
+  },
+  "CapitalFlows.qmd": {
+    "CapitalFlows.html": "81e022cd"
+  },
+  "FinancialSystem.qmd": {
+    "FinancialSystem.html": "528077c5"
+  },
+  "ExchangeRates.qmd": {
+    "ExchangeRates.html": "e799752d"
+  },
+  "SavingCredit.qmd": {
+    "SavingCredit.html": "b60c91c7"
+  },
+  "SavingInvestment.qmd": {
+    "SavingInvestment.html": "544fa8ab"
+  },
+  "00-Preface.qmd": {
+    "00-Preface.html": "192f73d9"
+  },
+  "01-MacroPerspective.qmd": {
+    "01-MacroPerspective.html": "33f772c4"
+  },
+  "02-LivingStandards.qmd": {
+    "02-LivingStandards.html": "06adf767"
+  },
+  "03-SteadyState.qmd": {
+    "03-SteadyState.html": "12df8e4f"
+  },
+  "04-Technology.qmd": {
+    "04-Technology.html": "ce0eb871"
+  },
+  "05-Institutions.qmd": {
+    "05-Institutions.html": "85dd6805"
+  },
+  "09-CapitalFlows.qmd": {
+    "09-CapitalFlows.html": "0af2491e"
+  },
+  "10-SavingInvestment.qmd": {
+    "10-SavingInvestment.html": "d24e2372"
+  },
+  "11-SavingCredit.qmd": {
+    "11-SavingCredit.html": "76862f25"
+  },
+  "12-FinancialSystem.qmd": {
+    "12-FinancialSystem.html": "30026405"
+  },
+  "13-AssetPrices.qmd": {
+    "13-AssetPrices.html": "c6e456e6"
+  },
+  "14-ExchangeRates.qmd": {
+    "14-ExchangeRates.html": "ab4bd900"
+  },
+  "15-FinancialCrises.qmd": {
+    "15-FinancialCrises.html": "bde3b5a6"
+  },
+  "43-references.qmd": {
+    "43-references.html": "fc2a3c65"
+  },
+  "06-MeasuringGDP.qmd": {
+    "06-MeasuringGDP.html": "c558829e"
+  },
+  "08-GDPWellbeing.qmd": {
+    "08-GDPWellbeing.html": "afd9480f"
+  },
+  "09-SavingInvestment.qmd": {
+    "09-SavingInvestment.html": "9ad6189c"
+  },
+  "10-CapitalFlows.qmd": {
+    "10-CapitalFlows.html": "fc815983"
+  },
+  "nominal-real-gdp-table.qmd": {
+    "nominal-real-gdp-table.html": "cab5fff4"
+  },
+  "07-AggregateExpenditure.qmd": {
+    "07-AggregateExpenditure.html": "4457c448"
+  },
+  "10-GlobalEconomy.qmd": {
+    "10-GlobalEconomy.html": "a80dc500"
+  },
+  "11-CapitalFlows.qmd": {
+    "11-CapitalFlows.html": "53875e9f"
+  },
+  "11-SavingInvestment.qmd": {
+    "11-SavingInvestment.html": "ffc9a618"
+  },
+  "09-FinancialSystem.qmd": {
+    "09-FinancialSystem.html": "76283ec6"
+  },
+  "12-CapitalFlows.qmd": {
+    "12-CapitalFlows.html": "dbe80a36"
+  },
+  "14a-ExRateDetermination.qmd": {
+    "14a-ExRateDetermination.html": "04ce9635"
+  },
+  "16-MoneyBanking.qmd": {
+    "16-MoneyBanking.html": "e37043a4"
+  },
+  "12-ExchangeRates.qmd": {
+    "12-ExchangeRates.html": "049a1068"
+  },
+  "13-CapitalFlows.qmd": {
+    "13-CapitalFlows.html": "4e6ae365"
+  },
+  "14-AssetPrices.qmd": {
+    "14-AssetPrices.html": "d4f4bfa0"
+  },
+  "13-ExRateDetermination.qmd": {
+    "13-ExRateDetermination.html": "e1f33540"
+  },
+  "14-CapitalFlows.qmd": {
+    "14-CapitalFlows.html": "e0f5bfe5"
+  },
+  "17-MoneyAndInflation.qmd": {
+    "17-MoneyAndInflation.html": "a2b9b76d"
+  },
+  "18-PurchasingPower.qmd": {
+    "18-PurchasingPower.html": "defbf5a3"
+  },
+  "20-RealExchangeRate.qmd": {
+    "20-RealExchangeRate.html": "c9bd5aec"
+  },
+  "25-AggregateDemand.qmd": {
+    "25-AggregateDemand.html": "24711b3f"
+  },
+  "22-ShocksAmplification.qmd": {
+    "22-ShocksAmplification.html": "ffa33dbf"
+  },
+  "19-MeasuringInflation.qmd": {
+    "19-MeasuringInflation.html": "4dc4b90d"
+  }
+}

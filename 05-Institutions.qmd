@@ -15,93 +15,94 @@ Laws, courts, constitutions, regulations. Customs, habits, codes of conduct
 
 Who writes the rules? Extractive and inclusive institutions
 
-Here’s one measure of the Legal and Political Environment, the Heritage Foundation’s Index of Economic Freedom, which measures property rights, judicial effectiveness, government integrity, taxes, government spending, and deficits, and freedom in business, labor, trade, monetary, investment, and financial affairs.
+## Legal and Political Environment
+
+Here's one measure of the Legal and Political Environment: the Heritage Foundation's [Index of Economic Freedom](https://www.heritage.org/index/heatmap). It measures property rights, judicial effectiveness, government integrity, taxes, government spending and deficits, and freedom in business, labor, trade, monetary, investment, and financial affairs.
+
+Index of Economic Freedom. Source: [Heritage Foundation](https://www.heritage.org/index/heatmap)![](images/clipboard-563258067.png){#fig-ief fig-alt="Heatmap of the Heritage Foundation Index of Economic Freedom by country"}
 
 The key to a good economic environment is good governance:
 
-“Governance consists of the traditions and institutions by which authority in a country is exercised.  This includes the process by which governments are selected, monitored and replaced; the capacity of the government to effectively formulate and implement sound policies; and the respect of citizens and the state for the institutions that govern economic and social interactions among them.”[\[1\]](#_ftn1)
+> "Governance consists of the traditions and institutions by which authority in a country is exercised. This includes the process by which governments are selected, monitored and replaced; the capacity of the government to effectively formulate and implement sound policies; and the respect of citizens and the state for the institutions that govern economic and social interactions among them."[^05-institutions-1]
 
-A legal and political environment that is conducive to economic growth will
+[^05-institutions-1]: World Bank, Worldwide Governance Indicators: <https://info.worldbank.org/governance/wgi/>
 
-·       make political leaders accountable for their actions; give people an opportunity to participate in governance.
+A legal and political environment that is conducive to economic growth will:
 
-·       be stable and predictable; limit violence, war, terrorism, and crime.
+- make political leaders accountable for their actions and give people an opportunity to participate in governance;
+- be stable and predictable, and limit violence, war, terrorism, and crime;
+- be able to carry out and implement plans, policies, laws, and regulations;
+- be able to develop policies that promote the development of private firms and businesses;
+- inspire people to follow the law and the rules of society, and make sure they do;
+- limit the ability of individuals and groups to manipulate political power for their own benefit.
 
-·       be able to carry out and implement plans, policies, laws and regulations.
+### Example: Contracts and the Rule of Law
 
-·       be able to develop policies that promote the development of private firms and businesses.
+Take an example. Pretty much every business transaction will involve some kind of agreement between two parties that may not have much of a reason to trust each other. To deal with this, every developed society has established an elaborate system of laws and regulations. A good system of laws and regulations reduces uncertainty among people and makes mutually beneficial transactions more likely.
 
-·       inspire and make sure people to follow the law and the rules of society.
+However, no individual transaction can be entirely covered by laws and regulations: there is too much variety. So transacting parties enter into contracts that specify how each party will act. The shape of these contracts (and their enforcement in case of disagreements) is also governed by law and regulations. A good system of laws and regulations ensures that contracts between parties are enforced in a cost-effective manner.
 
-·       limit the ability of individuals and groups to manipulate political power for their own benefit.
+For people to want to invest in the future, putting effort and taking risks, they have to be reasonably sure that:
 
-Take an example.  Pretty much every business transaction will involve some kind of agreement between two parties that may not have much of a reason to trust each other.  To deal with this, every developed society has established an elaborate system of laws and regulations.  A *good* system of laws and regulations reduces uncertainty among people and makes mutually beneficial transactions more likely.
+- their efforts will not be stolen by a corrupt government or destroyed by war or political violence;
+- if there is a legal disagreement, the legal system will work to establish justice;
+- the government will do its job: it will listen to the people and provide the necessary services (including regulation that helps and clarifies, rather than confuses or hinders).
 
-However, no individual transaction can be entirely covered by laws and regulations: there is too much variety.  So transacting parties enter into *contracts* that specify how each party will act.  The shape of these contracts (and their enforcement in case of disagreements) are also governed by law and regulations.  A good system of laws and regulations ensures that contracts between parties are enforced in a cost-effective manner.
+This is the biggest failing in underdeveloped countries. See the [Worldwide Governance Indicators](http://info.worldbank.org/governance/wgi/#reports).
 
-[\[1\]](#_ftnref1) <https://info.worldbank.org/governance/wgi/>
+![](images/clipboard-1149739889.png)
 
-For people to want to invest in the future, putting effort and taking risks, they have to be reasonably sure that
+### The Legal and Political Environment
 
-their efforts will not be stolen by a corrupt government or destroyed by war or political violence.
+- **Improve representation and accountability**
+  - Clean elections, equal and broad voting rights, free speech
+  - Increase transparency, permit free press
+  - Everyone is under the law, even people in power
+- **Follow rules of governance**
+  - Constitution, especially laws about term limits or reelection
+  - Respect the results of elections and terms of office
+  - Reduce crime, terrorism, civil war
+- **Make government more effective**
+  - Recruit more talent to work for the government
+  - Increase the quality of government statistics
+  - Improve the managerial processes within the government
+- **Develop policies that promote the development of private firms and businesses**
+  - Starting businesses (simplify business registry, reduce number of steps)
+  - Resolving disputes (make rules clearer, judges fairer, the system cleaner and faster)
+  - Obtaining credit (collect information, regulate banking, clarify and expedite bankruptcy)
+- **Inspire people to follow the law**
+  - Laws should be developed with broad participation and be clearly written and explained
+  - Laws should set clear expectations about consequences that are believable and believed
+  - People should learn to follow the law by word and example, at church, school, and home
+- **Control of corruption**
+  - Expose and resolve conflicts of interest
+  - Introduce better accounting controls and cross-checks
+  - Punish bribery
 
-if there is a legal disagreement, the legal system will work to establish justice.
+::: deeper
+## *Two Paths to Prosperity: Culture and Institutions in Europe and China, 1000–2000* by Avner Greif, Joel Mokyr, and Guido Tabellini 
 
-the government will do its job: it will listen to the people, it will provide the necessary services (including regulation that helps and clarifies, rather than confuses or hinders).
+Carol H. Shiue, [Journal of Economic Literature, forthcoming](https://www.aeaweb.org/articles?id=10.1257/jel.20260026&from=f)
 
-This is the biggest failing in underdeveloped countries.                          <http://info.worldbank.org/governance/wgi/#reports>
+"In *Two Paths to Prosperity: Culture and Institutions in Europe and China, 1000–2000*, Avner Greif, Joel Mokyr, and Guido Tabellini turn to one of the most important and long-standing questions in economic history: Why was China, which stood at the technological frontier in the Song Dynasty (960–1279), eventually overtaken by Europe? Previous scholars have highlighted differences in geography, access to energy resources, the role of Western colonial expansion, political fragmentation, and other factors. Pomeranz (2000), in particular, emphasized the similarities between standards of living in the most developed regions in China and Europe even as late as the eighteenth century; by implication, it was the discontinuities emerging thereafter that mattered most for divergence. Greif, Mokyr, and Tabellini argue that the intellectual pendulum has swung too far, blurring the deep differences between China and Europe. The authors make the case that far from being a sudden, late eighteenth-century event, the Industrial Revolution was the culmination of processes that go back centuries, if not longer.
 
-The Legal and Political Environment
+According to Greif, Mokyr, and Tabellini, the origins of the great bifurcation between China and Europe lie in the interaction between culture and social organization. Drawing on a broad range of evidence, including scholarship in sociology, anthropology, political science, and social psychology, the authors show that while well-known institutional features such as property rights and the rule of law matter, it was the dynamic complementarity between social organizations and political institutions that generated the distinct institutional equilibria in Europe and China.
 
-Improve representation and accountability
+A key premise is that sustained cooperation beyond the narrow nuclear household was of prime importance for many societal functions. Local military defense, dispute resolution, the financing of schools, the maintenance of roads, and risk sharing in times of crisis are all examples in which cooperation was required. In premodern societies, where states generally had less administrative capacity than they do today, public goods and collective undertakings were often supplied through private-order organizations rather than by the state.
 
-Clean elections, equal and broad voting rights, free speech
+As Greif, Mokyr, and Tabellini point out, Europe and China increasingly developed different organizational solutions after the start of the second millennium, approximately 1000 CE, during China’s Song dynasty and Europe’s Middle Ages. These solutions in turn depended on the prevailing cultural beliefs in each region. Reinforced by rituals of ancestor worship and intellectual traditions rooted in Confucian beliefs, Chinese society increasingly relied on traditional family structures organized along patrilineal lines. Informal enforcement mechanisms among clan members helped to reduce the costs of cooperation within the group.
 
-Increase transparency, permit free press
+By contrast, cooperation in Europe took the form of what the authors term corporations: legally recognized, voluntary cooperative entities governed by formal rules regulating collective decision-making among their members. Unlike kinship organizations, the members of corporations were not necessarily related. The Latin Catholic Church occupied a distinctive position: It was itself the “mother of all corporations,” and it fostered a more “universalistic and rule-based” morality that further weakened extended kinship ties (p. 80). Universities, scientific societies, and merchant organizations are additional examples of corporations that took on key roles in accumulating and transmitting knowledge.
 
-Everyone is under the law, even people in power
+While the Chinese path was exceptionally effective at maintaining stability and facilitating local cooperation, kin-based relationships tended to result in relatively small, segmented groups and provided less support for the generalized trust needed to sustain innovation and cooperation among strangers. European corporations, by contrast, allowed more choice and flexibility among potential partners, increasing competition and the likelihood that new ideas would find a receptive audience somewhere. According to Greif, Mokyr, and Tabellini, it was the European commitment to corporate forms of social organization and “the consequent ability of Europeans to interact with and trust others to whom they were not related” that created organizations in which useful knowledge was “propagated, disseminated, assessed, and used productively” (pp. 367–68).
 
-Follow rules of governance
+Core chapters describe how political institutions emerge from different social structures and systems of morality. In Europe, for example, rulers were forced to bargain with existing corporate bodies after the fall of the Western Roman Empire: Consent to taxation and constraints imposed by law emerged less as abstract constitutional ideals than as practical consequences of negotiating with organized interest groups. In China, by contrast, lineage elites who held state-conferred degrees had incentives to reinforce the centralized imperial state. The Chinese imperial state consequently occupied a more durable equilibrium in which its principal threats came from internal rebellion and foreign enemies.
 
-Constitution, especially laws about term limits or reelection
+The final substantive chapter examines developments in modern China since the late 1970s, relating aspects of China’s modernization to its past. Unlike in imperial China, economic growth is now an explicit political goal. In addition, market incentives and private enterprise have expanded considerably. The authors’ central argument, however, is not that little has changed but that historical continuity remains strong despite these changes: Kin-based social organization has reemerged, while the political system retains important features of imperial governance. For example, the system remains essentially authoritarian and intolerant of dissenting views and heterodox ideology (pp. 429–30). In the authors’ view, these political constraints may limit China’s capacity to generate sustained innovation. The authors therefore conclude that “without political liberalization, growth sustained by radical innovations seems difficult to achieve and continue” (p. 453)."
+:::
 
-Respect the results of elections and terms of office
-
-Reduce crime, terrorism, civil war
-
-Make government more effective
-
-Recruit more talent to work for the government
-
-Increase the quality of government statistics
-
-Improve the managerial processes within the government
-
-Develop policies that promote the development of private firms and businesses
-
-Starting businesses (simplify business registry, reduce number of steps)
-
-Resolving disputes (make rules clearer, judges fairer, the system cleaner and faster)
-
-Obtaining credit (collect information, regulate banking, clarify and expedite bankruptcy)
-
-Inspire people to follow the law
-
-Laws should be developed with broad participation and be clearly written and explained
-
-Laws should set clear expectations about consequences that are believable and believed
-
-People should learn to follow the law by word and example, at church, school, and home
-
-Control of corruption
-
-Expose and resolve conflicts of interest
-
-Introduce better accounting controls and cross-checks
-
-Punish bribery
-
-# Reading
+```{=html}
+<!--# # Reading
 
 # What institutions protect and promote
 
@@ -180,3 +181,5 @@ When you click the **Render** button a document will be generated that includes 
 ## Think about it
 
 ## Try it yourself
+  -->
+```

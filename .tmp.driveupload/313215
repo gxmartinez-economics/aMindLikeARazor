@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Gabriel X. Martinez">
+
+<title>16&nbsp; Money and Commercial Banking – aMindLikeARazor</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./17-MoneyAndInflation.html" rel="next">
+<link href="./15-FinancialCrises.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-b154b0d4ec1a6df114faa5bfa54b9690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./16-MoneyBanking.html">Money and Inflation</a></li><li class="breadcrumb-item"><a href="./16-MoneyBanking.html"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Money and Commercial Banking</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">aMindLikeARazor</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Introduction</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-Preface.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-MacroPerspective.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">The Macroeconomic Perspective</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Economic Growth</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-LivingStandards.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">The Worldwide Growth in Living Standards</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-SteadyState.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Capital Accumulation and the Steady State</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-Technology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Technology and Entrepreneurship</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-Institutions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Institutions and Culture for Economic Growth</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Measuring the Economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-MeasuringGDP.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Measuring GDP: Nominal and Real</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-AggregateExpenditure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Aggregate expenditure: the expenditure approach to measuring GDP</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-GDPWellbeing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">National income and well-being</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-FinancialSystem.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">The Financial System</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-GlobalEconomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Global Economy</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">The Financial System</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-SavingInvestment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Saving and Investment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-ExchangeRates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Exchange Rates</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-ExRateDetermination.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">The Determination of the Exchange Rate in the Short Run</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-CapitalFlows.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Capital Flows and Trade Imbalances</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-FinancialCrises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Money and Inflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-MoneyBanking.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Money and Commercial Banking</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-MoneyAndInflation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Money growth and long-run inflation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-PurchasingPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Asset Prices, Interest Rates, and Risk</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-RealExchangeRate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The real exchange rate and purchasing power parity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Business Cycles, Unemployment, and Demand</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-ShocksAmplification.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Shocks and Amplification</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25-AggregateDemand.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Aggregate Demand and its components</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <span class="sidebar-item-text sidebar-link text-start">
+ <span class="menu-text">Stabilization and supply</span></span>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <span class="sidebar-item-text sidebar-link text-start">
+ <span class="menu-text">Inflation and deficits</span></span>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Summing Up</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./43-references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#what-is-money-what-do-we-use-it-for" id="toc-what-is-money-what-do-we-use-it-for" class="nav-link active" data-scroll-target="#what-is-money-what-do-we-use-it-for"><span class="header-section-number">16.1</span> What is money? What do we use it for?</a></li>
+  <li><a href="#readings" id="toc-readings" class="nav-link" data-scroll-target="#readings"><span class="header-section-number">16.2</span> Readings</a></li>
+  <li><a href="#what-is-money" id="toc-what-is-money" class="nav-link" data-scroll-target="#what-is-money"><span class="header-section-number">16.3</span> What is money?</a>
+  <ul class="collapse">
+  <li><a href="#two-views-on-the-origin-of-money" id="toc-two-views-on-the-origin-of-money" class="nav-link" data-scroll-target="#two-views-on-the-origin-of-money"><span class="header-section-number">16.3.1</span> Two views on the origin of money</a></li>
+  </ul></li>
+  <li><a href="#defining-money" id="toc-defining-money" class="nav-link" data-scroll-target="#defining-money"><span class="header-section-number">16.4</span> Defining Money</a></li>
+  <li><a href="#measuring-the-money-supply" id="toc-measuring-the-money-supply" class="nav-link" data-scroll-target="#measuring-the-money-supply"><span class="header-section-number">16.5</span> Measuring the money supply</a></li>
+  <li><a href="#how-money-is-created" id="toc-how-money-is-created" class="nav-link" data-scroll-target="#how-money-is-created"><span class="header-section-number">16.6</span> How money is created</a>
+  <ul class="collapse">
+  <li><a href="#sec-OpenMktOps" id="toc-sec-OpenMktOps" class="nav-link" data-scroll-target="#sec-OpenMktOps"><span class="header-section-number">16.6.1</span> The central bank, open-market operations, and the monetary base</a></li>
+  <li><a href="#commercial-banks-and-the-deposit-creation-process" id="toc-commercial-banks-and-the-deposit-creation-process" class="nav-link" data-scroll-target="#commercial-banks-and-the-deposit-creation-process"><span class="header-section-number">16.6.2</span> Commercial banks and the deposit-creation process</a></li>
+  <li><a href="#applying-the-relation-between-reserves-monetary-base-and-deposits-to-the-us-economy" id="toc-applying-the-relation-between-reserves-monetary-base-and-deposits-to-the-us-economy" class="nav-link" data-scroll-target="#applying-the-relation-between-reserves-monetary-base-and-deposits-to-the-us-economy"><span class="header-section-number">16.6.3</span> Applying the relation between Reserves, Monetary Base, and Deposits to the US economy</a></li>
+  </ul></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">16.7</span> Summary</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">16.8</span> Exercises</a>
+  <ul class="collapse">
+  <li><a href="#interpret-the-data" id="toc-interpret-the-data" class="nav-link" data-scroll-target="#interpret-the-data"><span class="header-section-number">16.8.1</span> Interpret the data</a></li>
+  <li><a href="#think-about-it" id="toc-think-about-it" class="nav-link" data-scroll-target="#think-about-it"><span class="header-section-number">16.8.2</span> Think about it</a></li>
+  <li><a href="#try-it-yourself" id="toc-try-it-yourself" class="nav-link" data-scroll-target="#try-it-yourself"><span class="header-section-number">16.8.3</span> Try it yourself</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./16-MoneyBanking.html">Money and Inflation</a></li><li class="breadcrumb-item"><a href="./16-MoneyBanking.html"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Money and Commercial Banking</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-MoneyBanking" class="quarto-section-identifier"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Money and Commercial Banking</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Gabriel X. Martinez </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="what-is-money-what-do-we-use-it-for" class="level2" data-number="16.1">
+<h2 data-number="16.1" class="anchored" data-anchor-id="what-is-money-what-do-we-use-it-for"><span class="header-section-number">16.1</span> What is money? What do we use it for?</h2>
+<p>People have cash in their pockets because they want to buy things. What does money do? Why does it exist? What is money? It turns out that part of the answer will involve the financial system, especially banks and other institutions that create deposits.</p>
+<p>Money is essentially anything that we decide is money. Different societies have used different things as money, including paper, precious metals, and numbers in a computer. In some situations, such as a prisoner-of-war camp, cigarettes are excellent money (somewhat durable, standardized, everyone knows their value).</p>
+</section>
+<section id="readings" class="level2" data-number="16.2">
+<h2 data-number="16.2" class="anchored" data-anchor-id="readings"><span class="header-section-number">16.2</span> Readings</h2>
+<ul>
+<li><p>Federal Reserve Bank of Dallas (n.d.), <a href="https://www.dallasfed.org/~/media/documents/educate/everyday/money.pdf">Money</a>. Why do people invent money on their own when no official money exists, and what do cigarettes in a prison have in common with a dollar bill?</p></li>
+<li><p>Federal Reserve Bank of St.&nbsp;Louis (2013), <a href="https://www.stlouisfed.org/publications/page-one-economics/2013/03/01/money-and-inflation-a-functional-relationship">Money and Inflation: A Functional Relationship</a>. If money is defined by what it does, what happens to those functions when its value erodes?</p></li>
+<li><p>McLeay, Radia, and Thomas (2014), <a href="https://ideas.repec.org/a/boe/qbullt/0127.html">Money in the modern economy: an introduction</a>. If most money is just a bank deposit, who actually creates it, and is it your bank?</p></li>
+<li><p>Federal Reserve Bank of St.&nbsp;Louis (2021), <a href="https://www.stlouisfed.org/publications/page-one-economics/2021/09/17/teaching-the-linkage-between-banks-and-the-fed-r-i-p-money-multiplier">Teaching the Linkage Between Banks and the Fed: R.I.P. Money Multiplier</a>. Does a 10 percent reserve requirement really turn each new dollar of reserves into ten dollars of deposits? Do you think this article might have been premature in calling the money multiplier dead?</p></li>
+<li><p>Federal Reserve Bank of Philadelphia (2023), <a href="https://www.philadelphiafed.org/the-economy/banking-and-financial-markets/how-banks-use-loans-to-create-liquidity">How Banks Use Loans to Create Liquidity</a>. When a bank makes a loan, where does the money come from, and why might lending matter more than saving for the money supply?</p></li>
+</ul>
+</section>
+<section id="what-is-money" class="level2" data-number="16.3">
+<h2 data-number="16.3" class="anchored" data-anchor-id="what-is-money"><span class="header-section-number">16.3</span> What is money?</h2>
+<p>Why is money valuable?</p>
+<ul>
+<li><p>Money minimizes the cost of bartering. It is hard to find someone who has exactly what I want and is willing to accept exactly what I have: who would trade food in exchange for economics lectures? Everyone accepts money because everyone else accepts it.</p></li>
+<li><p>Money minimizes the trust necessary for exchange. I don’t have to check if what you are giving me in exchange is valuable, because I know everyone else will accept it. If everyone agrees to exchange your $5 bill for $5 worth of goods and services, it doesn’t matter that it is not “backed” by some metal. It’s backed by everyone’s agreement to accept it.</p></li>
+<li><p>Money is something that will have value in the future, so people are willing to hold it today.</p></li>
+<li><p>Money may be made out of something that is intrinsically valuable, like a precious metal (or perhaps cows or oil)</p></li>
+</ul>
+<section id="two-views-on-the-origin-of-money" class="level3 deeper" data-number="16.3.1">
+<h3 data-number="16.3.1" class="anchored" data-anchor-id="two-views-on-the-origin-of-money"><span class="header-section-number">16.3.1</span> Two views on the origin of money</h3>
+<p>There is the <em>metallist</em> explanation and the <em>chartalist</em> explanation for the origin of money. The chartalist explanation is that the government simply decides that something is money (it gives something a “charter” to be money) and everyone just agrees to follow that convention. This is also called <em>fiat</em> money (fiat means “let it be so”): this is money because our king said so. The government said that (a) only this particular money can be used to pay taxes and (b) you can pay your debts using this particular money.</p>
+<p>Take out a dollar bill. You will see that it says “THIS NOTE IS LEGAL TENDER FOR ALL DEBTS, PUBLIC AND PRIVATE.” If someone wants to collect a debt from you but will not accept your dollar bill, they have no legal recourse. That is, they cannot sue you for non-payment, since you have offered them the means of repayment.</p>
+<p>It only has value within the limits of the territory of the authority that gave it a charter to exist. For this reason, in his <em>Ethics</em> Aristotle said that money is largely a <em>convention</em>. This is the origin of many of the monies of the world: a society decided that it would be using something to exchange for goods and services, perhaps stones engraved with the face of the king, or perhaps green paper engraved with the faces of former presidents. As long as you can pay your taxes and your debts with that $5 bill, having that $5 bill is desirable. People will work hard to earn green pieces of paper because they know they will need them later.</p>
+<p>But charter money doesn’t have any value outside the limits of that country. What if two countries want to trade? In your country, my king’s say-so means nothing. Your king’s say-so means nothing in mine. My conventional arrangement means nothing in your country. Maybe your funny little money is worth what you say it is, but maybe it isn’t. Why should I trust you and your money? This was a big problem in the early 1800s in the United States. Every bank in the country could issue its own money, and no one trusted anything. If you tried pay with $5 issued by a Boston bank, you might get only $3 worth of goods in Baltimore. Charter money doesn’t help. So now we have to come up with some other way to trade.</p>
+<p>This gave rise to the metallist view of what money is. Since national conventions aren’t good enough across country borders, we could come up with an international convention (just like someone from Brazil might use English to talk to someone from Indonesia):</p>
+<ul>
+<li><p>we can just use a big country’s currency as our “fiat” money. In the Victorian era, the British pound played that role; we now use US dollars as the international conventional money. Everyone accepts a $20 bill from the United States because everyone else accepts it.</p></li>
+<li><p>we can use something like gold and silver: anyone can melt the currency of country A into gold, and re-forge it into country B’s gold currency. Moreover, gold is more durable than paper (and shinier) and it is expensive (because it scarce), so a lot of monetary value can be carried in a little weight.</p></li>
+</ul>
+<p>The point of the metallist view is that people accept X as money because money is valuable in itself, not because the government says so. What is common in the metallist view is that what makes something into money is not that the government said so, but that people agreed that it was so. Human action, rather than government fiat.</p>
+<p>No doubt, there is much overlap between the chartalist and the metallist views. If the government is generally trusted, and it says that it will accept green pieces of paper in payment for taxes, people generally accept green pieces of paper in exchange for goods and services, which minimizes the cost of bartering, etc. And the government is happy to accept those green pieces of paper because, when it tries to buy things from the people, the people will accept them.</p>
+<p>Notice the importance of trust and general acceptance. Could it fall apart? A thoroughly untrustworthy government will have difficulty getting its employees and suppliers to accept its “money.” All of a sudden, what used to be money is no longer money. The government’s say-so is not enough. During hyperinflations, people often begin to use another country’s currency as money (the government might prohibit this). People accept foreign money and pay with it because everyone else does … because you know what the foreign currency is worth and what it will be worth in the future.</p>
+<p>Outside of these crazy situations, the fact that the authorities say that X is money makes everyone accept it as money; and if everyone accepts it as money, so does the government.</p>
+</section>
+</section>
+<section id="defining-money" class="level2" data-number="16.4">
+<h2 data-number="16.4" class="anchored" data-anchor-id="defining-money"><span class="header-section-number">16.4</span> Defining Money</h2>
+<p>Money is a generally accepted means of payment. What are its functions? The three functions are medium of exchange, unit of account, and store of value.</p>
+<ul>
+<li><p>Money is a <strong>means of payment</strong>: Money is in the “middle” of an exchange of what I want for what you want. Everyone accepts it in exchange for goods and services.</p></li>
+<li><p>Money is a <strong>unit of account</strong>: We say that something is “worth $200” or that I “spent $50.” Money is like a measuring stick or a ruler.</p></li>
+<li><p>Money is a <strong>store of value</strong>: Money is a way of holding wealth. It is not a very good way of holding wealth, so the main benefits of money are the other two functions.</p></li>
+</ul>
+</section>
+<section id="measuring-the-money-supply" class="level2" data-number="16.5">
+<h2 data-number="16.5" class="anchored" data-anchor-id="measuring-the-money-supply"><span class="header-section-number">16.5</span> Measuring the money supply</h2>
+<p>What makes something easily exchanged for goods and services? That everyone is willing to accept it. Why do people accept things in exchange for goods and services? Because everyone knows how much it is worth. How do you know how much something is worth? Well, that’s the value that everyone gives it. And what determines the conventional value of money? That everyone accepts it.</p>
+<p>Some assets are very easily exchanged for goods and services. Can you think of some examples of assets that you can easily use to pay for what you want to buy? Other assets are useful but not easily exchanged for goods and services. Can you think of some examples of valuable things that people typically do not accept in payment for other things?</p>
+<p>Sometimes people use <strong>cash (bills and coins)</strong> for payments. But because banks are so convenient, most of the time people use <strong>bank checking accounts</strong> to make payments. These payments are typically made out of the “checking account” part of M1, so M1 is much larger than the amount of currency that people hold. Because it is easy to transfer money back and forth from income-earning <strong>savings accounts</strong> (and <strong>certificates of deposit</strong>, and retail money-market mutual funds) to your checking account, most of the Money Supply (about 90%) is in non-currency form. After the financial crisis, interest rates on savings accounts and certificates of deposit became extremely low (close to zero). People moved their wealth away from Certificates of Deposit and back into checking accounts.</p>
+<div class="keyidea">
+<p><strong>Liquidity</strong>: There are three ways of defining this very important concept, and the three ways support each other. (1) An asset is liquid if it is easily exchanged into goods and services. (2) An asset is more liquid if it is traded back and forth very frequently. (3) If an asset is more liquid, you (and everyone) are more certain of how much it is worth.</p>
+</div>
+<p>This definition matters because you can measure money very “narrowly” by only including very liquid assets: that is <strong>M1</strong>. You can measure it more “broadly” by including both liquid assets and some assets that are not perfectly liquid, but close: that is M2. M1 is the definition of money that is the sum of the assets that are most easily exchanged for goods and services: cash, checking accounts, savings accounts. It’s a narrow definition.</p>
+<div class="deeper">
+<p>On March 15, 2020, the Federal Reserve recategorized Savings Deposits to be part of M1: this increased “the M1 monetary aggregate significantly while leaving the M2 monetary aggregate unchanged.” Look for details and reasons here, under December 17, 2020: https://www.federalreserve.gov/feeds/h6.html.</p>
+<div id="fig-moneyredefined" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-moneyredefined-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22cQj&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-moneyredefined-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;16.1
+</figcaption>
+</figure>
+</div>
+<p>A change in regulation had made savings deposits just as liquid as checking accounts, which prompted the Federal Reserve to recognize this fact through redefining M1. In practice, nothing important changed. To see what goes into M1 and M2, look at the footnotes here https://www.federalreserve.gov/releases/h6/current/default.htm</p>
+</div>
+<p><strong>M2</strong> is a broader definition of money: it includes M1 plus other assets such as CDs and money market mutual funds.</p>
+<p>A Certificate of Deposit is like a savings account, but you don’t get your money back for a specified number of months: for that reason, CDs not liquid assets. However, CDs are considered money, even though they are not very liquid, because it is just a matter of a few months until they become liquid. Moreover, some CDs are “negotiable”: that is, you can sell them and get cash (a liquid asset) in return.</p>
+<p><a href="#fig-MoneySupplyRealNominal" class="quarto-xref">Figure&nbsp;<span>16.2</span></a> graphs the monthly growth rate of M2 in nominal terms (solid blue line) and in real terms (that is, the purchasing power of the money supply, in a dashed red line).</p>
+<div id="fig-MoneySupplyRealNominal" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-MoneySupplyRealNominal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22cQK&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-MoneySupplyRealNominal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;16.2
+</figcaption>
+</figure>
+</div>
+<p>Normally, a central bank tries to keep the real money supply growing. Why? The economy grows, so more money is needed. You can see that the growth rate of real money supply is typically positive but small. Between mid-2020 and mid-2021, the average growth of real money supply was around 25 percent.</p>
+<p>Notice that the nominal and real money growth rates were very close between 2010 and 2021, but far apart in the 1980s and since 2022. <a href="06-MeasuringGDP.html#eq-GrowthRateApprox" class="quarto-xref">Equation&nbsp;<span>6.3</span></a> gives you the reason why.</p>
+</section>
+<section id="how-money-is-created" class="level2" data-number="16.6">
+<h2 data-number="16.6" class="anchored" data-anchor-id="how-money-is-created"><span class="header-section-number">16.6</span> How money is created</h2>
+<p>Money is whatever we say it is. If we want money to be pieces of shiny metal, or green rectangular paper, or numbers on a bank website, it is.</p>
+<p>How does “money” come to exist? How do we get it? Who creates it? Here’s the short version of the answer. The Central Bank issues monetary base. This monetary base gets lent and deposited, re-lent and re-deposited, re-lent and re-deposited again. Each one of those deposits is part of the money supply. The total money supply, therefore, is much larger than the monetary base; changes in the monetary base get multiplied into larger changes to the money supply.</p>
+<section id="sec-OpenMktOps" class="level3" data-number="16.6.1">
+<h3 data-number="16.6.1" class="anchored" data-anchor-id="sec-OpenMktOps"><span class="header-section-number">16.6.1</span> The central bank, open-market operations, and the monetary base</h3>
+<p>Let’s begin with a definition: the <strong>Monetary Base</strong> is made up of two parts: <strong>Currency</strong> (dollar bills and coins that people hold in their pockets or cash registers), which is part of the money supply (because we can use it to buy things); and <strong>Reserves</strong> (cash in banks’ vaults or deposits that banks hold at the central bank) which are <em>not</em> part of the money supply</p>
+<p>Why are reserves not money? Money is an asset we can use to buy things. Reserves are largely held as deposits at the central bank or in the banks’ vaults. Therefore, they cannot be used for buying things.</p>
+<p>Observe the following figure. In the United States, for decades up to 2008 most of the monetary base was currency held by the public (households and firms). Banks kept very little in deposits at the central bank, and almost nothing in their vaults. Since 2008, banks keep trillions of dollars in reserves at the Federal Reserve (the US central bank).</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22cSz&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+<p>The first step in the creation of the money supply is that the Central Bank makes currency and reserves available to banks. How? Recall that the <strong>central bank</strong> is the financial institution at the core of the financial system, which other financial institutions use to process payments.</p>
+<p>In an <strong>open-market purchase</strong>, the central bank purchases commonly-traded securities (typically, government bonds) from banks in the open market. In exchange for these securities, the central bank adds funds to credits bank’s accounts at the central bank. Because banks’ deposits at the central bank are Reserves, an open-market purchase adds to the monetary base.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p>In an <strong>open-market sale</strong>, naturally, the central bank sells securities and takes funds from bank’s accounts. This removes reserves from the system, reducing the monetary base.</p>
+<p><img src="images/clipboard-1081811276.png" class="img-fluid"></p>
+<p>So, if the central bank wants to reduce the monetary base, it should engage in open market sales. If it wants to increase it, it should purchase bonds in the open market.</p>
+</section>
+<section id="commercial-banks-and-the-deposit-creation-process" class="level3" data-number="16.6.2">
+<h3 data-number="16.6.2" class="anchored" data-anchor-id="commercial-banks-and-the-deposit-creation-process"><span class="header-section-number">16.6.2</span> Commercial banks and the deposit-creation process</h3>
+<p>What role do banks have in creating money? Let us think a bit about how the business of banking works. Banks only make profits if they make loans. Therefore, they need to lend out most of what savers deposit. But banks exist to make payments easy: this requires them to they need to keep a some important proportion of those deposits as cash on hand (as reserves, either in their vaults or as deposits at the Fed). The ratio of what banks keep back for making payments to what savers deposit is called the <strong>reserve-deposit</strong> ratio.</p>
+<p><span id="eq-rDratio"><span class="math display">\[
+r_D=\frac{R}{D}=\frac{Reserves}{Deposits}
+\tag{16.1}\]</span></span></p>
+<p>Suppose a person sells a security to the central bank, gets cash, and makes a deposit at the local bank. The bank will keep <span class="math inline">\(r_D\)</span> in reserve. If <span class="math inline">\(r_D\)</span> equals 10 percent, and the deposit is $400, the bank will keep $40 in reserve. What will it do with the rest of the money? It will lend it out.</p>
+<p>When a bank makes a loan, it becomes a deposit, either at the same bank or at another bank.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> As a deposit, it is money, ready and available to be spent on goods and services. The second bank will also take a proportion of that deposit and lend it. Those funds will also become deposits. Those deposits will be re-lent, and re-deposited, re-lent, and re-deposited, re-lent, and re-deposited. Because all of those new deposits are, in fact, money, the initial deposit has been multiplied into a much larger money supply.</p>
+<p>The math works out like this:</p>
+<p><span id="eq-moneymultiplier"><span class="math display">\[
+Deposits=\frac{1}{r_D}\times Reserves
+\tag{16.2}\]</span></span></p>
+<p>If you look at <a href="#eq-rDratio" class="quarto-xref">Equation&nbsp;<span>16.1</span></a>, that should be fairly obvious. But that means that, if the reserve-deposit ratio <span class="math inline">\(r_D\)</span> is 10 percent, $10 billion in Reserves can support $100 billion in Deposits.</p>
+<p>Now, we defined money as everything that people consider to be money: in large part, cash and bank deposits.</p>
+<p><span class="math display">\[
+\text{Money Supply}=Currency+Deposits
+\]</span></p>
+<p>But since bank deposits are connected to reserves by <a href="#eq-moneymultiplier" class="quarto-xref">Equation&nbsp;<span>16.2</span></a>, the money supply is</p>
+<p><span id="eq-MSCD"><span class="math display">\[
+\text{Money Supply}=Currency+\frac{1}{r_D}\times Reserves
+\tag{16.3}\]</span></span></p>
+<div class="example">
+<p>The public wants to hold $100 as currency. Banks hold $200 in reserve. The reserve-deposit ratio is 10%. According to <a href="#eq-moneymultiplier" class="quarto-xref">Equation&nbsp;<span>16.2</span></a>, total deposits equal</p>
+<p><span class="math display">\[
+Deposits=\frac{1}{0.1}\times 200=2000
+\]</span></p>
+<p>According to <a href="#eq-MSCD" class="quarto-xref">Equation&nbsp;<span>16.3</span></a>, the money supply will be $2100:</p>
+<p><span class="math display">\[
+\text{Money Supply}=100+2000=2100
+\]</span></p>
+<p>Suppose that the central bank engages in an open-market purchase and creates an additional $100. If the extra money is held as reserves, then Reserves grow from $200 to $300. This is multiplied by the re-lending/re-depositing process, and grows to $3000 in deposits, to which we add currency held by the public.</p>
+<p><span class="math display">\[
+\text{Money Supply}=100+\frac{1}{0.1}\times 300=100+3000=3100
+\]</span></p>
+<p>Suppose instead that the extra monetary base is just held by the public as cash, raising the Currency component from $100 to $200. Then it is not multiplied by the deposit-creation process and it is added to the $2000 previously in existence as deposits.</p>
+<p><span class="math display">\[
+\text{Money Supply}=200+\frac{1}{0.1}\times 200=200+2000=2200
+\]</span></p>
+</div>
+<p>Use this animation to understand the process. It begins by assuming that households and firms hold 20 percent of their deposits as currency (you can change that), that Reserves=$100,000, and that the reserve-deposit ratio is 10 percent. What is the final amount of Deposits? What is the total Money supply?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="213" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 212;"><span id="cb1-213"><a href="#cb1-213" aria-hidden="true" tabindex="-1"></a>viewof cdRatio <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>(<span class="bu">Array</span><span class="op">.</span><span class="fu">of</span>(<span class="dv">0</span><span class="op">,</span> <span class="dv">1</span>)<span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="fl">0.2</span><span class="op">,</span> <span class="dt">step</span><span class="op">:</span> <span class="fl">0.01</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Currency-deposit ratio"</span>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="218" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 217;"><span id="cb2-218"><a href="#cb2-218" aria-hidden="true" tabindex="-1"></a>viewof reserves <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>(<span class="bu">Array</span><span class="op">.</span><span class="fu">of</span>(<span class="dv">0</span><span class="op">,</span> <span class="dv">100000</span>)<span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="dv">1000</span><span class="op">,</span> <span class="dt">step</span><span class="op">:</span> <span class="dv">100</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Reserves ($)"</span>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb3" data-startfrom="223" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 222;"><span id="cb3-223"><a href="#cb3-223" aria-hidden="true" tabindex="-1"></a>viewof rdRatio <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>(<span class="bu">Array</span><span class="op">.</span><span class="fu">of</span>(<span class="fl">0.01</span><span class="op">,</span> <span class="dv">1</span>)<span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="fl">0.1</span><span class="op">,</span> <span class="dt">step</span><span class="op">:</span> <span class="fl">0.01</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Reserve-deposit ratio"</span>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb4" data-startfrom="228" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 227;"><span id="cb4-228"><a href="#cb4-228" aria-hidden="true" tabindex="-1"></a>viewof numRows <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>(<span class="bu">Array</span><span class="op">.</span><span class="fu">of</span>(<span class="dv">1</span><span class="op">,</span> <span class="dv">1000</span>)<span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="dv">1000</span><span class="op">,</span> <span class="dt">step</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Rows of relending"</span>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-4" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb5" data-startfrom="233" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 232;"><span id="cb5-233"><a href="#cb5-233" aria-hidden="true" tabindex="-1"></a>viewof speed <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>(<span class="bu">Array</span><span class="op">.</span><span class="fu">of</span>(<span class="dv">1</span><span class="op">,</span> <span class="dv">20</span>)<span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="dv">4</span><span class="op">,</span> <span class="dt">step</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Animation speed (rows/second)"</span>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-5" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell hidden">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb6" data-startfrom="240" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 239;"><span id="cb6-240"><a href="#cb6-240" aria-hidden="true" tabindex="-1"></a>totalDeposits <span class="op">=</span> reserves <span class="op">/</span> rdRatio</span>
+<span id="cb6-241"><a href="#cb6-241" aria-hidden="true" tabindex="-1"></a>currency <span class="op">=</span> cdRatio <span class="op">*</span> totalDeposits</span>
+<span id="cb6-242"><a href="#cb6-242" aria-hidden="true" tabindex="-1"></a>moneySupply <span class="op">=</span> currency <span class="op">+</span> totalDeposits</span>
+<span id="cb6-243"><a href="#cb6-243" aria-hidden="true" tabindex="-1"></a>fmt <span class="op">=</span> <span class="kw">new</span> <span class="bu">Intl</span><span class="op">.</span><span class="fu">NumberFormat</span>(<span class="st">"en-US"</span><span class="op">,</span> {<span class="dt">style</span><span class="op">:</span> <span class="st">"currency"</span><span class="op">,</span> <span class="dt">currency</span><span class="op">:</span> <span class="st">"USD"</span><span class="op">,</span> <span class="dt">maximumFractionDigits</span><span class="op">:</span> <span class="dv">2</span>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-6-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-6-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-6-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-6-4" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell hidden">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb7" data-startfrom="248" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 247;"><span id="cb7-248"><a href="#cb7-248" aria-hidden="true" tabindex="-1"></a>rows <span class="op">=</span> {</span>
+<span id="cb7-249"><a href="#cb7-249" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> out <span class="op">=</span> <span class="bu">Array</span><span class="op">.</span><span class="fu">of</span>()<span class="op">;</span></span>
+<span id="cb7-250"><a href="#cb7-250" aria-hidden="true" tabindex="-1"></a>  <span class="kw">let</span> d <span class="op">=</span> reserves<span class="op">;</span></span>
+<span id="cb7-251"><a href="#cb7-251" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> (<span class="kw">let</span> i <span class="op">=</span> <span class="dv">1</span><span class="op">;</span> i <span class="op">&lt;=</span> numRows<span class="op">;</span> i<span class="op">++</span>) {</span>
+<span id="cb7-252"><a href="#cb7-252" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> res <span class="op">=</span> rdRatio <span class="op">*</span> d<span class="op">;</span></span>
+<span id="cb7-253"><a href="#cb7-253" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> loan <span class="op">=</span> d <span class="op">-</span> res<span class="op">;</span></span>
+<span id="cb7-254"><a href="#cb7-254" aria-hidden="true" tabindex="-1"></a>    out<span class="op">.</span><span class="fu">push</span>({<span class="dt">round</span><span class="op">:</span> i<span class="op">,</span> <span class="dt">deposits</span><span class="op">:</span> d<span class="op">,</span> <span class="dt">reserves</span><span class="op">:</span> res<span class="op">,</span> <span class="dt">loans</span><span class="op">:</span> loan})<span class="op">;</span></span>
+<span id="cb7-255"><a href="#cb7-255" aria-hidden="true" tabindex="-1"></a>    d <span class="op">=</span> loan<span class="op">;</span></span>
+<span id="cb7-256"><a href="#cb7-256" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb7-257"><a href="#cb7-257" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> out<span class="op">;</span></span>
+<span id="cb7-258"><a href="#cb7-258" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display hidden">
+<div id="ojs-cell-7" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb8" data-startfrom="263" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 262;"><span id="cb8-263"><a href="#cb8-263" aria-hidden="true" tabindex="-1"></a>viewof shown <span class="op">=</span> {</span>
+<span id="cb8-264"><a href="#cb8-264" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> wrap <span class="op">=</span> <span class="fu">html</span><span class="vs">`&lt;div&gt;</span></span>
+<span id="cb8-265"><a href="#cb8-265" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;button id="play"&gt;▶ Play&lt;/button&gt;</span></span>
+<span id="cb8-266"><a href="#cb8-266" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;button id="reset"&gt;⟲ Reset&lt;/button&gt;</span></span>
+<span id="cb8-267"><a href="#cb8-267" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;span id="label" style="margin-left:1em"&gt;&lt;/span&gt;&lt;/div&gt;`</span><span class="op">;</span></span>
+<span id="cb8-268"><a href="#cb8-268" aria-hidden="true" tabindex="-1"></a>  wrap<span class="op">.</span><span class="at">value</span> <span class="op">=</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb8-269"><a href="#cb8-269" aria-hidden="true" tabindex="-1"></a>  <span class="kw">let</span> timer <span class="op">=</span> <span class="kw">null</span><span class="op">;</span></span>
+<span id="cb8-270"><a href="#cb8-270" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> update <span class="op">=</span> n <span class="kw">=&gt;</span> {</span>
+<span id="cb8-271"><a href="#cb8-271" aria-hidden="true" tabindex="-1"></a>    wrap<span class="op">.</span><span class="at">value</span> <span class="op">=</span> n<span class="op">;</span></span>
+<span id="cb8-272"><a href="#cb8-272" aria-hidden="true" tabindex="-1"></a>    wrap<span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"#label"</span>)<span class="op">.</span><span class="at">textContent</span> <span class="op">=</span> <span class="st">"Showing "</span> <span class="op">+</span> n <span class="op">+</span> <span class="st">" of "</span> <span class="op">+</span> numRows <span class="op">+</span> <span class="st">" rows"</span><span class="op">;</span></span>
+<span id="cb8-273"><a href="#cb8-273" aria-hidden="true" tabindex="-1"></a>    wrap<span class="op">.</span><span class="fu">dispatchEvent</span>(<span class="kw">new</span> <span class="bu">Event</span>(<span class="st">"input"</span><span class="op">,</span> {<span class="dt">bubbles</span><span class="op">:</span> <span class="kw">true</span>}))<span class="op">;</span></span>
+<span id="cb8-274"><a href="#cb8-274" aria-hidden="true" tabindex="-1"></a>  }<span class="op">;</span></span>
+<span id="cb8-275"><a href="#cb8-275" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> stop <span class="op">=</span> () <span class="kw">=&gt;</span> {</span>
+<span id="cb8-276"><a href="#cb8-276" aria-hidden="true" tabindex="-1"></a>    <span class="pp">clearInterval</span>(timer)<span class="op">;</span></span>
+<span id="cb8-277"><a href="#cb8-277" aria-hidden="true" tabindex="-1"></a>    timer <span class="op">=</span> <span class="kw">null</span><span class="op">;</span></span>
+<span id="cb8-278"><a href="#cb8-278" aria-hidden="true" tabindex="-1"></a>    wrap<span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"#play"</span>)<span class="op">.</span><span class="at">textContent</span> <span class="op">=</span> <span class="st">"▶ Play"</span><span class="op">;</span></span>
+<span id="cb8-279"><a href="#cb8-279" aria-hidden="true" tabindex="-1"></a>  }<span class="op">;</span></span>
+<span id="cb8-280"><a href="#cb8-280" aria-hidden="true" tabindex="-1"></a>  wrap<span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"#play"</span>)<span class="op">.</span><span class="at">onclick</span> <span class="op">=</span> () <span class="kw">=&gt;</span> {</span>
+<span id="cb8-281"><a href="#cb8-281" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (timer) <span class="cf">return</span> <span class="fu">stop</span>()<span class="op">;</span></span>
+<span id="cb8-282"><a href="#cb8-282" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (wrap<span class="op">.</span><span class="at">value</span> <span class="op">&gt;=</span> numRows) <span class="fu">update</span>(<span class="dv">0</span>)<span class="op">;</span></span>
+<span id="cb8-283"><a href="#cb8-283" aria-hidden="true" tabindex="-1"></a>    wrap<span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"#play"</span>)<span class="op">.</span><span class="at">textContent</span> <span class="op">=</span> <span class="st">"⏸ Pause"</span><span class="op">;</span></span>
+<span id="cb8-284"><a href="#cb8-284" aria-hidden="true" tabindex="-1"></a>    timer <span class="op">=</span> <span class="pp">setInterval</span>(() <span class="kw">=&gt;</span> {</span>
+<span id="cb8-285"><a href="#cb8-285" aria-hidden="true" tabindex="-1"></a>      <span class="cf">if</span> (wrap<span class="op">.</span><span class="at">value</span> <span class="op">&gt;=</span> numRows) <span class="cf">return</span> <span class="fu">stop</span>()<span class="op">;</span></span>
+<span id="cb8-286"><a href="#cb8-286" aria-hidden="true" tabindex="-1"></a>      <span class="fu">update</span>(wrap<span class="op">.</span><span class="at">value</span> <span class="op">+</span> <span class="dv">1</span>)<span class="op">;</span></span>
+<span id="cb8-287"><a href="#cb8-287" aria-hidden="true" tabindex="-1"></a>    }<span class="op">,</span> <span class="dv">1000</span> <span class="op">/</span> speed)<span class="op">;</span></span>
+<span id="cb8-288"><a href="#cb8-288" aria-hidden="true" tabindex="-1"></a>  }<span class="op">;</span></span>
+<span id="cb8-289"><a href="#cb8-289" aria-hidden="true" tabindex="-1"></a>  wrap<span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"#reset"</span>)<span class="op">.</span><span class="at">onclick</span> <span class="op">=</span> () <span class="kw">=&gt;</span> { <span class="fu">stop</span>()<span class="op">;</span> <span class="fu">update</span>(<span class="dv">0</span>)<span class="op">;</span> }<span class="op">;</span></span>
+<span id="cb8-290"><a href="#cb8-290" aria-hidden="true" tabindex="-1"></a>  invalidation<span class="op">.</span><span class="fu">then</span>(stop)<span class="op">;</span></span>
+<span id="cb8-291"><a href="#cb8-291" aria-hidden="true" tabindex="-1"></a>  <span class="fu">update</span>(<span class="dv">0</span>)<span class="op">;</span></span>
+<span id="cb8-292"><a href="#cb8-292" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> wrap<span class="op">;</span></span>
+<span id="cb8-293"><a href="#cb8-293" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-8" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb9" data-startfrom="298" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 297;"><span id="cb9-298"><a href="#cb9-298" aria-hidden="true" tabindex="-1"></a><span class="fu">html</span><span class="vs">`&lt;div&gt;</span></span>
+<span id="cb9-299"><a href="#cb9-299" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;p&gt;&lt;b&gt;Total deposits:&lt;/b&gt; </span><span class="sc">${</span>fmt<span class="op">.</span><span class="fu">format</span>(totalDeposits)<span class="sc">}</span></span>
+<span id="cb9-300"><a href="#cb9-300" aria-hidden="true" tabindex="-1"></a><span class="vs">     &amp;nbsp;|&amp;nbsp; &lt;b&gt;Currency&lt;/b&gt; (c × deposits): </span><span class="sc">${</span>fmt<span class="op">.</span><span class="fu">format</span>(currency)<span class="sc">}</span></span>
+<span id="cb9-301"><a href="#cb9-301" aria-hidden="true" tabindex="-1"></a><span class="vs">     &amp;nbsp;|&amp;nbsp; &lt;b&gt;Total money supply:&lt;/b&gt; </span><span class="sc">${</span>fmt<span class="op">.</span><span class="fu">format</span>(moneySupply)<span class="sc">}</span><span class="vs">&lt;/p&gt;</span></span>
+<span id="cb9-302"><a href="#cb9-302" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;p&gt;Money multiplier on reserves: </span><span class="sc">${</span>((<span class="dv">1</span> <span class="op">+</span> cdRatio) <span class="op">/</span> rdRatio)<span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">2</span>)<span class="sc">}</span><span class="vs">&lt;/p&gt;</span></span>
+<span id="cb9-303"><a href="#cb9-303" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;/div&gt;`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-9" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb10" data-startfrom="308" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 307;"><span id="cb10-308"><a href="#cb10-308" aria-hidden="true" tabindex="-1"></a>Inputs<span class="op">.</span><span class="fu">table</span>(rows<span class="op">.</span><span class="fu">slice</span>(<span class="dv">0</span><span class="op">,</span> shown)<span class="op">,</span> {</span>
+<span id="cb10-309"><a href="#cb10-309" aria-hidden="true" tabindex="-1"></a>  <span class="dt">columns</span><span class="op">:</span> <span class="bu">Array</span><span class="op">.</span><span class="fu">of</span>(<span class="st">"round"</span><span class="op">,</span> <span class="st">"deposits"</span><span class="op">,</span> <span class="st">"reserves"</span><span class="op">,</span> <span class="st">"loans"</span>)<span class="op">,</span></span>
+<span id="cb10-310"><a href="#cb10-310" aria-hidden="true" tabindex="-1"></a>  <span class="dt">header</span><span class="op">:</span> {<span class="dt">round</span><span class="op">:</span> <span class="st">"Round"</span><span class="op">,</span> <span class="dt">deposits</span><span class="op">:</span> <span class="st">"Deposits"</span><span class="op">,</span> <span class="dt">reserves</span><span class="op">:</span> <span class="st">"Reserves"</span><span class="op">,</span> <span class="dt">loans</span><span class="op">:</span> <span class="st">"Loans"</span>}<span class="op">,</span></span>
+<span id="cb10-311"><a href="#cb10-311" aria-hidden="true" tabindex="-1"></a>  <span class="dt">format</span><span class="op">:</span> {</span>
+<span id="cb10-312"><a href="#cb10-312" aria-hidden="true" tabindex="-1"></a>    <span class="dt">round</span><span class="op">:</span> d <span class="kw">=&gt;</span> <span class="bu">String</span>(d)<span class="op">,</span></span>
+<span id="cb10-313"><a href="#cb10-313" aria-hidden="true" tabindex="-1"></a>    <span class="dt">deposits</span><span class="op">:</span> d <span class="kw">=&gt;</span> fmt<span class="op">.</span><span class="fu">format</span>(d)<span class="op">,</span></span>
+<span id="cb10-314"><a href="#cb10-314" aria-hidden="true" tabindex="-1"></a>    <span class="dt">reserves</span><span class="op">:</span> d <span class="kw">=&gt;</span> fmt<span class="op">.</span><span class="fu">format</span>(d)<span class="op">,</span></span>
+<span id="cb10-315"><a href="#cb10-315" aria-hidden="true" tabindex="-1"></a>    <span class="dt">loans</span><span class="op">:</span> d <span class="kw">=&gt;</span> fmt<span class="op">.</span><span class="fu">format</span>(d)</span>
+<span id="cb10-316"><a href="#cb10-316" aria-hidden="true" tabindex="-1"></a>  }<span class="op">,</span></span>
+<span id="cb10-317"><a href="#cb10-317" aria-hidden="true" tabindex="-1"></a>  <span class="dt">rows</span><span class="op">:</span> <span class="dv">15</span></span>
+<span id="cb10-318"><a href="#cb10-318" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-10" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb11" data-startfrom="323" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 322;"><span id="cb11-323"><a href="#cb11-323" aria-hidden="true" tabindex="-1"></a>sofar <span class="op">=</span> rows<span class="op">.</span><span class="fu">slice</span>(<span class="dv">0</span><span class="op">,</span> shown)<span class="op">.</span><span class="fu">reduce</span>((s<span class="op">,</span> r) <span class="kw">=&gt;</span> s <span class="op">+</span> r<span class="op">.</span><span class="at">deposits</span><span class="op">,</span> <span class="dv">0</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-11" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb12" data-startfrom="328" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 327;"><span id="cb12-328"><a href="#cb12-328" aria-hidden="true" tabindex="-1"></a><span class="fu">html</span><span class="vs">`&lt;p&gt;Deposits so far: </span><span class="sc">${</span>fmt<span class="op">.</span><span class="fu">format</span>(sofar)<span class="sc">}</span><span class="vs"> of </span><span class="sc">${</span>fmt<span class="op">.</span><span class="fu">format</span>(totalDeposits)<span class="sc">}</span></span>
+<span id="cb12-329"><a href="#cb12-329" aria-hidden="true" tabindex="-1"></a><span class="vs"> (</span><span class="sc">${</span>(<span class="dv">100</span> <span class="op">*</span> sofar <span class="op">/</span> totalDeposits)<span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">1</span>)<span class="sc">}</span><span class="vs">%)&lt;/p&gt;`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-12" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<p>Punch line; the money supply can be far larger than the original issue of monetary base because banks re-lend and people re-deposit.</p>
+</section>
+<section id="applying-the-relation-between-reserves-monetary-base-and-deposits-to-the-us-economy" class="level3" data-number="16.6.3">
+<h3 data-number="16.6.3" class="anchored" data-anchor-id="applying-the-relation-between-reserves-monetary-base-and-deposits-to-the-us-economy"><span class="header-section-number">16.6.3</span> Applying the relation between Reserves, Monetary Base, and Deposits to the US economy</h3>
+<p>You can easily see that the total amount of money (M2, solid blue) is much bigger than the Monetary Base (dashed red). You can also see that the relation between M2 and the Monetary Base can change when financial or economic conditions change.</p>
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22d4D&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+<p>Pay attention to two very important moments. In 2008, the recession started in the financial system. The Fed dealt with it by flooding the financial system with funds: between August 2008 and January 2009 the amount of Reserves went from $45 billion to $860 billion. But the economy was in terrible shape and banks did not want to lend: the reserve-deposit ratio increased almost by the same proportion, so that over Aug 08-Jan 09 the money supply increased by very little.</p>
+<p>To get a sense of what happened, fill out these blanks.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Monetary Base</th>
+<th style="text-align: right;">Currency</th>
+<th style="text-align: right;">Reserves</th>
+<th style="text-align: right;">Reserve-deposit ratio</th>
+<th style="text-align: right;">Deposits</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">$847.60</td>
+<td style="text-align: right;">________</td>
+<td style="text-align: right;">$45</td>
+<td style="text-align: right;">0.6%</td>
+<td style="text-align: right;">$45 / 0.006 = $7,500</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">$1,712</td>
+<td style="text-align: right;">________</td>
+<td style="text-align: right;">$860</td>
+<td style="text-align: right;">11.0%</td>
+<td style="text-align: right;">________</td>
+</tr>
+</tbody>
+</table>
+<p>In 2020, the recession started in the real economy (the banks were fine). To help the economy deal with the blow of the pandemic and the lockdowns, the Federal Reserve nearly doubled Reserves between Dec 2019 and May 2020. Banks responded by lending out a lot of this money (boosting the housing market): the re-lending and re-depositing process increased the money supply by 17 percent over the same period. Again, fill in the blanks in the following table.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Monetary Base</th>
+<th style="text-align: right;">Currency</th>
+<th style="text-align: right;">Reserves</th>
+<th style="text-align: right;">Reserve-deposit ratio</th>
+<th style="text-align: right;">Deposits</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">$3,426.50</td>
+<td style="text-align: right;">________</td>
+<td style="text-align: right;">$1,698.30</td>
+<td style="text-align: right;">12.5%</td>
+<td style="text-align: right;">________</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">$5,149.40</td>
+<td style="text-align: right;">________</td>
+<td style="text-align: right;">$3,217.60</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">________</td>
+</tr>
+</tbody>
+</table>
+<p>What should you take away from these two episodes? If there are more reserves, the total amount of deposits is larger. And, for the same amount of reserves, if the reserve-deposit ratio is smaller, the total amount of deposits is larger. Here is what happened to the reserve-deposit ratio:</p>
+<div id="fig-moneymultiplier" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-moneymultiplier-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="embed-container"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=22d57&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy"></iframe></div><script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-moneymultiplier-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;16.3
+</figcaption>
+</figure>
+</div>
+<p>Think about these two questions:</p>
+<ul>
+<li><p>For a given amount of reserves, what difference does it make if banks keep a big reserve-deposit ratio versus a small reserve-deposit ratio?</p></li>
+<li><p>For a given reserve-deposit ratio, what will happen if the Central Bank produces more reserves?</p></li>
+</ul>
+<p>A large reserve-deposit ratio, for given reserves, means that banks lend less, which means a smaller money supply (and less economic activity). We have already seen that, if banks reserve a given portion of their deposits, more central-bank reserves means more lending, more deposits, and more money supply.</p>
+</section>
+</section>
+<section id="summary" class="level2" data-number="16.7">
+<h2 data-number="16.7" class="anchored" data-anchor-id="summary"><span class="header-section-number">16.7</span> Summary</h2>
+<p>Money is an asset that is generally accepted as a means of payment for goods and services. Anything could fill this role, but in practice we want something that is portable, standardized, easy to protect and easy to transfer. Our bills and coins do the job, but so do deposits at banks – arguably, they do the job better. Banks do not keep 100 percent of deposits as reserves: instead, they engage in <strong>fractional-reserve banking</strong>, and lend the majority of their deposits. Because the new deposits are also money, the process multiplies the money supply. A central bank can increase the money supply by a multiple of a change in reserves.</p>
+</section>
+<section id="exercises" class="level2" data-number="16.8">
+<h2 data-number="16.8" class="anchored" data-anchor-id="exercises"><span class="header-section-number">16.8</span> Exercises</h2>
+<section id="interpret-the-data" class="level3" data-number="16.8.1">
+<h3 data-number="16.8.1" class="anchored" data-anchor-id="interpret-the-data"><span class="header-section-number">16.8.1</span> Interpret the data</h3>
+<ol type="1">
+<li><a href="#fig-moneyredefined" class="quarto-xref">Figure&nbsp;<span>16.1</span></a> shows an explosion in M1. Why is no one worried about this?</li>
+<li>The recession of 2020 did not become a major worldwide financial crisis, but inflation rose in 2021. Can you use <a href="#fig-MoneySupplyRealNominal" class="quarto-xref">Figure&nbsp;<span>16.2</span></a> to understand why?</li>
+<li>In both 2008 and 2020, reserves grew extremely fast. But only in 2020 did money supply grow significantly. What in <a href="#fig-moneymultiplier" class="quarto-xref">Figure&nbsp;<span>16.3</span></a> accounts for the difference?</li>
+</ol>
+</section>
+<section id="think-about-it" class="level3" data-number="16.8.2">
+<h3 data-number="16.8.2" class="anchored" data-anchor-id="think-about-it"><span class="header-section-number">16.8.2</span> Think about it</h3>
+<ol type="1">
+<li>I have $500 in my pocket as cash. Does that count as money in the M1 definition? In the M2 definition? In both? Explain why.</li>
+<li>I have $500 in my bank’s checking account. Does that count as money in the M1 definition? In the M2 definition? In both? Explain why.</li>
+<li>I have $500 in my certificate of deposit. Does that count as money in the M1 definition? In the M2 definition? In both? Explain.</li>
+<li>Trick question: Where do credit cards belong? M1 or M2 ? (Hint: checks aren’t money, they are just access to my money in my checking account.) Explain your answer.</li>
+<li>This is false: “People aren’t writing checks anymore (they are using Venmo and Cash App). Therefore, the money supply is now smaller.” Why is it false?</li>
+</ol>
+</section>
+<section id="try-it-yourself" class="level3" data-number="16.8.3">
+<h3 data-number="16.8.3" class="anchored" data-anchor-id="try-it-yourself"><span class="header-section-number">16.8.3</span> Try it yourself</h3>
+<p>Use <a href="#eq-MSCD" class="quarto-xref">Equation&nbsp;<span>16.3</span></a> for these questions.</p>
+<ol type="1">
+<li>The Central Bank has created $1000 in monetary base. The public wants to hold $600 of this in cash. The reserve-deposit ratio is 10%. Find Reserves, Deposits, and Money Supply.</li>
+<li>The Central Bank has created $1000 in monetary base. The public wants to hold $600 of this in cash. The reserve-deposit ratio is 20%. Find Reserves, Deposits, and Money Supply.</li>
+<li>The Central Bank has created $2000 in monetary base. The public wants to hold $600 of this in cash. The reserve-deposit ratio is 20%. Find Reserves, Deposits, and Money Supply.</li>
+<li>The public wants to hold $600 of in cash. The reserve-deposit ratio is 20%. The Central Bank wants the Money Supply to be $10,000. How much should they create in Reserves? First find how much Deposits should be.</li>
+<li>The Central Bank wants the Money Supply to be $10,000. The public wants to hold $700 of in cash. The reserve-deposit ratio is 20%. How much should they create in Reserves? First find how much Deposits should be.</li>
+<li>The Central Bank wants the Money Supply to be $10,000. The public wants to hold $700 of in cash. The reserve-deposit ratio is 25%. How much should they create in Reserves? First find how much Deposits should be.</li>
+</ol>
+
+
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>The reason this is called an “Open Market Operation” because the securities are not bought directly from the government’s treasury (which would be closed), but from any private individual willing to sell them.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Technically, it happens like this. The bank has a big number for deposits in its balance sheet, but it is not like it takes a wad of money from a drawer and hands it to a borrower. Instead, it looks like a mere accounting maneuver. The Bank agrees to lend $360 to Abel, so it simultaneously adds $360 to its “Deposits” line in the balance sheet on the Liabilities side and to the “Loans” side on the Asset side. What Abel sees is that his bank account now has an additional $360 and that he has signed a document saying he owes $360.</p>
+<p>What keeps small banks from expanding their deposits infinitely? Simple: Abel may very well withdraw his money (or transfer it to another bank, or write a check). If the funds do not come from some other depositor, who indeed put money into the bank (and not because of an accounting gimmick), the bank would be in serious legal trouble. An alternative is to rely on the market for bank reserves, known in the US as the Federal Funds market. This market, too, is not infinite, but limited by the amount of reserves created by the central bank.</p>
+<p>In other words, the technicalities might be different, but in practice the process works as described in the main text.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InZpZXdvZiBjZFJhdGlvID0gSW5wdXRzLnJhbmdlKEFycmF5Lm9mKDAsIDEpLCB7dmFsdWU6IDAuMiwgc3RlcDogMC4wMSwgbGFiZWw6IFwiQ3VycmVuY3ktZGVwb3NpdCByYXRpb1wifSlcclxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0yIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidmlld29mIHJlc2VydmVzID0gSW5wdXRzLnJhbmdlKEFycmF5Lm9mKDAsIDEwMDAwMCksIHt2YWx1ZTogMTAwMCwgc3RlcDogMTAwLCBsYWJlbDogXCJSZXNlcnZlcyAoJClcIn0pXHJcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMyIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InZpZXdvZiByZFJhdGlvID0gSW5wdXRzLnJhbmdlKEFycmF5Lm9mKDAuMDEsIDEpLCB7dmFsdWU6IDAuMSwgc3RlcDogMC4wMSwgbGFiZWw6IFwiUmVzZXJ2ZS1kZXBvc2l0IHJhdGlvXCJ9KVxyXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTQiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ2aWV3b2YgbnVtUm93cyA9IElucHV0cy5yYW5nZShBcnJheS5vZigxLCAxMDAwKSwge3ZhbHVlOiAxMDAwLCBzdGVwOiAxLCBsYWJlbDogXCJSb3dzIG9mIHJlbGVuZGluZ1wifSlcclxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC01IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidmlld29mIHNwZWVkID0gSW5wdXRzLnJhbmdlKEFycmF5Lm9mKDEsIDIwKSwge3ZhbHVlOiA0LCBzdGVwOiAxLCBsYWJlbDogXCJBbmltYXRpb24gc3BlZWQgKHJvd3Mvc2Vjb25kKVwifSlcclxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC02IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidG90YWxEZXBvc2l0cyA9IHJlc2VydmVzIC8gcmRSYXRpb1xyXG5jdXJyZW5jeSA9IGNkUmF0aW8gKiB0b3RhbERlcG9zaXRzXHJcbm1vbmV5U3VwcGx5ID0gY3VycmVuY3kgKyB0b3RhbERlcG9zaXRzXHJcbmZtdCA9IG5ldyBJbnRsLk51bWJlckZvcm1hdChcImVuLVVTXCIsIHtzdHlsZTogXCJjdXJyZW5jeVwiLCBjdXJyZW5jeTogXCJVU0RcIiwgbWF4aW11bUZyYWN0aW9uRGlnaXRzOiAyfSlcclxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC03IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoicm93cyA9IHtcclxuICBjb25zdCBvdXQgPSBBcnJheS5vZigpO1xyXG4gIGxldCBkID0gcmVzZXJ2ZXM7XHJcbiAgZm9yIChsZXQgaSA9IDE7IGkgPD0gbnVtUm93czsgaSsrKSB7XHJcbiAgICBjb25zdCByZXMgPSByZFJhdGlvICogZDtcclxuICAgIGNvbnN0IGxvYW4gPSBkIC0gcmVzO1xyXG4gICAgb3V0LnB1c2goe3JvdW5kOiBpLCBkZXBvc2l0czogZCwgcmVzZXJ2ZXM6IHJlcywgbG9hbnM6IGxvYW59KTtcclxuICAgIGQgPSBsb2FuO1xyXG4gIH1cclxuICByZXR1cm4gb3V0O1xyXG59XHJcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtOCIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InZpZXdvZiBzaG93biA9IHtcclxuICBjb25zdCB3cmFwID0gaHRtbGA8ZGl2PlxyXG4gICAgPGJ1dHRvbiBpZD1cInBsYXlcIj7ilrYgUGxheTwvYnV0dG9uPlxyXG4gICAgPGJ1dHRvbiBpZD1cInJlc2V0XCI+4p+yIFJlc2V0PC9idXR0b24+XHJcbiAgICA8c3BhbiBpZD1cImxhYmVsXCIgc3R5bGU9XCJtYXJnaW4tbGVmdDoxZW1cIj48L3NwYW4+PC9kaXY+YDtcclxuICB3cmFwLnZhbHVlID0gMDtcclxuICBsZXQgdGltZXIgPSBudWxsO1xyXG4gIGNvbnN0IHVwZGF0ZSA9IG4gPT4ge1xyXG4gICAgd3JhcC52YWx1ZSA9IG47XHJcbiAgICB3cmFwLnF1ZXJ5U2VsZWN0b3IoXCIjbGFiZWxcIikudGV4dENvbnRlbnQgPSBcIlNob3dpbmcgXCIgKyBuICsgXCIgb2YgXCIgKyBudW1Sb3dzICsgXCIgcm93c1wiO1xyXG4gICAgd3JhcC5kaXNwYXRjaEV2ZW50KG5ldyBFdmVudChcImlucHV0XCIsIHtidWJibGVzOiB0cnVlfSkpO1xyXG4gIH07XHJcbiAgY29uc3Qgc3RvcCA9ICgpID0+IHtcclxuICAgIGNsZWFySW50ZXJ2YWwodGltZXIpO1xyXG4gICAgdGltZXIgPSBudWxsO1xyXG4gICAgd3JhcC5xdWVyeVNlbGVjdG9yKFwiI3BsYXlcIikudGV4dENvbnRlbnQgPSBcIuKWtiBQbGF5XCI7XHJcbiAgfTtcclxuICB3cmFwLnF1ZXJ5U2VsZWN0b3IoXCIjcGxheVwiKS5vbmNsaWNrID0gKCkgPT4ge1xyXG4gICAgaWYgKHRpbWVyKSByZXR1cm4gc3RvcCgpO1xyXG4gICAgaWYgKHdyYXAudmFsdWUgPj0gbnVtUm93cykgdXBkYXRlKDApO1xyXG4gICAgd3JhcC5xdWVyeVNlbGVjdG9yKFwiI3BsYXlcIikudGV4dENvbnRlbnQgPSBcIuKPuCBQYXVzZVwiO1xyXG4gICAgdGltZXIgPSBzZXRJbnRlcnZhbCgoKSA9PiB7XHJcbiAgICAgIGlmICh3cmFwLnZhbHVlID49IG51bVJvd3MpIHJldHVybiBzdG9wKCk7XHJcbiAgICAgIHVwZGF0ZSh3cmFwLnZhbHVlICsgMSk7XHJcbiAgICB9LCAxMDAwIC8gc3BlZWQpO1xyXG4gIH07XHJcbiAgd3JhcC5xdWVyeVNlbGVjdG9yKFwiI3Jlc2V0XCIpLm9uY2xpY2sgPSAoKSA9PiB7IHN0b3AoKTsgdXBkYXRlKDApOyB9O1xyXG4gIGludmFsaWRhdGlvbi50aGVuKHN0b3ApO1xyXG4gIHVwZGF0ZSgwKTtcclxuICByZXR1cm4gd3JhcDtcclxufVxyXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTkiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJodG1sYDxkaXY+XHJcbiAgPHA+PGI+VG90YWwgZGVwb3NpdHM6PC9iPiAke2ZtdC5mb3JtYXQodG90YWxEZXBvc2l0cyl9XHJcbiAgICAgJm5ic3A7fCZuYnNwOyA8Yj5DdXJyZW5jeTwvYj4gKGMgw5cgZGVwb3NpdHMpOiAke2ZtdC5mb3JtYXQoY3VycmVuY3kpfVxyXG4gICAgICZuYnNwO3wmbmJzcDsgPGI+VG90YWwgbW9uZXkgc3VwcGx5OjwvYj4gJHtmbXQuZm9ybWF0KG1vbmV5U3VwcGx5KX08L3A+XHJcbiAgPHA+TW9uZXkgbXVsdGlwbGllciBvbiByZXNlcnZlczogJHsoKDEgKyBjZFJhdGlvKSAvIHJkUmF0aW8pLnRvRml4ZWQoMil9PC9wPlxyXG48L2Rpdj5gXHJcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMTAiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJJbnB1dHMudGFibGUocm93cy5zbGljZSgwLCBzaG93biksIHtcclxuICBjb2x1bW5zOiBBcnJheS5vZihcInJvdW5kXCIsIFwiZGVwb3NpdHNcIiwgXCJyZXNlcnZlc1wiLCBcImxvYW5zXCIpLFxyXG4gIGhlYWRlcjoge3JvdW5kOiBcIlJvdW5kXCIsIGRlcG9zaXRzOiBcIkRlcG9zaXRzXCIsIHJlc2VydmVzOiBcIlJlc2VydmVzXCIsIGxvYW5zOiBcIkxvYW5zXCJ9LFxyXG4gIGZvcm1hdDoge1xyXG4gICAgcm91bmQ6IGQgPT4gU3RyaW5nKGQpLFxyXG4gICAgZGVwb3NpdHM6IGQgPT4gZm10LmZvcm1hdChkKSxcclxuICAgIHJlc2VydmVzOiBkID0+IGZtdC5mb3JtYXQoZCksXHJcbiAgICBsb2FuczogZCA9PiBmbXQuZm9ybWF0KGQpXHJcbiAgfSxcclxuICByb3dzOiAxNVxyXG59KVxyXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTExIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoic29mYXIgPSByb3dzLnNsaWNlKDAsIHNob3duKS5yZWR1Y2UoKHMsIHIpID0+IHMgKyByLmRlcG9zaXRzLCAwKVxyXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTEyIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiaHRtbGA8cD5EZXBvc2l0cyBzbyBmYXI6ICR7Zm10LmZvcm1hdChzb2Zhcil9IG9mICR7Zm10LmZvcm1hdCh0b3RhbERlcG9zaXRzKX1cclxuICgkeygxMDAgKiBzb2ZhciAvIHRvdGFsRGVwb3NpdHMpLnRvRml4ZWQoMSl9JSk8L3A+YFxyXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ2NkUmF0aW8nKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgncmVzZXJ2ZXMnKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgncmRSYXRpbycpIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdudW1Sb3dzJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ3NwZWVkJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ3Nob3duJykifV19
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../..";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/gxmartinez-economics\.github\.io\/aMindLikeARazor\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+            // default icon
+            link.classList.add("external");
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./15-FinancialCrises.html" class="pagination-link" aria-label="Financial Crises">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Financial Crises</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./17-MoneyAndInflation.html" class="pagination-link" aria-label="Money growth and long-run inflation">
+        <span class="nav-page-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Money growth and long-run inflation</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

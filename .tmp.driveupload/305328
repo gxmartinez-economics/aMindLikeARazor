@@ -41,7 +41,7 @@ book:
         - 16-MoneyBanking.qmd
         - 17-MoneyAndInflation.qmd  # not started
         - 18-PurchasingPower.qmd  # not started
-#        - 19-MeasuringInflation.qmd
+        - 19-MeasuringInflation.qmd
         - 20-RealExchangeRate.qmd  # not started
     - part: "Business Cycles, Unemployment, and Demand"
       chapters:

@@ -1,0 +1,15 @@
+{
+  "hash": "e81c730af1e2b85ca89437b45dfc4633",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nauthor: \"Gabriel X. Martinez\"\nformat: html\nengine: knitr\nexecute:\n  echo: false\n  warning: false\n  message: false\n---\n\n# Shocks and Amplification {#sec-shocksAmplification}",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
